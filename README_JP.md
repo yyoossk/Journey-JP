@@ -1,0 +1,48 @@
+# Pokémon Journey → 日本版ファイアレッド 再開メモ（2026-12-07）
+
+## 方針（決定済み）
+- 中身は Journey v1.0.1 のまま、全部を日本語化した ROM を作る（エンジンは pokeemerald-expansion のまま）
+- パッチは .xdelta を1つ。日本版ファイアレッドの初期版・後期版のどちらに当てても同じ ROM ができるようにする（32MB なので .ips は使えない）
+- 名前・日本語表示の道具は HeartSoul-JP（github.com/yyoossk/heartsoul-jp、expansion 1.15.2）から使う
+  - src/data/pokemon/species_info/*.h：第1〜9世代のポケモン名（日本語済み）
+  - src/data/moves_info.h・items.h・abilities.h：技・道具・特性の名前と説明（日本語済み）
+  - src/text.c：日本語フォントで表示する変更（AddTextPrinter で japanese = TRUE、GetStringWidth で isJapanese = 1）
+  - tools_ja/：翻訳の取り出し・戻しの道具
+
+## 新しいチャットで最初に必要なもの
+- ネットワーク（パッケージのインストール）を許可した状態（ARM の逆アセンブラ・コンパイラ、mGBA を入れるため）
+- 次の4つの ROM をアップロード
+  - Pokémon Journey v1.0.1：33,554,432 バイト、CRC32 E64F66A8（ゲームコード BPRE）
+  - ポケットモンスター ファイアレッド 初期版：CRC32 3B2056E9
+  - ポケットモンスター ファイアレッド 後期版：CRC32 BB640DF7
+  - Pokemon FireRed (USA)：CRC32 DD88761C（Journey の元。xdelta の元データとして使える）
+- ソースはこのリポジトリ（github.com/yyoossk/Journey-JP）。改良ごとにプッシュする
+
+## ROM を調べて分かったこと（Journey v1.0.1）
+- 使用領域は 0x1F7AAA5 まで（後ろ約 540KB があき）
+- 英語の文章：ポインタで指されている文字列が約 20,700 件、約 110 万バイト
+- ポケモン名：構造体の中に直接入っている。Bulbasaur が 0xABA760、Ivysaur 0xABA868、Venusaur 0xABA970（1匹 0x108 バイトおき）
+- 特性：名前が 0x1C バイトおきに並ぶ（Stench 0xB39320、Drizzle 0xB3933C）。名前 17 バイト＋説明へのポインタ＋数値
+- 技の名前（Pound 0x4E9CC8 など）・道具の名前はポインタで指す形（COMPOUND_STRING）
+- エンジンには日本語フォントと日本語表示の仕組み（制御コード FC 15）が入っている
+
+## 作業の順番
+1. 道具を入れる（逆アセンブラ・コンパイラ・mGBA）
+2. text.c の該当関数を ROM の中で探し、日本語フォントで表示するように書きかえる → mGBA で表示確認
+3. ポケモン・技・特性・道具の名前と説明を HeartSoul-JP の日本語に差しかえる
+4. 会話・メニューの文章を取り出して翻訳 → 戻す（長いものはあき領域へ移してポインタを書きかえる）
+5. 画面の確認（新しいゲームから順に）
+6. 初期版・後期版の両方から同じ ROM ができる .xdelta を作って確かめる
+
+## このリポジトリの使い方
+- `roms/` に次の名前で ROM を置く（ROM は git に入れない）
+  - `roms/journey.gba`（Journey v1.0.1）
+  - `roms/fr_jp_rev0.gba`（日本版ファイアレッド 初期版）
+  - `roms/fr_jp_rev1.gba`（日本版ファイアレッド 後期版）
+  - `roms/fr_us.gba`（米国版 FireRed）
+- `python3 -I tools_ja/check_roms.py`：ROM がそろっていて CRC32 が正しいか確かめる
+- `python3 -I tools_ja/scan_text.py`：ROM の中の英語の文章を数えて `work/text_list.json` に書き出す
+
+## バグの方針
+- ファイアレッドのプログラムのバグは Journey に持ちこまれないので直さない
+- Journey と pokeemerald-expansion のバグは、日本語化のあとのテストプレイで見つかったものだけ直す

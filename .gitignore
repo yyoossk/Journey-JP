@@ -1,0 +1,5 @@
+roms/*.gba
+roms/*.zip
+work/
+*.xdelta
+__pycache__/
