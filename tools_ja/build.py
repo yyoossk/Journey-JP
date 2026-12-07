@@ -3,7 +3,7 @@
 # あき領域の使い方（Journey v1.0.1 の使用領域は 0x1F7AAAC まで）
 #   0x1F80000〜0x1F8FFFF：追加のプログラム
 #   0x1F90000〜          ：日本語の文章などのデータ
-import os, sys, struct, zlib
+import os, re, sys, struct, zlib
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 from asm import assemble
@@ -143,6 +143,9 @@ def load_tr():
         src = read_tr(os.path.join(ROOT, 'tr', 'src', os.path.basename(p)))
         for k, j in read_tr(p).items():
             if k in src and j.strip() != '-':
+                # 話し手つきの文は日本版ファイアレッドと同じく最後の 』 をつけない
+                if re.match(r'^[^『』{]{1,10}『', j) and j.endswith('』') and j.count('『') == 1:
+                    j = j[:-1]
                 out[src[k]] = j
     return out
 
