@@ -94,3 +94,13 @@
 3. tr/glossary.md の「あとで確かめる」を画面で確かめる
 4. ゲームを進めて表示を確かめる（攻略の道順を先に調べる）
 5. .xdelta（xdelta3 は ../xdelta にソースあり、まだビルドしていない）
+
+## 一時停止（2026-12-07 23:01）
+- 済み：名前入力の日本語キーボード（tools_ja/naming_kb.py。ひらがな・カタカナ・英数字の3ページ、゛゜キー、上の帯の説明）
+- 残り（次にやること）
+  1. 名前入力のページ名の画像（lower／others／UPPER）が英語のまま。gNamingScreenPageSwapUpper/Lower/Others_Gfx（各 0x60 バイト）を「かな」「カナ」「ABC」に描きかえる
+  2. 名前を決めたあとの Yes／No、主人公の選択画面の「Tone:」（0x4FC48C 付近）「Style:」（0x51125B 付近）が英語。前のバイトが FF でないため取り出しに入っていない → build.py の INPLACE か、ポインタを探して書きかえ
+  3. 最初の1文字を命令に書きこんでいて直せなかった5か所（04FE13F・05104FB・0510509・051050E・0510513）
+  4. tr/glossary.md の「あとで確かめる」、ゲームを進めて表示の確認、.xdelta
+- テストのやり方：/tmp/play.py（README の play と同じ。harness の GBA で、ステートから押す順番を流して画面写真を並べる）。カーソルのテストは押す時間 6 フレーム以上
+- 注意：Journey の gSprites は 0x02004420、gNamingScreen のポインタは 0x020255CC、gMain は 0x03002A90
