@@ -46,3 +46,17 @@
 ## バグの方針
 - ファイアレッドのプログラムのバグは Journey に持ちこまれないので直さない
 - Journey と pokeemerald-expansion のバグは、日本語化のあとのテストプレイで見つかったものだけ直す
+
+## 調べて分かったこと（2026-12-07 の続き）
+- このチャット環境では pip・GitHub のファイルの直接ダウンロードは使えない。git clone（公開リポジトリ）と、最初から入っている clang（ARM 向けに使える）・ld.lld・llvm-objdump・llvm-mc・cmake・gcc は使える
+- 逆アセンブル：`llvm-objcopy -I binary -O elf32-littlearm` で ELF にして `llvm-objdump -d --triple=thumbv4t-none-eabi`
+- 文字表示まわり（Journey v1.0.1 の ROM オフセット）
+  - 文字の幅を返す関数（日本語なら 8）：0x2B0D84・0x2B0D9C・0x2B0DB4・0x2B0DCC・0x2B0DE8・0x2B0E00・0x2B0E18・0x2B0E30
+  - フォントと幅の関数の表（sGlyphWidthFuncs）：0xF81C2C
+  - GetStringWidth：0x2B24E0。isJapanese は [sp] に置かれ、0x2B255C の `movs r3,#0`（00 23）で 0 にしている → `movs r3,#1`（01 23）にすれば常に日本語の幅
+  - RenderText の中で、TextPrinter の 0x23 バイト目の bit5（japanese）を見て日本語フォントへ分かれる（0x2B051E・0x2B05BC・0x2B05D0・0x2B05E4・0x2B05F8・0x2B063E・0x2B0652 …）
+  - 制御コード FC 16（英語へ）：0x2B06D0（bics #0x20）、FC 15（日本語へ）：0x2B06DE（orrs #0x20）
+  - 日本語ノーマルフォントの読み出し：0x2B0A52（文字データのポインタは 0x2B0B54 のリテラル）
+  - 0x1C8644・0x1C876C にも幅の表を使う関数がある（別の文字幅計算。あとで調べる）
+- まだ見つけていない：AddTextPrinter（TextPrinter を作るところで japanese を 1 にしたい）
+- 動作確認用に mGBA（github.com/mgba-emu/mgba 0.10.3）を git で取ってきたが、ビルドはまだ（ビルドの許可待ち）
