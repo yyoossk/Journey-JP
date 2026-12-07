@@ -41,3 +41,9 @@
 - せいかくの名前は正式名のまま（のうてんき・おくびょう・うっかりや は「項目名が長い」と出るが直さない。画面で確かめる）
 - バトルフロンティアの施設・シンボルはエメラルド日本版の名前　Lapras doll = ラプラスドール　Kiss cushion = キッスクッション
 - あとで確かめる：03EC23E「おじょうさん」（男の子でも出るか）、fr_021 044E4E7・044E4FB の {FD 02} {FD 03}
+- 独自の特性：Hearthfire = かまどのひ　Sap siphon = じゅえきすい　Geyser burst = かんけつせん　Ember dash = ひのこダッシュ　Bloom ward = はなの まもり
+- じっせき：First Gym Win = はつ ジムしょうり　Kanto Rising = カントーの ホープ　Kanto Legend = カントーの でんせつ ほか（jo_009）
+- Spicy Curries = からくちカレー　Seasoned Curries = スパイスカレー
+- 戦闘画面：Grounded = ちじょう　Harsh sun = ひでり　Strong winds = らんきりゅう　Identified = みやぶられ
+- % は「1わり」「3ぶんの1」、x1.5 は「1.5ばい」
+- あとで確かめる：jo_009 の「ゆうせんど 」「こうかなし: 」など切れ端のつながり、04F4D34 など {FD 02} の行の分け方
