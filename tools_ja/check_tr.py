@@ -59,6 +59,13 @@ def check(path):
             errs.append('%s 使えない文字' % k)
         if codes(j) != codes(src[k]):
             errs.append('%s 制御コードがちがう %s / 原文 %s' % (k, codes(j), codes(src[k])))
+        if not re.search(r'\\[nlp]', src[k]):
+            # 改行のない原文：メニューの項目・戦闘のメッセージなど
+            if '{' not in src[k] and not re.search(r'[!?.…]', src[k]) and not re.search(r'\\[nlp]', j) and len(src[k]) <= 24 and width(j) > int(len(src[k]) * 0.75) + 1 and width(j) > 4:
+                errs.append('%s 項目名が長い(%d、目安 %d まで): %s' % (k, width(j), int(len(src[k]) * 0.75) + 1, j))
+            elif width(j) > 40:
+                errs.append('%s 長すぎる(%d): %s' % (k, width(j), j))
+            continue
         pages = re.split(r'\\p', j)
         for pg in pages:
             for ln in re.split(r'\\[nl]', pg):
