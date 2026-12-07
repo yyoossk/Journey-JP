@@ -47,3 +47,5 @@
 - 戦闘画面：Grounded = ちじょう　Harsh sun = ひでり　Strong winds = らんきりゅう　Identified = みやぶられ
 - % は「1わり」「3ぶんの1」、x1.5 は「1.5ばい」
 - あとで確かめる：jo_009 の「ゆうせんど 」「こうかなし: 」など切れ端のつながり、04F4D34 など {FD 02} の行の分け方
+- じっせき（jo_016）：Curry Master = カレーマスター　Kanto Explorer = カントーたんけんか　Indigo Champ = セキエイチャンプ ほか　Locked／Unlocked! = みかいほう／かいほう！
+- ゆれ（最後にそろえる）：Wood = まき／もくざい、Smoked-Tail Curry = いぶしシッポカレー／くんせいシッポカレー
