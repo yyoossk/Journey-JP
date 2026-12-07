@@ -28,3 +28,10 @@
 - Decoration = グッズ　Sticker = シール　Profile = じこしょうかい　Apprentice = でし　Crafting = クラフト
 - Spe／Atk／Def = すば／こう／ぼう
 - あとで確かめる：sys_007 の英語の切れ端の訳（「 を もった 」など）がつながって読めるか
+- Jed = ジン（公式）　Berry Crush = きのみマッシャー　Dodrio Berry-Picking = ドードリオの きのみどり
+- カレー：りんごカレー ココナッツカレー あまくちカレー ハーブカレー いぶしシッポカレー スパイスカレー
+- トロフィー：Kanto Fisher = カントーつりびと　Rookie Trainer = ルーキートレーナー　Itemfinder Ace = ダウジングめいじん
+  Battle Legend = バトルの でんせつ　League Bound = めざせリーグ　Pokémon Master = ポケモンマスター　Oak's Aide = はかせのじょしゅ
+  Route Walker = ロードウォーカー　Poké Rider = ポケライダー　Shiny Hunter = いろちハンター
+- IVs = こたいち　EV = どりょくち
+- あとで確かめる：わざ・道具の説明文の枠の幅、04B70CE「ばつぐん: 」、04B75CE〜の呼び方のはめこみ
