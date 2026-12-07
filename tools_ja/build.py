@@ -195,6 +195,28 @@ def patch_inline_first_char(r, tw):
     return fixed, left
 
 
+# ポインタで直接指されていない文（メインメニューの項目など）。同じ場所に、英語より短い日本語を書く
+INPLACE = [
+    (0xF8209C, 'Player', 'しゅじんこう'),
+    (0xF820B0, 'Time', 'じかん'),
+    (0xF820B8, 'Badges', 'バッジ'),
+    (0xF820C0, 'New Game', 'さいしょから'),
+    (0xF820D0, 'Options', 'せってい'),
+    (0xF82130, 'Continue', 'つづきから'),
+    (0xF82148, 'Mystery gift', 'ふしぎなおくりもの'),
+    (0xF82158, 'Mystery gift', 'ふしぎなおくりもの'),
+    (0xF82168, 'Mystery events', 'ふしぎなできごと'),
+]
+
+
+def patch_inplace(r):
+    for off, en, jp in INPLACE:
+        e = enc(en)
+        j = enc(jp)
+        assert len(j) <= len(e), jp
+        r.put(off, j + b'\xff' * (len(e) - len(j)), e)
+
+
 def main():
     r = Rom(open(SRC, 'rb').read())
     if zlib.crc32(r.d) != 0xE64F66A8:
@@ -204,6 +226,7 @@ def main():
     missing = []
     n = patch_names(r, tw, *load_names(), missing)
     n2 = patch_text(tw, load_tr())
+    patch_inplace(r)
     nf, left = patch_inline_first_char(r, tw)
     print('最初の1文字を命令に書きこんでいる所 %d か所（直せない %s）' % (nf, left[:10]))
     import json
