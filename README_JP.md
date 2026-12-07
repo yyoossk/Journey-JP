@@ -1,4 +1,4 @@
-# Pokémon Journey → 日本版ファイアレッド 再開メモ（2026-12-07）
+# Pokémon Journey → 日本版ファイアレッド 再開メモ（2026-12-07 更新）
 
 ## 方針（決定済み）
 - 中身は Journey v1.0.1 のまま、全部を日本語化した ROM を作る（エンジンは pokeemerald-expansion のまま）
@@ -60,3 +60,24 @@
   - 0x1C8644・0x1C876C にも幅の表を使う関数がある（別の文字幅計算。あとで調べる）
 - まだ見つけていない：AddTextPrinter（TextPrinter を作るところで japanese を 1 にしたい）
 - 動作確認用に mGBA（github.com/mgba-emu/mgba 0.10.3）を git で取ってきたが、ビルドはまだ（ビルドの許可待ち）
+
+## 進み具合（2026-12-07 夜）
+- 済み：テスト用の道具（tools_ja/harness、mGBA 0.10.3）、日本語フォント表示、名前・説明（5,348件）、日本版ファイアレッドの公式の訳（1,413件）
+- 翻訳中：tr/src の 56 ファイル → tr/ja（決まりは TRANSLATION_JP.md、確認は tools_ja/check_tr.py）
+- Journey は expansion 1.17.2（ROM の 0x204 に RHHEXP 01 11 02）。種族の番号は 1.17.2 と同じ
+- エメラルド専用の文章（ポケナビ・テレビ・弟子・ホウエンのマップなど 約35万文字）は使われていないので訳さない
+
+## 組み立て
+1. 道具：`sh tools_ja/harness/build.sh`（mGBA と gbah）
+2. 参考のソース：`git clone --depth 1 -b expansion/1.17.2 https://github.com/rh-hideout/pokeemerald-expansion ../exp117`、`git clone --depth 1 https://github.com/yyoossk/heartsoul-jp ../HeartSoul-JP`
+3. `python3 -I tools_ja/names_dict.py ../exp117 ../HeartSoul-JP`（名前の対応表）
+4. `python3 -I tools_ja/fr_align.py` → `python3 -I tools_ja/prefill_fr.py`（公式の訳。すでにある訳は消さない）
+5. `python3 -I tools_ja/extract_tr.py ../exp117`（tr/src を作り直す。訳の @@ の場所は変わらない）
+6. `python3 -I tools_ja/build.py` → work/journey_jp.gba
+
+## 調べて分かったこと（表示）
+- RenderText（0x2B010C）の入口で japanese の bit を立てるフック（0x1F80000）、GetStringWidth 0x2B255C を 01 23 に
+- メッセージ欄は 1行 25 文字（26 文字目は ▼ と重なる）
+- 種族の表 0xABA760-0x2C-0x108（0x108 おき、名前 +0x2C・分類 +0x1F 各 13 バイト）、特性の表 0xB39304（0x1C おき）
+- スクリプトの文章ポインタは 4 バイトそろえでない → tools_ja/romscan.py で全バイトを調べる
+- {PKMN} の記号（53 54）は日本語フォントだと「ウエ」になる。é も化けるので訳で消える
