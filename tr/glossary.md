@@ -35,3 +35,6 @@
   Route Walker = ロードウォーカー　Poké Rider = ポケライダー　Shiny Hunter = いろちハンター
 - IVs = こたいち　EV = どりょくち
 - あとで確かめる：わざ・道具の説明文の枠の幅、04B70CE「ばつぐん: 」、04B75CE〜の呼び方のはめこみ
+- Quest = クエスト　Quest log = クエストノート　Nuzlocke = ナズロック　Inverse Battle = さかさバトル　Camomons Battle = カモモンズバトル
+- Shiny clause = いろちがいルール　Dupes clause = かぶり ルール　BST equalizer = しゅぞくち きんいつ　Randomizer = ランダマイザー
+- Follower = つれあるき　Cemetery = ぼち　Wood = まき　Mega Bracelet はメガバングルにそろえる（メガリングは直した）
