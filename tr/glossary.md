@@ -38,3 +38,6 @@
 - Quest = クエスト　Quest log = クエストノート　Nuzlocke = ナズロック　Inverse Battle = さかさバトル　Camomons Battle = カモモンズバトル
 - Shiny clause = いろちがいルール　Dupes clause = かぶり ルール　BST equalizer = しゅぞくち きんいつ　Randomizer = ランダマイザー
 - Follower = つれあるき　Cemetery = ぼち　Wood = まき　Mega Bracelet はメガバングルにそろえる（メガリングは直した）
+- せいかくの名前は正式名のまま（のうてんき・おくびょう・うっかりや は「項目名が長い」と出るが直さない。画面で確かめる）
+- バトルフロンティアの施設・シンボルはエメラルド日本版の名前　Lapras doll = ラプラスドール　Kiss cushion = キッスクッション
+- あとで確かめる：03EC23E「おじょうさん」（男の子でも出るか）、fr_021 044E4E7・044E4FB の {FD 02} {FD 03}
