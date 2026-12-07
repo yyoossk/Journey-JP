@@ -55,3 +55,6 @@
 - Soul Badge = ピンクバッジ　Volcano Badge = クリムゾンバッジ　曜日 = げつ か すい もく きん ど
 - Stat editor = ステータスへんこう　Edit stats = ステへんこう　New Trainer = しんじんトレーナー
 - あとで確かめる：jo_017 のカレーの名前を組み立てる切れ端の並び
+- Selphy = アキホ　Butler = しつじ　Lanette = マユミ　Rumors = うわさ　Reward = ほうしゅう　Clue = てがかり
+- Galarian／Hisuian／Paldean = ガラル／ヒスイ／パルデア
+- あとで確かめる：fr_024 のナナシマの地名（推測のもの）を日本版ファイアレッドの地名と照らす、jo_019 の % と ÀÁ の表示
