@@ -55,7 +55,7 @@ def check(path):
         except Exception as e:
             errs.append('%s %s' % (k, e))
             continue
-        if re.search(r'[一-鿿、。％〜（）＆]', j):
+        if re.search(r'[一-内冇-鿿、。％〜（）＆]', j):
             errs.append('%s 使えない文字' % k)
         if codes(j) != codes(src[k]):
             errs.append('%s 制御コードがちがう %s / 原文 %s' % (k, codes(j), codes(src[k])))
