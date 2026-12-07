@@ -14,3 +14,8 @@
 - 04F6FEC「hit {FD 00} time{FD 01}」：{FD 01} は英語の複数形の s。日本語で s が出ないか
 - {FD 38}・{FD 3A}・{FD 46}（味方・相手などが入る）の中身が英語のままでないか
 - sys_010 の短い文の枠の幅（0x11EBE04 の19文字がいちばん長い）
+- Poké Radar = ポケトレ　Achievements = じっせき　Free Evolution = じゆうしんか　Infinite Money = おかね むげん
+- 「〜 activated!」=「〜 はつどう！」
+- 主人公：Lucas = コウキ　Kris = クリス　Hilda = トウコ　Leaf = リーフ　Red = レッド　Nate = ネイト（幅4文字まで）
+- チートの合言葉（CATCH100 など）は入力と照らし合わせるので英語のまま
+- あとで確かめる：04FC9B9「 で しゅっぱつ」・04FCA73「 は まだ えらべない」（前に名前がつく断片）
