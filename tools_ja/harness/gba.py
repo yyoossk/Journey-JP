@@ -1,0 +1,47 @@
+# gbah を Python から動かすための小さな入れ物
+#   from gba import GBA
+#   g = GBA('roms/journey.gba'); g.run(300); g.press('START'); g.shot('a.png')
+# 複数の GBA を同時に作れば並列でテストできる（1つずつ別のプロセス）
+import os, subprocess
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+
+
+class GBA:
+    def __init__(self, rom, sav=None, exe=os.path.join(HERE, 'gbah')):
+        self.p = subprocess.Popen([exe], stdin=subprocess.PIPE, stdout=subprocess.PIPE, text=True, bufsize=1)
+        if sav:
+            self.cmd('sav', sav)
+        self.cmd('rom', rom)
+
+    def cmd(self, *a):
+        self.p.stdin.write(' '.join(str(x) for x in a) + '\n')
+        self.p.stdin.flush()
+        r = self.p.stdout.readline().strip()
+        if not r.startswith('OK'):
+            raise RuntimeError('%s -> %s' % (a, r))
+        return r[3:]
+
+    def run(self, n=1): return int(self.cmd('run', n))
+    def hold(self, k='none'): self.cmd('hold', k)
+    def press(self, k, on=4, off=12): return self.cmd('press', k, on, off)
+    def shot(self, path): self.cmd('shot', path)
+    def r8(self, a): return int(self.cmd('r8', '%X' % a), 16)
+    def r16(self, a): return int(self.cmd('r16', '%X' % a), 16)
+    def r32(self, a): return int(self.cmd('r32', '%X' % a), 16)
+    def w8(self, a, v): self.cmd('w8', '%X' % a, '%X' % v)
+    def w16(self, a, v): self.cmd('w16', '%X' % a, '%X' % v)
+    def w32(self, a, v): self.cmd('w32', '%X' % a, '%X' % v)
+    def save_state(self, path): self.cmd('ss', path)
+    def load_state(self, path): self.cmd('ls', path)
+    def pc(self): return int(self.cmd('reg', 15), 16)
+
+    def read(self, a, n, tmp='/tmp/_gbadump.bin'):
+        self.cmd('dump', '%X' % a, '%X' % n, tmp)
+        return open(tmp, 'rb').read()
+
+    def close(self):
+        try:
+            self.p.stdin.write('quit\n'); self.p.stdin.flush(); self.p.wait(5)
+        except Exception:
+            self.p.kill()
