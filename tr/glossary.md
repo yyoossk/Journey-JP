@@ -49,3 +49,5 @@
 - あとで確かめる：jo_009 の「ゆうせんど 」「こうかなし: 」など切れ端のつながり、04F4D34 など {FD 02} の行の分け方
 - じっせき（jo_016）：Curry Master = カレーマスター　Kanto Explorer = カントーたんけんか　Indigo Champ = セキエイチャンプ ほか　Locked／Unlocked! = みかいほう／かいほう！
 - ゆれ（最後にそろえる）：Wood = まき／もくざい、Smoked-Tail Curry = いぶしシッポカレー／くんせいシッポカレー
+- Mirror battles = ミラーバトル　element stones = げんそのいし　recipe card = レシピカード　Gigantamax = キョダイマックス
+- ゆれ（最後にそろえる）：Herb Curry = ハーブカレー／やくそうカレー
