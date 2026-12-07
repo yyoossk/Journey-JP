@@ -209,6 +209,15 @@ INPLACE = [
 ]
 
 
+def alloc_raw(tw, b):
+    """FF をつけずにデータを置く（4 バイトそろえ）"""
+    tw.pos = (tw.pos + 3) & ~3
+    o = tw.pos
+    tw.r.put(o, b)
+    tw.pos += len(b)
+    return o
+
+
 def patch_inplace(r):
     for off, en, jp in INPLACE:
         e = enc(en)
@@ -227,6 +236,8 @@ def main():
     n = patch_names(r, tw, *load_names(), missing)
     n2 = patch_text(tw, load_tr())
     patch_inplace(r)
+    import naming_kb
+    naming_kb.patch(r, lambda b: tw.alloc(b[:-1]) if b.endswith(b'\xff') else alloc_raw(tw, b))
     nf, left = patch_inline_first_char(r, tw)
     print('最初の1文字を命令に書きこんでいる所 %d か所（直せない %s）' % (nf, left[:10]))
     import json
