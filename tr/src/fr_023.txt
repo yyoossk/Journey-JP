@@ -1,0 +1,3294 @@
+@@ 04FB052
+But there was no PP left for the move!
+
+@@ 04FB09F
+{FD 0F} is fast asleep.
+
+@@ 04FB0B2
+{FD 06} is watching carefully!
+
+@@ 04FB114
+was too dry!
+
+@@ 04FB160
+{FD 13}’s {FD 1A} blocks {FD 14}!
+
+@@ 04FB1A4
+{FD 13}’s {FD 1A} made {FD 14} useless!
+
+@@ 04FB1F1
+The hail stopped.
+
+@@ 04FB203
+{FD 23} played the {FD 16}.\pNow, that’s a catchy tune!
+
+@@ 04FB26F
+{FD 0F} can’t escape!
+
+@@ 04FB29B
+{FD 0F} won’t obey!
+
+@@ 04FB2E2
+{FD 0F} is locked in a nightmare!
+
+@@ 04FB330
+{FD 11} was poisoned!
+
+@@ 04FB395
+{FD 06} is eating!
+
+@@ 04FB487
+{FD 0F} was freed from {FD 00}!
+
+@@ 04FB51A
+{FD 23} threw some bait\nat the {FD 06}!
+
+@@ 04FB5AC
+{FD 1D}: {FD 06}, come back!
+
+@@ 04FB5BF
+{FD 0F} is hurt by {FD 00}!
+
+@@ 04FB61F
+Silph scope unveiled the ghost’s\nidentity!
+
+@@ 04FB6EB
+{FD 0F} is already asleep!
+
+@@ 04FB701
+harshly 
+
+@@ 04FB787
+{FD 0F} hid underwater!
+
+@@ 04FB806
+{FD 13} avoided the attack!
+
+@@ 04FB838
+Electricity’s power was weakened!
+
+@@ 04FB85A
+{FD 10} hung on using its {FD 16}!
+
+@@ 04FB873
+The rain stopped.
+
+@@ 04FB89E
+But {FD 3F} can’t sleep in an uproar!
+
+@@ 04FBD28
+Master
+
+@@ 04FBD36
+Dude
+
+@@ 04FBD42
+Miss
+
+@@ 04FC039
+Girl
+
+@@ 04FC062
+Lt. Surge
+
+@@ 04FC06C
+EVOLVE
+
+@@ 04FC176
+Erika
+
+@@ 04FC29B
+Brock
+
+@@ 04FC469
+MONEY
+
+@@ 04FC6FF
+Gold
+
+@@ 04FC7F5
+Misty
+
+@@ 04FC8E9
+Koga
+
+@@ 04FC8EE
+Blaine
+
+@@ 04FCE4D
+Beauty
+
+@@ 04FCE54
+smartness
+
+@@ 04FCE5E
+cuteness
+
+@@ 04FCEC0
+toughness
+
+@@ 04FCF2C
+Smart
+
+@@ 04FD234
+Cool
+
+@@ 04FD239
+Cute
+
+@@ 04FD3E0
+beauty
+
+@@ 04FD414
+coolness
+
+@@ 04FD543
+fear
+
+@@ 04FD68F
+Tough
+
+@@ 04FDC6D
+Link
+
+@@ 04FDD55
+Key items
+
+@@ 04FDD5F
+TMs & HMs
+
+@@ 04FDD69
+Poké Balls
+
+@@ 04FDD86
+Poké balls
+
+@@ 04FDD91
+Items
+
+@@ 04FDD97
+Thursday
+
+@@ 04FDE69
+Monday
+
+@@ 04FE02C
+Sunday
+
+@@ 04FE0B5
+Night
+
+@@ 04FE0C5
+Friday
+
+@@ 04FE1CA
+Wednesday
+
+@@ 04FE1D4
+Saturday
+
+@@ 04FE38C
+ None
+
+@@ 04FF8F5
+Using
+
+@@ 04FF8FB
+Hyper
+
+@@ 04FF901
+Class
+
+@@ 04FF907
+When
+
+@@ 04FF90C
+Excite
+
+@@ 04FF913
+Wowee
+
+@@ 04FF91F
+Hard
+
+@@ 04FF924
+Entertaining
+
+@@ 04FF931
+Runs
+
+@@ 04FF936
+Adventure
+
+@@ 04FF947
+Apologize
+
+@@ 04FF951
+Isn’t
+
+@@ 04FF963
+That was
+
+@@ 04FF96C
+Hiyah
+
+@@ 04FF972
+Accept
+
+@@ 04FF979
+Better
+
+@@ 04FF980
+Music
+
+@@ 04FF986
+Sees
+
+@@ 04FF98B
+Seek
+
+@@ 04FF990
+While
+
+@@ 04FF99D
+Noisy
+
+@@ 04FF9A3
+Time
+
+@@ 04FF9A8
+Down
+
+@@ 04FF9B3
+Ripped
+
+@@ 04FF9BA
+Appreciate
+
+@@ 04FF9C5
+Union
+
+@@ 04FF9CB
+Sorry
+
+@@ 04FF9D1
+Winner
+
+@@ 04FF9D8
+Badly
+
+@@ 04FF9DE
+Agree
+
+@@ 04FF9E4
+How do
+
+@@ 04FF9EB
+Television
+
+@@ 04FF9FE
+Shine
+
+@@ 04FFA06
+Living
+
+@@ 04FFA16
+Rather
+
+@@ 04FFA1D
+Oh, yeah
+
+@@ 04FFA26
+Travel
+
+@@ 04FFA2D
+Very
+
+@@ 04FFA32
+Store
+
+@@ 04FFA38
+Once
+
+@@ 04FFA3D
+Event
+
+@@ 04FFA43
+Locomotive
+
+@@ 04FFA4E
+Tomorrow
+
+@@ 04FFA57
+Story
+
+@@ 04FFA5D
+Cause
+
+@@ 04FFA63
+Received
+
+@@ 04FFA6C
+Treasure
+
+@@ 04FFA75
+Wahahaha
+
+@@ 04FFA87
+Absent
+
+@@ 04FFA8E
+Knows
+
+@@ 04FFA94
+Lacks
+
+@@ 04FFA9A
+Left
+
+@@ 04FFA9F
+Lows
+
+@@ 04FFAA4
+Ready
+
+@@ 04FFAAA
+Too weak
+
+@@ 04FFAB8
+After
+
+@@ 04FFACB
+Hers
+
+@@ 04FFADC
+Here
+
+@@ 04FFAE1
+Wobbly
+
+@@ 04FFAE8
+Said
+
+@@ 04FFAED
+Don’t
+
+@@ 04FFAF3
+Their
+
+@@ 04FFAF9
+Away
+
+@@ 04FFAFE
+Gwahahaha
+
+@@ 04FFB08
+Water
+
+@@ 04FFB0E
+Rule
+
+@@ 04FFB13
+All right
+
+@@ 04FFB1D
+Last
+
+@@ 04FFB22
+Who is
+
+@@ 04FFB30
+Drink
+
+@@ 04FFB36
+Collection
+
+@@ 04FFB41
+Really
+
+@@ 04FFB48
+Oh, dear
+
+@@ 04FFB51
+Waaah
+
+@@ 04FFB62
+As much as
+
+@@ 04FFB6D
+Enjoy
+
+@@ 04FFB73
+Woman
+
+@@ 04FFB86
+Likely to
+
+@@ 04FFB90
+Misc.
+
+@@ 04FFB96
+Here goes
+
+@@ 04FFBA0
+Those
+
+@@ 04FFBA6
+Hassle
+
+@@ 04FFBAD
+Aren’t
+
+@@ 04FFBB4
+Drooling
+
+@@ 04FFBBD
+Anime
+
+@@ 04FFBC3
+Your
+
+@@ 04FFBC8
+Mood
+
+@@ 04FFBCD
+Care
+
+@@ 04FFBD2
+Other
+
+@@ 04FFBD8
+Level
+
+@@ 04FFBDE
+Bored
+
+@@ 04FFBE4
+Pretty
+
+@@ 04FFBEB
+Won’t
+
+@@ 04FFBF1
+World
+
+@@ 04FFBF7
+Group
+
+@@ 04FFBFD
+Party
+
+@@ 04FFC03
+Grass
+
+@@ 04FFC09
+What’s up?
+
+@@ 04FFC14
+Recommend
+
+@@ 04FFC1E
+Probably
+
+@@ 04FFC27
+From
+
+@@ 04FFC36
+She is
+
+@@ 04FFC42
+Absolutely
+
+@@ 04FFC52
+Darn
+
+@@ 04FFC57
+Went
+
+@@ 04FFC5C
+Lonesome
+
+@@ 04FFC65
+Direct
+
+@@ 04FFC6C
+Voices
+
+@@ 04FFC73
+Ticklish
+
+@@ 04FFC7C
+Olden
+
+@@ 04FFC82
+Weird
+
+@@ 04FFC88
+Small
+
+@@ 04FFC8E
+Tries
+
+@@ 04FFC94
+Cuteness
+
+@@ 04FFCAC
+Wait
+
+@@ 04FFCB1
+Walks
+
+@@ 04FFCB7
+Smell
+
+@@ 04FFCC8
+Throw
+
+@@ 04FFCDB
+Have
+
+@@ 04FFCE0
+Tired
+
+@@ 04FFCEC
+Hey, there
+
+@@ 04FFCF7
+Evolve
+
+@@ 04FFCFE
+Loser
+
+@@ 04FFD04
+Giddy
+
+@@ 04FFD0A
+Beginning
+
+@@ 04FFD14
+Gutsy
+
+@@ 04FFD1A
+Pushover
+
+@@ 04FFD23
+Sink
+
+@@ 04FFD28
+Month
+
+@@ 04FFD2E
+Fighting
+
+@@ 04FFD3E
+Happy
+
+@@ 04FFD44
+Aunt
+
+@@ 04FFD49
+Versus
+
+@@ 04FFD50
+Well, then
+
+@@ 04FFD5B
+Myself
+
+@@ 04FFD62
+Well
+
+@@ 04FFD67
+Offensive
+
+@@ 04FFD81
+Humph
+
+@@ 04FFD87
+Going
+
+@@ 04FFDA5
+Trendy saying
+
+@@ 04FFDB3
+Lose
+
+@@ 04FFDB8
+Allowance
+
+@@ 04FFDC2
+Lost
+
+@@ 04FFDC7
+Loss
+
+@@ 04FFDD3
+Hall of Fame
+
+@@ 04FFDE0
+Points
+
+@@ 04FFDE7
+Nitwit
+
+@@ 04FFDEE
+Hidden
+
+@@ 04FFDF5
+Ehehe
+
+@@ 04FFDFB
+Yesterday
+
+@@ 04FFE05
+Anger
+
+@@ 04FFE0B
+Show
+
+@@ 04FFE10
+Appear
+
+@@ 04FFE1E
+Hehehe
+
+@@ 04FFE38
+Satisfied
+
+@@ 04FFE42
+Super
+
+@@ 04FFE4E
+Go ahead
+
+@@ 04FFE57
+Hahaha
+
+@@ 04FFE63
+Nearly
+
+@@ 04FFE6A
+Fights
+
+@@ 04FFE7B
+Looks
+
+@@ 04FFE81
+Ghost
+
+@@ 04FFE87
+Plans
+
+@@ 04FFE8D
+Wasn’t
+
+@@ 04FFE94
+To her
+
+@@ 04FFE9B
+Fantastic
+
+@@ 04FFEA5
+Exciting
+
+@@ 04FFEAE
+School
+
+@@ 04FFEBE
+Angry
+
+@@ 04FFED1
+Not very
+
+@@ 04FFEDA
+Listening
+
+@@ 04FFEE4
+Okay
+
+@@ 04FFEF2
+These were
+
+@@ 04FFF0D
+Which
+
+@@ 04FFF13
+Smite
+
+@@ 04FFF19
+Came
+
+@@ 04FFF1E
+Please
+
+@@ 04FFF25
+Deep
+
+@@ 04FFF2A
+Sigh
+
+@@ 04FFF2F
+Festival
+
+@@ 04FFF43
+Give
+
+@@ 04FFF55
+About
+
+@@ 04FFF5B
+Pardon
+
+@@ 04FFF62
+Whoah
+
+@@ 04FFF68
+Secret
+
+@@ 04FFF7A
+Sister
+
+@@ 04FFF81
+Although
+
+@@ 04FFF98
+Excess
+
+@@ 04FFF9F
+Slimy
+
+@@ 04FFFA5
+Excellent
+
+@@ 04FFFAF
+Camera
+
+@@ 04FFFB6
+Knockout
+
+@@ 04FFFC4
+Kind
+
+@@ 04FFFC9
+Dream
+
+@@ 04FFFCF
+Winter
+
+@@ 04FFFD6
+News
+
+@@ 04FFFDB
+Wins
+
+@@ 04FFFE0
+That’s it!
+
+@@ 04FFFEB
+Angers
+
+@@ 04FFFFC
+Software
+
+@@ 0500010
+Hey?
+
+@@ 0500015
+Mode
+
+@@ 050001A
+Forget
+
+@@ 0500021
+Learn
+
+@@ 0500030
+Worry
+
+@@ 0500046
+Leader
+
+@@ 050004D
+Color
+
+@@ 0500053
+Modern
+
+@@ 050005A
+Smooth
+
+@@ 0500061
+Hopeless
+
+@@ 050006A
+Cries
+
+@@ 0500080
+Skill
+
+@@ 0500086
+Than
+
+@@ 050008B
+Increasing
+
+@@ 0500096
+That
+
+@@ 05000A1
+Joking
+
+@@ 05000A8
+Look
+
+@@ 05000B4
+Beside
+
+@@ 05000BB
+Front
+
+@@ 05000CA
+Come
+
+@@ 05000DA
+Whom
+
+@@ 05000DF
+Less
+
+@@ 05000E4
+Isn’t it?
+
+@@ 05000EE
+Hobby
+
+@@ 05000F4
+Times
+
+@@ 05000FA
+Encyclopedia
+
+@@ 0500107
+Together
+
+@@ 0500110
+Full
+
+@@ 0500115
+Wild
+
+@@ 050011F
+Disappointed
+
+@@ 050012C
+Let me win
+
+@@ 0500137
+Will be here
+
+@@ 0500144
+Above
+
+@@ 050014A
+Excuse me
+
+@@ 050015A
+People
+
+@@ 0500179
+Late
+
+@@ 050017E
+Trade
+
+@@ 0500184
+Enjoys
+
+@@ 050018B
+Radio
+
+@@ 0500191
+Stay-at-home
+
+@@ 050019E
+Been
+
+@@ 05001A3
+Choice
+
+@@ 05001AA
+Drinks
+
+@@ 05001BE
+Crush
+
+@@ 05001C4
+Enough
+
+@@ 05001CB
+Sports
+
+@@ 05001D2
+Oops
+
+@@ 05001D7
+Friend
+
+@@ 05001DE
+Coolness
+
+@@ 05001E7
+Cold
+
+@@ 05001F1
+Upbeat
+
+@@ 050020E
+Near
+
+@@ 0500219
+Preposterous
+
+@@ 050022E
+Hear
+
+@@ 050023D
+Great
+
+@@ 0500243
+Flying
+
+@@ 0500251
+Voracious
+
+@@ 050025B
+Pokémon2
+
+@@ 0500264
+Nighttime
+
+@@ 050026E
+Week
+
+@@ 0500273
+Ignorant
+
+@@ 050027C
+Dislikes
+
+@@ 0500285
+Mufufu
+
+@@ 050028C
+Home
+
+@@ 0500291
+Yes, sir!
+
+@@ 050029B
+Search
+
+@@ 05002A2
+Where
+
+@@ 05002A8
+Thick
+
+@@ 05002AE
+Ugly
+
+@@ 05002BA
+Later
+
+@@ 05002C0
+Excuse
+
+@@ 05002D6
+Daughter
+
+@@ 05002DF
+Legend
+
+@@ 05002E6
+Yahoo
+
+@@ 05002EC
+Genius
+
+@@ 05002F6
+Brag
+
+@@ 05002FB
+Silver
+
+@@ 0500302
+Best
+
+@@ 0500307
+Over
+
+@@ 050030C
+Nice
+
+@@ 0500311
+Plays
+
+@@ 0500317
+Negative
+
+@@ 0500320
+Mrs.
+
+@@ 050032B
+Next
+
+@@ 0500330
+Decide
+
+@@ 050033E
+Also
+
+@@ 0500343
+Book
+
+@@ 0500348
+Let’s
+
+@@ 050034E
+Surprise
+
+@@ 0500364
+Feelings
+
+@@ 050036D
+Vacation
+
+@@ 0500380
+Those are
+
+@@ 050038A
+Funny
+
+@@ 0500390
+Question
+
+@@ 05003A4
+Plush doll
+
+@@ 05003BC
+Adore
+
+@@ 05003C9
+Says
+
+@@ 05003CE
+Fast
+
+@@ 05003D3
+Rock-solid
+
+@@ 05003EB
+Always
+
+@@ 05003F2
+A tiny bit
+
+@@ 0500400
+Conversation
+
+@@ 050041A
+Lukewarm
+
+@@ 0500423
+Events
+
+@@ 050042A
+Too late
+
+@@ 050043A
+Fiery
+
+@@ 050044B
+Good-bye
+
+@@ 0500454
+Should
+
+@@ 050045B
+Diet
+
+@@ 0500460
+Wimpy
+
+@@ 0500466
+Hohoho
+
+@@ 050046D
+Uses
+
+@@ 050047C
+Judge
+
+@@ 0500482
+System
+
+@@ 050048E
+Tasty
+
+@@ 050049D
+Daily
+
+@@ 05004A3
+Hello
+
+@@ 05004BE
+You’ve
+
+@@ 05004C5
+Nope
+
+@@ 05004D3
+Destroyed
+
+@@ 05004DD
+Fear
+
+@@ 05004E2
+Wonder
+
+@@ 05004EC
+Happening
+
+@@ 05004F6
+Word
+
+@@ 05004FB
+Train
+
+@@ 0500501
+Change
+
+@@ 0500508
+Work
+
+@@ 050050D
+Songs
+
+@@ 0500513
+Misheard
+
+@@ 050051C
+Only
+
+@@ 0500521
+Easy
+
+@@ 0500533
+Father
+
+@@ 050053F
+Normal
+
+@@ 0500546
+Strategy
+
+@@ 0500560
+Heart
+
+@@ 0500566
+Hears
+
+@@ 050056C
+Boring
+
+@@ 0500573
+Mail
+
+@@ 0500578
+Reject
+
+@@ 050057F
+Start
+
+@@ 0500585
+Fight
+
+@@ 050058B
+Aiyeeh
+
+@@ 0500592
+Would
+
+@@ 05005A3
+Toys
+
+@@ 05005A8
+Ahaha
+
+@@ 05005AE
+Blend
+
+@@ 05005B4
+Alt. Color
+
+@@ 05005BF
+Disappoint
+
+@@ 05005CA
+Here it is
+
+@@ 05005D5
+Allow
+
+@@ 05005DB
+Magazine
+
+@@ 05005E4
+Expensive
+
+@@ 05005EE
+This
+
+@@ 05005F3
+Thin
+
+@@ 05005F8
+Ever
+
+@@ 05005FD
+Scary
+
+@@ 0500603
+Berry
+
+@@ 0500609
+See ya
+
+@@ 050062F
+Guard
+
+@@ 0500635
+Thinks
+
+@@ 050063C
+Design
+
+@@ 0500648
+High
+
+@@ 050064D
+Alone
+
+@@ 0500653
+Disappear
+
+@@ 050065D
+Siblings
+
+@@ 0500666
+Refuse
+
+@@ 0500676
+Smell ya
+
+@@ 050067F
+Lavish
+
+@@ 0500691
+Cares
+
+@@ 050069A
+Defeated
+
+@@ 05006A3
+Non-stop
+
+@@ 05006AC
+Sense
+
+@@ 05006B2
+Chat
+
+@@ 05006B7
+Kindergarten
+
+@@ 05006D6
+Dance
+
+@@ 05006DC
+Choose
+
+@@ 05006E9
+Sweets
+
+@@ 05006FC
+Cards
+
+@@ 0500709
+Overwhelming
+
+@@ 0500716
+Can’t win
+
+@@ 0500720
+Right
+
+@@ 0500726
+Could
+
+@@ 050072C
+Gets
+
+@@ 0500731
+Ally
+
+@@ 0500736
+With
+
+@@ 050073B
+Sometime
+
+@@ 0500744
+Phone
+
+@@ 050074A
+That’s
+
+@@ 0500759
+Name
+
+@@ 050075E
+Babe
+
+@@ 0500763
+Played
+
+@@ 0500774
+Make
+
+@@ 0500779
+Hehe
+
+@@ 0500783
+Eats
+
+@@ 0500788
+Rival
+
+@@ 050078E
+Oh-kay
+
+@@ 050079A
+Mega
+
+@@ 050079F
+Lifestyle
+
+@@ 05007A9
+Never
+
+@@ 05007B4
+Gives
+
+@@ 05007BA
+Anywhere
+
+@@ 05007D2
+Rank
+
+@@ 05007D7
+Good
+
+@@ 05007DC
+Danger
+
+@@ 05007E3
+Bath
+
+@@ 05007E8
+Teach
+
+@@ 05007EE
+Take that
+
+@@ 05007F8
+Slide
+
+@@ 05007FE
+Being
+
+@@ 0500804
+Faint
+
+@@ 050080A
+Toughness
+
+@@ 0500814
+Making
+
+@@ 050081B
+You’re
+
+@@ 050082A
+Place
+
+@@ 0500836
+Before
+
+@@ 050083D
+1-Hit KO!
+
+@@ 0500847
+Uncle
+
+@@ 050084D
+Game
+
+@@ 0500852
+Until
+
+@@ 0500858
+Battle
+
+@@ 050085F
+Power
+
+@@ 0500865
+Strong
+
+@@ 050086C
+I’ve arrived
+
+@@ 0500886
+Refreshing
+
+@@ 0500891
+Done
+
+@@ 0500896
+Maybe
+
+@@ 050089C
+Arrgh
+
+@@ 05008A2
+Things
+
+@@ 05008A9
+Lalala
+
+@@ 05008B0
+Study
+
+@@ 05008B6
+Yeah, yeah
+
+@@ 05008C1
+Stop
+
+@@ 05008CD
+Does
+
+@@ 05008D2
+Speech
+
+@@ 05008D9
+Summer
+
+@@ 05008ED
+Almost
+
+@@ 05008F4
+Much
+
+@@ 05008F9
+Else
+
+@@ 05008FE
+They
+
+@@ 0500903
+Board
+
+@@ 0500909
+Uh-huh
+
+@@ 0500910
+Yours
+
+@@ 0500916
+I was
+
+@@ 050091C
+Spiraling
+
+@@ 0500926
+Seems
+
+@@ 050092C
+Much obliged
+
+@@ 0500939
+Naturally
+
+@@ 0500943
+Come over
+
+@@ 0500956
+Fufufu
+
+@@ 050095D
+Person
+
+@@ 0500964
+Play
+
+@@ 0500969
+Mean
+
+@@ 0500973
+Even so,
+
+@@ 050097C
+Understand
+
+@@ 0500987
+Movie
+
+@@ 050098D
+Children
+
+@@ 0500996
+Center
+
+@@ 05009A8
+Sadly
+
+@@ 05009AE
+Steel
+
+@@ 05009B7
+Money
+
+@@ 05009BD
+Silky
+
+@@ 05009C3
+Battle Tower
+
+@@ 05009D0
+Stage
+
+@@ 05009D6
+Fever
+
+@@ 05009DC
+Gwah
+
+@@ 05009E1
+Wireless
+
+@@ 05009EA
+Room
+
+@@ 05009EF
+Romantic
+
+@@ 05009FF
+Urgh
+
+@@ 0500A04
+Thank you
+
+@@ 0500A0E
+Want
+
+@@ 0500A13
+Trust
+
+@@ 0500A19
+Know
+
+@@ 0500A1E
+There
+
+@@ 0500A24
+Today
+
+@@ 0500A2A
+Whose
+
+@@ 0500A3B
+Busy
+
+@@ 0500A40
+Ground
+
+@@ 0500A47
+Quite
+
+@@ 0500A58
+Exists
+
+@@ 0500A71
+Some
+
+@@ 0500A76
+Shopping
+
+@@ 0500A7F
+Greetings
+
+@@ 0500AA7
+Beautiful
+
+@@ 0500AB1
+Rental
+
+@@ 0500ABE
+Rare
+
+@@ 0500AC3
+Likes
+
+@@ 0500AD2
+Lousy
+
+@@ 0500AD8
+Giggle
+
+@@ 0500AEA
+Tournament
+
+@@ 0500AF5
+A lot
+
+@@ 0500AFB
+Talk
+
+@@ 0500B00
+Days
+
+@@ 0500B05
+Unbelievable
+
+@@ 0500B12
+Truly
+
+@@ 0500B18
+Impossible
+
+@@ 0500B23
+Those were
+
+@@ 0500B2E
+Different
+
+@@ 0500B3F
+These
+
+@@ 0500B45
+Trendy
+
+@@ 0500B4C
+Spring
+
+@@ 0500B53
+Lady
+
+@@ 0500B5B
+Child’s play
+
+@@ 0500B68
+Match
+
+@@ 0500B6E
+Spectator
+
+@@ 0500B7B
+Shredded
+
+@@ 0500B84
+Gimme
+
+@@ 0500B8A
+Meet you
+
+@@ 0500B93
+Rear
+
+@@ 0500B98
+Overdo
+
+@@ 0500BA4
+Soon
+
+@@ 0500BA9
+Shady
+
+@@ 0500BAF
+Walk
+
+@@ 0500BB9
+What
+
+@@ 0500BBE
+Wakes up
+
+@@ 0500BD0
+Bang
+
+@@ 0500BE0
+Didn’t
+
+@@ 0500BE7
+Twirling
+
+@@ 0500BF0
+Young
+
+@@ 0500BF6
+Smack
+
+@@ 0500C05
+Approved
+
+@@ 0500C18
+A little
+
+@@ 0500C21
+Couldn’t
+
+@@ 0500C35
+For now,
+
+@@ 0500C47
+Trains
+
+@@ 0500C55
+Perfection
+
+@@ 0500C60
+Habit
+
+@@ 0500C66
+Stores
+
+@@ 0500C6D
+Surrender
+
+@@ 0500C77
+Gotcha
+
+@@ 0500C7E
+Goes
+
+@@ 0500C83
+Test
+
+@@ 0500C88
+Incredible
+
+@@ 0500C98
+Song
+
+@@ 0500C9D
+Shake
+
+@@ 0500CA3
+Shaky
+
+@@ 0500CA9
+Tower
+
+@@ 0500CAF
+Tight
+
+@@ 0500CB5
+Momentum
+
+@@ 0500CBE
+Every
+
+@@ 0500CC4
+Fabulous
+
+@@ 0500CCD
+Complete
+
+@@ 0500CD6
+Mother
+
+@@ 0500CDD
+Talent
+
+@@ 0500CE4
+They were
+
+@@ 0500CEE
+Opposite
+
+@@ 0500CF7
+Understood
+
+@@ 0500D02
+Date
+
+@@ 0500D07
+Like
+
+@@ 0500D0C
+Wroooaar!
+
+@@ 0500D16
+Count on
+
+@@ 0500D1F
+Graaah
+
+@@ 0500D29
+Awful
+
+@@ 0500D2F
+Belongs to
+
+@@ 0500D3A
+Works
+
+@@ 0500D40
+Inside
+
+@@ 0500D53
+Losing
+
+@@ 0500D5A
+Comics
+
+@@ 0500D61
+Adjectives
+
+@@ 0500D6C
+Ribbon
+
+@@ 0500D78
+Too strong
+
+@@ 0500D83
+Congrats
+
+@@ 0500D8C
+Seriously
+
+@@ 0500DA5
+Below
+
+@@ 0500DAB
+Terrible
+
+@@ 0500DBA
+Downcast
+
+@@ 0500DC3
+If I lose
+
+@@ 0500DD4
+Adult
+
+@@ 0500DDA
+Break
+
+@@ 0500DE0
+Something
+
+@@ 0500DF0
+Slept
+
+@@ 0500DF6
+Smartness
+
+@@ 0500E00
+Take
+
+@@ 0500E05
+If I win
+
+@@ 0500E0E
+Finish
+
+@@ 0500E15
+Conditions
+
+@@ 0500E20
+Just
+
+@@ 0500E25
+Invincible
+
+@@ 0500E30
+Since
+
+@@ 0500E36
+Can’t
+
+@@ 0500E3C
+Around
+
+@@ 0500E43
+Important
+
+@@ 0500E52
+Praise
+
+@@ 0500E5F
+Were
+
+@@ 0500E64
+Need
+
+@@ 0500E69
+Yeah
+
+@@ 0500E6E
+Wants
+
+@@ 0500E74
+When I win
+
+@@ 0500E7F
+Snort
+
+@@ 0500E85
+Escape
+
+@@ 0500E8C
+Think
+
+@@ 0500E9C
+Thing
+
+@@ 0500EA2
+No match
+
+@@ 0500EAB
+Weakened
+
+@@ 0500EB4
+Hungry
+
+@@ 0500EBB
+More
+
+@@ 0500ECE
+Pokémon Tower
+
+@@ 0500EDC
+Mr. Fuji
+
+@@ 0500EF4
+Berry Forest
+
+@@ 0500F01
+Altering Cave
+
+@@ 0500F0F
+Liptoo Chamber
+
+@@ 0500F1E
+Two Island
+
+@@ 0500F29
+Pattern Bush
+
+@@ 0500F66
+Trainer Tower
+
+@@ 0500F74
+Celadon City
+
+@@ 0500F81
+Five Isle Meadow
+
+@@ 0500F92
+Mt. Moon
+
+@@ 0500FD4
+Agatha
+
+@@ 0500FDB
+Rocket Warehouse
+
+@@ 0500FEC
+Seven Island
+
+@@ 0501017
+Vermilion City
+
+@@ 0501026
+Viridian City
+
+@@ 0501034
+Icefall Cave
+
+@@ 0501041
+Prof. Oak
+
+@@ 050104B
+Fuchsia City
+
+@@ 0501058
+Ember Spa
+
+@@ 0501062
+Navel Rock
+
+@@ 05010D2
+Three Island
+
+@@ 05010DF
+Bill
+
+@@ 05010EF
+Outcast Island
+
+@@ 05010FE
+S.S. Anne
+
+@@ 050111A
+Cape Brink
+
+@@ 0501125
+Six Island
+
+@@ 0501130
+Victory Road
+
+@@ 0501150
+One Island
+
+@@ 050115B
+Daisy
+
+@@ 0501161
+Monean Chamber
+
+@@ 050119B
+Sevault Canyon
+
+@@ 05011E9
+Pokémon League
+
+@@ 050120F
+Sevii Isle 22
+
+@@ 050121D
+Sevii Isle 24
+
+@@ 050122B
+Sevii Isle 23
+
+@@ 0501239
+Cerulean City
+
+@@ 0501247
+Saffron City
+
+@@ 0501254
+Underground Path
+
+@@ 0501265
+Scufib Chamber
+
+@@ 05012C4
+Green Path
+
+@@ 05012E3
+Celio
+
+@@ 05012FE
+Route 19
+
+@@ 0501307
+Route 17
+
+@@ 0501310
+Route 18
+
+@@ 0501319
+Route 15
+
+@@ 0501322
+Route 16
+
+@@ 050132B
+Route 13
+
+@@ 0501334
+Route 14
+
+@@ 050133D
+Route 11
+
+@@ 0501346
+Route 12
+
+@@ 050134F
+Route 10
+
+@@ 0501367
+Lavender Town
+
+@@ 05013D9
+Tanoby Ruins
+
+@@ 05013E6
+Lance
+
+@@ 05013EC
+Route 20
+
+@@ 05013F5
+Route 22
+
+@@ 05013FE
+Route 21
+
+@@ 0501407
+Route 24
+
+@@ 0501410
+Route 23
+
+@@ 0501419
+Route 25
+
+@@ 050142B
+Indigo Plateau
+
+@@ 0501456
+Cerulean Cave
+
+@@ 0501473
+Rixy Chamber
+
+@@ 05014FC
+Weepth Chamber
+
+@@ 0501518
+Tanoby Key
+
+@@ 0501531
+Bruno
+
+@@ 0501537
+Lost Cave
+
+@@ 0501541
+Birth Island
+
+@@ 050154E
+Silph Co.
+
+@@ 0501576
+Water Path
+
+@@ 0501581
+Rocket Hideout
+
+@@ 0501590
+Treasure Beach
+
+@@ 05015AC
+Mt. Ember
+
+@@ 05015F3
+Kanto
+
+@@ 050168C
+Energypowder{FC 13 72}{FC 06 00}50
+
+@@ 05016B3
+Carbos{FC 13 63}{FC 06 00}1,000
+
+@@ 05017EC
+Calcium{FC 13 63}{FC 06 00}1,000
+
+@@ 0501885
+Revival herb{FC 13 6C}{FC 06 00}300
+
+@@ 0501968
+Protein{FC 13 63}{FC 06 00}1,000
+
+@@ 05043CF
+First
+
+@@ 0504F48
+Celadon dept.
+
+@@ 0504FAD
+Read
+
+@@ 0505091
+Battle scene
+
+@@ 05050B2
+Pink
+
+@@ 050510B
+Mono
+
+@@ 05052E1
+Slow
+
+@@ 0505541
+Text speed
+
+@@ 050559C
+Your name?
+
+@@ 0505725
+Save
+
+@@ 0505736
+Stereo
+
+@@ 050575F
+Box name?
+
+@@ 05058A5
+Shift
+
+@@ 0505937
+{FD 02}’s nickname?
+
+@@ 0505B40
+Sound
+
+@@ 0505B7D
+Battle style
+
+@@ 0505BD8
+Item storage
+
+@@ 0505BE5
+Store items in the PC.
+
+@@ 0505BFC
+Turn off
+
+@@ 0505C86
+Lightest mode
+
+@@ 0505C94
+Smallest mode
+
+@@ 0505D45
+Black
+
+@@ 0505D9E
+Numerical mode
+
+@@ 0505F27
+{F8 01}Cancel
+
+@@ 0505F30
+Check
+
+@@ 0506087
+Desert
+
+@@ 05062AB
+TM24{FC 13 48}{FC 06 00}4,000 coins
+
+@@ 050632C
+TM35{FC 13 48}{FC 06 00}4,000 coins
+
+@@ 050635A
+Clefairy{FC 13 55}{FC 06 00} 500 coins
+
+@@ 0506395
+TM13{FC 13 48}4,000 coins
+
+@@ 05063C0
+TM30{FC 13 48}{FC 06 00}4,500 coins
+
+@@ 05063D9
+Pokémon jump
+
+@@ 05063F7
+Linked Game play
+
+@@ 0506408
+Abra{FC 13 55}{FC 06 00} 180 coins
+
+@@ 050641D
+Dodrio berry-picking
+
+@@ 050645D
+Jump
+
+@@ 0506479
+Scyther{FC 13 4B}{FC 06 00} 5,500 coins
+
+@@ 05064C7
+Single battle
+
+@@ 050654C
+1 Big mushroom
+
+@@ 050655B
+Dratini{FC 13 4B}{FC 06 00} 2,800 coins
+
+@@ 05065AA
+Multi battle
+
+@@ 05065B7
+Smoke ball{FC 13 5A}{FC 06 00}800 coins
+
+@@ 05065EF
+Enter
+
+@@ 05065F5
+Yellow flute{FC 13 50}{FC 06 00}1,600 coins
+
+@@ 050662F
+TM35{FC 13 48}4,000 coins
+
+@@ 050664C
+TM13{FC 13 48}{FC 06 00}4,000 coins
+
+@@ 0506684
+Union room
+
+@@ 050668F
+TM24{FC 13 48}4,000 coins
+
+@@ 050675E
+TM23{FC 13 48}{FC 06 00}3,500 coins
+
+@@ 05067DD
+Miracle seed{FC 13 50}{FC 06 00}1,000 coins
+
+@@ 0506801
+Mystic water{FC 13 50}{FC 06 00}1,000 coins
+
+@@ 050681F
+Join group
+
+@@ 050682A
+Sepia
+
+@@ 0506830
+  50 Coins    ¥1,000
+
+@@ 050685D
+Become leader
+
+@@ 0506960
+Charcoal{FC 13 50}{FC 06 00}1,000 coins
+
+@@ 0506996
+Porygon{FC 13 4B}{FC 06 00} 9,999 coins
+
+@@ 05069B0
+Direct corner
+
+@@ 0506DFA
+Wait! You’re supposed to wait!
+
+@@ 0507F39
+Oops! Outmuscled!
+
+@@ 0508443
+Good going! You totally won!
+
+@@ 050869D
+Coins
+
+@@ 05089EB
+Drat! Came up short!
+
+@@ 0509EA3
+ Coins
+
+@@ 0509EEF
+Whew… I’m exhausted…
+
+@@ 050A12E
+Oh! You little beast!
+
+@@ 050A32E
+Single
+
+@@ 050AD6F
+Why? Why’d I lose?
+
+@@ 050B645
+Ohhh! I did my best!
+
+@@ 050DC48
+Oh! I lost it!
+
+@@ 050EA32
+Double
+
+@@ 050F2CE
+Whew! I’m all sweaty now.
+
+@@ 050F7A2
+Ouch! Torpedoed!
+
+@@ 0510416
+SHOW
+
+@@ 051041B
+WALK
+
+@@ 051042D
+DESELECT
+
+@@ 0510451
+CHECK
+
+@@ 0510457
+Key Items
+
+@@ 0510509
+name
+
+@@ 051050E
+type
+
+@@ 05107CC
+No Entry
+
+@@ 0510832
+Send Out
+
+@@ 051083B
+Toss
+
+@@ 0510848
+Register
+
+@@ 0510907
+Switch
+
+@@ 0510913
+Move Pokémon
+
+@@ 0510974
+Withdraw Pokémon
+
+@@ 05109DC
+Move Items
+
+@@ 05109E7
+The box is full.
+
+@@ 0510A0E
+That’s your last Pokémon!
+
+@@ 0510A5E
+Which one will you take?
+
+@@ 0510AB1
+Put this item in the bag?
+
+@@ 0510AD4
+Was it worried about you?
+
+@@ 0510AF5
+You can’t release an egg.
+
+@@ 0510B16
+Mail can’t be stored!
+
+@@ 0510B2C
+Mark
+
+@@ 0510B31
+Wallpaper
+
+@@ 0510B3B
+Bye-bye, {F7} !
+
+@@ 0510B4F
+You’re holding a Pokémon!
+
+@@ 0510B73
+{F7}  came back!
+
+@@ 0510B86
+The bag is full.
+
+@@ 0510BA4
+Release this Pokémon?
+
+@@ 0510BD2
+{F7}  was released.
+
+@@ 0510DEF
+Retire
+
+@@ 0510EDB
+Morning
+
+@@ 0510EE3
+ nature
+
+@@ 0510F03
+Unknown
+
+@@ 0511113
+{F8 01} Exit
+
+@@ 0511203
+Ability
+
+@@ 051120B
+Nothing
+
+@@ 0511233
+Trainer
+
+@@ 051123B
+Sabrina
+
+@@ 0511263
+Choose 
+
+@@ 051128B
+Berries
+
+@@ 05112B3
+Tuesday
+
+@@ 0511353
+Lacking
+
+@@ 051135B
+Decided
+
+@@ 0511363
+Bye-bye
+
+@@ 051136B
+Pretend
+
+@@ 0511373
+Daytime
+
+@@ 051137B
+Hoo-hah
+
+@@ 0511383
+Without
+
+@@ 051138B
+Collect
+
+@@ 0511393
+Destiny
+
+@@ 051139B
+Hurried
+
+@@ 05113AB
+To whom
+
+@@ 05113B3
+Doesn’t
+
+@@ 05113BB
+Forgets
+
+@@ 05113C3
+Someone
+
+@@ 05113CB
+Go home
+
+@@ 05113D3
+Somehow
+
+@@ 05113DB
+Digital
+
+@@ 05113E3
+Scatter
+
+@@ 05113EB
+Current
+
+@@ 05113F3
+Haven’t
+
+@@ 05113FB
+Viewing
+
+@@ 0511403
+Mystery
+
+@@ 051140B
+She was
+
+@@ 0511413
+Yeehaw!
+
+@@ 051141B
+Kidding
+
+@@ 0511423
+Heroine
+
+@@ 0511433
+Forever
+
+@@ 051143B
+Happily
+
+@@ 0511443
+Contest
+
+@@ 051144B
+Brother
+
+@@ 0511453
+Fishing
+
+@@ 051145B
+Earlier
+
+@@ 0511463
+To them
+
+@@ 0511473
+They’re
+
+@@ 051147B
+Forgive
+
+@@ 0511483
+Gourmet
+
+@@ 0511493
+Wannabe
+
+@@ 051149B
+Welcome
+
+@@ 05114A3
+Shallow
+
+@@ 05114AB
+Who was
+
+@@ 05114B3
+Teaches
+
+@@ 05114BB
+Teacher
+
+@@ 05114C3
+Release
+
+@@ 05114CB
+Lessons
+
+@@ 05114D3
+Endings
+
+@@ 05114DB
+Amusing
+
+@@ 05114E3
+Thirsty
+
+@@ 05114EB
+Mistake
+
+@@ 05114F3
+Believe
+
+@@ 05114FB
+Natural
+
+@@ 0511503
+Appears
+
+@@ 051150B
+They’ve
+
+@@ 0511513
+Dislike
+
+@@ 051151B
+Working
+
+@@ 0511523
+Can win
+
+@@ 051152B
+Concede
+
+@@ 051153B
+Shocked
+
+@@ 0511543
+Lolling
+
+@@ 051154B
+Healthy
+
+@@ 0511553
+Flatten
+
+@@ 051155B
+Rickety
+
+@@ 0511563
+Service
+
+@@ 0511573
+Fashion
+
+@@ 051157B
+Capable
+
+@@ 0511583
+Promise
+
+@@ 051158B
+Another
+
+@@ 0511593
+Weren’t
+
+@@ 051159B
+Flowers
+
+@@ 05115A3
+Becomes
+
+@@ 05115B3
+Give me
+
+@@ 05115BB
+Partner
+
+@@ 05115C3
+However
+
+@@ 05115CB
+Come on
+
+@@ 05115D3
+Hobbies
+
+@@ 05115DB
+Holiday
+
+@@ 05115E3
+Wake up
+
+@@ 05115EB
+Perfect
+
+@@ 05115F3
+Instead
+
+@@ 05115FB
+Outside
+
+@@ 0511603
+Listens
+
+@@ 051160B
+Hip and
+
+@@ 0511613
+Message
+
+@@ 051161B
+Actions
+
+@@ 0511623
+Go easy
+
+@@ 051162B
+Awfully
+
+@@ 0511633
+Leaders
+
+@@ 051163B
+Walking
+
+@@ 0511643
+Correct
+
+@@ 051164B
+Totally
+
+@@ 0511653
+Channel
+
+@@ 051165B
+Pattern
+
+@@ 0511663
+Useless
+
+@@ 051166B
+Skilled
+
+@@ 051167B
+Machine
+
+@@ 0511683
+Awesome
+
+@@ 051168B
+Fainted
+
+@@ 0511693
+Finally
+
+@@ 051169B
+Talking
+
+@@ 05116A3
+Popular
+
+@@ 05116AB
+Must be
+
+@@ 05116B3
+Give up
+
+@@ 05116BB
+Version
+
+@@ 0511713
+Lorelei
+
+@@ 05117BB
+Symbols
+
+@@ 051184B
+Summary
+
+@@ 05118AC
+{F9 00}cuteness
+
+@@ 05118C3
+{F9 00}toughness
+
+@@ 05118F3
+{F9 00}smartness
+
+@@ 05129BB
+{FD 11} woke up!
+
+@@ 05129C7
+{FD 45} used {FD 16}!
+
+@@ 05129D3
+{FD 13} woke up!
+
+@@ 05129DF
+{FD 0F} woke up!
+
+@@ 05129EB
+{FD 00} woke up!
+
+@@ 0512C8B
+Lovey-dovey
+
+@@ 0512C97
+Battle room
+
+@@ 0512CA3
+Dept. Store
+
+@@ 0512CBB
+Disappoints
+
+@@ 0512CD3
+Avant garde
+
+@@ 0512CDF
+Resuscitate
+
+@@ 0512D1B
+Upside down
+
+@@ 0512D33
+Understands
+
+@@ 0512D57
+Sp. ability
+
+@@ 0512D63
+Information
+
+@@ 0512D7B
+Grandfather
+
+@@ 0512D93
+Secret Base
+
+@@ 0512D9F
+Unavoidable
+
+@@ 0512DAB
+Grandmother
+
+@@ 0512DB7
+Here I come
+
+@@ 0512DC3
+This is it!
+
+@@ 0512DDB
+Commemorate
+
+@@ 0512E0B
+Five Island
+
+@@ 0512E23
+Ruin Valley
+
+@@ 0512E5F
+Bond Bridge
+
+@@ 0512E6B
+Pallet Town
+
+@@ 0512E77
+Dotted Hole
+
+@@ 0512E83
+Pewter City
+
+@@ 0512E8F
+Kindle Road
+
+@@ 0512E9B
+Safari Zone
+
+@@ 0512EA7
+Four Island
+
+@@ 0512F67
+Move to bag
+
+@@ 0512FBB
+Button mode
+
+@@ 0512FD3
+A to Z mode
+
+@@ 0513118
+ move
+
+@@ 051311E
+{F9 00}coolness
+
+@@ 0513148
+after 
+
+@@ 0513174
+Day
+
+@@ 0513194
+You
+
+@@ 05131AC
+Foe
+
+@@ 05131B8
+BRN
+
+@@ 05131BC
+PAR
+
+@@ 05131C4
+FRZ
+
+@@ 05131C8
+FOE
+
+@@ 05131CC
+PSN
+
+@@ 05131D0
+YOU
+
+@@ 05131D8
+SLP
+
+@@ 05131DC
+RUN
+
+@@ 05131E0
+BAG
+
+@@ 05131E8
+Boy
+
+@@ 05131EC
+Yes
+
+@@ 0513200
+Hit
+
+@@ 0513204
+Him
+
+@@ 0513208
+His
+
+@@ 051320C
+Mmm
+
+@@ 0513210
+Can
+
+@@ 0513214
+Off
+
+@@ 051321C
+The
+
+@@ 0513220
+Are
+
+@@ 0513224
+Far
+
+@@ 051322C
+End
+
+@@ 0513230
+Yay
+
+@@ 0513234
+Did
+
+@@ 0513238
+Get
+
+@@ 051323C
+Lie
+
+@@ 0513240
+Heh
+
+@@ 0513244
+Her
+
+@@ 0513248
+Hey
+
+@@ 051324C
+Use
+
+@@ 0513254
+Age
+
+@@ 0513258
+Old
+
+@@ 051325C
+Yet
+
+@@ 0513260
+Sad
+
+@@ 0513264
+Top
+
+@@ 0513268
+Too
+
+@@ 051326C
+Rpg
+
+@@ 0513270
+Man
+
+@@ 0513278
+Nap
+
+@@ 051327C
+Hmm
+
+@@ 0513280
+Lay
+
+@@ 0513284
+Aim
+
+@@ 0513288
+Try
+
+@@ 0513290
+How
+
+@@ 0513298
+Who
+
+@@ 051329C
+Our
+
+@@ 05132A0
+Why
+
+@@ 05132A4
+Out
+
+@@ 05132A8
+Eek
+
+@@ 05132AC
+Big
+
+@@ 05132B0
+Win
+
+@@ 05132B4
+Cry
+
+@@ 05132B8
+Own
+
+@@ 05132BC
+Wow
+
+@@ 05132C0
+Won
+
+@@ 05132C4
+Son
+
+@@ 05132C8
+Aww
+
+@@ 05132CC
+Eat
+
+@@ 05132D0
+Has
+
+@@ 05132D4
+Hah
+
+@@ 05132D8
+For
+
+@@ 05132E0
+Yup
+
+@@ 05132E4
+New
+
+@@ 05132E8
+Low
+
+@@ 05132EC
+Lol
+
+@@ 05132F0
+Tch
+
+@@ 05132F4
+Got
+
+@@ 05132FC
+Way
+
+@@ 0513300
+Was
+
+@@ 0513304
+Bag
+
+@@ 0513308
+Bad
+
+@@ 051330C
+See
+
+@@ 0513310
+Run
+
+@@ 0513314
+Bug
+
+@@ 0513318
+But
+
+@@ 051331C
+Not
+
+@@ 0513320
+Now
+
+@@ 0513324
+And
+
+@@ 0513328
+Any
+
+@@ 051332C
+Joy
+
+@@ 0513330
+Ice
+
+@@ 0513334
+Kid
+
+@@ 0513338
+She
+
+@@ 051333C
+All
+
+@@ 0513350
+Oak
+
+@@ 0513398
+Sky
+
+@@ 05133A0
+Mid
+
+@@ 05133A4
+Set
+
+@@ 05133FC
+Buy
+
+@@ 0513987
+{FD 0F} sketched {FD 00}!
+
+@@ 0513997
+{FD 11} fell asleep!
+
+@@ 05139B7
+{FD 13} transformed!
+
+@@ 05139C7
+{FD 0F} calmed down.
+
+@@ 05139E7
+A critical hit!
+
+@@ 05139F7
+{FD 0F} turned away!
+
+@@ 0513A07
+was too bitter!
+

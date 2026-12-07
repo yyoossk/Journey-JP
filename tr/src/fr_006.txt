@@ -1,0 +1,351 @@
+@@ 03FB0DF
+Hi, sight-seeing, are you?\nIsn’t the warm climate here great?
+
+@@ 03FB3A0
+Skip & chomp!\nJoyful Game Corner
+
+@@ 03FB3C1
+Danger! Fast current!\nFishing and surfing prohibited!
+
+@@ 03FB3F7
+Oh!\nHello, welcome to my shop!\pWe’ve only opened up recently.\pOur merchandise is limited, but I\nhope we can serve your needs.
+
+@@ 03FB475
+I can’t tell you how grateful I am\nfor your rescue of lostelle.\pThanks to your feat, the people of\nThree Island have changed their\lattitudes about Kanto people.\pAnd, I’m from Kanto, you see.\pThe people of Three Island\nhelped me add to my merchandise.
+
+@@ 03FB570
+Hi! I’m giving it my best here.\nI hope you do too, {FD 01}.
+
+@@ 03FB5A7
+Oh, hello, {FD 01}!\nWelcome!\pI’ve started bringing in items from\ndistant lands.\pI’ve got some rare items in, too.\nPlease have a look!
+
+@@ 03FB628
+That fellow there, he moved here\nfrom Celadon City.\pHe started up a shop with his\nyounger brother.\pYou have to wonder if he knew what\nhe was getting into.
+
+@@ 03FB6C3
+The shopkeeper’s brother took\na job at the Game Corner.\pHe’s trying to pull together money\nso they can buy more merchandise.
+
+@@ 03FB740
+Listen, listen.\nDid you know?\pA famous trainer came to the\nisland a little while back.\pHe’s one of the Elite Four.\nHis name is Bruno.\pHe went away disappointed when he\nfound out that they were all sold\lout of rage candybars.
+
+@@ 03FB821
+The discerning trainer knows to\nbuy rare items here!
+
+@@ 03FB856
+There’s an old woman who lives in\na cottage out on the cape.\pShe gives the eye to Pokémon.\nIt’s a bit unnerving.
+
+@@ 03FB8C7
+Boing! Boing!\nHave you tried the jumping game?\pThe Pokémon you can enter…\nBoing!\pSome go boing!\pAnd some go boooooooing!\pDid you know that?\nBoing!
+
+@@ 03FBEFF
+Hyahoo!\pFrom this day on, this island\nbelongs to us!
+
+@@ 03FBF34
+We don’t need you people bringing\nyour noise and trouble here!\pWe’re asking you to go back to\nKanto!
+
+@@ 03FBF99
+Hey, go cry somewhere else.\nOur boss is on his way.\pWhen he gets here, we’ll give you\na k-rad motorbike show you won’t\lsoon forget!
+
+@@ 03FC01D
+W-what!? Not on your life!\nGet off the island now!
+
+@@ 03FC050
+Who’s gonna make me?
+
+@@ 03FC065
+Are you the boss?\nGo back to Kanto right now!
+
+@@ 03FC093
+Hah?\pI just got here, pal.\pWhat’s with the hostile attitude?\nIt’s mighty cold of you!
+
+@@ 03FC0E9
+Your gang of followers have been\nraising havoc on their bikes.\pDo you have any idea how much\ntrouble they’ve caused us on the\lisland?
+
+@@ 03FC16F
+No, man, I don’t get it at all.\pLook at this place.\nWhat do you do for entertainment?\pYou ought to be thanking us for\nlivening up this sleepy village.\pBut hey, if you insist, you can try\nmaking us leave.
+
+@@ 03FC23B
+Grr… You cowards…\nSo tough in a pack…
+
+@@ 03FC261
+You, what are you staring at?\nDon’t you know it’s not polite?\pYou wanna make something of it\nor what?
+
+@@ 03FC2C7
+That’s smart.\nKeep your nose out of this.
+
+@@ 03FC2F1
+Heh, I like your guts.\nYou’ll be losing money to me, but…
+
+@@ 03FC32B
+Wha…\nWhat is this kid?!
+
+@@ 03FC343
+Aww, man…\nDon’t you dare laugh!
+
+@@ 03FC363
+Aren’t you from Kanto?\nYou should be on our side!
+
+@@ 03FC395
+Stop fooling around!
+
+@@ 03FC3AA
+What’s the matter with you,\ngetting all hot like that?\pTotally uncool, man!
+
+@@ 03FC3F6
+We invited the boss out here,\nbut you had to mess it up!\pYou embarrassed us, man!
+
+@@ 03FC456
+Boss, I’m telling you, you’ve gotta\ndo something about this kid!
+
+@@ 03FC497
+I’ve been watching you, and I’d say\nyou’ve done enough.\pWhat are you, their friend or\nsomething?\pThen I guess you’ll be battling me\nin their place.
+
+@@ 03FC52B
+All right, enough!\nWe’ll leave like you wanted!\pWe’ll be happy to see the last of\nthis boring island!
+
+@@ 03FC591
+Humph! Yeah, go right on hanging\naround with these hayseeds!
+
+@@ 03FC5CE
+Thank you! Those goons were\nnothing but bad trouble.\pOh, look, your Pokémon got hurt\non my account.
+
+@@ 03FC632
+{FD 01} was given\na full restore.
+
+@@ 03FC64F
+Oh?\nYour bag is full.
+
+@@ 03FC665
+You’ve got seriously impressive\nPokémon with you.
+
+@@ 03FC697
+It’d be fantastic if someone as\nstrong as you lived here.\pI hope you’ll at least stay here\na while.\p…I beg your pardon?\nYou’re looking for lostelle?\pLostelle went off towards bond\nbridge a while ago.
+
+@@ 03FC75F
+Three Island is actually the most\npopulous of the islands here.\pStill, it could be less sleepy.\pBut I wouldn’t want to see goons\nlike those bikers here again.
+
+@@ 03FC7FE
+I’m going to train my Doduo in the\nBerry Forest.\pWhen it evolves, I’m going to play\na game on Two Island.
+
+@@ 03FCA61
+Lorelei has returned.\pDid she find the city life too\nstressful, I wonder?
+
+@@ 03FCAAB
+Lorelei has gone back.\pThe Lapras she has, I imagine it\nto be the one she met as a child.\pI believe it was in Icefall Cave\nthat she caught it.\pPerhaps that Pokémon has been with\nher ever since.
+
+@@ 03FCB6D
+{FD 06}: Hey!\n{FD 01}!\pWhat are you doing here in the\nSevii Islands?\pYou should quit copying me,\nyou know?\pAnyways, I already got my Pokémon\negg, so I’m done with this island.\pHeh, I bet you don’t even know\nabout Pokémon eggs.\pYou’ll never fill your national\nPokédex that way.\pBy the way, I saw someone we both\nknow on this island.\pWhy don’t you go look around if\nit makes you curious?\pMe, I don’t have the time to\nwaste.\pBe smelling ya!
+
+@@ 03FCD19
+Oh, you found me!\nPlease don’t tell Lorelei.\pDid you know that Lorelei has lots\nand lots of stuffed dolls?\pEvery time she comes back to\nFour Island, her collection grows!
+
+@@ 03FCDC4
+Ooh, chilly!\pI made a slushie using ice I\nshaved inside Icefall Cave.\pIt’s chilly and tasty!
+
+@@ 03FCE21
+Lorelei’s house
+
+@@ 03FCE81
+Oh, this stinks. I wanted to play in\nthe meadow.\pBut they put up a weird building\non it, so I can’t play there.
+
+@@ 03FCEF1
+It’s been getting busier around\nthese parts lately.\pI haven’t been catching many good\nfish lately, either.
+
+@@ 03FD041
+Well, that’s fine, too.
+
+@@ 03FD059
+All right, pick which Pokémon\nI should teach it to.
+
+@@ 03FD08D
+If only we could keep getting\nstronger and stronger, eh?
+
+@@ 03FD0C6
+Seven Island\nquest island of infinity
+
+@@ 03FD0EC
+These islands are called the Sevii\nislands because there are seven.\p…Or at least that’s what the young\npeople believe.\pThe truth is, these islands are so\nnamed because they are said to\lhave been made in seven days.
+
+@@ 03FD1C3
+This island has been left virtually\nuntouched in its natural state.\pIt could be a little difficult to\nhike around because of that.
+
+@@ 03FD294
+Keep going this way and you’ll get\nto the Water Path.\pStay on that and you’ll get to\nthe Ruin Valley.
+
+@@ 03FD2FA
+When you’re this far away from the\ncity, the sky at night is fantastic.
+
+@@ 03FD454
+Please come see us if you need\nPoké balls for catching Pokémon.
+
+@@ 03FD494
+{FD 01} put the potion away in\nthe bag’s items pocket.
+
+@@ 03FD4C6
+See those ledges along the road?\pIt’s a bit scary, but you can jump\nfrom them.\pYou can get back to Pallet Town\nquicker that way.
+
+@@ 03FD547
+Route 1\nPallet Town - Viridian City
+
+@@ 03FD689
+Diglett’s Cave
+
+@@ 03FD700
+Hey!\nI saw you in Viridian Forest!
+
+@@ 03FD723
+You beat me again!
+
+@@ 03FD736
+There are other kinds of Pokémon\nthan the ones you find in forests.
+
+@@ 03FD77A
+Hi!\nI like shorts!\pThey’re delightfully comfy and\neasy to wear!
+
+@@ 03FD7CE
+Are you using a Pokémon Center’s\nPC for storing your Pokémon?\pEach box can hold up to\n30 Pokémon.
+
+@@ 03FD830
+Excuse me!\nYou looked at me, didn’t you?
+
+@@ 03FD859
+You’re mean!
+
+@@ 03FD866
+You shouldn’t be staring if you\ndon’t want to battle!
+
+@@ 03FD89C
+Are you a trainer?\nLet’s get with it right away!
+
+@@ 03FD8CD
+If I had new Pokémon, I would’ve\nwon!
+
+@@ 03FD8F3
+If a Pokémon box on the PC gets\nfull, just switch to another box.
+
+@@ 03FD935
+That look you gave me…\nIt’s so intriguing!
+
+@@ 03FD960
+Be nice!
+
+@@ 03FD969
+You can avoid battles by not\nletting trainers see you.
+
+@@ 03FD9A0
+Hey! You’re not wearing shorts!\nWhat’s wrong with you?
+
+@@ 03FD9D7
+Lost!\nLost! Lost!
+
+@@ 03FD9E9
+I always wear shorts, even in\nwinter. That’s my policy.
+
+@@ 03FDA21
+I’ll battle you with the Pokémon\nI just caught.
+
+@@ 03FDA51
+Done like dinner!
+
+@@ 03FDA63
+Trained Pokémon are stronger than\nthe wild ones.
+
+@@ 03FDA94
+Eek!\nDid you touch me?
+
+@@ 03FDAAB
+That’s it?
+
+@@ 03FDAB6
+Route 4 is at the foot of\nMt. Moon.
+
+@@ 03FDADA
+Route 3\nMt. Moon ahead
+
+@@ 03FDB3D
+I came to Mt. Moon in search of\nmushroom Pokémon.
+
+@@ 03FDB6F
+After all I did to catch them!
+
+@@ 03FDB8E
+There might not be any more\nmushrooms here.\pI think I got them all.
+
+@@ 03FDBD2
+Mt. Moon\ntunnel entrance
+
+@@ 03FDBEB
+Route 4\nMt. Moon - Cerulean City
+
+@@ 03FDC0C
+A punch of roaring ferocity!\pPacked with destructive power!\pWhen the chips are down,\nmega punch is the ultimate attack!\lYou agree, yes?\pNow!\nLet me teach it to your Pokémon!
+
+@@ 03FDCBA
+You’ll be back when you understand\nthe worth of mega punch.
+
+@@ 03FDCF6
+Fine!\nWhich Pokémon will learn it?
+
+@@ 03FDD19
+Now, we are comrades in the way of\npunching!\pYou should go before you’re seen\nby the misguided fool who trains\lonly his silly kicking over there.
+
+@@ 03FDDAB
+A kick of brutal ferocity!\pPacked with destructive power!\pWhen you get right down to it,\nmega kick is the ultimate attack!\lDon’t you agree?\pOkay!\nI’ll teach it to your Pokémon!
+
+@@ 03FDE5C
+You’ll come crawling back when you\nrealize the value of mega kick.
+
+@@ 03FDE9F
+All right!\nWhich Pokémon wants to learn it?
+
+@@ 03FDECB
+Now, we are soul mates in the way\nof kicking!\pYou should run before you’re seen\nby the deluded nitwit who trains\lonly simple punching over there.
+
+@@ 03FDF5D
+Oh, wow, that’s the boulderbadge!\nYou got it from Brock, didn’t you?\pBrock is cool. He’s not just tough.\nPeople like and respect him.\pI want to become a Gym Leader\nlike him.
+
+@@ 03FE075
+I just can’t win!
+
+@@ 03FE087
+Whisper…\nWhisper…
+
+@@ 03FE099
+Excuse me!\nThis is a private conversation!
+
+@@ 03FE0C4
+Ugh!\nI hate losing.
+
+@@ 03FE0EA
+There aren’t many bugs out here.
+
+@@ 03FE10B
+No!\nYou’re kidding!
+
+@@ 03FE11F
+I like bugs, so I’m going back to\nViridian Forest.
+
+@@ 03FE152
+Huh?\nYou want to talk to me?
+
+@@ 03FE16F
+This stinks…\nI couldn’t beat your challenge…
+
+@@ 03FE19C
+I should bring more Pokémon with\nme. I’ll feel safer that way.
+
+@@ 03FE1DB
+Me?\nWell, okay. I’ll play!
+
+@@ 03FE1F6
+Things just didn’t work…
+
+@@ 03FE20F
+I want to get stronger.\nWhat’s your secret?
+
+@@ 03FE23B
+I’ve never seen you around.\nAre you good?
+
+@@ 03FE265
+You’re too good!
+

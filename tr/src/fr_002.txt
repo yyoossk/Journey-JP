@@ -1,0 +1,546 @@
+@@ 03EA197
+It’s off-limits here!\nGo home!
+
+@@ 03EA1B6
+You’re good.
+
+@@ 03EA1C3
+Can you solve the maze in here?\nIt’s not easy, I tell you!
+
+@@ 03EA1FE
+No kids are allowed in here!
+
+@@ 03EA21B
+Tough!
+
+@@ 03EA222
+Diamond-shaped tiles are teleport\nblocks.\pThey’re transporters for this\nhigh-tech building.
+
+@@ 03EA27E
+Hey, kid!\nWhat are you wandering here for?
+
+@@ 03EA2A9
+I goofed!
+
+@@ 03EA2B3
+Silph Co. Will be associated with\nTeam Rocket!
+
+@@ 03EA2E2
+Eeek!\nNo! Stop! Help!\pOh, you’re not with Team Rocket.\nI’m sorry, I thought…\pWill you forgive me if I teach\nyou the thunder wave technique?
+
+@@ 03EA36E
+Oh…\nBut thunder wave is convenient…
+
+@@ 03EA392
+Which Pokémon should I teach\nthunder wave?
+
+@@ 03EA3BD
+Thunder wave causes paralysis in\nthe target Pokémon.\pA paralyzed Pokémon may be unable\nto move in battle.\pIt’s an electric-type move, so it\nwon’t work on some Pokémon.
+
+@@ 03EA465
+Silph Co. Head office\n2f
+
+@@ 03EA54B
+{FD 01}!\nYou and your Pokémon saved us!
+
+@@ 03EA56E
+Quit messing with us, kid!
+
+@@ 03EA589
+I give up!
+
+@@ 03EA594
+A hint? You can open doors with\na card key!
+
+@@ 03EA5C0
+I support Team Rocket more than\nI support Silph Co.!
+
+@@ 03EA5F5
+You really got me!
+
+@@ 03EA608
+Humph…\pTeam Rocket said that if I helped\nthem, they’d let me study Pokémon.
+
+@@ 03EA654
+Silph Co. Head office\n3f
+
+@@ 03EA766
+Huh?\nTeam Rocket is gone?
+
+@@ 03EA780
+Team Rocket has taken control\nof Silph Co.!
+
+@@ 03EA7AC
+Arrgh!
+
+@@ 03EA7B3
+Fwahahaha!\nMy boss has been after this place!
+
+@@ 03EA7E1
+My Pokémon is my loyal servant.
+
+@@ 03EA801
+Darn!\nYou weak Pokémon!
+
+@@ 03EA819
+The doors are electronically\nlocked.\pIt takes a card key to open the\ndoors here.
+
+@@ 03EA86A
+Intruder spotted!
+
+@@ 03EA87C
+Who are you?
+
+@@ 03EA889
+I better tell the boss on 11f!
+
+@@ 03EA8A8
+Silph Co. Head office\n4f
+
+@@ 03EAA33
+Team Rocket took off!\nYou’re our hero! Thank you!
+
+@@ 03EAA65
+I heard a kid was wandering\naround.
+
+@@ 03EAA89
+Boom!
+
+@@ 03EAA8F
+It’s not smart to pick a fight with\nTeam Rocket!
+
+@@ 03EAAC0
+We study Poké ball technology on\nthis floor.
+
+@@ 03EAAED
+Dang!\nBlast it!
+
+@@ 03EAAFD
+We worked on the ultimate Poké\nball which would catch anything.
+
+@@ 03EAB3D
+Whaaat?\pThere shouldn’t be any children\nhere!
+
+@@ 03EAB6B
+Oh, goodness!
+
+@@ 03EAB79
+You’re only on 5f.\nIt’s a long way to my boss!
+
+@@ 03EABA8
+Show Team Rocket a little respect!
+
+@@ 03EABCB
+Cough…\nCough…
+
+@@ 03EABD9
+Which reminds me.\pKoffing evolves into Weezing!
+
+@@ 03EAC09
+It’s a Pokémon report!\pPokémon lab created Porygon,\nthe first virtual-reality Pokémon.
+
+@@ 03EAC60
+It’s a Pokémon report!\pOver 350 Pokémon techniques have\nbeen confirmed.
+
+@@ 03EACA8
+It’s a Pokémon report!\pSome Pokémon have been confirmed\nto evolve when they are traded.
+
+@@ 03EAD00
+Silph Co. Head office\n5f
+
+@@ 03EAD19
+Those thugs that took over our\nbuilding…\pTheir boss said he was looking for\nstrong Pokémon.\pI hope our president managed to\navoid trouble…
+
+@@ 03EAF25
+Well, better get back to work.
+
+@@ 03EAF44
+Oh dear, oh dear.\nHelp me, please!
+
+@@ 03EAF67
+We got engaged.\nHeheh!
+
+@@ 03EAF7E
+That man next to me…\nHe’s such a coward!
+
+@@ 03EAFA7
+He’s so helpless, he needed\nsomeone like me to look after him.
+
+@@ 03EAFE6
+Team Rocket is trying to conquer\nthe world with Pokémon.
+
+@@ 03EB01F
+Team Rocket ran away, and it’s all\nbecause of you!
+
+@@ 03EB052
+They must have targeted Silph for\nour Pokémon products.
+
+@@ 03EB08A
+Come work for Silph when you\nget older.
+
+@@ 03EB0B2
+I am one of the four Rocket\nbrothers!
+
+@@ 03EB0D8
+Flame out!
+
+@@ 03EB0E3
+No matter!\nMy brothers will avenge me!
+
+@@ 03EB10A
+That rotten president!\pServes him right for shipping me\noff to the tiksi branch!\pThat’s why Team Rocket came after\nus, I’m sure of it!
+
+@@ 03EB191
+Shoot!
+
+@@ 03EB198
+Tiksi branch?\nIt’s in russian no-man’s-land!
+
+@@ 03EB1C5
+You dare betray Team Rocket?
+
+@@ 03EB1E2
+You traitor!
+
+@@ 03EB1EF
+If you stand for justice, you\nbetray us bad guys!
+
+@@ 03EB221
+Silph Co. Head office\n6f
+
+@@ 03EB505
+{FD 01} obtained a Lapras from\nthe Silph employee!
+
+@@ 03EB533
+It’s a Lapras.\nIt’s a very intelligent Pokémon.\pWe kept it in our lab, but it will\nbe much better off with you.\pI think you will be a good trainer\nfor Lapras!\pIt’s a good swimmer.\nIt’ll give you a lift across water!
+
+@@ 03EB60B
+Team Rocket’s boss went to the\nboardroom!\pIs our president okay?\nI’m worried.
+
+@@ 03EB659
+Team Rocket was after the master\nball, which catches any Pokémon.
+
+@@ 03EB69B
+We canceled the master ball\nproject because of Team Rocket.
+
+@@ 03EB6D7
+It would be bad if Team Rocket\ntook over Silph or our Pokémon.
+
+@@ 03EB716
+Wow!\pYou chased off Team Rocket all by\nyourself?
+
+@@ 03EB747
+You!\nIt’s really dangerous here!\pYou came to save me?\nYou can’t!
+
+@@ 03EB788
+Thank you so much!
+
+@@ 03EB79B
+Uh-oh!\nI smell a little mouse!
+
+@@ 03EB7BA
+Lights out!
+
+@@ 03EB7C6
+You won’t find my boss by just\nscurrying around!
+
+@@ 03EB7F7
+Heheh!\pYou mistook me for a Silph worker?
+
+@@ 03EB821
+I’m done!
+
+@@ 03EB82B
+Despite your age, you are a\nskilled trainer!
+
+@@ 03EB87E
+Aack!\nBrothers, I lost!
+
+@@ 03EB896
+Doesn’t matter.\nMy brothers will repay the favor!
+
+@@ 03EB8C8
+A child intruder?\nThat must be you!
+
+@@ 03EB8EC
+Fine!\nI lost!
+
+@@ 03EB8FA
+Go on home before my boss gets\nticked off!
+
+@@ 03EB925
+Silph Co. Head office\n7f
+
+@@ 03EBA2D
+Thanks for saving us!
+
+@@ 03EBA43
+That’s as far as you’ll go!
+
+@@ 03EBA5F
+Not enough grit!
+
+@@ 03EBA70
+If you don’t turn back…\nI’ll call for backup!
+
+@@ 03EBA9E
+You’re causing us problems!
+
+@@ 03EBABA
+Huh?\nI lost?
+
+@@ 03EBAC7
+So, what do you think of Silph\nbuilding’s maze?
+
+@@ 03EBB1D
+Whoo!\nOh, brothers!
+
+@@ 03EBB31
+I’ll leave you up to my brothers.
+
+@@ 03EBB53
+Silph Co. Head office\n8f
+
+@@ 03EBB6C
+Team Rocket’s boss is terribly\ncruel!\pTo him, Pokémon are just tools to\nbe used.\pWhat will happen if that tyrant\ntakes over our company…
+
+@@ 03EBD1B
+Don’t give up!
+
+@@ 03EBD2A
+Thank you so much.
+
+@@ 03EBD3D
+Your Pokémon seem to adore you,\nkid!
+
+@@ 03EBD62
+Ghaaah!
+
+@@ 03EBD6A
+If I had started as a trainer at\nyour age…
+
+@@ 03EBD95
+Your Pokémon have weak points!\nI can nail them!
+
+@@ 03EBDC5
+You hammered me!
+
+@@ 03EBDD6
+Exploiting weak spots does work.\nThink about type advantages.
+
+@@ 03EBE3A
+Warg!\nBrothers, I lost!
+
+@@ 03EBE52
+My brothers will avenge me!
+
+@@ 03EBE6E
+Silph Co. Head office\n9f
+
+@@ 03EBF50
+I’m stunned!
+
+@@ 03EBF5D
+Nice try, but the boardroom is up\none more floor.
+
+@@ 03EBF8F
+Enough of your silly games!
+
+@@ 03EBFAB
+No continues left!
+
+@@ 03EBFBE
+Are you satisfied with beating me?\nThen go on home!
+
+@@ 03EBFF2
+Waaaaa!\nI’m scared!
+
+@@ 03EC006
+About me crying…\nPlease keep it a secret.
+
+@@ 03EC030
+Silph Co. Head office\n10f
+
+@@ 03EC23E
+President: Oh, dear girl!\nThank you for saving Silph.\pI will never forget you saved us in\nour moment of peril.\pI have to thank you in some way.\pBecause I am rich, I can give you\nanything.\pHere, maybe this will do.
+
+@@ 03EC314
+{FD 01} obtained a master ball\nfrom the president!
+
+@@ 03EC342
+President: You can’t buy that\nanywhere.\pIt’s our secret prototype master\nball.\pIt will catch any Pokémon without\nfail!\pYou should be quiet about using it,\nthough.
+
+@@ 03EC3E5
+You have no room for this.
+
+@@ 03EC400
+Secretary: Thank you for rescuing\nall of us.\pWe, from the president down,\nare indebted to you.
+
+@@ 03EC5C1
+Stop right there!\nDon’t you move!
+
+@@ 03EC5E3
+Don’t…\nPlease!
+
+@@ 03EC5F2
+So, you want to see my boss?
+
+@@ 03EC60F
+Halt! Do you have an appointment\nwith my boss?
+
+@@ 03EC63E
+Gaah!\nDemolished!
+
+@@ 03EC650
+Watch your step…\nMy boss likes his Pokémon tough!
+
+@@ 03EC682
+The monitor has Pokémon on it!
+
+@@ 03EC6A1
+Silph Co. Head office\n11f
+
+@@ 03ECA08
+Ouch!
+
+@@ 03ECA4E
+W-w-waah! You startled me!\nI thought you were a ghost.
+
+@@ 03ECA85
+Tch!\nI can’t get any wins.
+
+@@ 03ECAA0
+I was exploring here by myself,\nbut I feel spooked.\pI ought to go soon.
+
+@@ 03ECB77
+Who wouldn’t?
+
+@@ 03ECB85
+Not quite yet!
+
+@@ 03ECB94
+I can’t get out!\nThis old place is one big puzzle.
+
+@@ 03ECBC7
+Oh, no!\nMy bag of loot!
+
+@@ 03ECBDF
+The switches here open and close\nalternating sets of doors.
+
+@@ 03ECC1B
+Diary: July 5\nguyana, south america\pA new Pokémon was discovered deep\nin the jungle.
+
+@@ 03ECC70
+Diary: July 10\nwe christened the newly discovered\lPokémon, Mew.
+
+@@ 03ECD62
+Ayah!
+
+@@ 03ECD68
+I wonder where my partner went.
+
+@@ 03ECD88
+My mentor once lived here.
+
+@@ 03ECDA3
+Whew!\nOverwhelming!
+
+@@ 03ECDB7
+So, you’re stuck?\nTry jumping off over there!
+
+@@ 03ECDE5
+Diary: Feb. 6\nMew gave birth.\pWe named the newborn Mewtwo.
+
+@@ 03ECECE
+Awooh!
+
+@@ 03ECED5
+You can find stuff lying around.\nThe residents must’ve left them.
+
+@@ 03ECF17
+This place is ideal for a lab.\nLook at all this space.
+
+@@ 03ECF4E
+What was that for?
+
+@@ 03ECF61
+I like it here.\nIt’s conducive to my studies.
+
+@@ 03ECF8F
+Diary: Sept. 1\nMewtwo is far too powerful.\pWe have failed to curb its vicious\ntendencies…
+
+@@ 03ED019
+Trainer tips\pPress start to check\nremaining time.
+
+@@ 03ED04B
+Center area
+
+@@ 03ED07E
+Trainer tips\pThe remaining time declines only\nwhile you walk.
+
+@@ 03ED0BC
+Area 1\nwest: Center area
+
+@@ 03ED10E
+Trainer tips\pThe secret house is still ahead.
+
+@@ 03ED143
+Trainer tips\pPokémon hide in tall grass.\pZigzag through grassy areas to\nflush them out.
+
+@@ 03ED19B
+Trainer tips\pWin a free HM for finding the\nsecret house.
+
+@@ 03ED204
+Request notice\pPlease find the safari warden’s\nlost {FC 01 04}{FC 03 05}gold teeth{FC 1D}.\lThey’re around here somewhere.\pReward offered!\nContact: Warden
+
+@@ 03ED28B
+Trainer tips\pZone exploration campaign!\nThe search for the secret house!
+
+@@ 03ED2D4
+Area 3\neast: Center area
+
+@@ 03ED328
+I’m catching Pokémon to take home\nas gifts.
+
+@@ 03ED3A4
+I caught a Chansey!\pThat makes this all worthwhile.
+
+@@ 03ED3D8
+Whew!\nI’m tired from all the fun!
+
+@@ 03ED489
+Go to the deepest part of the\nSafari Zone. You will win a prize!
+
+@@ 03ED4CA
+My Eevee evolved into Flareon.\pBut, a friend’s Eevee turned into a\nVaporeon. I wonder why?
+
+@@ 03ED5E5
+Tossing rocks at Pokémon might\nmake them run, but they’ll be\leasier to catch.
+
+@@ 03ED633
+Using bait will make Pokémon more\nlikely to stick around if they get\lbusy eating.
+
+@@ 03ED685
+I hiked a lot, but I didn’t see any\nPokémon I wanted.
+
+@@ 03EDCC7
+You don’t have room for this\nfabulous prize!
+
+@@ 03EDFDE
+Welcome to the Pokémon League.\pI, Lorelei of the Elite Four,\nhave returned!\pYou know how it goes.\nNo one can best me when it comes\lto icy Pokémon.\pFreezing moves are powerful.\pYour Pokémon will be at my mercy\nwhen they are frozen solid.\pHahaha!\nAre you ready?
+
+@@ 03EE0E2
+…Things shouldn’t be this way!
+
+@@ 03EE101
+You’re better than I thought.\nGo on ahead.\pYou only got a taste of the\nPokémon League’s power.
+
+@@ 03EE422
+I am Bruno of the Elite Four!\pThrough rigorous training, people\nand Pokémon can become stronger\lwithout limit.\pI’ve lived and trained with my\nfighting Pokémon!\lAnd that will never change!\p{FD 01}!\pWe will grind you down with our\nsuperior power!\pHoo hah!
+
+@@ 03EE51B
+Why?\nHow could I lose?
+
+@@ 03EE532
+My job is done.\nGo face your next challenge.
+

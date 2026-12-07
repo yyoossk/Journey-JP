@@ -1,0 +1,390 @@
+@@ 0424484
+Let me explain how the Survival\nDojo works.\pFirst, choose three Pokémon from\nyour party. Only they may battle.\pThen you’ll battle Trainer after\nTrainer, with no end in sight.\pAfter every win, your Pokémon are\nfully healed.\pYou can’t use items from your Bag,\nand you can’t run from a battle.\pYour Pokémon won’t gain EXP., and\nno prize money is paid.\pThe longer you keep winning, the\ntougher your opponents get.\pAfter any win, you may stop and end\nyour challenge. Lose even once, and\lthe challenge is over.\pWin enough, and the Dojo will reward\nyou when your challenge ends.\pYou can choose from four battle\nstyles.\pA Single Battle is a normal battle,\none Pokémon against one.\pIn a Double Battle, two Pokémon\nfrom each side battle at once.\pIn an Inverse Battle, type matchups\nare turned upside down.\pMoves that are super effective\nbecome not very effective, and\lthe other way around!\pIn a Camomons Battle, every Pokémon\ntakes on the types of its first\ltwo moves.\pEach battle style keeps its own\nrecords: your best streak, your\llast streak and your total wins.
+
+@@ 04248A4
+Which battle style would you like?
+
+@@ 04248C7
+Oh? You need at least {FC 01 04}{FC 03 05}three\nPokémon{FC 1D} that can battle.\pPlease get your party in order,\nthen come see me again.
+
+@@ 042493C
+{FD 04} it is!\pPlease choose the three Pokémon\nthat will battle.
+
+@@ 0424978
+Very well!\nYour challenge begins now!
+
+@@ 042499E
+Battle No. {FD 02}!\nGet ready!
+
+@@ 04249B8
+Well done! That’s {FD 02} in a row!\nYour Pokémon have been healed.
+
+@@ 04249F6
+{FD 02} wins in a row!\nThe whole Dojo is watching you!
+
+@@ 0424A28
+{FD 02} wins in a row!\pYou were already rewarded for\nreaching this many wins before.
+
+@@ 0424A78
+Will you keep battling?
+
+@@ 0424A90
+Do you want to end your challenge\nhere?
+
+@@ 0424AB8
+Understood.\nYour challenge ends here.
+
+@@ 0424ADE
+Oh, no! Your Pokémon are all\ndown.\pYour challenge is over.
+
+@@ 0424B19
+You won {FD 02} battles in a row!
+
+@@ 0424B36
+You won 1 battle in a row!
+
+@@ 0424B51
+That’s your best streak yet!
+
+@@ 0424B6E
+For your efforts, please accept\nthis!
+
+@@ 0424B94
+For winning {FD 02} battles in a row,\nplease accept this prize!
+
+@@ 0424BCF
+One hundred wins in a row!\nYou’re a true master of the Dojo!\pThis Kubfu has trained here for a\nlong time. Please take it with you!
+
+@@ 0424C52
+{FD 01} received a Kubfu!
+
+@@ 0424C67
+Oh, you don’t have room for another\nPokémon.\pPlease make room, then come back\nto see me.
+
+@@ 0424CC0
+Your Bag is full…\nI’ll hold on to it for you.\pCome back for it when you have\nroom.
+
+@@ 0424D13
+Rest your Pokémon well, then come\nchallenge us again!
+
+@@ 04250CC
+This loss shocks me!\nBut, a loss is a loss.\pI admit, I didn’t work hard enough\nto win.\pYour victory has earned you the\nMarsh Badge.\p{FD 01} received the Marsh Badge\nfrom Sabrina!{FC 17}{FC 0B 71 01}{FC 0A}{FC 18}
+
+@@ 04251F9
+I foresaw that you would earn\nthe Marsh Badge.\pCome back for a rematch.\nLet’s see if I foresee that, too.
+
+@@ 0425263
+Wait, please take this TM with you.
+
+@@ 0425287
+{FD 01} received {FD 03}\nfrom Sabrina.
+
+@@ 04252A4
+{FD 03} contains\n{FD 02}.\pI foresaw that you would need it.
+
+@@ 04259D0
+{FD 01} received the Mega Bracelet\nfrom Sabrina.
+
+@@ 04259FC
+Have a Pokémon hold its Mega Stone\nand press START in battle.\pIt can Mega Evolve once per battle.\nI will be watching your future.
+
+@@ 0425A7E
+Your Bag is full.\nMake room, then return to me.
+
+@@ 0425B73
+This outcome…\nI did not foresee it.
+
+@@ 0425B97
+Your love for your Pokémon\noverwhelmed my psychic power.\pI sense our paths will cross again.
+
+@@ 042828D
+A Clefairy? Why, yes!\pLast night one pressed its nose\nto that window, staring at the moon.\pThen it hopped off into Mt. Moon,\nhumming all the way down.\pThe deepest floor has cracks that\nlet the moonlight in, you know.
+
+@@ 0428366
+That Clefairy went down to the\ndeepest floor of Mt. Moon.
+
+@@ 0428454
+Lost your way? Use that rope to\nget back to the entrance.\pIt’s sturdy. You can use it again\non your next trip!
+
+@@ 04289D3
+Will you trade five {FC 01 04}{FC 03 05}{FD 02}{FC 1D}\nfor one of my costumed Pikachu?
+
+@@ 0428A12
+{FD 01} received\n{FD 03}!
+
+@@ 0428A22
+{FD 03} was sent to\na Box in the PC.
+
+@@ 0428A42
+I think you will be a good Trainer\nfor that Pikachu.\pPlease take good care of it!
+
+@@ 0428A94
+All of my costumed Pikachu are\nwith you now.\pPlease take good care of them!
+
+@@ 0428AE0
+Oh, you don’t have five\n{FC 01 04}{FC 03 05}{FD 02}{FC 1D}.\pCome back when you have five\n{FC 01 04}{FC 03 05}{FD 02}{FC 1D}.
+
+@@ 0428B2D
+Oh, there’s no more room for\nPokémon in your party or PC.
+
+@@ 0428B67
+Oh, is that so?\nCome back if you change your mind.
+
+@@ 0429493
+I’m the fishing guru’s younger\nbrother.\pThe super rod pulls in mighty\nPokémon. It’s not for beginners!\pCome back with\n{FC 01 04}{FC 03 05}five Gym badges{FC 1D}.
+
+@@ 0429EB9
+It’s still warm! {FD 02} seconds left!\nDown Cycling road, quick!
+
+@@ 0429EF5
+Oh dear, that bottle went cold…\pThere! I warmed a fresh one.\nGo, go! 3 minutes!
+
+@@ 042A220
+Moomoo milk? From Grandpa?\p…It’s still warm!\nOnly {FD 02} seconds from the top?!\pThat’s the best part of my shift.\nTell Grandpa thanks!
+
+@@ 042A2A3
+Moomoo milk from Grandpa?\n…It’s ice cold.\p{FD 02} seconds is a long time out\non the night wind…\pGrandpa will want to warm\nanother bottle for me.
+
+@@ 042A32F
+Grandpa’s milk always gets me\nthrough the night shift.
+
+@@ 042A574
+The Pokémon League Champion…\nYou may go on to Mt. Silver.\pStock up before you climb.\nThe peak is covered in snow.
+
+@@ 042A5E6
+The road south to Johto is closed.\pA rockslide buried Route 26, and\nno one can get through for now.
+
+@@ 04467AC
+Still lost in this maze!\nAt least I’ve got my bugs!
+
+@@ 04467E0
+The flowers are blooming again!\nAnd I’m full of energy!
+
+@@ 044688A
+The wind brought me new bugs!\nLet’s see how they do!
+
+@@ 0448BA2
+I’m still stretching.\nGive me a hand, will you?
+
+@@ 0448BD2
+Horsea and I came out to\nswim again!
+
+@@ 0448BF7
+The clouds are rolling in.\nChinchou’s light is so pretty!
+
+@@ 0448C31
+Mae: Tim’s been practicing his\nswimming. Battle us again?
+
+@@ 0448C6B
+Tim: I swam all the way here\nwithout a break!
+
+@@ 0448C99
+My legs are tired again…\nBut I can still battle!
+
+@@ 0448CCA
+Brr! It’s still freezing out\nhere!
+
+@@ 0448CED
+Shh! Don’t scare away the\nfish again!
+
+@@ 0448D13
+I brought a bigger blanket\nthis time!
+
+@@ 0448D39
+The Corsola in the reef are\ndoing well today!
+
+@@ 0448D67
+My birds and I flew back here\nto battle you!
+
+@@ 0448D94
+I’m swimming to Celadon again!\nNo breaks this time!
+
+@@ 0448DC8
+I’m working on my tan again!\nDon’t get in the way!
+
+@@ 0448DFB
+Back on my sandbar!\nMy sea bugs are ready!
+
+@@ 0448E26
+Let’s race to the docks\nagain!
+
+@@ 0448E45
+You found my secret spot\nagain!
+
+@@ 0448E65
+I found more seashells!\nDo you want to see?
+
+@@ 0448E91
+My birds landed here to\nrest again.
+
+@@ 0448FFF
+The {FD 03}\nthat I traded you…\pHas it grown stronger?
+
+@@ 0449EA2
+Aw, all right.\nCome back if you change your mind.
+
+@@ 0449ED4
+{FD 01} received {FD 03}\nfrom {FD 04}.
+
+@@ 044C187
+The rain has put out this campfire.\nIt won’t light until the rain stops.
+
+@@ 044C1D0
+The fire has died down to ashes.\pWould you like to use one {FC 01 04}{FC 03 05}Wood{FC 01 02}{FC 03 03}\nto relight the campfire?
+
+@@ 044C235
+{FD 01} lit the campfire!
+
+@@ 044C24A
+{FD 01} sat by the warm campfire\nand rested with the team…
+
+@@ 044C280
+The warmth of the fire restored\nyour Pokémon to full health!
+
+@@ 044C2BD
+How long would you like to\nstay by the fire?
+
+@@ 044C2EA
+{FD 01} watched the flames with\nthe team. {FD 02} hours went by…
+
+@@ 044C351
+10 hours
+
+@@ 044C35A
+11 hours
+
+@@ 044C363
+12 hours
+
+@@ 044C36C
+The fire is warm, but your journey\nrules don’t allow healing here.
+
+@@ 044C3AF
+{FD 01} will remember this tale.
+
+@@ 04A1C0F
+There are no Apricorns here.\pCome back tomorrow.
+
+@@ 04A1C40
+There are {FD 03} {FD 02}!\pWould you like to pick them?
+
+@@ 04A1C6E
+{FD 01} picked\n{FD 03} {FD 02}!
+
+@@ 04A1E27
+Oh…\nThat’s too bad…\pCome back if you change your mind.
+
+@@ 04A1E71
+{FD 01} took on the quest\n“{FD 02}”!
+
+@@ 04A1E8C
+{FD 01} completed the quest\n“{FD 02}”!
+
+@@ 04A1EA9
+{FD 01} noted it in the Quest log.\pPress SELECT in the menu to\ncheck your quests.
+
+@@ 04A1FF9
+{FC 01 04}WARNING!{FC 01 02} Turning on a cheat code\nwill {FC 01 04}disable Achievements forever{FC 01 02}.\pOnce saved, they stay locked.\nActivate {FC 01 08}{FD 02}{FC 01 02}?
+
+@@ 04A207A
+Nothing was changed.\nYour Achievements remain active!
+
+@@ 04A39C8
+Minimizes the user’s size\nto sharply raise evasion.
+
+@@ 04A3B34
+A blinding steel\nbeam. May lower the\nfoe’s Sp. Def.
+
+@@ 04A3C6C
+Sharply raises\noffense & defense\nduring one battle.
+
+@@ 04A41E8
+Creates a huge wave, then\ncrashes it on all others.
+
+@@ 04A4388
+Swaps out and passes\nstat changes to the\nnext ally.
+
+@@ 04A4694
+Hits with the foe’s\nown item. Fails if\nit has none.
+
+@@ 04A4764
+Traps the foe in a vortex\nof fire for 4 or 5 turns.
+
+@@ 04A49A0
+Whips up leaves.\nSharply lowers the\nuser’s Sp. Atk.
+
+@@ 04A4AA4
+Spitefully cuts the PP of\nthe foe’s last move by 4.
+
+@@ 04A4E18
+Scatters spikes that\nhurt foes when they\nswitch in.
+
+@@ 04A5124
+Blasts the foe with an icy\nbeam that may freeze it.
+
+@@ 04A5290
+Muddy water that\nhits all foes. May\nlower accuracy.
+
+@@ 04A559C
+An aromatic tea\nprepared by an old\nlady in Celadon.
+
+@@ 04A5638
+Physical damage taken is\nhalved (x0.67 in doubles).
+
+@@ 04A566C
+Grounded Pokémon lose one\nSpeed stage on switch-in.
+
+@@ 04A5770
+Oh, your Bag is full…\nPlease make room for this TM!
+
+@@ 04A57A4
+Oh, I understand.\nDo visit again whenever you wish.
+
+@@ 04A5910
+People often bring us rare\nPokémon for examination.
+
+@@ 04A5944
+Bring drinks to the chef\nof the Celadon restaurant.
+
+@@ 04A5978
+Wait until the battle ends\nbefore evolving Pokémon.
+
+@@ 04A59AC
+Reduce message pauses and speed\nup HP and EXP bars.
+
+@@ 04A59E0
+Offer a switch after defeating\nan opposing Pokémon.
+
+@@ 04A5A14
+My boss won’t be pleased if I\nkeep losing to a kid.
+
+@@ 04A5A48
+Still nothing good.\nNot one good Pokémon to be had!
+
+@@ 04A5A7C
+The party’s long over, but the\nfishing never stops!
+
+@@ 04A5AB0
+Games and Pokémon are like\npeanuts. Just one more…!
+
+@@ 04A5AE4
+Okay. I’ll keep practicing\nwith the local trainers.
+
+@@ 04A5B18
+You still remind me of the guy\nwho dumped me… Hmph!
+
+@@ 04A5B4C
+My calculations were sound.\nYou’re just an outlier!
+
+@@ 04A5B80
+Okay! My Clefairy is happy\nyou won’t be mean to it!
+
+@@ 04A5BB4
+Huh? But I finally got new\nPokémon! Come back soon!
+
+@@ 04A5BE8
+My cute Pokémon are sad now.\nPlease come back soon.
+
+@@ 04A5C1C
+Those islands over yonder…\nSomeday I’ll swim there.
+

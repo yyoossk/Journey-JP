@@ -1,0 +1,429 @@
+@@ 03EE7F6
+I am Agatha of the Elite Four.\pYou’re the child that Oak’s taken\nunder his wing, aren’t you?\pThat old duff was once tough and\nhandsome.\pBut that was decades ago.\nHe’s a shadow of his former self.\pNow he just wants to fiddle with\nhis Pokédex.\pHe’s wrong.\nPokémon are for battling!\p{FD 01}! I’ll show you how a real\ntrainer battles!
+
+@@ 03EE93C
+Oh, my!\nYou’re something special, child!
+
+@@ 03EE965
+You win!\pI see what the old duff sees in\nyou now.\pI have nothing else to say.\nRun along now, child!
+
+@@ 03EED11
+Ah!\nSo, you’ve returned, {FD 01}!\pI lead the Elite Four.\pYou can call me Lance the dragon\ntrainer.\pYou know that dragons are\nmythical Pokémon.\pThey’re hard to catch and raise,\nbut their powers are superior.\pThey’re virtually indestructible.\nThere’s no being clever with them.\pWell, are you ready to lose?\pYour league challenge ends with\nme, {FD 01}!
+
+@@ 03EEE65
+That’s it!\pI hate to admit it, but you are a\nPokémon master!
+
+@@ 03EEEA2
+I still can’t believe my dragons\nlost to you, {FD 01}.\pYou are now the Pokémon League\nchampion!\p…Or, you would have been, but\nyou have one more challenge left.\pThere is one more trainer to face!\nHis name is…\p{FD 06}!\pHe beat the Elite Four before\nyou.\pHe is the real Pokémon League\nchampion.
+
+@@ 03EF43A
+{FD 06}: Hey, {FD 01}!\pYou came back, {FD 01}!\nHahah, that is so great!\pMy rival should be strong to keep\nme sharp.\pWhile working on my Pokédex, I\nlooked all over for Pokémon.\pNot only that, I assembled teams\nthat would beat any Pokémon type.\pAnd now…\pI’m the Pokémon League champion!\p{FD 01}!\nDo you know what that means?\pI’ll tell you.\pI am the most powerful trainer in\nthe world!
+
+@@ 03EF5A5
+No!\nThat can’t be!\lYou beat me at my best!\pAfter all that work to become\nthe league champ?\pMy reign is over already?\nIt’s not fair!
+
+@@ 03EF695
+Why?\nWhy did I lose?\pI never made any mistakes raising\nmy Pokémon…\pDarn it! You’re the new Pokémon\nleague champion!\pAlthough I don’t like to admit it…
+
+@@ 03EF735
+Oak: So, you’ve won!\nSincerely, congratulations!\pYou’re the new Pokémon League\nchampion!\pYou’ve grown up so much since you\nfirst left with {FD 02} to work\lon the Pokédex.\p{FD 01}, you have come of age!
+
+@@ 03EF7F5
+Oak: {FD 06}…\nI’m disappointed in you.\pI came when I heard you’d beaten\nthe Elite Four.\pBut, when I got here, you had\nalready lost!\p{FD 06}, do you understand why\nyou lost?\pYou have forgotten to treat your\nPokémon with love and trust.\pWithout them, you will never\nbecome a champ again!
+
+@@ 03EF909
+Oak: {FD 01}.\pYou understand that your victory\nwas not just your own doing.\pThe bond you share with your\nPokémon is marvelous.\p{FD 01}!\nCome with me!
+
+@@ 03EFCE9
+Doh!\nYou win!
+
+@@ 03EFCF7
+Watch for Onix.\nThey appear only occasionally.\pHigh-level ones can put the\nsqueeze on you!
+
+@@ 03EFD52
+Hmm.\nMaybe I’m lost in here…
+
+@@ 03EFD6F
+Ease up!\nWhat am I doing?\lWhich way is out?
+
+@@ 03EFD9B
+That sleeping Pokémon on Route 12\nforced me to take this detour.
+
+@@ 03EFDDC
+Outsiders like you need to show me\nsome respect!
+
+@@ 03EFE0D
+I give!
+
+@@ 03EFE15
+You’re talented enough to hike!
+
+@@ 03EFE35
+Pokémon fight!\nReady, go!
+
+@@ 03EFE4F
+Game over!
+
+@@ 03EFE5A
+Oh well, I’ll get a Zubat as I go!
+
+@@ 03EFE7D
+Eek!\pDon’t try anything funny in the\ndark!
+
+@@ 03EFEA8
+It was too dark…
+
+@@ 03EFEB9
+I saw a Machop in this tunnel.
+
+@@ 03EFED8
+I came this far looking for wild\nPokémon.
+
+@@ 03EFF02
+I’m out of Pokémon!
+
+@@ 03EFF16
+You looked cute and harmless.\nWas I ever wrong!
+
+@@ 03EFF46
+You have Pokémon!\nLet’s start!
+
+@@ 03EFF65
+You play hard!
+
+@@ 03EFF74
+Whew!\nI’m all sweaty now.
+
+@@ 03EFF8E
+Rock Tunnel\nCerulean City - Lavender Town
+
+@@ 03F01AB
+Ohhh!\nI did my best!
+
+@@ 03F01C0
+I want to go home!
+
+@@ 03F01D3
+Hahaha!\nCan you beat my power?
+
+@@ 03F01F2
+Oops!\nOutmuscled!
+
+@@ 03F0204
+I go for power because I hate\nthinking.
+
+@@ 03F022C
+You have a Pokédex?\nI want one, too.
+
+@@ 03F0251
+Shoot!\nI am so jealous!
+
+@@ 03F0269
+When you finish your Pokédex,\ncan I have it?
+
+@@ 03F0296
+Um… Do you know about Pokémon\ncosplay?
+
+@@ 03F02BD
+Well, that’s that.
+
+@@ 03F02D0
+Pokémon cosplay is dressing up as\nPokémon for fun.\pClefairy is a favorite.
+
+@@ 03F031B
+My Pokémon techniques will leave\nyou crying!
+
+@@ 03F0348
+I give!\nYou’re a better technician!
+
+@@ 03F036C
+In mountains, you’ll often find\nrock-type Pokémon.
+
+@@ 03F039F
+I don’t often come here, but I will\nbattle you.
+
+@@ 03F03DB
+I like tiny Pokémon.\nBig ones are too scary!
+
+@@ 03F0408
+Hit me with your best shot!
+
+@@ 03F0424
+Fired away!
+
+@@ 03F0430
+I’ll raise my Pokémon to beat\nyours, kid.
+
+@@ 03F045A
+I draw illustrations of Pokémon\nwhen I’m home.
+
+@@ 03F0489
+Whew…\nI’m exhausted…
+
+@@ 03F049E
+I’m an artist, not a fighter.\nI’ll go home to draw.
+
+@@ 03F0898
+Oh, so you are scared after all.
+
+@@ 03F08B9
+Which Pokémon should I teach\nrock slide?
+
+@@ 03F08E2
+It might be scary to use it in this\ntunnel…
+
+@@ 03F090E
+Hint: Boulders might change the\nflow of water.
+
+@@ 03F093D
+Danger\nfast current!
+
+@@ 03F09ED
+Did you come to pay respects?\pBless your pokémon-loving heart,\nson.
+
+@@ 03F0A31
+Did you come to pay respects?\pBless your pokémon-loving heart,\ngirl.
+
+@@ 03F0A76
+I came to pray for my dearly\ndeparted Clefairy.\pSniff!\nI’m awash in tears…
+
+@@ 03F0AC1
+My Growlithe…\nWhy did you die?
+
+@@ 03F0AE0
+I am a channeler.\pThere are spirits up to mischief.\nI sense them high in the tower.
+
+@@ 03F0D53
+Hwa!\nI’m saved!
+
+@@ 03F0D63
+The ghosts can be identified by\nthe Silph scope.
+
+@@ 03F0D94
+Kekeke…\nKwaaah!
+
+@@ 03F0DA4
+Hmm?\nWhat am I doing?
+
+@@ 03F0DBA
+Sorry!\nI was possessed!
+
+@@ 03F0DD2
+Be gone!\nMalevolent spirit!
+
+@@ 03F0DEE
+Whew!\nThe spirit left!
+
+@@ 03F0E05
+The others above…\nThey must have been possessed.
+
+@@ 03F0F46
+Where is the ghost?
+
+@@ 03F0F5A
+I must have been dreaming…
+
+@@ 03F0F75
+Be cursed with me!\nKwaaah!
+
+@@ 03F0F90
+What!
+
+@@ 03F0F96
+We can’t determine the identity of\nthe ghosts…
+
+@@ 03F0FC5
+Huhuhu…\nBeat me not!
+
+@@ 03F0FDA
+Huh?\nWho? What?
+
+@@ 03F0FEA
+May the departed Pokémon rest in\npeace…
+
+@@ 03F115C
+Give…Me…\nYour…All…
+
+@@ 03F116F
+Gasp!
+
+@@ 03F1175
+I was under possession.
+
+@@ 03F118D
+You…Shall…\nJoin…Us…
+
+@@ 03F11A1
+What a nightmare!
+
+@@ 03F11B3
+I was possessed.
+
+@@ 03F11C4
+Zombies!
+
+@@ 03F11D1
+I regained my senses.
+
+@@ 03F11E7
+Urgah…\nUrff…
+
+@@ 03F11F4
+Whoo!
+
+@@ 03F11FA
+I fell to evil spirits despite my\ntraining in the mountains…
+
+@@ 03F1237
+Entered the purified and protected\nzone.\p{FD 01}’s Pokémon were fully\nhealed.
+
+@@ 03F1377
+Groan!
+
+@@ 03F137E
+I feel anemic and weak…
+
+@@ 03F1396
+Urff…\nKwaah!
+
+@@ 03F13A3
+Something fell out!
+
+@@ 03F13B7
+My hair didn’t fall out!\nIt was a malevolent spirit!
+
+@@ 03F1400
+Keee!
+
+@@ 03F1406
+What’s going on here?
+
+@@ 03F141C
+Be gone…\nIntruders…
+
+@@ 03F1430
+The ghost was the restless spirit\nof Cubone’s mother!
+
+@@ 03F1466
+The mother’s spirit was calmed.\pIt departed to the afterlife…
+
+@@ 03F19B4
+Yeah, you’re right.\nIt is too terrifying.
+
+@@ 03F19DE
+You’re terribly brave!\pWhich Pokémon should I teach\nexplosion?
+
+@@ 03F1A1D
+Using explosion while on this\nvolcano…\pWhat a terrifying thrill!
+
+@@ 03F1DA7
+An active volcano is one that’s\nerupting, or about to.
+
+@@ 03F1DDE
+Whew… That was hot!\nSweat’s erupting from me!
+
+@@ 03F1E0C
+They say there’re over 1,500\nactive volcanoes in the world.\pJust thinking about them makes me\nfeel all hot and gooey inside!
+
+@@ 03F1E89
+Do you know how caves form inside\nvolcanoes?
+
+@@ 03F1EB6
+Atchah!\nYou’re shockingly good!
+
+@@ 03F1ED6
+When lava at the surface of magma\nhardens, and the magma inside flows\lout, caverns are left behind.
+
+@@ 03F1F3A
+I’ve been in training so I can mend\nmy broken heart…\pIt toughened me up physically at\nleast! Hi-yah!
+
+@@ 03F1F9F
+I think I tried to overdo it…
+
+@@ 03F1FBD
+The way you battle, it reminds me\nof the guy who dumped me…
+
+@@ 03F22FB
+Oh! Here it comes again!\nNo! Go away! It’s scaring me!\pWaaaaaaah!\nI want my daddy!
+
+@@ 03F234E
+Ohh! That was so scary!\nThank you!\pLostelle came to pick some\nberries.\pYou can have this!
+
+@@ 03F23A8
+What’s your name?\pLostelle’s scared, so can I go\nwith you to my daddy’s house?\pOkay!\nLet’s go home!
+
+@@ 03F240C
+Your berry pouch is full.\nI guess you don’t want this.
+
+@@ 03F2443
+Welcome to the Berry Forest\pBe friendly and share berries with\nothers and Pokémon.
+
+@@ 03F2496
+Beware of wild, berry-loving\nPokémon!
+
+@@ 03F2A56
+The pen door is unlocked.\nThe Pokémon appear to have fled.
+
+@@ 03F2A91
+Did you come here knowing it’s\nTeam Rocket’s warehouse?
+
+@@ 03F2AC9
+What do you think you’re doing?!
+
+@@ 03F2AEA
+Team Rocket broke up?\nWhat planet are you from?
+
+@@ 03F2B1A
+Oh, now your Pokémon look strong.\nYou’re willing to sell them?\pOh?\nYou wanted to battle?
+
+@@ 03F2B73
+Oh, but…\nToo much!
+
+@@ 03F2B86
+We can give you a great price.\nSell us your Pokémon!
+
+@@ 03F2BBB
+I got word about you from the\nothers.\pBut there’s no way a kid like you’d\nknow our boss Giovanni!
+
+@@ 03F2C1D
+Don’t…You…Dare…Laugh…
+
+@@ 03F2C33
+Don’t mess in the doings of adults,\nyou jumped-up pip-squeak!
+
+@@ 03F2C71
+I don’t know or care if what I’m\ndoing is right or wrong…\pI just put my faith in Giovanni\nand do as I am told.
+
+@@ 03F2CE0
+I…\nI’m shattered…
+
+@@ 03F2CF2
+You’re doing things according to\nyour beliefs and morals.\pI understand now…
+
+@@ 03F2D3E
+I’ve made it so you can come back\nin through there.\pWhy don’t you go get rested and\nrefreshed for what lies ahead?\pThe Admin after me outranks me\nthoroughly as a trainer.\pYou’d better steel yourself for one\nharsh challenge.
+
+@@ 03F2E1E
+That’s quite enough of you \nplaying the hero, kid.\pSpreading lies about how team\nRocket has disbanded…\pIt’s such an obvious attempt to\ncause confusion in our ranks.\pFortunately, we’re not so ignorant\nto fall for the lies of a child!\pAnd now, I’ll show you how scary\nan angry adult can be!
+
+@@ 03F2F3F
+Urgh…\nYou were too strong…\p…\nTh-that’s Giovanni’s badge!\pSo it’s true?\nTeam Rocket really has disbanded?
+
+@@ 03F2FA8
+We will abandon this warehouse…\pBut don’t think this is over.\nI won’t let this be the end.\pI will find Giovanni.\nAnd I will resurrect Team Rocket!\lI will…\pUntil then, farewell!
+
+@@ 03F3059
+A report with graphs and text is on\nthe PC monitor.\p“The influence of magnetic waves\non Pokémon evolution”…\p… … … … … …\pIt’s too difficult to understand…
+
+@@ 03F30F3
+I almost managed to sell the\nsapphire for huge money…\pThen, you just had to come along\nand blow the whole deal apart!\pFufu… Fufufufu…\nThere’s no forgiveness for you!
+
+@@ 03F3199
+Gah! Darn!\nDarn! Darn!
+
+@@ 03F31B0
+If I can’t sell it, it’s worthless!\nGo ahead, take it!
+
+@@ 03F31E7
+What do you want now?\nGo on, get lost, leave me be.
+

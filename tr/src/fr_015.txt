@@ -1,0 +1,261 @@
+@@ 0425848
+Psychic power, huh?\pIf I had that, I’d make a bundle\nat the slots!
+
+@@ 042588B
+Saffron Pokémon Gym\nleader: Sabrina\pWinning trainers:\n{FD 06}
+
+@@ 04258C4
+Saffron Pokémon Gym\nleader: Sabrina\pWinning trainers:\n{FD 06}, {FD 01}
+
+@@ 0425C7C
+The copycat is cute!\nI’m getting her a Poké doll.
+
+@@ 0425CAE
+I was given a PP up as a gift.\pIt’s used to increase the PP of\na Pokémon’s move.\pI should use it on a powerful move\nwith only a few PP.
+
+@@ 0425DEE
+Revive is costly, but it revives\nfainted Pokémon!
+
+@@ 0425EA0
+Silph Co. Is widely known to all.\pIt’s a victim of its own fame - it\nattracted Team Rocket.
+
+@@ 0425EFC
+Sigh…\nWouldn’t this be great?\pIf the Elite Four came and\nstomped Team Rocket?
+
+@@ 0425F4A
+Team Rocket took off!\nWe can go out safely again!\lThat’s great!
+
+@@ 04260E9
+…Wait! Don’t say a word!\pYou wanted this!
+
+@@ 0426113
+{FD 01} received TM29\nfrom Mr. Psychic.
+
+@@ 0426136
+You already know, don’t you?\nTM29 is psychic.\pIt’s an attack that may also lower\nthe target’s special stats.
+
+@@ 04261A3
+Where do you plan to put this?\nYou’ve no room.
+
+@@ 04266EA
+Are you maybe…\n… …\pYou are!\nYou are {FD 01}!\pWe were just talking about you!\pWe were talking about how an\nincredibly good trainer appeared.\pAnd that someone is you!\nYou’re so cool!\pSo, we decided that we’ll become\nyour fan club!\pWe all hope you’ll keep battling\nand show us how cool you are.\pThat way, maybe other people will\nbecome fans just like me.
+
+@@ 0426845
+I’ll always be cheering for you!\pGo, {FD 01}, go!
+
+@@ 0426872
+I’ll always believe in you,\n{FD 01}.\pPlease show the others what you’re\nlike when you battle seriously.
+
+@@ 04268D5
+I’m sorry.\nI was your fan before.\pBut now, you seem to have lost\nthe drive you had before.\pLately, I think {FD 02} has been\na lot cooler.
+
+@@ 042695A
+Oh!\n{FD 01}!\pEveryone’s been all excited about\nyou recently.\pI can understand why.\nI know that you’re strong.\pBut, do you know what?\pOnce I became {FD 02}’s fan,\nI can’t just stop being a fan.
+
+@@ 0426A11
+I think trainers are so cool when\nthey’re battling.\pDon’t you think so, too?
+
+@@ 0426A5E
+Oh! It’s {FD 01}!\nToo cool!\pOh!\nOh, yeah!\pCan you autograph something?\nHow about my shorts?
+
+@@ 0426AB5
+However hot it’s been…\pAnd however cold it may get…\pI’ve always believed in, and worn,\nshorts!\pI’m counting on you to keep\nwinning!\pI believe in you just as much as\nI believe in shorts!
+
+@@ 0426B6F
+Brock’s my hero!\nHe’s a man among men!\pHeheh, I got my mom to do\nsomething for me.\pI got her to embroider “Brock”\non my shorts!
+
+@@ 0426BEF
+…  …\p…  …\nI’m Brock’s fan!\pEven if I were his only fan,\nI swear it on my rock-hard will,\land on my shorts!\pI’ll be his fan to the bitter end!
+
+@@ 0426C7D
+Brock’s the last word on cool,\nend of story!\pNow there’s a guy who I want to\nbe like!
+
+@@ 0426CD3
+{FD 01}, I’ve had the pleasure of\nwatching you battle.\pIt brings back sweet memories of\nmy own long-lost youth.\pMay you continue to find success.\nYou have a fan in me!
+
+@@ 0426D76
+I have journeyed far and wide\nacross the lands.\pBut never have I seen a trainer\nof your magnificence.\pTake courage in your abilities\nand keep battling on!\pMake that a promise to me,\nmy young idol!
+
+@@ 0426E3B
+Hmm…\nAnd you are?\pWere you hoping to sign up for\na membership in our fan club?
+
+@@ 0426E8A
+Ah, so you are the much-\ntalked-about {FD 01}.\pYou certainly do have the look of\na winner.\pBut for me to accept you as\na true Pokémon great…\p… …\pYou’ve still a ways to go!
+
+@@ 0426F31
+All of us gathered here are fans\nof Pokémon trainers.\pThe way they look in battle…\nThey are the picture of coolness.\pPerhaps you will be talked about\nhere, too, if you keep winning.
+
+@@ 0426FE7
+It’s {FD 01}!\nIt’s {FD 01}!\pI want to be like {FD 01} one day!
+
+@@ 0427017
+Everyone stopped being {FD 01}’s\nfan…\pBut that means I can have {FD 01}\nall to myself!\pYay! Go for it!\nMy one and only {FD 01}!
+
+@@ 0427088
+Do you know what?\nI want to be like Sabrina!\pI want to be a psychic girl just\nlike her!
+
+@@ 04270E0
+Even if I’m the only one, I won’t\nstop being Sabrina’s fan.\pMy dream is to be like Sabrina,\ncute, but cool.\pI want to be a psychic girl just\nlike her!
+
+@@ 0427177
+I wonder if I can become a cool\ntrainer one day?
+
+@@ 04271A8
+Oh, man, oh, man!\nCool! Too cool!\p…Huh?\nNo, not you.\pJust the way you battle.\nThat’s cool.
+
+@@ 0427203
+Yo, {FD 01}!\pLooks like I’m the only one left\nout of your fans.\pBut, you know, I like being an only\nfan… It’s less stressful.\pKeep up and at it!
+
+@@ 042728F
+{FD 02}’s cool, huh?\nI love the way he talks.\pI’d really relish a chance to meet\nhim in person once.
+
+@@ 04272EF
+Huh, can you believe it?\nEveryone turned into your fans.\pSo after all we’ve been through,\nI’m the lone {FD 02} fan?\pEh, being the one and only\n{FD 02} fan’s my style, anyway.
+
+@@ 0427394
+Oh, my goodness!\nIs it really you, {FD 01}?\pI have to tell you, I adore the\nway you battle.\pI hope you’ll keep at it.\nI’ll be your number one fan!
+
+@@ 0427422
+Oh, my goodness!\nIf it isn’t {FD 01}!\pIt’s so disappointing… I realized\nI’m your number-one-and-only fan!\pWell, it can’t be helped!\nLet me cheer you on, at least!\pHurray, hurray, {FD 01}!
+
+@@ 04274D4
+Recently, {FD 02} has been on\nfire.\pThe way he battles… It’s just \nthe way that I like it!
+
+@@ 042752A
+Oh, hello!\nIf it isn’t {FD 01}!\pLately, all everyone talks about\nis you.\pI’m feeling lonesome because I\nprefer {FD 02}.
+
+@@ 0427598
+Amazing!\n{FD 01}, you really are amazing!\pInstead of just watching, maybe\nI should become a trainer, too.
+
+@@ 04275FD
+I’m your only fan…\nSigh… This is lonely…\pCan’t you try harder and make the\nothers take notice of you?
+
+@@ 0427663
+Master {FD 02} is so dignified…\nHe is so my type.\pWhy can’t the others see the\ndignity he simply oozes?
+
+@@ 04276C6
+I believe in master {FD 02}\nwith all my heart.\pEven if I am the only one to\nbelieve in him.\pI won’t ever feel lonesome, though.\pNot if I keep thinking about master\n{FD 02}.
+
+@@ 0427769
+Hiyah!\pYour battling style is most\neducational.\pI hope that you will keep plugging\naway at success, hiyah!
+
+@@ 04277D4
+Instead of just watching others\nbattle, battle yourself!\p…My dojo’s master chewed me out\nlike that…\pBut I won’t let that stop me from\nbeing your fan!\pI can’t stop being your fan!
+
+@@ 0427887
+Hiyah! There is but one trainer\nwho has my respect.\pAnd that is none other than my\nmaster at the fighting dojo.\pYou should become a fan of my\nmaster like me! Hiyah!
+
+@@ 042792C
+Hiyah! I respect my master at the\nfighting dojo.\pI will never become a fan of\nanyone other than my master!\pI will even sneak out of the dojo\nto spread word of his greatness.\pHiyah!
+
+@@ 0427A53
+Rattata may be small, but don’t\nunderestimate its wicked bite.\pHave you caught one already?
+
+@@ 0427C25
+Have you noticed the skinny trees\non the roadside?\pThey can be cut down by a special\nPokémon move, I hear.
+
+@@ 0427C90
+Do you know the evolution-cancel\ntechnique?\pWhen a Pokémon is evolving, you\ncan stop the process.\pIt’s a technique for raising\nPokémon the way they are.
+
+@@ 0427F61
+Team Rocket attacks Cerulean\ncitizens…\pNot a day goes by without team\nRocket being in the news.
+
+@@ 0427FC1
+Man: Hello there, laddie!\nHave I got a deal just for you!\pI’ll let you have a secret Pokémon\n- a Magikarp - for just ¥500!\pSo, you’ll buy it, am I right?
+
+@@ 042805B
+Man: Hello there, sweetie pie!\nHave I got a deal just for you!\pI’ll let you have a secret Pokémon\n- a Magikarp - for just ¥500!\pSo, you’ll buy it, am I right?
+
+@@ 04280FA
+{FD 01} paid an outrageous ¥500\nand bought the Magikarp…
+
+@@ 042812E
+No? You say no? I’m only doing this\nas a favor to you!
+
+@@ 0428165
+There’s no more room for any more\nPokémon, it looks like.
+
+@@ 042819F
+You’ll need more money than that!
+
+@@ 04281C1
+Man: Well, I don’t give refunds.\nYou knew what you were getting!
+
+@@ 0428202
+Sometimes, you’ll have too many\nPokémon with you to add any more.\pIn that case, you should just\nstore some using any PC.
+
+@@ 042827B
+It’s a newspaper.
+
+@@ 0428537
+Come again.
+
+@@ 0428543
+Which Pokémon should I raise?
+
+@@ 0428561
+Fine.\nCome anytime you like.
+
+@@ 042857E
+Fine, I’ll look after your\n{FD 02} for a while.
+
+@@ 04285A9
+Come see me in a while.
+
+@@ 04285C1
+You’re back already?\pYour {FD 02} needs to spend\nsome more time with me.
+
+@@ 0428605
+You owe me ¥{FD 03} for the return\nof this Pokémon.
+
+@@ 0428634
+Thank you!\nHere’s your Pokémon.
+
+@@ 0428654
+{FD 01} got {FD 02} back\nfrom the day-care man.
+
+@@ 042867A
+Oh? You only have one Pokémon\nwith you.
+
+@@ 04286A2
+If you leave me that Pokémon,\nwhat will you battle with?
+
+@@ 04286DB
+Your {FD 02} has grown a lot.\nYes, quite a lot, I’d say.\pLet me see…\nBy level, it’s grown by {FD 03}.\pAren’t I great?
+
+@@ 0428747
+You can’t take this Pokémon back\nif you’ve got no room for it.
+
+@@ 0428C86
+A nugget is totally useless.\nSo I sold it for ¥5000.
+
+@@ 0428CBB
+I heard that ghosts haunt\nLavender Town.
+
+@@ 0428D34
+Don’t you think it’s hard to think\nup good names for Pokémon?\pEspecially if you’ve caught a\nwhole bunch?\pIn Lavender Town, there’s a man\nwho rates Pokémon nicknames.\pHe can even help you rename your\nPokémon, too.
+
+@@ 0428E09
+If you’re aiming to reach Lavender\ntown, take Rock Tunnel.\pYou can get to Rock Tunnel from\nCerulean City.
+
+@@ 0428EF8
+Let’s see what the binoculars have\nto show…\pTo get to Lavender Town from\nCerulean City…\pRock Tunnel appears to be a good\nroute to take.
+
+@@ 04290C6
+My Pokémon’s ashes are stored in\nPokémon Tower.\pYou can have this TM.\nI don’t need it anymore…
+
+@@ 0429125
+{FD 01} received TM27\nfrom the little girl.
+
+@@ 042914C
+TM27 is a move called return…\pIf you treat your Pokémon good,\nit will return your love by working\lits hardest in battle.
+
+@@ 04291E3
+Let’s see what the binoculars have\nto show…\pThere’s a man fishing!
+
+@@ 0429226
+Let’s see what the binoculars have\nto show…\pIt’s Pokémon Tower!
+
+@@ 0429579
+{FD 01} received a super rod from\nthe fishing guru’s brother.
+

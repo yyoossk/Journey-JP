@@ -1,0 +1,24 @@
+@@ 04297EA
+… … …Whoa!\n{FD 03}!\pYou have a rare appreciation for\nthe fine, poetic aspects of fishing!\pYou must take this.\nI insist!
+
+@@ 0429893
+Huh?\n{FD 03}?\pThis is the same size as the one\nI saw before.
+
+@@ 04298CB
+Hmm…\nThis one is {FD 03} long.\pIt doesn’t measure up to the\n{FD 04} one you brought before.
+
+@@ 0429984
+The most gigantic Magikarp\nI have ever witnessed…\p{FD 04}!
+
+@@ 0430FA8
+Eeeek, it’s {FD 03}!\nI’ve never seen anything like this!\lYou deserve a reward!
+
+@@ 0431052
+Huh? This {FD 03} measurement…\nOh, boo! It’s the same as before.
+
+@@ 043108E
+Oh, it’s just {FD 03}.\nThe Heracross before was bigger.\pIt was {FD 04}, the biggest\nHeracross you’ve brought me.
+
+@@ 0431174
+The biggest Heracross that I have\never seen measured so far is:\p{FD 04}!
+

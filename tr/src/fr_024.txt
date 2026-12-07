@@ -1,0 +1,765 @@
+@@ 0513A37
+{FD 0F} obtained {FD 00}.
+
+@@ 0513A47
+{FD 10} obtained {FD 01}.
+
+@@ 0513A57
+{FD 0F} is confused!
+
+@@ 0513DC7
+Memorial Pillar
+
+@@ 0513DF7
+Cinnabar Island
+
+@@ 0513E17
+Tanoby Chambers
+
+@@ 0513E57
+Three Isle Path
+
+@@ 0513E67
+Canyon Entrance
+
+@@ 0513E77
+Three Isle Port
+
+@@ 0513E87
+Water Labyrinth
+
+@@ 0513E97
+Resort Gorgeous
+
+@@ 0513EB7
+Viapois Chamber
+
+@@ 0513EC7
+Pokémon Mansion
+
+@@ 0513ED7
+Dilford Chamber
+
+@@ 0513F17
+Viridian Forest
+
+@@ 0513F27
+Iron{FC 13 63}{FC 06 00}1,000
+
+@@ 0513F37
+Zinc{FC 13 63}{FC 06 00}1,000
+
+@@ 0514097
+2 Tinymushrooms
+
+@@ 0514127
+Deposit Pokémon
+
+@@ 0514154
+{F9 00}beauty
+
+@@ 0514163
+ times
+
+@@ 05141B0
+knows 
+
+@@ 0ABA638
+                   Unknown
+
+@@ 0ABA63C
+               Unknown
+
+@@ 0BE189C
+What will\n{FD 00} do?
+
+@@ 0BE193C
+The trainer that makes the other\ntrainer’s Pokémon faint by lowering\ltheir HP to “0,” wins.\p
+
+@@ 0BE199C
+But rather than talking about it,\nyou’ll learn more from experience.\pTry battling and see for yourself.\p
+
+@@ 0BE1A08
+Oak: Inflicting damage on the foe\nis the key to any battle.\p
+
+@@ 0BE1A48
+Oak: Lowering the foe’s stats\nwill put you at an advantage.\p
+
+@@ 0BE1A88
+Oak: No! There’s no running away\nfrom a trainer Pokémon battle!\p
+
+@@ 0C2B4DC
+Oak: Hm! Excellent!\pIf you win, you earn prize money,\nand your Pokémon will grow!\pBattle other trainers and make\nyour Pokémon strong!\p
+
+@@ 0C2B564
+Oak: Oh, for Pete’s sake…\nSo pushy, as always.\p{FD 23}.\pYou’ve never had a Pokémon battle\nbefore, have you?\pA Pokémon battle is when trainers\npit their Pokémon against each\lother.\p
+
+@@ 0C2C678
+{FC 08 10}Link standby…
+
+@@ 0C379FC
+evasiveness
+
+@@ 0C37A08
+accuracy
+
+@@ 0C45B10
+ a ground move
+
+@@ 0C68AF0
+{FD 1F} sent out {FD 00}!
+
+@@ 0C68B54
+{FD 1F} withdrew {FD 0B}!
+
+@@ 0C68B88
+The ghost appeared!\pDarn!\nThe ghost can’t be ID’d!\p
+
+@@ 0C68BBC
+The ghost appeared!\p
+
+@@ 0C68CD8
+Go! {FD 05} and {FD 07}!
+
+@@ 0C68CE8
+{FD 21} sent out {FD 00}!
+
+@@ 0C68CF8
+{FD 20} sent out {FD 0A}! {FD 21} sent out {FD 0C}!
+
+@@ 0C68D18
+{FD 42} sent out {FD 06}!\p{FD 43} sent out {FD 08}!
+
+@@ 0C68D38
+{FD 1F} withdrew {FD 09}!
+
+@@ 0C68D48
+{FD 20} sent out {FD 0A}!
+
+@@ 0C68D58
+{FD 42} withdrew {FD 00}!
+
+@@ 0C68D68
+{FD 44} withdrew {FD 05}!
+
+@@ 0C68D78
+{FD 20} sent out {FD 06} and {FD 08}!
+
+@@ 0C68DE0
+{FD 44} withdrew {FD 07}!
+
+@@ 0C68E14
+{FD 42} sent out {FD 06}!
+
+@@ 0C68E24
+{FD 43} withdrew {FD 00}!
+
+@@ 0C68E34
+{FD 44} sent out {FD 05}!
+
+@@ 0C68E44
+Go for it, {FD 00}!
+
+@@ 0C68E54
+{FD 20} sent out {FD 00}!
+
+@@ 0C68E64
+{FD 00}, come back!
+
+@@ 0C68E74
+{FD 20} withdrew {FD 00}!
+
+@@ 0C68E84
+{FD 21} withdrew {FD 00}!
+
+@@ 0C68E94
+{FD 0F} used {FD 34}!
+
+@@ 0C68EC8
+{FD 44} sent out {FD 07}!
+
+@@ 0C68ED8
+{FD 00}, that’s enough! Come back!
+
+@@ 0C68EF8
+{FD 20} sent out {FD 0C}!
+
+@@ 0C68F08
+{FD 43} sent out {FD 00}!
+
+@@ 0C68F18
+{FD 42} sent out {FD 00}!
+
+@@ 0C68F28
+{FD 42} sent out {FD 06} and {FD 08}!
+
+@@ 0C68F5C
+{FC 10 11 00}{FD 20} and {FD 21} fled!
+
+@@ 0C68F70
+{FC 10 11 00}{FD 20} fled!
+
+@@ 0C691C8
+ berry
+
+@@ 0C6960C
+ sharply
+
+@@ 0C69618
+{FD 10} is getting pumped!
+
+@@ 0C78424
+Time board
+
+@@ 0C78480
+Mixed
+
+@@ 0C90E44
+Communication standby…
+
+@@ 0C943E0
+A member dropped out.\nThe game will be canceled.
+
+@@ 0C94694
+{FD 02} berry
+
+@@ 0C9475C
+ min. 
+
+@@ 0C94778
+ Times/sec.
+
+@@ 0C96604
+Pressing-power rankings
+
+@@ 0C9661C
+Cooperative rankings
+
+@@ 0C96634
+Neatness rankings
+
+@@ 0C96E14
+Time’s up.\pGood berry powder could not be\nmade…\p
+
+@@ 0C96E48
+Want to play berry crush again?
+
+@@ 0C96E68
+Recording your game results in the\nsave file.\lPlease wait.
+
+@@ 0C96EA4
+{FC 17}{FC 0B 6F 01}You ended up with {FD 02} units of\nsilky-smooth berry powder.{FC 18}\pYour total amount of berry powder\nis {FD 03}.\p
+
+@@ 0C96F10
+Please wait while each member\nchooses a berry.
+
+@@ 0C96F40
+Are you ready to berry-crush?\nPlease pick a berry for use.\p
+
+@@ 0CA0B7C
+Clearing data…\nPlease wait.
+
+@@ 0CA0C50
+{FD 02} wants to learn the\nmove {FD 03}.\pHowever, {FD 02} already\nknows four moves.\pShould a move be deleted and\nreplaced with {FD 03}?
+
+@@ 0CA0CC4
+Stop trying to teach\n{FD 03}?
+
+@@ 0CA0CE0
+Which move should be forgotten?{FC 09}
+
+@@ 0CA0D04
+{FD 02} learned\n{FD 03}!{FC 09}
+
+@@ 0CA0D60
+{FD 02} did not learn the\nmove {FD 03}.{FC 09}
+
+@@ 0CA0D80
+{FD 02} already knows\n{FD 03}.{FC 09}
+
+@@ 0CA0DE0
+{FD 02} coins
+
+@@ 0CB73A4
+The two prefer to play with other\nPokémon than each other.
+
+@@ 0CB8F54
+The two seem to get along.
+
+@@ 0CB8F70
+The two seem to get along\nvery well.
+
+@@ 0CDD80C
+\n\nGraphic designer\n\n\n\n
+
+@@ 0CDD824
+\n\nThe royal new zealand\nfoundation of the blind\nGreg moran\n\n
+
+@@ 0CDD864
+\nBraille code check\n\n\n\n\n
+
+@@ 0CDD880
+\nNicola pratt-barlow\nshellie dow\nAnthony howitt\nnaoko saeki\nkyoko onishi\n
+
+@@ 0CDD8CC
+Special thanks\n\n\n\n\n\n
+
+@@ 0CDD8E4
+\nTakehiro izushi\nmotoyasu tojima\nHitoshi yamagami\nhiroyuki uesugi\n\n
+
+@@ 0CDD940
+\n\nNational information library\n{FC 13 2D}service\nmargaret campion\n\n
+
+@@ 0CDD99C
+\nNational federation\n{FC 13 13}of the blind\nPatricia a. Maurer\njapan braille library\neuropean blind union\n
+
+@@ 0CDDA00
+Braille code check\n\n\n\n\n\n
+
+@@ 0CDDA1C
+\nThomas hertzog\nkathy huguenard\nmika kurosawa\n\n\n
+
+@@ 0CDDA50
+Noa product testing\n\n\n\n\n\n
+
+@@ 0CDDA6C
+\n\nTeruki murakawa\nsouichi yamamoto\nkimiko nakamichi\n\n
+
+@@ 0CDDAA4
+\nEnvironment & tool programmers\n\n\n\n\n
+
+@@ 0CDDACC
+\nTeruki murakawa\nsouichi yamamoto\nyuichiro ito\nakira kinashi\n\n
+
+@@ 0CDDB0C
+Programmers\n\n\n\n\n\n
+
+@@ 0CDDB20
+\n\nNob ogasawara\n\nteresa lillygren\n\n
+
+@@ 0CDDB44
+\nTranslator\n\ntext editor\n\n\n
+
+@@ 0CDDB60
+\n\nHiro nakamura\nseth mcmahill\n\n\n
+
+@@ 0CDDB84
+\nEnglish version coordinators\n\n\n\n\n
+
+@@ 0CDDBA8
+\n\n\nTsunekaz ishihara\n\n\n
+
+@@ 0CDDBC0
+\n\nExecutive producer\n\n\n\n
+
+@@ 0CDDBDC
+\n\n\nSatoru iwata\n\n\n
+
+@@ 0CDDC0C
+\n\n\nSatoshi tajiri\n\n\n
+
+@@ 0CDDC24
+\n\nExecutive director\n\n\n\n
+
+@@ 0CDDC40
+\n\nHiroyuki jinnai\ntakehiro izushi\nhiroaki tsuru\n\n
+
+@@ 0CDDC74
+\nProducers\n\n\n\n\n
+
+@@ 0CDDC84
+\n\nHitoshi yamagami\ngakuji nomoto\n\n\n
+
+@@ 0CDDCA8
+\nTask managers\n\n\n\n\n
+
+@@ 0CDDCBC
+\nAzusa tajima\nakira kinashi\nkazuki yoshihara\n\nretsuji nomoto\n
+
+@@ 0CDDCFC
+Coordinators\n\n\n\n\n\n
+
+@@ 0CDDD10
+\nHiroki enomoto\nkazuyuki terada\nyuri sakurai\nyumi funasaka\nnaoko yanase\n
+
+@@ 0CDDD5C
+Information supervisors\n\n\n\n\n\n
+
+@@ 0CDDD7C
+\n\n\nJapan braille library\n\n\n
+
+@@ 0CDDD98
+\n\nBraille code check\n\n\n\n
+
+@@ 0CDDDB4
+\nMakiko takada\nmikiko ohashi\nshusaku egami\ntakanao kondo\nrui kawaguchi\n
+
+@@ 0CDDE14
+\nKenji tominaga\n\nkenjiro ito\ntomotaka komura\nmichiko takizawa\n
+
+@@ 0CDDE6C
+\nHiro nakamura\nhiroyuki uesugi\nteruki murakawa\n\nkazuya suyama\n
+
+@@ 0CDDEC4
+\n\n\nNcl super mario club\n\n\n
+
+@@ 0CDDEE0
+\n\nNcl product testing\n\n\n\n
+
+@@ 0CDDEFC
+\nTeruyuki yoshioka\nTakao nakano\n\nsatoshi mitsuhara\nDaisuke hoshino\n
+
+@@ 0CDDF40
+Supporting programmers\n\n\n\n
+
+@@ 0CDDF5C
+\nAtsuko nishida\nmuneo saito\nrena yoshikawa\njun okutani\n\n
+
+@@ 0CDDF98
+Pokémon designers\n\n\n\n\n\n
+
+@@ 0CDDFB0
+\nSatoshi ohta\nasuka iwashita\nTakao unno\nkanako eo\naimi tomita\n
+
+@@ 0CDE008
+\nKen sugimori\nmotofumi fujiwara\nshigeki morimoto\nhironobu yoshida\n\n
+
+@@ 0CDE064
+\n\n\nKenji matsushima\n\n\n
+
+@@ 0CDE07C
+\n\nPokédex text\n\n\n\n
+
+@@ 0CDE090
+\n\nKoji nishino\ntetsuji ohta\nshigeki morimoto\n\n
+
+@@ 0CDE0C0
+\nParametric designers\n\n\n\n\n
+
+@@ 0CDE0DC
+\n\nSatoshi nohara\n\nshigeru ohmori\n\n
+
+@@ 0CDE100
+\nScript designer\n\nmap designer\n\n\n
+
+@@ 0CDE124
+\n\nHitomi sato\nsatoshi tajiri\n\n\n
+
+@@ 0CDE144
+\nGame scenario\n\n\n\n\n
+
+@@ 0CDE158
+\n\nHitomi sato\nshigeru ohmori\ntadashi takahashi\n\n
+
+@@ 0CDE18C
+\nGame designers\n\n\n\n\n
+
+@@ 0CDE1A4
+\n\nJunichi masuda\nKoji nishino\ntetsuji ohta\n\n
+
+@@ 0CDE1EC
+\n\n\nGo ichinose\n\n\n
+
+@@ 0CDE200
+\n\nSound effects\n\n\n\n
+
+@@ 0CDE214
+\n\nGo ichinose\njunichi masuda\n\n\n
+
+@@ 0CDE234
+\nMusic composition\n\n\n\n\n
+
+@@ 0CDE24C
+\n\nKen sugimori\nhironobu yoshida\n\n\n
+
+@@ 0CDE270
+\nGraphic designers\n\n\n\n\n
+
+@@ 0CDE288
+\nTakao unno\nasuka iwashita\nkanako eo\nhiroki fuchino\n\n
+
+@@ 0CDE2C0
+Graphic designers\n\n\n\n\n\n
+
+@@ 0CDE2D8
+\nTetsuya watanabe\nakito mori\nhisashi sogabe\nsousuke tamada\n\n
+
+@@ 0CDE318
+System programmers\n\n\n\n\n\n
+
+@@ 0CDE334
+\nHiroyuki nakamura\nmasao taya\nsatoshi nohara\nmiyuki iwasawa\nDaisuke goto\n
+
+@@ 0CDE380
+Programmers\n\n\n\n\n
+
+@@ 0CDE394
+\nTetsuya watanabe\n\nKoji nishino\n\nTakao unno\n
+
+@@ 0CDE3C4
+Program leader\n\nplanning leader\n\ngraphic design leader\n\n
+
+@@ 0CDE400
+\n\nKen sugimori\n\nshigeki morimoto\n\n
+
+@@ 0CDE424
+\nArt director\n\nbattle director\n\n\n
+
+@@ 0CDE448
+\n\n\nJunichi masuda\n\n\n
+
+@@ 0CDE460
+\n\nDirector\n\n\n\n
+
+@@ 0CE5BE8
+This is in use already.
+
+@@ 0D15F10
+Best score:
+
+@@ 0D15F1C
+Berries picked:
+
+@@ 0D1AA28
+Stop giving the Pokémon mail?
+
+@@ 0D1AB00
+Quit editing?
+
+@@ 0D1AD28
+The first-place winner gets\nthis {F7} !
+
+@@ 0D1AD6C
+It filled its storage space.
+
+@@ 0D1CBDC
+Questionnaire
+
+@@ 0D1CC24
+Combine two words or phrases
+
+@@ 0D1CDA4
+The trendy saying
+
+@@ 0D1CDB8
+and make a trendy saying.
+
+@@ 0D1CDF4
+What’s hip and happening?
+
+@@ 0D1CE10
+feelings right now.
+
+@@ 0D1CE24
+Find words that describe your
+
+@@ 0D1CE44
+The new song
+
+@@ 0D1CE54
+and improve the bard’s song.
+
+@@ 0D1CE74
+Change just one word or phrase
+
+@@ 0D1CE94
+The bard’s song
+
+@@ 0D1CEA4
+The answer
+
+@@ 0D1CED0
+Interview
+
+@@ 0D1CEDC
+The mail message
+
+@@ 0D1CEF0
+and make a message.
+
+@@ 0D1CF04
+Combine nine words or phrases
+
+@@ 0D1CF24
+What you say if you lose a battle
+
+@@ 0D1CF48
+Upon losing a battle:
+
+@@ 0D1CF60
+What you say if you win a battle
+
+@@ 0D1CF84
+Upon winning a battle:
+
+@@ 0D1CF9C
+Your feeling at the battle’s start
+
+@@ 0D1CFF4
+At the battle’s start:
+
+@@ 0D1D00C
+is as shown. Okay?
+
+@@ 0D1D020
+Your profile
+
+@@ 0D1D030
+and make your profile.
+
+@@ 0D1D048
+Combine four words or phrases
+
+@@ 0D1D068
+Profile
+
+@@ 0D21B4C
+{FD 02} hatched from the egg!
+
+@@ 0D21B68
+Would you like to nickname the newly\nhatched {FD 02}?
+
+@@ 0D7C3B8
+         VÒF VgB UBS UBS UBCVhBB    R   QVÒ QCÒ hQ{FC 00}hQ{FC 00}hQ{FC 00}QQSÒV{FC BF}Q iAA SQQ VwE STA SiB VRk  
+
+@@ 0E340E8
+What?\n{FD 02} is evolving!
+
+@@ 0E34100
+Congratulations! Your {FD 02}\nevolved into {FD 03}!{FC 0A}\p
+
+@@ 0E34140
+Huh? {FD 02}\nstopped evolving!\p
+
+@@ 0EEFEE8
+Big girl
+
+@@ 0EEFEF4
+daughter
+
+@@ 0EEFEFD
+   son
+
+@@ 0EEFF00
+son
+
+@@ 0EF0230
+{FD 01} scurried back home, protecting\nthe exhausted and fainted Pokémon from\nfurther harm…\p
+
+@@ 0EF0288
+{FD 01} scurried to a Pokémon Center,\nprotecting the exhausted and fainted\nPokémon from further harm…\p
+
+@@ 0EF03BC
+Volcanobadge
+
+@@ 0EF03CC
+Marshbadge
+
+@@ 0EF03D8
+Soulbadge
+
+@@ 0EF03E4
+Rainbowbadge
+
+@@ 0EF03F4
+Thunderbadge
+
+@@ 0EF0404
+Cascadebadge
+
+@@ 0EF0414
+Boulderbadge
+
+@@ 0EF056C
+Rooftop
+
+@@ 0F00E38
+A Pokémon’s on the hook!{FC 09}
+
+@@ 0F012EC
+{FD 01} found one\n{FD 03}!
+
+@@ 0F01300
+Too bad!\nThe BAG is full…
+
+@@ 0F2F7B4
+{FD 02}’s HP was restored\nby {FD 03} point(s).{FC 09}
+
+@@ 0F57D98
+{FD 02} link
+
+@@ 0F57DB0
+{FD 02} double
+
+@@ 0F57DBC
+{FD 02} single
+
+@@ 0F5A3E4
+{F8 0A}Pick {F8 00}Next {F8 01}Cancel
+
+@@ 0F60610
+But the effects of a repel\nlingered from earlier.{FC 09}
+
+@@ 0F606C8
+The Poké flute awakened sleeping\nPokémon.{FC 09}
+
+@@ 0F60714
+Played the Poké flute.\pNow, that’s a catchy tune!{FC 09}
+
+@@ 0F608AC
+You can’t dismount your bike here.{FC 09}
+
+@@ 0F608FC
+{FD 01} used the\n{FD 03}.{FC 09}
+
+@@ 0F60910
+{FD 01} used the\n{FD 03}.\pWild Pokémon will be lured.{FC 09}
+
+@@ 0F60940
+{FD 01} used the\n{FD 03}.\pWild Pokémon will be repelled.{FC 09}
+
+@@ 0F60974
+The box is full.{FC 09}
+
+@@ 0F60A1C
+It won’t have any effect.{FC 09}
+
+@@ 0F60A64
+Powder qty: {FD 02}{FC 09}
+
+@@ 0F60AD8
+You have no more room for this\nitem.{FC 09}
+
+@@ 0F81360
+Communication error…\nPlease check all connections,\nthen turn the power off and on.
+
+@@ 0F813B4
+A button: Title screen
+
+@@ 0F813CC
+A button: Registration counter
+
+@@ 0F81E3C
+The wireless adapter is not\nconnected.
+
+@@ 0F81E64
+Mystery gift can’t be used while\nthe wireless adapter is attached.
+
+@@ 0F81EF0
+From 
+
+@@ 0F82044
+The save file is corrupted. The\nprevious save file will be loaded.
+
+@@ 0FB834C
+This data can’t be used in\nthis version.
+
+@@ 0FB83AC
+The {FD 02} berry transformed into\none {FD 03} berry.
+
+@@ 0FB83D8
+The {FD 02} berry has already been\nobtained.
+
+@@ 0FB8400
+A special ribbon was awarded to\nyour party Pokémon.
+

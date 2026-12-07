@@ -1,0 +1,1050 @@
+@@ 04FB3CE
+{FD 13} boosted the accuracy of its next move using {FD 16}!
+
+@@ 04FB401
+{FD 11}’s {FD 16} was burnt up!
+
+@@ 04FB423
+The sharp steel bit into {FD 3F}!
+
+@@ 04FB440
+{FD 13} used its {FD 16} to activate {FD 1A}!
+
+@@ 04FB45F
+{FD 0F} absorbed light!
+
+@@ 04FB472
+{FD 11} lost its {FD 00} type!
+
+@@ 04FB49D
+{FC 08 20}Do you want to give up on having {FD 00} learn {FD 01}?
+
+@@ 04FB4CE
+{FD 0F} couldn’t move because it’s paralyzed!
+
+@@ 04FB4F7
+{FD 10} took its attacker down with it!
+
+@@ 04FB538
+{FD 11} became trapped by swirling magma!
+
+@@ 04FB55D
+{FD 13} is radiating a bursting aura!
+
+@@ 04FB57E
+The move was blocked by the power of dynamax!
+
+@@ 04FB5D1
+{FD 10} can no longer escape because of octolock!
+
+@@ 04FB5FE
+{FD 0F}’s stockpiled effect wore off!
+
+@@ 04FB64A
+{FD 13} ended its encore!
+
+@@ 04FB65F
+The effects of the {FD 16} prevent status moves from being used!\p
+
+@@ 04FB69C
+Would you like to give {FD 39} a nickname?
+
+@@ 04FB6C2
+{FD 0F} cut its own HP and put a curse on {FD 3F}!
+
+@@ 04FB70A
+The effects of throat chop prevent {FD 3E} from using certain moves!\p
+
+@@ 04FB776
+Time to dynamax!
+
+@@ 04FB79A
+The dimensions were twisted!
+
+@@ 04FB7B7
+{FD 13} boosted its critical-hit ratio using its Z-power!
+
+@@ 04FB7EC
+{FD 10}’s {FD 14} was bounced back!
+
+@@ 04FB81D
+{FD 0F} blew away toxic spikes!
+
+@@ 04FB885
+{FD 0F} took {FD 3F} into the sky!
+
+@@ 04FBB81
+Referee: {FD 05} VS {FD 06}! Commence battling!
+
+@@ 04FBBA7
+Referee: Judgment: {FD 00} to {FD 01}! The winner is {FD 23}’s {FD 05}!\p
+
+@@ 04FBBDC
+Referee: Judging category 2, skill! The Pokémon using moves the best!\p
+
+@@ 04FBC23
+Referee: Judgment: {FD 00} to {FD 01}! The winner is {FD 1D}’s {FD 06}!\p
+
+@@ 04FBC58
+Referee: That’s it! We will now go to judging to determine the winner!
+
+@@ 04FBC9F
+Referee: If nothing is decided in 3 turns, we will go to judging!
+
+@@ 04FBCE1
+Referee: Judging category 1, mind! The Pokémon showing the most guts!\p
+
+@@ 04FBDC5
+++ All Stats
+
+@@ 04FBDD2
++ Critical Hit Chance
+
+@@ 04FBDF2
+Recover HP
+
+@@ 04FBE41
+Dawn
+
+@@ 04FC4EF
+Brown
+
+@@ 04FC8E2
+Yellow
+
+@@ 04FCAB6
+Rosa
+
+@@ 04FCCD2
+Badly startles Pokémon\nthat made beauty appeals.
+
+@@ 04FCD36
+The standout {FD 02}\nhustled even more.{FC 08 0F}{FC 08 0F}{FC 08 0F}{FC 08 0F}
+
+@@ 04FCD65
+Effectiveness varies\ndepending on when it is used.
+
+@@ 04FCDB5
+Startles the last Pokémon\nto act before the user.
+
+@@ 04FCDE7
+Works well if different in\ntype than the one before.
+
+@@ 04FCE1C
+Scrambles the order of\nappeals on the next turn.
+
+@@ 04FCECA
+{FD 02} became a\nlittle distracted.{FC 08 0F}{FC 08 0F}{FC 08 0F}{FC 08 0F}
+
+@@ 04FCEF5
+It became less aware of\nthe other Pokémon.{FC 08 0F}{FC 08 0F}{FC 08 0F}{FC 08 0F}
+
+@@ 04FCF32
+{FD 02} managed to\navoid seeing it.{FC 08 0F}{FC 08 0F}{FC 08 0F}{FC 08 0F}
+
+@@ 04FCF5D
+Makes the appeal as good\nas those before it.
+
+@@ 04FCF8A
+{FD 02} regained its\nform.{FC 08 0F}{FC 08 0F}{FC 08 0F}{FC 08 0F}
+
+@@ 04FCFB6
+Badly startles the\nPokémon in front.
+
+@@ 04FCFDB
+After this move, the user is\nmore easily startled.
+
+@@ 04FD00E
+Badly startles Pokémon in\ngood condition.
+
+@@ 04FD057
+{FD 02}’s condition\nrose above usual.{FC 08 0F}{FC 08 0F}{FC 08 0F}{FC 08 0F}
+
+@@ 04FD084
+{FD 02} turned back\nout of distraction.{FC 08 0F}{FC 08 0F}{FC 08 0F}{FC 08 0F}
+
+@@ 04FD0B3
+Badly startles Pokémon\nthat made cute appeals.
+
+@@ 04FD0E2
+Jams the others, and misses\none turn of appeals.
+
+@@ 04FD113
+{FD 02}’s appeal\nwent pretty well.{FC 08 0F}{FC 08 0F}{FC 08 0F}{FC 08 0F}
+
+@@ 04FD13D
+But it failed to make\nthe target nervous.{FC 08 0F}{FC 08 0F}{FC 08 0F}{FC 08 0F}
+
+@@ 04FD173
+But it messed up.{FC 08 0F}{FC 08 0F}{FC 08 0F}{FC 08 0F}
+
+@@ 04FD19B
+The appeal works well if the\nuser’s condition is good.
+
+@@ 04FD1D2
+Startles all Pokémon that\nhave done their appeals.
+
+@@ 04FD205
+Startles Pokémon that\nmade a same-type appeal.
+
+@@ 04FD23E
+Startles the Pokémon that\nhas the judge’s attention.
+
+@@ 04FD273
+The appeal works great if\nperformed last.
+
+@@ 04FD29D
+Can avoid being startled\nby others once.
+
+@@ 04FD2C6
+It tried to startle the\nother Pokémon.{FC 08 0F}{FC 08 0F}{FC 08 0F}{FC 08 0F}
+
+@@ 04FD2F9
+The appeal works great if\nperformed first.
+
+@@ 04FD324
+It taunted Pokémon\ndoing well.{FC 08 0F}{FC 08 0F}{FC 08 0F}{FC 08 0F}
+
+@@ 04FD34F
+{FD 02} isn’t fazed\nby that sort of thing.{FC 08 0F}{FC 08 0F}{FC 08 0F}{FC 08 0F}
+
+@@ 04FD381
+{FD 02} couldn’t help\nuttering a cry.{FC 08 0F}{FC 08 0F}{FC 08 0F}{FC 08 0F}
+
+@@ 04FD3AE
+{FD 02}’s appeal did\nnot go well.{FC 08 0F}{FC 08 0F}{FC 08 0F}{FC 08 0F}
+
+@@ 04FD3F1
+{FD 02}’s appeal was\na dud.{FC 08 0F}{FC 08 0F}{FC 08 0F}{FC 08 0F}
+
+@@ 04FD41D
+Makes the appeal as good\nas the one before it.
+
+@@ 04FD44C
+Temporarily stops the\ncrowd from growing excited.
+
+@@ 04FD47E
+{FD 02}’s appeal\nwent excellently.{FC 08 0F}{FC 08 0F}{FC 08 0F}{FC 08 0F}
+
+@@ 04FD4A8
+The largely unnoticed\n{FD 02} worked hard.{FC 08 0F}{FC 08 0F}{FC 08 0F}{FC 08 0F}
+
+@@ 04FD4DA
+Affected by how well the\nprevious Pokémon’s move went.
+
+@@ 04FD511
+Worsens the condition of\nthose that made appeals.
+
+@@ 04FD548
+The appeal tried to\nunnerve waiting Pokémon.{FC 08 0F}{FC 08 0F}{FC 08 0F}{FC 08 0F}
+
+@@ 04FD581
+{FD 02} managed to\navert its gaze.{FC 08 0F}{FC 08 0F}{FC 08 0F}{FC 08 0F}
+
+@@ 04FD5B6
+After this move, the user is\nless likely to be startled.
+
+@@ 04FD5EF
+The appeal works better\nthe later it is performed.
+
+@@ 04FD643
+Quite the appealing move.
+
+@@ 04FD65D
+It tried to unnerve the\nnext Pokémon.{FC 08 0F}{FC 08 0F}{FC 08 0F}{FC 08 0F}
+
+@@ 04FD695
+{FD 02} couldn’t help\nleaping up.{FC 08 0F}{FC 08 0F}{FC 08 0F}{FC 08 0F}
+
+@@ 04FD6BE
+Makes the remaining\nPokémon nervous.
+
+@@ 04FD6E3
+{FD 02} became\nnervous.{FC 08 0F}{FC 08 0F}{FC 08 0F}{FC 08 0F}
+
+@@ 04FD702
+Causes the user to move\nearlier on the next turn.
+
+@@ 04FD734
+But it failed to make\nanyone nervous.{FC 08 0F}{FC 08 0F}{FC 08 0F}{FC 08 0F}
+
+@@ 04FD769
+Badly startles Pokémon\nthat made cool appeals.
+
+@@ 04FD798
+{FD 02} looked down\nout of distraction.{FC 08 0F}{FC 08 0F}{FC 08 0F}{FC 08 0F}
+
+@@ 04FD7CA
+Makes audience expect\nlittle of other contestants.
+
+@@ 04FD7FD
+It scrambled up the\norder for the next turn.{FC 08 0F}{FC 08 0F}{FC 08 0F}{FC 08 0F}
+
+@@ 04FD83D
+Ups the user’s condition.\nHelps prevent nervousness.
+
+@@ 04FD872
+Makes one Pokémon after\nthe user nervous.
+
+@@ 04FD89C
+It moved up in line for\nthe next appeal.{FC 08 0F}{FC 08 0F}{FC 08 0F}{FC 08 0F}
+
+@@ 04FD8D1
+It settled down just a\nlittle bit.{FC 08 0F}{FC 08 0F}{FC 08 0F}{FC 08 0F}
+
+@@ 04FD900
+Can avoid being startled\nby others a little.
+
+@@ 04FD92D
+Badly startles those that\nhave made appeals.
+
+@@ 04FD95A
+It became more conscious\nof the other Pokémon.{FC 08 0F}{FC 08 0F}{FC 08 0F}{FC 08 0F}
+
+@@ 04FD995
+Badly startles all Pokémon\nthat made good appeals.
+
+@@ 04FD9C8
+The appeal works best the\nmore the crowd is excited.
+
+@@ 04FD9FD
+It tried to dazzle the\nothers.{FC 08 0F}{FC 08 0F}{FC 08 0F}{FC 08 0F}
+
+@@ 04FDA28
+Makes a great appeal, but\nallows no more to the end.
+
+@@ 04FDA5D
+The judge looked away\nfrom {FD 02}.{FC 08 0F}{FC 08 0F}{FC 08 0F}{FC 08 0F}
+
+@@ 04FDA88
+Can be repeatedly used\nwithout boring the judge.
+
+@@ 04FDAB9
+It became oblivious to\nthe other Pokémon.{FC 08 0F}{FC 08 0F}{FC 08 0F}{FC 08 0F}
+
+@@ 04FDB28
+Makes the next turn’s order\nmore easily scrambled.
+
+@@ 04FDB9A
+Vinny
+
+@@ 04FDBA0
+Handsome
+
+@@ 04FDBD9
+Moreme
+
+@@ 04FDC0D
+Ironhard
+
+@@ 04FDCFB
+Muscle
+
+@@ 04FE00E
+Steven
+
+@@ 04FE869
+Male
+
+@@ 04FF4BF
+Female
+
+@@ 04FFA0D
+Thanks
+
+@@ 04FFC2C
+Wandering
+
+@@ 04FFDCC
+Listen
+
+@@ 04FFE17
+Appeal
+
+@@ 04FFEE9
+Match up
+
+@@ 04FFEFD
+Chores
+
+@@ 0500070
+Kthx, bye.
+
+@@ 050011A
+Will
+
+@@ 0500357
+I choose you
+
+@@ 05004B8
+Highs
+
+@@ 05004CA
+Frontier
+
+@@ 0500610
+Opponent
+
+@@ 050068C
+Meet
+
+@@ 0500822
+Fall
+
+@@ 0500A9B
+Meets
+
+@@ 0500BB4
+Idol
+
+@@ 0500EE5
+Faraway Island
+
+@@ 0500F4C
+Cave of Origin
+
+@@ 0500F5B
+{FD 08} Hideout
+
+@@ 0500FA8
+Ancient Tomb
+
+@@ 0500FC3
+Desert Underpass
+
+@@ 0501008
+Rusturf Tunnel
+
+@@ 0501080
+Trainer Hill
+
+@@ 050109B
+New Mauville
+
+@@ 05010A8
+Mirage Tower
+
+@@ 05010B5
+Selphy
+
+@@ 05010BC
+Underwater
+
+@@ 05010C7
+Sky Pillar
+
+@@ 05010E4
+Fiery Path
+
+@@ 0501108
+Erik
+
+@@ 050110D
+Desert Ruins
+
+@@ 050113D
+Meteor Falls
+
+@@ 050117D
+Hoenn
+
+@@ 0501192
+Mt. Pyre
+
+@@ 05012E9
+Magma Hideout
+
+@@ 0501358
+Slateport City
+
+@@ 0501449
+Granite Cave
+
+@@ 0501464
+Sealed Chamber
+
+@@ 05014F1
+Shoal Cave
+
+@@ 0501523
+Lilycove City
+
+@@ 0501558
+Abandoned Ship
+
+@@ 05015C3
+Scorched Slab
+
+@@ 050160A
+Venusaur doll{FC 13 58}256BP
+
+@@ 0501630
+Togepi doll{FC 13 5E}48BP
+
+@@ 0501643
+Carbos{FC 13 64}1BP
+
+@@ 050165B
+Counter{FC 13 4E}48BP
+
+@@ 050166A
+Ice punch{FC 13 4E}48BP
+
+@@ 050167B
+Mega kick{FC 13 4E}48BP
+
+@@ 05016A1
+Softboiled{FC 13 4E}16BP
+
+@@ 05016C5
+Leftovers{FC 13 5E}48BP
+
+@@ 05016E7
+Endure{FC 13 4E}48BP
+
+@@ 05016F5
+Ditto doll{FC 13 5E}48BP
+
+@@ 0501711
+Focus band{FC 13 5E}64BP
+
+@@ 0501745
+Cyndaquil doll{FC 13 5E}80BP
+
+@@ 050175B
+White herb{FC 13 5E}48BP
+
+@@ 050176D
+Calcium{FC 13 64}1BP
+
+@@ 050177B
+Choice band{FC 13 5E}64BP
+
+@@ 050178E
+King’s rock{FC 13 5E}64BP
+
+@@ 05017AF
+Zinc{FC 13 64}1BP
+
+@@ 05017BA
+Snorlax doll{FC 13 58}128BP
+
+@@ 05017CF
+Chikorita doll{FC 13 5E}80BP
+
+@@ 05017FF
+Smoochum doll{FC 13 5E}32BP
+
+@@ 0501814
+Meowth doll{FC 13 5E}48BP
+
+@@ 0501827
+Protein{FC 13 64}1BP
+
+@@ 0501835
+Quick claw{FC 13 5E}48BP
+
+@@ 0501847
+Swift{FC 13 4E}24BP
+
+@@ 050185B
+Clefairy doll{FC 13 5E}48BP
+
+@@ 0501870
+Totodile doll{FC 13 5E}80BP
+
+@@ 050189B
+Snore{FC 13 4E}24BP
+
+@@ 05018A8
+Mega punch{FC 13 4E}24BP
+
+@@ 05018BA
+Body slam{FC 13 4E}48BP
+
+@@ 05018CB
+Kiss poster{FC 13 5E}16BP
+
+@@ 05018F1
+Mental herb{FC 13 5E}48BP
+
+@@ 0501904
+Fire punch{FC 13 4E}48BP
+
+@@ 0501916
+Blastoise doll{FC 13 58}256BP
+
+@@ 0501934
+Iron{FC 13 64}1BP
+
+@@ 050193F
+Charizard doll{FC 13 58}256BP
+
+@@ 0501956
+Scope lens{FC 13 5E}64BP
+
+@@ 0501982
+Pretty chair
+
+@@ 050198F
+Rock slide{FC 13 4E}48BP
+
+@@ 05019A1
+Dream eater{FC 13 4E}24BP
+
+@@ 0503D8B
+pointy
+
+@@ 0503D92
+slippery
+
+@@ 0503EA3
+sticky
+
+@@ 05044A8
+Expert
+
+@@ 05049A6
+wham-ish
+
+@@ 05049AF
+shiny
+
+@@ 0504C10
+roundish
+
+@@ 050535E
+Blue
+
+@@ 05058AB
+Indigo
+
+@@ 05059A2
+Purple
+
+@@ 0505BCA
+Dennis
+
+@@ 0505BD1
+Philip
+
+@@ 0505C05
+Decoration
+
+@@ 0505C10
+Throw away items stored in the PC.
+
+@@ 0505C33
+Sour
+
+@@ 0505C38
+Sweet
+
+@@ 0505C3E
+Bitter
+
+@@ 0505C45
+Spicy
+
+@@ 0505C4B
+Owned Pokémon are listed from the\ntallest to the smallest.
+
+@@ 0505CA2
+Owned Pokémon are listed from the\nsmallest to the tallest.
+
+@@ 0505CE2
+Spotted and owned Pokémon are listed\nalphabetically.
+
+@@ 0505D17
+Pokémon are listed according to their\nnumber.
+
+@@ 0505D4B
+Hoenn region’s Pokédex
+
+@@ 0505D62
+White
+
+@@ 0505D6D
+National edition Pokédex
+
+@@ 0505D8C
+National dex
+
+@@ 0505D99
+Gray
+
+@@ 0505DAD
+Tallest mode
+
+@@ 0505DBA
+Hoenn dex
+
+@@ 0505DCB
+Heaviest mode
+
+@@ 0505E8B
+Champion
+
+@@ 0505F81
+Ocean current
+
+@@ 0505FBF
+Pokémon day care
+
+@@ 0506056
+Safari Zone entrance
+
+@@ 050606B
+Glass workshop
+
+@@ 05060B3
+The winstrate family
+
+@@ 0506100
+Seashore house
+
+@@ 050611C
+Old lady’s rest stop
+
+@@ 0506153
+Cycling road
+
+@@ 050620D
+Cable car
+
+@@ 0506246
+Fossil maniac’s house
+
+@@ 050625C
+Battle pts
+
+@@ 0506267
+TM29{FC 13 48}3,500 coins
+
+@@ 0506284
+Pyramid: Maze
+
+@@ 05062A0
+Battle bag
+
+@@ 05062C1
+Multi-link
+
+@@ 050630C
+Fertilize
+
+@@ 0506316
+Pyramid: Pokémon
+
+@@ 050634C
+Pokémon order
+
+@@ 0506373
+TM32{FC 13 48}1,500 coins
+
+@@ 05063A8
+About g-mode
+
+@@ 05063E6
+Saw it
+
+@@ 0506435
+I won’t tell.
+
+@@ 0506443
+Dissatisfied
+
+@@ 0506456
+E-mode
+
+@@ 0506462
+Link contest
+
+@@ 0506498
+Bunny-hops
+
+@@ 05064A8
+Ranks
+
+@@ 05064F0
+About e-mode
+
+@@ 0506513
+Red tent
+
+@@ 0506534
+Open level
+
+@@ 050653F
+Sandy slopes
+
+@@ 0506588
+Types of contests
+
+@@ 05065E1
+Record
+
+@@ 0506613
+Glass desk
+
+@@ 050661E
+I’ll battle now!
+
+@@ 0506642
+Petalburg
+
+@@ 0506679
+Tower info
+
+@@ 05066D1
+Hold items
+
+@@ 05066EC
+Pyramid: Trainers
+
+@@ 0506703
+Elderly ladies
+
+@@ 0506712
+What’s a contest?
+
+@@ 0506724
+Blue tent
+
+@@ 0506733
+Tourney tree
+
+@@ 050677F
+Wheelies
+
+@@ 0506788
+Two styles
+
+@@ 05067C1
+I won!
+
+@@ 05067C8
+They will cost more.
+
+@@ 0506852
+Same price
+
+@@ 050688E
+Held items
+
+@@ 05068A3
+They will cost less.
+
+@@ 05068DA
+Don’t remember
+
+@@ 05068E9
+Torchic doll 1,000 coins
+
+@@ 050690B
+Battle salon
+
+@@ 0506926
+G-mode
+
+@@ 050692D
+Double KO
+
+@@ 0506937
+Slateport
+
+@@ 0506941
+Acro
+
+@@ 0506946
+Mudkip doll   1,000 coins
+
+@@ 050697D
+Treecko doll 1,000 coins
+
+@@ 0509EE9
+Galar
+
+@@ 050B1C7
+Kalos
+
+@@ 050C32C
+Sinnoh
+
+@@ 050CBC2
+Alola
+
+@@ 050D496
+Unova
+
+@@ 050E542
+Paldea
+
+@@ 050F1F0
+Multi
+
+@@ 050F876
+Johto
+
+@@ 050FE5C
+Grant
+
+@@ 050FE67
+Clara
+
+@@ 050FE88
+Mateo
+
+@@ 050FEC0
+Helena
+
+@@ 050FF08
+Marcus
+
+@@ 050FF0F
+Julian
+
+@@ 050FF3F
+Nadia
+
+@@ 050FF4B
+Elena
+
+@@ 050FF68
+Arthur
+
+@@ 0510051
+Gavin
+
+@@ 05100BE
+Miles
+
+@@ 051015C
+Damian
+
+@@ 051017B
+Nora
+
+@@ 051018C
+Jade
+
+@@ 0510278
+Diego
+
+@@ 051027E
+Anya
+
+@@ 051031F
+Hana
+
+@@ 0510324
+Dante
+
+@@ 051034C
+Rafael
+
+@@ 0510360
+Camila
+
+@@ 0510382
+Sofia
+
+@@ 05103D7
+Stella
+
+@@ 0510466
+Index
+
+@@ 0510479
+Amount
+
+@@ 05104FB
+amount
+
+@@ 0510513
+index
+
+@@ 0510519
+Very hard
+
+@@ 0510523
+Very soft
+
+@@ 051052D
+Soft
+
+@@ 0510532
+Super hard
+
+@@ 05105B3
+Change Ability
+
+@@ 051067B
+Lawn mower
+
+@@ 05106C3
+Spicy 
+
+@@ 051070F
+Sweet 
+
+@@ 0510750
+Electric fan
+
+@@ 0510766
+Microwave oven
+
+@@ 05107B4
+Refrigerator
+
+@@ 05107C1
+Light bulb
+
+@@ 05108AE
+You have no POKéMON.
+
+@@ 0510920
+Return to the previous menu.
+
+@@ 051093D
+Move items held by any Pokémon\nin a box or your party.
+
+@@ 0510985
+Organize the Pokémon in boxes and\nin your party.
+
+@@ 05109B6
+Store Pokémon in your party in boxes.
+
+@@ 0510B9D
+Select
+
+@@ 0510E4F
+Debug
+
+@@ 0510ED3
+defeat 
+
+@@ 0510EEB
+out of 
+
+@@ 0510EFB
+Not day
+
+@@ 0510F13
+Trading
+
+@@ 0510F1B
+ in bag
+
+@@ 0510F23
+Evening
+
+@@ 051122B
+Emerald
+
+@@ 051124B
+Confirm
+
+@@ 051179B
+Tristan
+

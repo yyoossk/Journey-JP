@@ -1,0 +1,144 @@
+@@ 0CB1A50
+Earn {FD 02} Gym badges to\nunlock this recipe.
+
+@@ 0CB1A7C
+Needs {FD 02} badge
+
+@@ 0CB1A8C
+Needs {FD 02} badges
+
+@@ 0CB1B1C
+    Would you like to craft\n{FD 02} {FD 03}?
+
+@@ 0CB1BA0
+There is not enough room in the Bag.\nYour materials were kept.
+
+@@ 0CB1BE0
+Craft how many\n{FD 02}?
+
+@@ 0CE5948
+Mus-
+
+@@ 0CEDD54
+                                                                       z   \nlzz\nzzz\nzzz\nzzz\n        zÓzz
+
+@@ 0CEF6A0
+Land
+
+@@ 0D1463C
+    FISK
+
+@@ 0D14A60
+    SCORCHER
+
+@@ 0D14E84
+    REUBEN
+
+@@ 0D152A8
+    AIR BISCUIT
+
+@@ 0D159F8
+its loot.
+
+@@ 0D72C88
+                                                                                                                                                                           z  ▶i :ii ▶ii ▶ji ▶zz        z   i\n  iiÔ ii\n iy\n zz\n                                                                  ▶zzFfzzF\lii:▶i\nF\l\nz:/
+
+@@ 0D73288
+                                                                                                                                                                               l  :j  ki :ji :ji            zÓ  iyÔ ii{FD 00}iiyÔiiyÔ                                                                 :jz {FC EE}i ?ky :j\n :zU :
+
+@@ 0D73488
+                                                                                                                                                                          lz :ji kii:jii:zii:zzz        Ó   yÔ  i{FD 00} iyÔ izÔ zzÔ                                                                 :zzz?yzz?kii
+
+@@ 0D73530
+  lz :ji kii:jii:zii:zzz        Ó   yÔ  i{FD 00} iyÔ izÔ zzÔ                                                                 :zzz?yzz?kii
+
+@@ 0D73688
+                                                                                                                                                                           l  :j  ki :ji :zi :zz        zÓ  iyÔ ii{FD 00}iiyÔiizÔzzzÔ                                                                 :zz ?yz ?ki 
+
+@@ 0D74488
+                                                                                                                                                                   z  ▶i :ii ▶ii ▶ji ▶zz ▶zzFfzzz   i\n  iiÔ ii\n iy\n zz\n zz\n zz.Ï                                                                F\lii:▶i\nF\l\nz:/
+
+@@ 0D74688
+                                                                                                                                                                   z  ▶i :ii ▶ii ▶ji ▶zz ▶zzFfzzz   i\n  iiÔ ii\n iy\n zz\n zz\n zz.Ï                                                                F\lii ▶i\n:\l\nz:/
+
+@@ 0D746EC
+                                                               z  ▶i :ii ▶ii ▶ji ▶zz ▶zzFfzzz   i\n  iiÔ ii\n iy\n zz\n zz\n zz.Ï                                                                F\lii ▶i\n:\l\nz:/
+
+@@ 0D74888
+                                                                                                                                                                           z  ▶i :ii ▶ii ▶ji ▶zz        z   i\n  iiÔ ii\n iy\n zz\n                                                                  ▶zzF\l\nzFv
+
+@@ 0D75888
+                                                                                                                                                                  lz :ji kii:jii:zii:zzz:zzz?yzzÓ   yÔ  i{FD 00} iyÔ izÔ zzÔ zzÔ zjP                                                                 ?kii:jy
+
+@@ 0D75A88
+                                                                                                                                                                   l  :j  ki :ji :zi :zz :zz ?yzzÓ  iyÔ ii{FD 00}iiyÔiizÔzzzÔzzzÔzzjP                                                                 ?ki:
+
+@@ 0D75AC4
+                                                                                                       l  :j  ki :ji :zi :zz :zz ?yzzÓ  iyÔ ii{FD 00}iiyÔiizÔzzzÔzzzÔzzjP                                                                 ?ki:
+
+@@ 0D765FC
+                             ▶zzFfzzF\lii:▶i\nF\l\nz:/
+
+@@ 0D77758
+                                                                                   z  ▶i :ii ▶ii                z   i\n  iiÔ ii\n  ▶ii ▶ji ▶zzFfzzF\lii ▶ki :\n
+
+@@ 0D77B58
+                                                                                       z  ▶i :ii                    z   i\n  iiÔ  ▶ii ▶ii ▶ji ▶zzFfzzF\lii ▶ki {FC FE}
+
+@@ 0D77C58
+                                                                                       z  ▶i :ii                    z   i\n  iiÔ  ▶ii ▶ii ▶ji ▶zzFfzzF\lii ▶ki :\n
+
+@@ 0D78058
+                                                                                   z  ▶i :ii ▶ii                z   i\n  iiÔ ii\n  ▶ji ▶zz ▶zzFfzzF\lii ▶i\n {FC FE}zF,
+
+@@ 0D9A024
+    i   Ri  RBÒ BAg  SQAiRRBVSRRihRRViiR kii :ii  
+
+@@ 0DAE154
+                                                                                                                                       i  Vx  VD  Sz  yw  yz  Sz    Ò   j   zÒ FzÒ xzj xzjFzzjRz       i  Vz  yDÏ yzÏVzzTVzzThzz    Ò   h   j   TÒ  wÒ  zÒ  TÒ    yz  yz  Cz  EA  VA  :A   E   :zkxzz
+
+@@ 0DB7754
+               V   C  iA VAA SBg                Ò   g   iÒViAhiÏVxUAU{FC CF}g
+
+@@ 0DBAB9C
+           :  :C  kS Vh{FC 00}SSC ihQ        Ô
+
+@@ 0DC11DC
+   :  :U  kR :iS kii kix    Ô   {FD 00}  hÔ  R{FD 00} hiÔ ii{FD 00}Ti{FD 00}:iCzUijtkCjtkEgy:kAA kCC :ki  
+
+@@ 0DDA694
+  Vi VSA SAAVBAAVAAASBAASAAQSRQAiÒ  BhÒ QQi ARhÒQQSÒARh{FD CB}Rh{FD BC}RS{FD CD}BBRSSRQiRhRiSSS:iih:kii 
+
+@@ 0DDA714
+           i  VA  CQ  CQ Vhi CAi        Ò   hÒ  Ri  iRÒ SAh RBg :iAg:RiS:RhB:i{FC CC}:i{FD DD} k
+
+@@ 0DDD23C
+                                                                              Vi VBB SAg SBB :Ri            iÒ  QQÒ CAh QQh iRÔ :iUB kÜ
+
+@@ 0E34264
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAwzzAz\nAwzAAwDAAzEAzzAwEAAAAAAAAzzDAA▶zAAAzDAAwDzA\pz\pDAzzzzAzAwEzEAzwDAAwzAAAz\nAAwzzAAwzAzzz\pDAzzA\pzAAwDAAzDA▶zAzzDAzDAAAAAAAAAAAgiiAiyAgiAAgCAAiDAiiAgDAAAAAAAAiiCAAjiAAAiCAAgCiAwiwCAiiiiAiAgDiDAigCAAgiAAAiyAAgiiAAgiAiiiwCAiiAwiAAgCAAiCAjiAiiCAiCAAAAAAAAAAAQRRARhAQRAAQBAARCARRAQCAAAAAAAARRBAASRAAARBAAQBRAgRgBARRRRARAQCRCARQBAAQRAAARhAAQRRAAQRARRRgBARRAgRAAQBAARBASRARRBARBAAÂ Ë Á Ë À Ë   Ë À Ë Á Ë {FD}
+
+@@ 0EDBA60
+           V   y   y   V                Ò   j   h   Ò                      V   y   y   V                Ò   j   h   Ò                                                                                         i  VzÒ VTÒ  i                   i  VzÒ VTÒ  i                                                                                                V   V          V  VyÒVyzjyzzÒzzj zzÒ                                                                          Ò iVjizyzzzVzzz yzi Vi         Ò V jiyÒzzzjzzzÒizj  iÒ   Vz iyzVzzzyzzzyzziVyzz Viz   yzÒ  zj  zj  izi  izii i zÒ  zÒ     y VizVyzzyzziyzzzVzzz iyz  VzzÒ  zÒ  i i  iziizi zj  zj  zÒ    Vz iyzVzzzyzzzyzziVyzz Viz   yzÒ  zj  zj  izi  izii i zÒ  zÒ     y   y   V   V                zj  zzi zjzÒzzzÒyzzjVyzÒ Vi       À 
+
+@@ 0EDBAE0
+                                                                              i  VzÒ VTÒ  i                   i  VzÒ VTÒ  i                                                                                                V   V          V  VyÒVyzjyzzÒzzj zzÒ                                                                          Ò iVjizyzzzVzzz yzi Vi         Ò V jiyÒzzzjzzzÒizj  iÒ   Vz iyzVzzzyzzzyzziVyzz Viz   yzÒ  zj  zj  izi  izii i zÒ  zÒ     y VizVyzzyzziyzzzVzzz iyz  VzzÒ  zÒ  i i  iziizi zj  zj  zÒ    Vz iyzVzzzyzzzyzziVyzz Viz   yzÒ  zj  zj  izi  izii i zÒ  zÒ     y   y   V   V                zj  zzi zjzÒzzzÒyzzjVyzÒ Vi       À 
+
+@@ 0EDBB60
+                                                                                           V   V          V  VyÒVyzjyzzÒzzj zzÒ                                                                          Ò iVjizyzzzVzzz yzi Vi         Ò V jiyÒzzzjzzzÒizj  iÒ   Vz iyzVzzzyzzzyzziVyzz Viz   yzÒ  zj  zj  izi  izii i zÒ  zÒ     y VizVyzzyzziyzzzVzzz iyz  VzzÒ  zÒ  i i  iziizi zj  zj  zÒ    Vz iyzVzzzyzzzyzziVyzz Viz   yzÒ  zj  zj  izi  izii i zÒ  zÒ     y   y   V   V                zj  zzi zjzÒzzzÒyzzjVyzÒ Vi       À 
+
+@@ 0EDD530
+                                                                                           V   V             ViiVyzzyzzzzjiizÒ                                                                              iiiizzzzzzzziiii                iiiizzzzzzzziiii       y   y   y   y   y   y   y   yj   j   j   j   j   j   j   j      y   y   y   y   y   y   y   yj   j   j   j   j   j   j   j      y   y   y   y   y   y   y   yj   j   j   j   j   j   j   j      y   y   V   V                j   j   zÒ  zjiiyzzzVyzz Vii    Â À 
+
+@@ 0EDEED8
+RRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRSRRBBhRRSSSRRBRRSSRRRRhRRRRRRRRRSRRBBhRRSSSRRBRRSSRRRRhRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRhRRSRRRRRRRRxRhRzRRRRRSRRBBhRRSSSRRBRRRSRTRRRiRQRRRRhRSRRBBRRRSSRRRBSRSSRRRRhRRRRSRRRRRRRRBRRQRRRRRRRRRRRRRRRRRRRRRRRRRRRRRBRRBRiRRiRRQSiRhhzRhhzRRRRRSRRBBhRRSSSRRBRiRSRjSRRSSQRRRhjRSRiBBRRRSSRRRBSRSSRRRRhRRRRRSQRiBhRRARRARSRRSRRRRRRRRRRRRRRRRRRRRRRRRQRRRRiRQSRRRRRRhRhRhRiRRRRRSRRBBhRRSSSRRBRRRSRSRRRiRQRRRRiRSRhBBRRRSSRRRBSRSSRRRRhRRRRiRQRSRRRRBhRARRRRhRRRRRRRRRRRRRR  Ç À Ç Á Ç Â Ç \n
+
+@@ 0F00EA0
+Do you want to let this one go?
+
+@@ 0F00EE8
+Use {F8 0B} to keep the POKéMON\ninside the fishing bar!
+
+@@ 0F02B0C
+It sure is a fighter!
+

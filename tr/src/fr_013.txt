@@ -1,0 +1,429 @@
+@@ 041602B
+You can identify Pokémon you get\nin trades by their ID numbers.
+
+@@ 041606B
+It’s a super nes.
+
+@@ 041607D
+An rpg!\nThere’s no time for that!
+
+@@ 041609F
+A sports game!\nDad’ll like that!
+
+@@ 04160C0
+A puzzle game!\nLooks addictive!
+
+@@ 04160E0
+A fighting game!\nLooks tough!
+
+@@ 04161C5
+Red and green!\nBoth are Pokémon!
+
+@@ 04161E6
+Oh, hi!\nI finally finished Pokémon.\pNot done yet? How about I teach\nyou a good move?\pThe move I have in mind is\ncounter.\pNot like the one I’m leaning on,\nmind you!
+
+@@ 041628A
+You’re not interested? Come see\nme if you change your mind.
+
+@@ 04162C6
+Which Pokémon should I teach\ncounter to?
+
+@@ 04162EF
+Are you using that counter move\nI taught your Pokémon?
+
+@@ 0416517
+Status
+
+@@ 0416737
+I heard something useful.\pIf a wild Pokémon appears, you can\ndistract it with a Poké doll.\pYou can run away while the wild\nPokémon is distracted.
+
+@@ 0416A60
+Pokémon stat enhancers can be\nbought only here.\pHP up increases the base HP of a\nPokémon.\pCalcium raises the base Sp. Atk\nstat of one Pokémon.\pZinc boosts the base Sp. Def stat\nof one Pokémon.\pCarbos enhances the base speed\nstat.
+
+@@ 0416B46
+I’m here for Pokémon stat\nenhancers.\pProtein increases the base attack\npower.\pIron increases the base defense\nstat.
+
+@@ 0417053
+Give her which drink?
+
+@@ 0417069
+Yay!\pFresh water!\pThank you!\nYou can have this from me!
+
+@@ 04170A1
+{FD 01} received a {FD 03}\nfrom the little girl.
+
+@@ 04170C8
+TM16 contains light screen.\pIt’s a move that weakens the power\nof special attacks by your foe.
+
+@@ 0417127
+Yay!\pSoda pop!\pThank you!\nYou can have this from me!
+
+@@ 041715C
+TM20 contains safeguard.\pIt’s a move that prevents status\nproblems among your Pokémon.
+
+@@ 04171B3
+Yay!\pLemonade!\pThank you!\nYou can have this from me!
+
+@@ 04171E8
+TM33 contains reflect.\pIt’s a move that weakens the power\nof physical attacks by your foe.
+
+@@ 0417243
+You don’t have space for this!
+
+@@ 0417262
+No, thank you!\nI’m not thirsty after all!
+
+@@ 041728C
+My sister is a trainer, believe it\nor not.\pBut, she’s so immature, she drives\nme nuts!
+
+@@ 04172E3
+I’m thirsty!\nI want {FC 01 04}{FC 03 05}something to drink{FC 1D}!
+
+@@ 0417313
+Rooftop square:\nVending machines
+
+@@ 0417334
+A vending machine!\nWhat does it have?
+
+@@ 041735A
+Oops, not enough money!
+
+@@ 0417372
+A can of {FD 02} popped out!
+
+@@ 041738A
+There’s no more room for stuff!
+
+@@ 04173AA
+Not thirsty!
+
+@@ 041763F
+My dear Pokémon keep me company.\nMeowth even brings money home!
+
+@@ 041767F
+Oh, hello, dearie.\nDid you enjoy my tea?\pBy the way, dear. Are you, by any\nchance, from Pallet Town?\pA girl from Pallet Town, Daisy,\nshe enjoys tea every day.\pShe visits the Celadon dept. Store\nto buy some tea.
+
+@@ 041777E
+Celadon Mansion\nmanager’s suite
+
+@@ 0417960
+I’m the graphic artist!\nI drew you!
+
+@@ 0417984
+I wrote the story!\nIsn’t Erika cute?\pI like Misty a lot, too!\nOh, and Sabrina, I like her!
+
+@@ 04179DF
+Is that right?\pI’m the game designer!\pFilling up your Pokédex is tough,\nbut don’t quit!\pWhen you finish, come tell me!
+
+@@ 0417A56
+Wow! Excellent!\nYou completed your Pokédex!\lCongratulations!\l…
+
+@@ 0417A95
+It’s the game program! Messing with\nit could bug out the game!
+
+@@ 0417AD4
+Someone’s playing a game instead of\nworking!
+
+@@ 0417B01
+It’s the script!\nBetter not look at the ending!
+
+@@ 0417B31
+Game freak development room
+
+@@ 0417DB1
+{FD 01} obtained an Eevee!
+
+@@ 0417DE2
+Pokémon lecture\pPlaying with the wireless adapter
+
+@@ 0417E37
+The Pokémon wireless club is\nupstairs at any Pokémon Center.\pVisit one to link up with friend(s)\nusing your wireless adapter.
+
+@@ 0417EB5
+To link only with a friend, go to\nthe direct corner.\pIt is the right counter at the\nPokémon wireless club.\pGo into the trade corner or the\ncolosseum with your friend.
+
+@@ 0417F5C
+To link and communicate with\nanyone, go to the union room.\pIt is the left counter at the\nPokémon wireless club.\pGo to the union room and enjoy\nmeeting other trainers.
+
+@@ 0418003
+It’s a pamphlet on TMs.\p… …\pThere are fifty TMs in all.\pThere are also seven HMs that\ncan be used repeatedly.\pSilph Co.
+
+@@ 0418115
+I rode here from Fuchsia.\pIt’s an uphill ride on cycling\nroad, so I’m exhausted.
+
+@@ 0418166
+If I had a bike, I would go to\ncycling road!
+
+@@ 0418524
+Welcome to Rocket Game Corner!\pDo you need some game coins?\nWould you like to buy some?
+
+@@ 041857C
+No?\nPlease come play sometime!
+
+@@ 041859B
+Oh, I’m sorry.\nYou don’t have a coin case.
+
+@@ 04185C6
+Whoops!\nYour coin case is full.
+
+@@ 04185E6
+You can’t afford the coins.
+
+@@ 0418602
+Thank you.\nHere are your coins!
+
+@@ 0418622
+Keep this quiet.\pIt’s rumored that this place is run\nby Team Rocket.
+
+@@ 0418667
+I think these machines have\ndifferent odds.
+
+@@ 041882F
+These slot games…\nWin or lose, it’s only by luck.
+
+@@ 0418861
+Hey!\pYou have better things to do,\nchamp in the making!\pCeladon gym’s leader is Erika.\pShe is a user of grass-type\nPokémon, and at one with nature.\pShe might appear docile because of\nher flower arranging…\pBut she’s not one to be taken\nlightly!
+
+@@ 0418955
+They offer rare Pokémon that can\nbe exchanged for your coins.\pBut, I just can’t seem to win!
+
+@@ 04189B2
+Games are scary!\nIt’s so easy to get hooked!
+
+@@ 0418A83
+A coin case is required…
+
+@@ 0418A9C
+A slot machine!\nWant to play?
+
+@@ 0418ABA
+Out of order\nthis is broken.
+
+@@ 0418AD7
+Out to lunch\nthis is reserved.
+
+@@ 0418AF6
+Someone’s keys!\nThey’ll be back.
+
+@@ 041C1A1
+Exit
+
+@@ 041C6C3
+Gahaha! I raked it in today!\nIf only every day were like this…
+
+@@ 041C71B
+We exchange your coins for prizes.
+
+@@ 041C761
+So, you want the {FD 02}?
+
+@@ 041C776
+Okay, a TM of {FD 03}\nis what you want?
+
+@@ 041C799
+Sorry, you’ll need more coins\nthan that.
+
+@@ 041CC60
+You are cataloging Pokémon?\nI must say I’m impressed.\pI would never collect Pokémon if\nthey were unattractive.
+
+@@ 041CDAE
+You should make room for this.
+
+@@ 041CDCD
+I should tell you about this gym.\pOnly real ladies are allowed in\nhere!
+
+@@ 041CE15
+You’re too rough!
+
+@@ 041CE27
+Bleaah!\nI hope Erika wipes you out!
+
+@@ 041CE4B
+Oh, welcome.\nI was getting bored.
+
+@@ 041CE6D
+My makeup!
+
+@@ 041CE78
+Grass-type Pokémon are tough\nagainst the water type.\pThey also have an edge on rock-\nand ground-type Pokémon.
+
+@@ 041CEE6
+…Weren’t you peeking in here\nearlier?
+
+@@ 041CF0C
+You’re an eye-opener!
+
+@@ 041CF22
+Oh, you were looking at Erika…\nYou weren’t looking at me…
+
+@@ 041CF5C
+Look, look!\nSee my Pokémon!\pI like the grass type.\nI like how they’re easy to raise.
+
+@@ 041CFB5
+We only use grass-type Pokémon at\nour gym.\pWhy? We also use them for making\nflower arrangements!
+
+@@ 041D016
+Oh, hey!\pWe don’t like bug- or fire-type\nPokémon in here!
+
+@@ 041D050
+Oh!\nYou!
+
+@@ 041D059
+Our leader Erika might be quiet,\nbut she’s famous around here.
+
+@@ 041D098
+Pleased to meet you.\nMy hobby is Pokémon training.
+
+@@ 041D0CB
+Oh!\nSplendid!
+
+@@ 041D0D9
+I have a blind date coming up.\nI have to learn to be polite,\lespecially if I have to battle.
+
+@@ 041D136
+Welcome to Celadon gym!\pYou’d better not underestimate\nthe nice ladies here.
+
+@@ 041D183
+Oh!\nBeaten!
+
+@@ 041D18F
+I didn’t bring my best Pokémon.\nWait until next time!
+
+@@ 041D1C5
+Celadon Pokémon Gym\nleader: Erika\pWinning trainers:\n{FD 06}
+
+@@ 041D1FC
+Celadon Pokémon Gym\nleader: Erika\pWinning trainers:\n{FD 06}, {FD 01}
+
+@@ 041D7EE
+My Pokémon are weak, so I often\nhave to go to the drugstore.
+
+@@ 041D82B
+Psst! There’s a basement under the\nGame Corner, I hear.
+
+@@ 041D863
+Munch…\pThe man at that table lost it all\nat the slots.
+
+@@ 041D89A
+Go ahead! Laugh!\nI’m flat-out busted!\pNo more slots for me!\nI’m going straight!\pHere!\nI won’t be needing this anymore!
+
+@@ 041D911
+{FD 01} received a coin case\nfrom the man.
+
+@@ 041D94B
+I always thought I was going to\nwin it back…
+
+@@ 041E048
+I’m on vacation with my brother and\nboyfriend.\pCeladon is such a pretty city!
+
+@@ 041E096
+Why?\nWhy did she bring her brother?
+
+@@ 041E0BA
+Yippee! I’m on vacation!\nMy sis brought me along! Awesome!
+
+@@ 041E33F
+For just ¥500, you can play the\nsafari Game.\pYou can roam the wide-open safari\nand catch what you like.\pWould you like to play?
+
+@@ 041E3BF
+That’ll be ¥500, please!\pWe only use a special kind of \nPoké balls here.
+
+@@ 041E408
+{FD 01} received 30 safari balls\nfrom the attendant.
+
+@@ 041E499
+Okay.\nPlease come again!
+
+@@ 041E4B2
+Oops!\nNot enough money!
+
+@@ 041E4CA
+Are you going to leave the\nSafari Zone early?
+
+@@ 041E4F8
+Please return any safari balls\nyou may have left.
+
+@@ 041E52A
+Good luck!
+
+@@ 041E535
+Did you catch your fair share?\nCome again!
+
+@@ 041E560
+Hi! Is it your first time here at\nthe Safari Zone?
+
+@@ 041E746
+Sorry, you’re a regular here!
+
+@@ 041E834
+Did you try X speed?\nIt speeds up a Pokémon in battle.
+
+@@ 041E8E7
+Warden Slowpoke is very\nknowledgeable about Pokémon.\pHe even has some fossils of rare,\nextinct Pokémon.
+
+@@ 041E94F
+Warden Slowpoke came in, but\nI couldn’t understand him.\pI think he’s got a speech problem!
+
+@@ 041E9AA
+Warden Slowpoke is running a\npromotion campaign right now.\pTry to get to the farthest corner\nof the Safari Zone.\pIf you can make it, you’ll win a\nvery convenient prize.
+
+@@ 041EE55
+When afflicted by Toxic, a Pokémon\nsuffers more and more.\pIt suffers worsening damage as the\nbattle wears on!\pIt will surely terrorize foes!
+
+@@ 041EFBB
+Make space for this, child!
+
+@@ 041EFD7
+Strength isn’t the key for Pokémon.\nDo you understand this?\pPokémon is about strategy!\pI’ll show you how strategy can\nbeat brute strength.
+
+@@ 041F062
+What?\nExtraordinary!
+
+@@ 041F077
+So, you mix brawn with brains?\nGood strategy!\pThat’s remarkable for a child\ntrainer.
+
+@@ 041F0CC
+I was a magician once upon a time.\pBut I dreamt of becoming a ninja,\nso I joined this gym.
+
+@@ 041F127
+I’m done for!
+
+@@ 041F135
+Even though I’ve lost, I will keep\ntraining according to the teachings\lof Koga, my ninja master.
+
+@@ 041F196
+Let’s see you beat my special\ntechniques!
+
+@@ 041F1C0
+You had me fooled!
+
+@@ 041F1D3
+I like poison and sleep techniques,\nas they linger after battle!
+
+@@ 041F214
+Stop right there!\pThe famed invisible walls of\nFuchsia gym have you frustrated?
+
+@@ 041F264
+Whoa!\nYou’ve got it!
+
+@@ 041F279
+You impressed me!\nHere’s a hint!\pLook very closely for gaps in the\ninvisible walls!
+
+@@ 041F2CD
+I also study the way of the ninja\nwith master Koga!\pNinja have a long history of using\nanimals!
+
+@@ 041F32D
+Awoo!
+
+@@ 041F333
+I still have much to learn.
+
+@@ 041F34F
+Master Koga comes from a long line\nof ninjas.\pWhat did you descend from?
+
+@@ 041F398
+You’re more skilled than I’d\nthought!
+
+@@ 041F3BE
+Where there is light, there is\nshadow!\pLight and shadow!\nWhich do you choose?
+

@@ -1,0 +1,522 @@
+@@ 04050CA
+I had this feeling…\nI knew I had to battle you!
+
+@@ 04050FA
+I knew I’d lose, too!
+
+@@ 0405110
+If your Pokémon gets confused,\nswitch it out.\pThat’s a good tactic.
+
+@@ 0405154
+My friend has many cute Pokémon.\nI’m so jealous!
+
+@@ 0405185
+I’m not so jealous!
+
+@@ 0405199
+You came from Mt. Moon?\nMay I have a Clefairy?
+
+@@ 04051C8
+I just got down from Mt. Moon,\nbut I’ve still got gas in the tank!
+
+@@ 040520B
+You worked hard!
+
+@@ 040521C
+Drat!\nA Zubat bit me back in that cave.
+
+@@ 0405244
+I’m off to see a pokémaniac’s\ncollection at the cape.
+
+@@ 040527A
+You done got me, and real good,\ntoo!
+
+@@ 040529F
+The pokémaniac sure lives up to\nhis name.\pHis collection includes many rare\nspecies of Pokémon.
+
+@@ 04052FF
+You’re going to see Bill?\nFirst, we battle!
+
+@@ 040532B
+You’re something.
+
+@@ 040533D
+The trail below is a shortcut to\nCerulean City.
+
+@@ 040536D
+Sea cottage\nBill lives here!
+
+@@ 040538A
+This cape is a famous date spot.\pMisty, the Gym Leader, has high\nhopes about this place.
+
+@@ 04053E3
+Hello, are you here alone?\pIf you’re out at Cerulean’s cape…\nWell, it should be as a couple.
+
+@@ 0405481
+Aiyeeeeh!
+
+@@ 040548B
+Please don’t splash my face!\nYou’ll ruin the makeup.
+
+@@ 04054C0
+I’m beginning to get a sunburn…
+
+@@ 04054E0
+Oh, you’re so awful.
+
+@@ 04054F5
+I like that cap you have.\nMaybe I should wear one, too…
+
+@@ 040552D
+Seen from here, Mt. Ember towers\ninto the sky.
+
+@@ 040555C
+Well, aren’t you tough?
+
+@@ 0405574
+The sky is immense around these\nparts.
+
+@@ 040559B
+I took a break from swimming,\nonly to have you challenge me?
+
+@@ 04055D8
+Hey, what the…\nYou’re good, you!
+
+@@ 04055F9
+Instead of using surf all the time,\nyou should swim some.
+
+@@ 0405633
+Wait! Wait a second!\nI think I’ve hooked a big one!
+
+@@ 0405667
+I’ve lost it all again…
+
+@@ 040567F
+Not only did I lose, the big one\ngot away from me, too!
+
+@@ 04056B7
+Could you help me out with my\ntraining?
+
+@@ 04056DF
+You were a cut above me.
+
+@@ 04056F8
+It’s clear that you’re skilled.\nI like you!
+
+@@ 0405724
+There isn’t a day in which we don’t\ntrain!
+
+@@ 040574F
+I’m such a fool!
+
+@@ 0405760
+I’ll train even harder from now on!
+
+@@ 0405784
+Every morning, before breakfast,\nI swim around this island.
+
+@@ 04057C0
+Gasp…\nGasp…
+
+@@ 04057CC
+I lost because I’m pooped from all\nthe running I did…
+
+@@ 0405802
+Dress appropriately for battle!\nLose that frivolous outfit!
+
+@@ 040583E
+Why me?!
+
+@@ 0405847
+Even martial artists are becoming\nfashion conscious these days…
+
+@@ 0405887
+You know, everything tastes great\nwhen you’re out in the wild.
+
+@@ 04058C6
+Awww, blown!
+
+@@ 04058D3
+The water in volcanic regions is\ndelicious.
+
+@@ 04058FF
+My lunch filled us up, so will you\nbattle us for some exercise?
+
+@@ 040593F
+That made me all sweaty.
+
+@@ 0405958
+What should I do?\nI feel famished again.
+
+@@ 0405981
+Kia: My big brother and I make\nan awesome combination!
+
+@@ 04059B8
+Kia: Huh?!\nI can’t believe it!
+
+@@ 04059D7
+Kia: How could there be anyone\nbetter than my big brother?
+
+@@ 0405A12
+Kia: If you want to battle with\nus, you have to bring at least two\lPokémon with you.
+
+@@ 0405A67
+Mik: Together with Kia, I’m afraid\nof nothing!
+
+@@ 0405A96
+Mik: Whoa!\nThat’s too much!
+
+@@ 0405AB2
+Mik: How could my combination\nwith Kia fail?
+
+@@ 0405ADF
+Mik: Hey, do you want to battle\nwith us two?\pBring two or more Pokémon with\nyou, then.
+
+@@ 0405B36
+This is Kindle Road.\pGo straight for Mt. Ember.
+
+@@ 0405B66
+Light the fire in your heart!\nEmber Spa
+
+@@ 0405BC9
+I lost…\nIt feels awful.
+
+@@ 0405BE1
+The sea is pleasantly warm in these\nparts.
+
+@@ 0405C0C
+Good things get washed up by the\nocean current onto this beach.\pThat’s why I often come here for\nsome beachcombing.
+
+@@ 0405CC4
+…Sniff, sniff…\nSomething smells unpleasant…
+
+@@ 0405CF0
+Perhaps that reek is your sweaty\nPokémon’s body odor…
+
+@@ 0405D26
+Where are you off to in such\na hurry?
+
+@@ 0405D4C
+You’re raising some wonderful\nPokémon.
+
+@@ 0405D73
+If you keep going this way, you’ll\neventually reach Berry Forest.
+
+@@ 0405DB5
+My mommy said that I can’t swim\nwithout my float ring.
+
+@@ 0405DEC
+Waaah!\nWaaah!
+
+@@ 0405DFA
+This year, I’m going to finally\nlearn how to swim!
+
+@@ 0405E2D
+Yay, yay!\nPokémon!
+
+@@ 0405E40
+What happens now?
+
+@@ 0405E52
+Did I just win?\nOr did I lose?
+
+@@ 0405E71
+Oh, no, don’t come here!\nPlease, stay away from me!
+
+@@ 0405EA5
+Okay, you’ve won!\nNow will you please go away?
+
+@@ 0405ED4
+A Pokémon bit through my \nswimsuit.\pI can’t get out of the water!
+
+@@ 0405F16
+Joy: We’ll teach you what our\nfavorite Pokémon is!
+
+@@ 0405F49
+Joy: Ohh…\nMeg!
+
+@@ 0405F58
+Joy: Wasn’t that fun?\nI hope we can battle again!
+
+@@ 0405F8A
+Joy: I really want to battle with\nMeg.\pOne Pokémon isn’t enough.
+
+@@ 0405FCB
+Meg: We’ll show you our favorite\nPokémon.
+
+@@ 0405FF5
+Meg: Ohh…\nJoy!
+
+@@ 0406004
+Meg: Joy, wasn’t that fun?
+
+@@ 040601F
+Meg: I want to battle together\nwith Joy.\pOne Pokémon isn’t enough.
+
+@@ 0406062
+Berry Forest ahead
+
+@@ 0406075
+Bond Bridge\nplease be quiet when crossing.\pBerry Forest ahead
+
+@@ 0406181
+Hey, hey, lady!\nFork over some spending money!
+
+@@ 04061B0
+Aiyeeh!\pWh-who are you?!\nI… I’ll call the police!
+
+@@ 04061E2
+Those bikers…\nAre they gone?\pOh, thank goodness!\nThey certainly had me terrified!
+
+@@ 0406234
+Those bikers ran off, and\nlostelle was found safe.\pEverything turned out for the best!
+
+@@ 0406320
+The shame of this…\nI’m red-faced…
+
+@@ 0406342
+Uh-oh, my paint tubes have\nscattered everywhere!
+
+@@ 0406373
+Excuse me!\nI’m trying to paint.\lPlease keep out of my sight!
+
+@@ 04063B0
+This loss…\nI feel like I’m whiting out…
+
+@@ 04063D8
+Gillian?\nPlease tilt your head slightly…\lThere! That’s the look I want!
+
+@@ 0406420
+Hmm…\nThe angle, it is not quite there…
+
+@@ 0406447
+Oh…\nMy feelings, they are blue…
+
+@@ 0406467
+The sky and the sea…\nThey are so fickle.\pTheir changing expressions make\nthem difficult to capture.
+
+@@ 04064CB
+I am visiting my friend’s retreat,\nif you must know.
+
+@@ 0406500
+Oh, my, so strong.
+
+@@ 0406513
+I find it pleasurable to leisurely\nbattle in the gentle sea breeze.
+
+@@ 0406557
+I’m thinking of having a pool\nmade specially for Pokémon.
+
+@@ 0406591
+Oh, my goodness gracious!
+
+@@ 04065AB
+A pool would be nice, but I must\nsay, a sun-room may be sublime.
+
+@@ 04065EC
+I’m a good runner.\nI’m really fast!
+
+@@ 0406610
+Oops!\nI rushed things!
+
+@@ 0406627
+When I run with the wind, it feels\nlike I could fly!
+
+@@ 040665C
+I say, this marine life here at\nthis resort agrees with me.
+
+@@ 0406698
+That’s a shocker!\nYou must be joking.
+
+@@ 04066BE
+Getting so serious over this…\nHow nonsensical.
+
+@@ 04066ED
+Selphy: Thank you.\pYou may go now.
+
+@@ 0406710
+Selphy’s house
+
+@@ 0406875
+Ah, hmm…\nI see, I see…
+
+@@ 040688C
+Oh, impressive.\nYou treat your Pokémon right.\pI think you can be entrusted with\nthis.\pPlease, I’d like you to have this.
+
+@@ 0406905
+{FD 01} received an egg\nfrom the man!
+
+@@ 0406926
+…Unfortunately, you don’t have\nspace for this in your party.\pYou’d better come back for it\nanother time.
+
+@@ 04069A6
+I received that egg while I was\ntraveling.\pI’m glad I met someone like you.
+
+@@ 04069F2
+Oh, hello.\nThat’s a cute {FD 03}.\pSeeing it reminds me of a sweet \nlittle girl I met while traveling.\pShe was gently grooming Pokémon…\nShe was a little angel.\pThat little girl’s name…\nI think it was Daisy.
+
+@@ 0406ABB
+This is an excellent environment\nfor raising Pokémon.
+
+@@ 0406AF1
+Your Pokémon are growing up\nadmirably well!
+
+@@ 0406B1D
+You know, I think you have the\ntalent to be a good breeder.
+
+@@ 0406C65
+{FD 01} entered a password.\p“Goldeen need log.”\p… …  … …  … …\pAnother password is needed to\nopen the door…
+
+@@ 0406CCB
+{FD 01} entered two passwords.\p“Goldeen need log.”\n“Yes, nah, Chansey.”\p… …  … …  … …\pThe warehouse’s door opened!
+
+@@ 0406D39
+The warehouse’s door is already\nopen.
+
+@@ 0406D5F
+This area’s strictly off-limits!\nOut, out!
+
+@@ 0406D8A
+Is this for real?
+
+@@ 0406D9C
+You don’t have any business here!\nGo home!
+
+@@ 0406DC7
+There’s nothing past here except\nour warehouse.\pSo what brings you here?
+
+@@ 0406E10
+That wasn’t supposed to happen…
+
+@@ 0406E30
+You’re wanting to know what’s inside\nthis warehouse?\pIt’s better you didn’t know.\nFor your own sake, I mean.
+
+@@ 0406E9D
+You’d be wasting time even if you\nwere to get by me.
+
+@@ 0406ED2
+Oh, that makes me furious!
+
+@@ 0406EED
+You won’t be able to get in without\nthe passwords anyway.
+
+@@ 04070B1
+Oh, so sharp!
+
+@@ 04070BF
+You can fly to Four Island from\nhere.
+
+@@ 04070E5
+I’m the middle kid of the bird\nbrothers.\pThe best thing about birds…\nIt has to be the wings.
+
+@@ 0407142
+Flap, flap!
+
+@@ 040714E
+There was a really somber guy\nover that way.
+
+@@ 040717B
+I’m the youngest of the bird\nbrothers.\pThe best thing about birds…\nIt has to be the down.
+
+@@ 04071D5
+Down is so comfy…\nIt makes me drowsy…
+
+@@ 04071FB
+It fills me with happiness when\nbird Pokémon beg playfully…
+
+@@ 0407237
+Scrub, scrub…
+
+@@ 0407245
+Hello…\nYour Pokémon look healthy…
+
+@@ 0407267
+This is where I buried my Onix…\nIt was named tectonix…
+
+@@ 040729E
+“Here lies tectonix” is engraved\non a boulder.\pThere is a lemonade placed as an\noffering in front of the grave.
+
+@@ 040730E
+Would you like to leave another\nlemonade as an offering?
+
+@@ 0407347
+{FD 01} placed a can of lemonade\nin front of the grave.
+
+@@ 040737A
+Th-thank you…\pThat was my tectonix’s favorite\ndrink…\pI don’t even know you, but your\nact of kindness…\pIt’s uplifted me a little.\pCan you please take this as my\nthanks?
+
+@@ 0407422
+Please be good to your Pokémon,\ntoo.
+
+@@ 0407447
+If you don’t have room for it,\nI’ll hold it for you till next time.
+
+@@ 040748B
+Oh, it’s you from that time…\pI still have that thing I wanted\nyou to have as my thanks.
+
+@@ 04074E3
+Scrub, scrub…\p… … …\nTectonix…
+
+@@ 0407501
+Boulders and rocks are neatly piled\nup as a cairn.\p“Here lies tectonix” is engraved\non a boulder.
+
+@@ 0407604
+So listen, you haven’t seen any\nrare Pokémon, have you?
+
+@@ 040763C
+I’m having no luck at all.\nA battle’d be a change of pace!
+
+@@ 0407677
+Nope, no luck at all…
+
+@@ 040768D
+I can’t very well go home without\ncatching something, though.
+
+@@ 04076CB
+Gasp… Gasp…\pI swam here from six isle port\nin one go.
+
+@@ 040770D
+I’m only at the halfway point…\nI’m beat…
+
+@@ 0407736
+It’s not so easy sending Pokémon\nout while swimming, you know?
+
+@@ 0407775
+I didn’t lose to you at swimming.\nThis doesn’t bother me.
+
+@@ 04077AF
+Are you headed for the island up\npast here?\pI didn’t see anything interesting\nthere.
+
+@@ 0407804
+Ava: Let’s have a two-on-two\nmarine battle!
+
+@@ 0407830
+Ava: Oh, you’re amazing!\nEven better, you’re on your own!
+
+@@ 040786A
+Ava: You know, I do prefer the\nsea over any pool.
+
+@@ 040789C
+Ava: You’re challenging us to\na battle?\pYou’ll need at least two Pokémon\nif you want to do that.
+
+@@ 04078FD
+Geb: Big sister, help!\nPlease battle with me!
+
+@@ 040792B
+Geb: Wow, big sister, this person’s\nreally good!
+
+@@ 040795C
+Geb: I’m hanging onto my sister\nbecause I can’t touch the bottom.
+
+@@ 040799E
+Geb: Please battle against me and\nmy sister!\p…Oh, you don’t have two Pokémon?
+
+@@ 0407A3F
+Big boo-boo!
+
+@@ 0407A4C
+I am so scatterbrained!\pI need to focus so I can teleport\nproperly to my house!
+
+@@ 0407A9C
+Green Path\nPattern Bush ahead
+

@@ -1,0 +1,306 @@
+@@ 040B9F0
+Oak: If a wild Pokémon appears,\nyour Pokémon can battle it.\pWith it at your side, you should be\nable to reach the next town.
+
+@@ 040BA6D
+Oak: {FD 01}, raise your young\nPokémon by making it battle.\pIt has to battle for it to grow.
+
+@@ 040BAC5
+Oak: Oh, {FD 01}!\nHow is my old Pokémon?\pWell, it seems to be growing more\nattached to you.\pYou must be talented as a Pokémon\ntrainer.\pWhat’s that?\nYou have something for me?
+
+@@ 040BB6F
+{FD 01} delivered Oak’s parcel.
+
+@@ 040BB8A
+Ah! \nIt’s the custom Poké ball!\pI had it on order.\nThank you!
+
+@@ 040BBC8
+Oak: Oh, right!\nI have a request for you two.
+
+@@ 040BBF6
+On the desk there is my invention,\nthe Pokédex!\pIt automatically records data on\nPokémon you’ve seen or caught.\pIt’s a high-tech encyclopedia!
+
+@@ 040BC85
+Oak: {FD 01} and {FD 06}.\nTake these with you.
+
+@@ 040BCAA
+{FD 01} received the Pokédex\nfrom Prof. Oak.
+
+@@ 040BCD2
+Oak: You can’t get detailed data\non Pokémon by just seeing them.\pYou must catch them to obtain\ncomplete data.\pSo, here are some tools for\ncatching wild Pokémon.
+
+@@ 040BD73
+{FD 01} received five Poké balls.
+
+@@ 040BD90
+When a wild Pokémon appears,\nit’s fair game.\pJust throw a Poké ball at it and\ntry to catch it!\pThis won’t always work, however.\pA healthy Pokémon can escape.\nYou have to be lucky!
+
+@@ 040BE44
+To make a complete guide on all\nthe Pokémon in the world…\pThat was my dream!\pBut, I’m too old.\nI can’t get the job done.\pSo, I want you two to fulfill my\ndream for me.\pGet moving, you two.\pThis is a great undertaking in\nPokémon history!
+
+@@ 040BF31
+Pokémon around the world wait for\nyou, {FD 01}!
+
+@@ 040BF5C
+Ah, {FD 01}!\nHow is your Pokédex shaping up?\p{FD 06} has already caught some\nPokémon and added to the data.\pSo, {FD 01}, let’s have a look at\nyour Pokédex.\p…What’s the matter?\nYou’ve added no new data at all.\pI’ll give you these, so do try a\nlittle harder.
+
+@@ 040C04E
+Oak: Come see me sometime.\pAfter all, I want to know how your\nPokédex is coming along.
+
+@@ 040C0A5
+It’s like an encyclopedia, but the\npages are blank.
+
+@@ 040C0D9
+Those are Poké balls.\nThey contain Pokémon!
+
+@@ 040C105
+That’s Prof. Oak’s last Pokémon.
+
+@@ 040C126
+Press start to open the menu!
+
+@@ 040C144
+The save option is on the menu.\nUse it regularly.
+
+@@ 040C176
+All Pokémon types have strong and\nweak points against others.
+
+@@ 040C1B4
+There’s an e-mail message here.\p…\pFinally!\nThe ultimate trainers of the\lPokémon League are ready to\ltake on all comers!\pBring your best Pokémon and see\nhow you rate as a trainer!\pPokémon League hq\nIndigo Plateau\pProf. Oak, please visit us!\n…
+
+@@ 040C2A6
+I study Pokémon as Prof. Oak’s\naide.
+
+@@ 040C2CB
+Hi, {FD 01}. I bet you’ve become\ngood friends with your Pokémon.\pBy the way, did you know about\nDaisy?\pIf you show Daisy your Pokémon,\nshe can tell how much it likes you.\pOccasionally, she will even groom\na Pokémon for you.\pThis is a secret, so please don’t\ntell anyone.
+
+@@ 040C3D5
+Prof. Oak is going to have his own\nradio show soon.\pThe program will be called Prof.\nOak’s Pokémon seminar.
+
+@@ 040C441
+Prof. Oak may not look like much,\nbut he’s the authority on Pokémon.\pMany Pokémon trainers hold him in\nhigh regard.
+
+@@ 040C4B5
+Ah, now this is excellent!\p{FD 01}, I have another important\nfavor to ask of you.\pI need you to listen closely.
+
+@@ 040C520
+Recently, there have been sightings\nof many rare Pokémon species.\pI’m talking about Pokémon that\nhave never been seen in Kanto.\pI would love to go see things for\nmyself, but I’m much too old.\pSince I can’t do it, {FD 01}, I’d\nlike you to go in my place.
+
+@@ 040C619
+{FD 06}: Hey, I heard that!\pGramps, what’s with favoring\n{FD 01} over me all the time?\pI went and collected more Pokémon,\nand faster, too.\pYou should just let me handle\neverything.
+
+@@ 040C6C4
+Oak: I know, I know.\nOf course I need your help, too.\pNow, I need to see both your\npokédexes.
+
+@@ 040C722
+Prof. Oak took both Pokédex\nunits.
+
+@@ 040C745
+… … …  … … …\p… … …  … … …\p…And that’s done!\pNow these units can record data on\na lot more Pokémon.
+
+@@ 040C7A8
+{FD 01}’s Pokédex was upgraded!
+
+@@ 040C7C3
+Now, {FD 01} and {FD 06}!\pThis time, you really must work\ntowards filling your pokédexes.\pI urge you to make them the best\nand the most complete of all time!\pTruly, this is a monumentally great\nundertaking in Pokémon history!
+
+@@ 040C89B
+{FD 06}: Gramps, calm down.\nDon’t get so excited.\pI’ll get the Pokédex completed,\ndon’t you worry about a thing.\pI think I’ll try looking around\nOne Island first…\pAnyways, I’m outta here!
+
+@@ 040CB9D
+Spearow\nname: Speary
+
+@@ 040D29D
+Heh!\nYou must be running out of steam\lby now!
+
+@@ 040D2CB
+I ran out of gas!
+
+@@ 040D2DD
+You’ll need power to keep up with\nour Gym Leader.
+
+@@ 040D49D
+The truly talented win with style.
+
+@@ 040D4C0
+I lost my grip!
+
+@@ 040D4D0
+The leader will scold me for\nlosing this way…
+
+@@ 040D64A
+I was beaten?
+
+@@ 040D658
+You can go on to the Pokémon\nleague only by defeating our gym\lleader!
+
+@@ 040DD3E
+Okay!\pBe sure to read what’s on the\nblackboard carefully!
+
+@@ 040DD78
+Let’s check out the notebook.\pFirst page…\pPoké balls are used to catch\nPokémon.\pUp to six Pokémon can be carried\nin your party.\pPeople who raise and battle\nwith Pokémon are called trainers.
+
+@@ 040DE36
+Second page…\pA healthy Pokémon may be hard to\ncatch, so weaken it first.\pPoison, burn, or cause another\nstatus problem to weaken it.
+
+@@ 040DEBB
+Third page…\pPokémon trainers seek others to\nengage in Pokémon battles.\pTo trainers, the taste of victory\nis sweet, indeed.\pBattles are constantly waged at\nPokémon gyms everywhere.
+
+@@ 040DF6F
+Fourth page…\pThe ultimate goal for all Pokémon\ntrainers is simple.\pIt is to defeat the top eight\nPokémon Gym leaders.\pDo so to earn the right to face…\pThe Elite Four of the Pokémon\nleague!
+
+@@ 040E02C
+Turn the page?
+
+@@ 040E03B
+Girl: Hey!\nDon’t look at my notes!
+
+@@ 040E05E
+The blackboard lists Pokémon\nstatus problems during battles.
+
+@@ 040E0BC
+A Pokémon can’t attack if it’s\nasleep.\pPokémon will stay asleep even\nafter battles.\pUse awakening to awaken one\nfrom sleep.
+
+@@ 040E138
+A burn reduces attack power.\nIt also causes ongoing HP loss.\pA burn remains after a battle.\nUse burn heal to cure a burn.
+
+@@ 040E1B2
+When poisoned, a Pokémon’s health\nsteadily drops.\pPoison lingers after battles.\nUse an antidote to cure poison!
+
+@@ 040E222
+A frozen Pokémon becomes\nhelplessly immobile.\pIt stays frozen even after the\nbattle ends.\pUse ice heal to thaw out the\nsuffering Pokémon.
+
+@@ 040E2AC
+Paralysis reduces speed and may\nprevent the Pokémon from moving.\pParalysis remains after battles.\nUse parlyz heal for treatment.
+
+@@ 040E45C
+You know Prof. Oak, right?\pHis order came in.\nCan I get you to take it to him?
+
+@@ 040E4AB
+{FD 01} received Oak’s parcel\nfrom the Pokémon mart clerk.
+
+@@ 040E4E1
+Okay, thanks! Please say hi to\nProf. Oak for me, too.
+
+@@ 040E517
+This shop does good business in\nantidotes, I’ve heard.
+
+@@ 040E54E
+I’ve got to buy some potions.\pYou never know when your Pokémon\nwill need quick healing.
+
+@@ 040E63A
+There’s a Pokémon Center in every\ntown ahead.\pThey charge no money, so don’t\nbe shy about healing Pokémon.
+
+@@ 040E6A5
+Pokémon centers heal your tired,\nhurt, or fainted Pokémon.\pThey make all Pokémon completely\nhealthy.
+
+@@ 040E9CB
+Come again!
+
+@@ 040E9D7
+Right, ¥50!\nThank you!
+
+@@ 040E9EE
+You don’t have enough money.
+
+@@ 040EA22
+You can’t sneak in the back way!\nNice try, kid, but No.\pOh, whatever!\nDo you know what amber is?
+
+@@ 040EA83
+Amber contains the genetic matter\nof ancient Pokémon.\pThere’s a lab somewhere trying to\nresurrect Pokémon from amber.
+
+@@ 040EAF9
+Amber is actually sap, that gooey\nstuff that oozes from trees.\pThe ancient sap fossilized over\ntime to become rock-hard amber.
+
+@@ 040EB86
+I should be grateful for my long\nlife.\pNever did I think I would get to\nsee the bones of a dragon!
+
+@@ 040ED41
+We have two fossils of rare,\nprehistoric Pokémon on exhibit.
+
+@@ 040ED7E
+There is a beautiful piece of\namber in a clear gold color.
+
+@@ 040EDB9
+Aerodactyl fossil\na primitive and rare Pokémon.
+
+@@ 040EDE9
+Kabutops fossil\na primitive and rare Pokémon.
+
+@@ 040F010
+Is that so?\nI’m sure you’ll be back for it.
+
+@@ 040F03C
+Which Pokémon wants to learn\nseismic toss?
+
+@@ 040F067
+I hope you won’t toss in the towel.\nKeep it up.
+
+@@ 040F097
+Moon stone, huh?\pWhat’s so special about it?\nLooks like an ordinary rock to me.
+
+@@ 040F0E7
+July 20, 1969!\pHumankind first set foot on the\nmoon that day.\pI bought a color TV just so I\ncould watch that news.
+
+@@ 040F15A
+This month, we’re running a space\nexhibit.
+
+@@ 040F185
+I want a Pikachu!\nIt’s so cute!\pI asked my daddy to catch me one!
+
+@@ 040F1C7
+Yeah, a Pikachu soon, I promise!
+
+@@ 040F1E8
+Space shuttle
+
+@@ 040F1F6
+A meteorite that fell on Mt. Moon.\nIt is thought to be a moon stone.
+
+@@ 040F678
+Wait!\nTake this with you.
+
+@@ 040F7A4
+You don’t have room for this.
+
+@@ 040F7C2
+Stop right there, kid!\pYou’re ten thousand light-years \nfrom facing Brock!
+
+@@ 040F80D
+Darn!\pLight-years isn’t time…\nIt measures distance!
+
+@@ 040F841
+You’re pretty hot.\n…But not as hot as Brock!
+
+@@ 040F86E
+Hiya!\nDo you want to dream big?\pDo you dare to dream of becoming\nthe Pokémon champ?\pI’m no trainer, but I can advise\nyou on how to win.\pLet me take you to the top!
+
+@@ 040F912
+All right!\nLet’s get happening!
+
+@@ 040F932
+The first Pokémon out in a match is\nat the left of the Pokémon list.\pBy changing the order of Pokémon,\nyou may gain an advantage.\pTry different orders to suit your\nopponent’s party.
+
+@@ 040F9E8
+It’s a free service!\nLet’s get happening!
+
+@@ 040FA12
+Just as I thought!\nYou’re Pokémon champ material!
+
+@@ 040FA44
+Pewter Pokémon Gym\nleader: Brock\pWinning trainers:\n{FD 06}
+
+@@ 040FA7A
+Pewter Pokémon Gym\nleader: Brock\pWinning trainers:\n{FD 06}, {FD 01}
+
+@@ 040FF2B
+Good things can happen if you raise\nPokémon diligently.\pEven the weak ones can surprise\nyou if you don’t give up on them.
+
+@@ 040FFF3
+Nidoran, sit!
+
+@@ 0410001
+Our Pokémon’s an outsider, so it’s\nfinicky and hard to handle.\pAn outsider is a Pokémon that you\nget in a trade.\pIt grows fast, but it may ignore an\nunskilled trainer in battle.\pIf only we had some badges…
+
+@@ 0410165
+Jigglypuff: Puu pupuu!
+

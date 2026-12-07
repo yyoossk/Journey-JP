@@ -1,0 +1,219 @@
+@@ 11A0E3C
+Communicating{FC 08 0F}.{FC 08 0F}.{FC 08 0F}.{FC 08 0F}.{FC 08 0F}.\n{FC 08 0F}.{FC 08 0F}.{FC 08 0F}.{FC 08 0F}.{FC 08 0F}.{FC 08 0F}.{FC 08 0F}.{FC 08 0F}.{FC 08 0F}.{FC 08 0F}.{FC 08 0F}.{FC 08 0F}.{FC 08 0F}.{FC 08 0F}.{FC 08 0F}.{FC 08 0F}.{FC 08 0F}.{FC 08 0F}.
+
+@@ 11A0EA8
+{FD 02}: Oh, hi, {FD 01}!\nWe’re having a chat now.\lWould you like to join us?
+
+@@ 11A0EEC
+{FD 02}: Hey, {FD 01}!\nWe’re having a chat right now.\lWant to join us?
+
+@@ 11A0F2C
+Oh, hi! We’re having a chat now.\nWould you like to join us?
+
+@@ 11A1044
+Oh? Now where did I put my\ntrainer card?…\lSorry! I’ll show you later!\p
+
+@@ 11A10DC
+I’m terribly sorry, but my Pokémon\naren’t feeling well…\pLet’s battle another time.\p
+
+@@ 11A1190
+Sorry I made you wait!\nLet’s chat.{FC 08 3C}
+
+@@ 11A11B8
+Sorry I made you wait!\nLet’s get started!{FC 08 3C}
+
+@@ 11A11E8
+All right!\nLet’s chat!{FC 08 3C}
+
+@@ 11A1204
+Thanks for waiting!\nLet’s get our battle started!{FC 08 3C}
+
+@@ 11A123C
+The trade will be started.{FC 08 3C}
+
+@@ 11A125C
+Entering the chat…{FC 08 3C}
+
+@@ 11A1274
+The battle will be started.{FC 08 3C}
+
+@@ 11A13D0
+Oh, I’m sorry.\nI have too much to do right now.\lLet’s chat some other time.\p
+
+@@ 11A1468
+Oh…\nPlease come by anytime.\p
+
+@@ 11A1488
+Oh, all right.\nCome see me anytime, okay?\p
+
+@@ 11A14B4
+Awaiting a response from\n{FD 02}…
+
+@@ 11A1500
+As my introduction, I’ll show you\nmy trainer card.
+
+@@ 11A1534
+Did you want to chat?\nOkay, but please wait a moment.
+
+@@ 11A156C
+A battle? Of course, but I need\ntime to get ready.
+
+@@ 11A15A0
+Sure thing! As my “greetings,”\nhere’s my trainer card.
+
+@@ 11A15D8
+You want to chat, huh?\nSure, just wait a little.
+
+@@ 11A160C
+A battle, huh?\nAll right, just give me some time.
+
+@@ 11A1640
+If you want to do something with\nme, don’t be shy.\p
+
+@@ 11A1704
+{FD 02}: Hiya, we meet again!\nWhat are you up for this time?
+
+@@ 11A173C
+Hello!\nWould you like to do something?
+
+@@ 11A1794
+No news appears to be shared\nright now.
+
+@@ 11A17BC
+No cards appear to be shared \nright now.
+
+@@ 11A17E8
+{FD 02} replied, “no…”
+
+@@ 11A1AE0
+Welcome to the trading board.\pYou may register your Pokémon\nand offer it up for a trade.\pWould you like to register one of\nyour Pokémon?
+
+@@ 11A260C
+Beauty 
+
+@@ 11A2614
+Cuteness 
+
+@@ 11A261E
+  Smartness 
+
+@@ 11A2620
+Smartness 
+
+@@ 11A262C
+Toughness 
+
+@@ 11A2638
+Coolness 
+
+@@ 11A28BC
+{F7}  saved the game.
+
+@@ 11A292F
+ The registered text has been changed.\nIs it okay to save the game?
+
+@@ 11A2930
+The registered text has been changed.\nIs it okay to save the game?
+
+@@ 11A2974
+The leader, {F7} , has\nleft, ending the chat.
+
+@@ 11A299F
+ Exiting the chat…
+
+@@ 11A29A0
+Exiting the chat…
+
+@@ 11A29B4
+Input text.
+
+@@ 11A29C0
+Register text here?
+
+@@ 11A29D4
+Register text where?
+
+@@ 11A29EC
+Quit chatting?
+
+@@ 11A2A18
+lower
+
+@@ 11A2A20
+Upper
+
+@@ 11A432C
+Wireless communication status
+
+@@ 11A4690
+    {F7}À: Glad to meet you!{FC 08 3C}
+
+@@ 11A4694
+{F7}À: Glad to meet you!{FC 08 3C}
+
+@@ 11A46B0
+{F7}À: Glad to have met you!{FC 08 3C}
+
+@@ 11A46D0
+It’s a gold card!
+
+@@ 11A46E4
+It’s a silver card!
+
+@@ 11A46F8
+It’s a copper card!
+
+@@ 11A470C
+It’s a bronze card!
+
+@@ 11A4720
+It’s a normal card.
+
+@@ 11A4734
+People in the union room:
+
+@@ 11A4750
+People battling:
+
+@@ 11A4764
+People trading:
+
+@@ 11AB450
+your
+
+@@ 11AB4AC
+someone’s
+
+@@ 11AB4B8
+Bill’s
+
+@@ 11E94E8
+love
+
+@@ 11E950C
+ice
+
+@@ 11E9518
+burn
+
+@@ 11E9528
+paralysis
+
+@@ 11E953C
+sleep
+
+@@ 11E954C
+poison
+
+@@ 11EA4D0
+Wireless communication
+
+@@ 11F95D4
+Water {F9 0A}
+
+@@ 11F960C
+Water {F9 0C}
+
+@@ 11F962C
+Water {F9 0B}
+

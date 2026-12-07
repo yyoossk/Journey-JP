@@ -1,0 +1,579 @@
+@@ 035A58D
+{FD 01} switched shoes with the\nrunning shoes.
+
+@@ 035A9EB
+{FD 01}’s house
+
+@@ 0375B26
+Which Pokémon needs tutoring?
+
+@@ 0375B44
+Which move should I teach?
+
+@@ 0375C18
+Hunh? There isn’t a single move that\nI can teach an egg.
+
+@@ 037E212
+Which Pokémon’s nickname should\nI critique?
+
+@@ 037E2B7
+Ah, good. Then, what shall the new\nnickname be?
+
+@@ 037E2E7
+Done! From now on, this Pokémon\nshall be known as {FD 02}!\pIt is a better name than before!\nHow fortunate for you!
+
+@@ 037E355
+I see.\nDo come visit again.
+
+@@ 037E371
+Done! From now on, this Pokémon\nshall be known as {FD 02}!\pIt looks no different from before,\nand yet, this is vastly superior!\pHow fortunate for you!
+
+@@ 037E487
+Now, now.\nThat is merely an egg!
+
+@@ 037F613
+Please enjoy yourself.
+
+@@ 0384CD1
+Which prize would you like?
+
+@@ 038884C
+Which topic do you want to read?
+
+@@ 0393328
+Which Pokémon should forget a move?
+
+@@ 039334C
+Which move should be forgotten?
+
+@@ 039339D
+Hm! {FD 02}’s {FD 03}?\nThat move should be forgotten?
+
+@@ 03933C9
+It worked to perfection!\p{FD 02} has forgotten\n{FD 03} completely.
+
+@@ 039343B
+What?\nNo egg should know any moves.
+
+@@ 0395B4F
+I surrender!
+
+@@ 039C854
+The match ended up a draw.
+
+@@ 03AD4A4
+The door is open.
+
+@@ 03B6D6E
+Which heading do you want to read?
+
+@@ 03BEF8E
+Link standby…
+
+@@ 03D524A
+A large poster with a Smoochum print.
+
+@@ 03D5270
+A Smoochum cushion.\nPlace it on a mat or a desk.
+
+@@ 03D52A1
+A Smoochum doll.\nPlace it on a mat or a desk.
+
+@@ 03D52CF
+A Togepi doll.\nPlace it on a mat or a desk.
+
+@@ 03D52FB
+A Meowth doll.\nPlace it on a mat or a desk.
+
+@@ 03D5327
+A Clefairy doll.\nPlace it on a mat or a desk.
+
+@@ 03D5355
+A Ditto doll.\nPlace it on a mat or a desk.
+
+@@ 03D5380
+A Cyndaquil doll.\nPlace it on a mat or a desk.
+
+@@ 03D53AF
+A Chikorita doll.\nPlace it on a mat or a desk.
+
+@@ 03D53DE
+A Totodile doll.\nPlace it on a mat or a desk.
+
+@@ 03D540C
+A large doll.\nPlace it on a mat or a desk.
+
+@@ 03DD1EC
+Would you like to challenge the\nwaiting trainers?
+
+@@ 03DD263
+Please do visit us again!
+
+@@ 03DD27D
+That was too bad.\pI think you put in a tremendous\neffort in your battling.\pPlease come back and try again!
+
+@@ 03DD2E8
+I hope you give it your best.
+
+@@ 03DD306
+When the trainers switch places,\nthe movement can be hectic.\pTo avoid the stampede, we moved\nthe reception counter here.\pI’m sorry for the inconvenience.
+
+@@ 03DD93B
+{FD 02} min. {FD 03}.{FD 04} sec.
+
+@@ 03E5223
+You got me!
+
+@@ 03E64CA
+Hey! You have Pokémon!\nCome on!\lLet’s battle ’em!
+
+@@ 03E64FC
+No!\nCaterpie can’t hack it!
+
+@@ 03E6518
+Ssh! You’ll scare the bugs away.\nAnother time, okay?
+
+@@ 03E654D
+Yo!\nYou can’t jam out if you’re a\lPokémon trainer!
+
+@@ 03E6580
+Huh?\nI ran out of Pokémon!
+
+@@ 03E659B
+That totally stinks! I’m going to\ncatch some stronger ones!
+
+@@ 03E65D7
+Hey, wait up!\nWhat’s the hurry? Why the rush?
+
+@@ 03E6605
+I give!\nYou’re good at this!
+
+@@ 03E6622
+Sometimes, you can find stuff on\nthe ground.\pI’m looking for the stuff I\ndropped. Can you help me?
+
+@@ 03E6685
+I might be little, but I won’t like\nit if you go easy on me!
+
+@@ 03E66C2
+Oh, boo.\nNothing went right.
+
+@@ 03E66DF
+I lost some of my allowance…
+
+@@ 03E66FC
+Did you know that Pokémon evolve?
+
+@@ 03E671E
+Oh!\nI lost!
+
+@@ 03E672A
+Bug Pokémon evolve quickly.\nThey’re a lot of fun!
+
+@@ 03E675C
+I was throwing Poké balls to\ncatch Pokémon, and I ran out.\pThat’s why you can never have too\nmany Poké balls.
+
+@@ 03E67CA
+Trainer tips\pIf your Pokémon are weak and you\nwant to avoid battles, stay away\lfrom grassy areas!
+
+@@ 03E682C
+For poison, use antidote!\nGet it at Pokémon marts!
+
+@@ 03E685F
+Trainer tips\pContact Prof. Oak via a PC to\nget your Pokédex evaluated!
+
+@@ 03E68A6
+Trainer tips\pYou can’t catch a Pokémon that\nbelongs to someone else.\pThrow Poké balls only at wild\nPokémon to catch them!
+
+@@ 03E6920
+Trainer tips\pWeaken Pokémon before attempting\ncapture!\pWhen healthy, they may escape!
+
+@@ 03E6976
+Leaving Viridian Forest\nPewter City ahead
+
+@@ 03E6B3F
+Wow!\nShocked again!
+
+@@ 03E6B53
+Kids like you shouldn’t be\nwandering around here in the dark.
+
+@@ 03E6B91
+Did you come to explore the cave,\ntoo?
+
+@@ 03E6BB8
+Losing stinks!\nIt’s so uncool.
+
+@@ 03E6BD7
+I came all the way down here to\nshow off to girls.
+
+@@ 03E6C0A
+Wow! It’s way bigger in here than\nI thought!
+
+@@ 03E6C37
+Oh!\nI lost it!
+
+@@ 03E6C46
+How do you get out of here?\nIt’s so big, I may get lost.
+
+@@ 03E6C7F
+What!\nDon’t sneak up on me!
+
+@@ 03E6C9B
+My Pokémon won’t do!
+
+@@ 03E6CB0
+I have to find stronger Pokémon.\nWhere might they be?
+
+@@ 03E6CE6
+What?\nI’m waiting for my friends to find\lme here.
+
+@@ 03E6D18
+I lost?
+
+@@ 03E6D20
+I came because I heard there are\nsome very rare fossils here.
+
+@@ 03E6D5E
+Suspicious men are in the cave.\nWhat about you?
+
+@@ 03E6D9A
+I saw them!\nI’m sure they’re from Team Rocket!
+
+@@ 03E6DC9
+You need to go through this cave\nto get to Cerulean City.
+
+@@ 03E6E03
+I lost.
+
+@@ 03E6E0B
+Zubat is tough!\nBut if you can catch one, you’ll\lbe able to count on it.
+
+@@ 03E6E54
+Beware!\nZubat is a bloodsucker!
+
+@@ 03E6E74
+Hi, I’m excavating for fossils here\nunder Mt. Moon.\pSometimes, Brock of Pewter gym\nlends me a hand.
+
+@@ 03E764D
+The passengers are restless from\nthis long voyage.\pYou might be challenged by the\nmore bored ones!
+
+@@ 03E785F
+Whew!\nScrubbing decks is hard work!
+
+@@ 03E7883
+Urf… I feel ill…\pI got seasick, so I stepped out to\nget some air…
+
+@@ 03E78C5
+Hey, matey!\pLet’s do a little jig!
+
+@@ 03E78E8
+You’re impressive!
+
+@@ 03E78FB
+How many kinds of Pokémon do you\nthink there are in this big world?
+
+@@ 03E793F
+Ahoy, there!\nAre you seasick?
+
+@@ 03E795D
+I was just careless!
+
+@@ 03E7972
+My pa said there are 100 kinds of\nPokémon. I think there are more.
+
+@@ 03E7A6D
+I saw an odd berry in the trash.\nI wonder what that was?
+
+@@ 03E7AA6
+I’m so busy I’m getting dizzy!\nYou have to give me room here!
+
+@@ 03E7AE4
+Hum-de-hum-de-ho…\pI peel spuds every day!\nHum-hum…
+
+@@ 03E7B17
+Did you hear about Snorlax?\nIt’s a glutton.\pNo other Pokémon eats and sleeps\nthe way Snorlax can and does!
+
+@@ 03E7B82
+Snivel… Sniff…\pI only get to peel onions…\nSnivel…
+
+@@ 03E7BB4
+Er-hem!\nIndeed I am le chef!\pLe main course is
+
+@@ 03E7BE3
+Salmon du salad!\pLes guests may gripe it’s fish\nagain, however!
+
+@@ 03E7C23
+Eels au barbecue!\pLes guests will mutiny, I fear.
+
+@@ 03E7C55
+Prime beefsteak!\pBut, have I enough fillets du\nbeef?
+
+@@ 03E7DAE
+{FD 01} rubbed the captain’s\nback!\pRub-rub…\nRub-rub…
+
+@@ 03E8011
+Oh, no!\nYou have no room for this!
+
+@@ 03E8034
+Yuck!\nShouldn’t have looked!
+
+@@ 03E8051
+How to conquer seasickness…\nThe captain’s reading this!
+
+@@ 03E8177
+Wow! \nYou’re great!
+
+@@ 03E818B
+Listen, listen!\nLet me be your friend, okay?\pThen we can trade Pokémon and\ndo stuff.
+
+@@ 03E81E0
+I collected these Pokémon\nfrom all around the world!
+
+@@ 03E8215
+Oh, no!\nI went around the world for these!
+
+@@ 03E8240
+You hurt my poor Pokémon!\pI demand that you heal them at a\nPokémon Center!
+
+@@ 03E828B
+We are cruising around the world,\nmy children and I.
+
+@@ 03E8305
+I always travel with Wigglytuff.\nI never leave home without it.
+
+@@ 03E83AB
+Waitress, I would like a cherry\npie, please!
+
+@@ 03E8434
+Humph! You rude child!\nYou have no sense of courtesy!
+
+@@ 03E846A
+I wish to be left alone!\nGet out!
+
+@@ 03E8521
+My, my friends…
+
+@@ 03E8531
+You should be nice to friends!
+
+@@ 03E867E
+Good match!\nAh, I feel young again!
+
+@@ 03E86A2
+Fifteen years ago, I would\nhave won!
+
+@@ 03E86C7
+Check out what I fished up!
+
+@@ 03E86E3
+I’m all out!
+
+@@ 03E86F0
+Party?\pThe cruise ship’s party should be\nover by now.
+
+@@ 03E877A
+Small trees can be chopped down\nusing the move cut.\pBut remember this!\nCut is an HM technique.\pOnce learned, it is not so easily\ndiscarded.
+
+@@ 03E88A6
+I must salute you!
+
+@@ 03E88B9
+Personally, I prefer strong and\nrare Pokémon.
+
+@@ 03E88E7
+I don’t believe I saw you at the\nparty?
+
+@@ 03E890F
+Take it easy!
+
+@@ 03E891D
+Oh, I adore your strong Pokémon!\nOh, how I envy you for them!
+
+@@ 03E89C6
+Me and my daddy think the safari\nzone is awesome!\lI wish we could go there again.
+
+@@ 03E8A60
+I hear many people get seasick.
+
+@@ 03E8B12
+Argh!\nBeaten by a kid!
+
+@@ 03E8B29
+When we’re out at sea, jellyfish\nPokémon sometimes drift by.
+
+@@ 03E8B66
+Hello, stranger!\pI can’t tell if you’re from the seas\nor mountains, but stop and chat.\pAll my Pokémon are from the sea.
+
+@@ 03E8BDE
+Darn!\nI let that one get away!
+
+@@ 03E8BFD
+I was going to make you my\nassistant, too!
+
+@@ 03E8C7E
+Okay, you’re not bad.
+
+@@ 03E8C94
+We caught all our Pokémon while\nwe were out at sea.
+
+@@ 03E8D18
+Argh!\nLost it!
+
+@@ 03E8D27
+Sea Pokémon live in deep water.\nYou’ll need a rod to fish them up!
+
+@@ 03E8E02
+Right!\nGood battle, mate!
+
+@@ 03E8E1C
+Hahaha!\nWant to be a sailor, mate?
+
+@@ 03E8E3F
+Come on, then!\nMy sailor’s pride is at stake!
+
+@@ 03E8E6D
+Your spirit sank me!
+
+@@ 03E8E82
+Did you see the fishing guru in\nVermilion City?
+
+@@ 03E8FA5
+I’m glad to see that everyone is\nlooking refreshed and chipper.
+
+@@ 03E8FE5
+Oh, I’m sorry for fussing over you.\nYou look like my little brother…
+
+@@ 03E902A
+Oh, I’m sorry for fussing over you.\nYou look like my little sister…
+
+@@ 03E9388
+I lost out…
+
+@@ 03E9394
+I never wanted to lose to anybody,\nespecially to a younger kid…
+
+@@ 03E93D4
+I can see you’re good.\nLet me see exactly how good!
+
+@@ 03E9408
+I had a chance…
+
+@@ 03E9418
+Tch!\nI concede, you are better than I!
+
+@@ 03E961B
+No!\nUnbelievable!
+
+@@ 03E962D
+I can beat you when it comes to\nknowledge about Pokémon!
+
+@@ 03E9666
+This here is Victory Road.\nIt’s the final test for trainers!
+
+@@ 03E96A3
+Atcho!
+
+@@ 03E96AA
+If you get stuck, try moving some\nboulders around.
+
+@@ 03E96DD
+Ah, so you wish to challenge the\nElite Four?
+
+@@ 03E9716
+{FD 06} also came through here.
+
+@@ 03E9731
+Come on!\nI’ll whip you!
+
+@@ 03E9749
+I got whipped!
+
+@@ 03E9758
+You earned the right to be on\nVictory Road…
+
+@@ 03E9784
+Is Victory Road too tough?
+
+@@ 03E979F
+Well done!
+
+@@ 03E97AA
+Many trainers give up their\nchallenge here and go home.
+
+@@ 03E9A30
+I’ll teach you the technique\nanytime.
+
+@@ 03E9A56
+Which Pokémon should I teach\ndouble-edge?
+
+@@ 03E9A80
+Keep that drive going for the\nPokémon League!\pTake a run at them and knock ’em\nout!
+
+@@ 03E9AD4
+I heard rumors of a child prodigy.
+
+@@ 03E9AF7
+The rumors were true!
+
+@@ 03E9B0D
+So, it was you who beat Giovanni\nof Team Rocket?
+
+@@ 03E9B3E
+Trainers live to seek stronger\nopponents.
+
+@@ 03E9B68
+Oh!\nSo strong!
+
+@@ 03E9B77
+By fighting tough battles, you get\nstronger.
+
+@@ 03E9BA4
+I’ll show you just how good you\nare. Not!
+
+@@ 03E9BCE
+I’m furious!
+
+@@ 03E9BDB
+You showed me just how good\nI was…
+
+@@ 03E9BFE
+Only the chosen can pass here!
+
+@@ 03E9C1D
+I don’t believe it!
+
+@@ 03E9C31
+All trainers here are headed to\nthe Pokémon League.\pDon’t let down your guard.
+
+@@ 03E9C80
+Ray: Together, the two of us are\ndestined for greatness!
+
+@@ 03E9CB9
+Ray: Ludicrous!\nThis can’t be!
+
+@@ 03E9CD8
+Ray: You’ve beaten us.\nGreatness remains elusive…
+
+@@ 03E9D0A
+Ray: Together, the two of us are\nstriving for the pinnacle.\pWe need you to bring two Pokémon\ninto battle with us.
+
+@@ 03E9D7C
+Tyra: We’re trying to become\nchampions together.
+
+@@ 03E9DAD
+Tyra: Oh, but…
+
+@@ 03E9DBC
+Tyra: You’ve taught me that power\ncan be infinite in shape and form.
+
+@@ 03E9E01
+Tyra: You can’t battle with us if\nyou have only one Pokémon.
+
+@@ 03EA02A
+Silph Co. Head office\n1f
+
+@@ 03EA14F
+How did you know\nI was a Rocket?
+
+@@ 03EA170
+I work for both Silph and team\nRocket.
+

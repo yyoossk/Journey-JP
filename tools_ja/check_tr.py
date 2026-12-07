@@ -1,0 +1,79 @@
+# 訳のファイルを確かめる
+#   python3 -I tools_ja/check_tr.py tr/ja/jo_001.txt …（なしなら tr/ja/*.txt 全部）
+# 調べること：原文の @@ が全部あるか・使えない文字・1行 25 文字・制御コードが原文と同じか
+import os, sys, re, glob
+HERE = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, HERE)
+from charmap import enc
+
+ROOT = os.path.join(HERE, '..')
+MAXW = 25
+NAMEW = {'FD 01': 7, 'FD 06': 7, 'FD 02': 8, 'FD 03': 8, 'FD 04': 8, 'FD 05': 0}
+
+
+def read_tr(path):
+    out, key = {}, None
+    for line in open(path, encoding='utf-8'):
+        line = line.rstrip('\n')
+        if line.startswith('@@ '):
+            key = line[3:].strip()
+        elif key is not None and line.strip():
+            out[key] = line
+            key = None
+    return out
+
+
+def width(line):
+    w = 0
+    for tok in re.findall(r'\{[^}]*\}|.', line):
+        if tok.startswith('{'):
+            w += NAMEW.get(tok[1:6], 0) if tok.startswith('{FD') else 0
+        else:
+            w += 1
+    return w
+
+
+def codes(s):
+    return sorted(re.findall(r'\{[^}]*\}', s))
+
+
+def check(path):
+    src = read_tr(os.path.join(ROOT, 'tr', 'src', os.path.basename(path)))
+    ja = read_tr(path)
+    errs = []
+    for k in src:
+        if k not in ja:
+            errs.append('%s 訳がない' % k)
+    for k, j in ja.items():
+        if k not in src:
+            errs.append('%s 原文にない場所' % k)
+            continue
+        if j.strip() == '-':
+            continue
+        try:
+            enc(j)
+        except Exception as e:
+            errs.append('%s %s' % (k, e))
+            continue
+        if re.search(r'[一-鿿、。％〜（）＆]', j):
+            errs.append('%s 使えない文字' % k)
+        if codes(j) != codes(src[k]):
+            errs.append('%s 制御コードがちがう %s / 原文 %s' % (k, codes(j), codes(src[k])))
+        pages = re.split(r'\\p', j)
+        for pg in pages:
+            for ln in re.split(r'\\[nl]', pg):
+                if width(ln) > MAXW:
+                    errs.append('%s 長い行(%d): %s' % (k, width(ln), ln))
+    return errs, len(ja), len(src)
+
+
+if __name__ == '__main__':
+    paths = sys.argv[1:] or sorted(glob.glob(os.path.join(ROOT, 'tr', 'ja', '*.txt')))
+    bad = 0
+    for p in paths:
+        errs, n, m = check(p)
+        print('%s：%d/%d 件、問題 %d' % (os.path.basename(p), n, m, len(errs)))
+        for e in errs[:200]:
+            print('  ', e)
+        bad += len(errs)
+    sys.exit(1 if bad else 0)

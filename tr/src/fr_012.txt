@@ -1,0 +1,321 @@
+@@ 041017C
+Yawn!\pWhen Jigglypuff sings, Pokémon get\ndrowsy…\p…Me, too…\nSnore…
+
+@@ 04101BE
+I really want a Pikachu, so I’m\ntrading my Clefairy for one.
+
+@@ 04101FB
+I’m trading Pokémon with that kid\nthere.\pI had two Pikachu, so I figured\nI might as well trade one.
+
+@@ 041030F
+A Pokémon becomes easier to \ncatch if it has a status problem.\pSleep, poison, burn, or paralysis…\nThose are all effective.\pBut catching Pokémon is never\na sure thing!
+
+@@ 0410549
+Now then…\pWhich of the eight badges should\nI describe?
+
+@@ 0410580
+Come visit me anytime you wish.
+
+@@ 0410D73
+Have you heard about Bill?\pEveryone calls him a pokémaniac!\pI think people are just jealous of\nBill, though.\pWho wouldn’t want to boast about\ntheir Pokémon?
+
+@@ 0410E10
+Bill has lots of Pokémon!\nHe collects rare ones, too!
+
+@@ 0410E46
+Why don’t you go upstairs and try\ntrading Pokémon with your friends?\pYou could get a lot more variety\nby trading.\pThe Pokémon you get in trades grow\nquickly, too.
+
+@@ 041126D
+You better make room for this!
+
+@@ 0411315
+What? You?\nI’m more than good enough for you!\pMisty won’t have to be bothered.
+
+@@ 0411364
+You overwhelmed me!
+
+@@ 0411378
+You have to face other trainers\nto see how good you really are.
+
+@@ 04113B8
+Splash!\pI’m first up!\nLet’s do it!
+
+@@ 04113DB
+That can’t be!
+
+@@ 04113EA
+Misty is a trainer who’s going to\nkeep improving.\pShe won’t lose to someone like you!
+
+@@ 0411440
+Yo!\nChamp in the making!\pLet me give you some advice!\pThe leader, Misty, is a pro who\nuses water-type Pokémon.\pYou can drain all their water with\ngrass-type Pokémon.\pOr, you might use electric-type\nPokémon and zap them!
+
+@@ 041151C
+You beat Misty!\nSee, what’d I tell ya?\pYou and me, kid, we make a pretty\ndarn-good team!
+
+@@ 0411575
+Cerulean Pokémon Gym\nleader: Misty\pWinning trainers:\n{FD 06}
+
+@@ 04115AD
+Cerulean Pokémon Gym\nleader: Misty\pWinning trainers:\n{FD 06}, {FD 01}
+
+@@ 04119EF
+Sorry!\nYou can’t afford it!
+
+@@ 0411A0B
+Oh, that’s…\pA {FC 01 04}{FC 03 05}bike voucher{FC 1D}!\pOkay!\nHere you go!
+
+@@ 0411A42
+{FD 01} exchanged the\nbike voucher for a bicycle.
+
+@@ 0411A6F
+Thank you!\nCome back again sometime!
+
+@@ 0411A94
+How do you like your new bicycle?\nDo you like how it rides?\pYou can take it out on cycling\nroad and even into caves!
+
+@@ 0411B09
+You better make room for your\nbicycle!
+
+@@ 0411B30
+A plain city bike is good enough\nfor me.\pAfter all, you can’t put a shopping\nbasket on a mountain bike.
+
+@@ 0411B98
+These bikes are cool, but they’re\nway expensive!
+
+@@ 0411BC9
+Wow.\nYour bike is really cool!
+
+@@ 0411C0E
+A shiny new bicycle!
+
+@@ 0411D33
+Do you know about rare candy?\nThey don’t sell it in shops.\pI think it makes Pokémon grow\nvery quickly all of a sudden.
+
+@@ 0411F4D
+Ah!\nA new news report!\pHmm…\pI see!\nThat was quite informative!\pI applaud you for taking interest\nin the news at your young age.\pAs my thanks for sharing the news\nwith me, I want you to have this.
+
+@@ 0412011
+Oh, oh!\nTh-this news report!\pHmm…\pAmazing!\nWhat an incredible piece of news!\pI haven’t seen a news story this\nincredible in too long a time!\pThanks for sharing this fantastic\nnews. Have a bunch of berries!
+
+@@ 04120DF
+It seems such a shame to not share\nthis news with other folks…\pI wish I could tell someone…\nLet others know the news…
+
+@@ 0412155
+Ah, you’ve spread the news for me?\pGood news becomes worthwhile when\nall sorts of people share it.\pAs my thanks for your spreading\nthe news, take this!
+
+@@ 04121ED
+You’ve spread the news some more?\nMagnificent!\pThat piece of news must be\ndelighted to be passed around so.\pYes, indeed!\pConsider this a show of\nappreciation from me and the news.\pI’ll give you more berries than\nI usually do.
+
+@@ 04122CF
+I’m quite enjoying myself with all\nsorts of news.\pYes, I am satisfied!\nI won’t be bored for a while.
+
+@@ 0412334
+Hm? Your berry pouch is full.\nMy gift remains ungiven, then.
+
+@@ 04125E2
+No thanks
+
+@@ 04127D0
+I saw Cubone’s mother trying to\nescape from Team Rocket.\pShe was killed trying to get away…
+
+@@ 041282C
+You know how the Cubone species\nwears skulls, right?\pPeople will pay a lot for one.
+
+@@ 04129EE
+That’s odd, Mr. Fuji isn’t here.\nWhere’d he go?
+
+@@ 0412A1E
+Mr. Fuji had been praying alone\nfor Cubone’s mother.
+
+@@ 0412A53
+This is really Mr. Fuji’s house.\pHe’s really kind.\pHe looks after abandoned and\norphaned Pokémon.
+
+@@ 0412AB5
+It’s so warm!\nPokémon are so nice to hug.
+
+@@ 0412B00
+Mr. Fuji: {FD 01}…\pYour Pokédex quest is one that\nrequires strong dedication.\pWithout deep love for Pokémon,\nyour quest may fail.\pI’m not sure if this will help you,\nbut I’d like you to have it.
+
+@@ 0412BBE
+{FD 01} received a Poké flute\nfrom Mr. Fuji.
+
+@@ 0412BE6
+Upon hearing the Poké flute,\nsleeping Pokémon will spring awake.\pTry using it on Pokémon that are\nsleeping obstacles.
+
+@@ 0412C5C
+You must make room for this!
+
+@@ 0412C79
+Mr. Fuji: Has my Poké flute\nhelped you?
+
+@@ 0412CA1
+Pokémon fan magazine\nmonthly grand prize drawing!\pThe application form is…\pGone! It’s been clipped out.\nSomeone must have applied already.
+
+@@ 0412D2C
+Pokémon magazines line the shelf.\pPokémon insider…\pPokémon fan…
+
+@@ 0412E1C
+The ghost of Pokémon Tower is\ngone!\pSomeone must have soothed its\nrestless spirit!
+
+@@ 04135BA
+Attack
+
+@@ 04135C1
+Defense
+
+@@ 04135D9
+Speed
+
+@@ 04135DF
+Cancel
+
+@@ 0413719
+Did you buy some revives?\nThey revive any fainted Pokémon!
+
+@@ 0413754
+Sometimes, a trainer duo will\nchallenge you with two Pokémon\lat the same time.\pIf that happens, you have to send\nout two Pokémon to battle, too.
+
+@@ 0413A0A
+Grand! I like your style.\nI think we can be friends.\pTake this and fish, young friend!
+
+@@ 0413A61
+{FD 01} received an old rod from\nthe fishing guru.
+
+@@ 0413A8F
+Fishing is a way of life!\nIt is like the finest poetry.\pFrom the seas to rivers, go out\nand land the big one, my friend.
+
+@@ 0413B08
+Oh…\nThat’s so disappointing…
+
+@@ 0413B25
+Hello there, {FD 01}!\pHow are the fish biting?
+
+@@ 0413B4F
+Oh, no!\pI had a nice gift for you, but you\nhave no room for it!
+
+@@ 0413E0C
+My Pokémon was poisoned!\nIt fainted while we were walking!
+
+@@ 0413E47
+It is true that a higher-level\nPokémon will be more powerful…\pBut, all Pokémon will have weak\npoints against specific types.\pSo, there appears to be no\nuniversally strong Pokémon.
+
+@@ 04142D4
+Humph!\pMy Pikachu is twice as cute as\nthat one!
+
+@@ 0414304
+I just adore my Seel!\nIt’s so lovable!\pIt squeals, “kyuuuh,” when I\nhug it!
+
+@@ 0414350
+Oh, dear!\pMy Seel is far more attractive.\nBy double, I would say.
+
+@@ 04143B6
+I chair the Pokémon fan club!\pI raise more than a hundred\nPokémon!\pI’m very fussy when it comes to\nPokémon! I surely am!\pSo…\pDid you come visit to hear about\nmy Pokémon?
+
+@@ 0414460
+Good!\nThen listen up!\pMy favorite Rapidash…\pIt’s…Cute…Lovely…Smart… \nPlus…Amazing…You think so?…\lOh yes…It’s…Stunning…\lKindly…Love it!\pHug it…When…Sleeping…Warm\nand cuddly…Spectacular…\lRavishing…\l…Oops! Look at the time!\lI kept you too long!\pThanks for hearing me out!\nI want you to have this!
+
+@@ 0414586
+{FD 01} received a bike voucher\nfrom the chairman.
+
+@@ 04145B4
+Take that {FC 01 04}{FC 03 05}bike voucher{FC 1D} to the\nbike shop in Cerulean City.\pExchange that for a bicycle\nfree of charge!\pDon’t worry, my favorite Fearow\nwill fly me anywhere I need to go.\pSo, I have no need for a bicycle.\pI hope you like cycling!
+
+@@ 04146A0
+Oh. Come back when you want to\nhear my story!
+
+@@ 04146CE
+Hello, {FD 01}!\pDid you come see me about my\nPokémon again?\pNo?\nToo bad!
+
+@@ 0414712
+Make room for this!
+
+@@ 0414726
+Our chairman is very vocal about\nPokémon.
+
+@@ 0414750
+Let’s all listen politely to other\ntrainers!
+
+@@ 041477D
+If someone brags, brag right back!
+
+@@ 04147A0
+Our chairman really does adore his\nPokémon.\pBut the person who is most liked by\nPokémon is Daisy, I think.
+
+@@ 041497E
+I think Pokémon can be good or\nbad. It depends on the trainer.
+
+@@ 0414F45
+A little word of advice, kid!\pElectricity is sure powerful!\pBut, it’s useless against ground-\ntype Pokémon!
+
+@@ 0415093
+Yo, kid, make room in your bag!
+
+@@ 0415140
+When I was in the army, Lt. Surge\nwas my strict co.\pHe was a hard taskmaster.
+
+@@ 041518E
+Stop!\nYou’re very good!
+
+@@ 04151A6
+It’s not easy opening that door.\pLt. Surge was always famous for\nhis cautious nature in the army.
+
+@@ 0415208
+I’m a lightweight, but I’m good\nwith electricity!\pThat’s why I joined this gym.
+
+@@ 0415258
+Fried!
+
+@@ 041525F
+Okay, I’ll talk!\pLt. Surge said he hid door\nswitches inside something.
+
+@@ 04152A6
+This is no place for kids!\nNot even if you’re good!
+
+@@ 04152DA
+Wow!\nSurprised me!
+
+@@ 04152ED
+Lt. Surge installed the traps in\nthe gym himself.\pHe set up double locks everywhere.\nLet me give you a hint.\pWhen you open the first lock, the\nsecond lock is right next to it.
+
+@@ 041539D
+Yo!\nChamp in the making!\pLt. Surge has a nickname.\pPeople refer to him as the\nlightning american!\pHe’s an expert on electric\nPokémon.\pBird/water-type Pokémon match\npoorly against the electric type.\pBeware of paralysis, too.\pLt. Surge is very cautious.\pHe’s locked himself in, so it won’t\nbe easy getting to him.
+
+@@ 04154D5
+Whew!\nThat match was electric!
+
+@@ 04154F4
+Vermilion Pokémon Gym\nleader: Lt. Surge\pWinning trainers:\n{FD 06}
+
+@@ 0415531
+Vermilion Pokémon Gym\nleader: Lt. Surge\pWinning trainers:\n{FD 06}, {FD 01}
+
+@@ 0415572
+Nope!\nThere’s only trash here.
+
+@@ 0415591
+Hey! There’s a switch under the\ntrash! Turn it on!\pThe first electric lock opened!
+
+@@ 04155E4
+The second electric lock opened!\nThe motorized door opened!
+
+@@ 0415620
+Nope!\nThere’s only trash here.\pHey!\nThe electric locks were reset!
+
+@@ 04159CF
+Dear pippi,\nI hope to see you soon.\pI heard Saffron has problems with\nTeam Rocket.\pVermilion appears to be safe.
+
+@@ 0415A40
+I want to exchange mail with all\nsorts of people.\pI send my Pidgey to a union room\nto exchange mail for me.
+
+@@ 0415CB8
+For long outings, you should buy\nrevive.
+
+@@ 0415D64
+We have a customer, Lance, who\noccasionally comes.\pHe always buys capes.\pI wonder… Does he have many\nidentical capes at home?
+
+@@ 0415F71
+All right!\pMy buddy’s going to trade me his\nKangaskhan for my Haunter!
+
+@@ 0415FB8
+Come on, Haunter!\pI love Haunter!\nI collect them!\pHuh?\pHaunter turned into a different\nPokémon while being traded!
+

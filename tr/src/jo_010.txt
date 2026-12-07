@@ -1,0 +1,1074 @@
+@@ 04F7279
+Mushrooms grow back, you know.\nI’ll keep searching around here.
+
+@@ 04F72B9
+I rested on the sandbar, so\nI’m full of energy!\pWant to battle?
+
+@@ 04F72F9
+The switches open and close the\ndoors. I keep forgetting which.
+
+@@ 04F7DC9
+Did you find out what’s beyond\nthe horizon?\pCare to tell me after a battle?
+
+@@ 04F7E15
+Still a rebel!\nAnd you’re still in my way!\pWill you fight for your beliefs?
+
+@@ 04F7E61
+You want to know if the fish are\nbiting today?\pCare to battle and find out?
+
+@@ 04F7EAD
+My birds rested up.\nThey can fly me back now!\pBefore we go, want to battle?
+
+@@ 04F7EF9
+Watch out for live wires!\pOh, it’s the spark plug kid.\nWant to spark again?
+
+@@ 04F7F45
+I’ve refined my strategy since\nyou beat me!\pAre you informed enough to win?
+
+@@ 04F7F91
+I didn’t curse you last time…\pSo I’ll battle you properly.\nWill you accept?
+
+@@ 04F7FDD
+Only the chosen can pass here.\nYou passed once.\pCan you pass a second time?
+
+@@ 04F8029
+Brr! The wind from that cave\nis colder than ever!\pWill a battle warm me up?
+
+@@ 04F8075
+My Cloyster has kept my pearls\nsafe!\pWill you be careful with it this\ntime?
+
+@@ 04F8310
+FIGHT!
+
+@@ 04F9074
+BAIT
+
+@@ 04F9850
+I’ve still never won…\pBut today might be different!\nWill you battle me?
+
+@@ 04F9898
+You still have Pokémon with you!\pThis time, you’re mine!\nAre you ready?
+
+@@ 04F98E0
+Kurukkoo!\nMy birdcall got even better!\pDid you like it? Care to battle?
+
+@@ 04F9928
+I made new sandwiches for my\npicnic today!\pWant to battle before lunch?
+
+@@ 04F9970
+I’m all stretched out and\nready to swim.\pBut first, how about a battle?
+
+@@ 04F99B8
+Don’t worry, nothing strange will\nhappen this time!\pWill you battle me?
+
+@@ 04F9A00
+I checked every grassy area\nand found new Pokémon!\pWant to battle them?
+
+@@ 04F9A48
+I still love swimming!\nDo you love it yet?\pWant to battle in the water?
+
+@@ 04F9A90
+My Voltorb’s all charged up!\pWant to see if it can shock you\nthis time?
+
+@@ 04F9AD8
+You still have that Pokédex?\nHow full is it now?\pShow me with a battle?
+
+@@ 04F9B20
+Oh, it’s the little cutie!\nStill like a darling Pokémon!\pShall we play?
+
+@@ 04FB280
+BALL!
+
+@@ 04FB74B
+{FD 0F}’s {FD 16} is reacting to {FD 35}’s Mega bracelet!
+
+@@ 04FBE15
+Her adventure is about to begin!
+
+@@ 04FBE3C
+Onyx
+
+@@ 04FBE46
+Wait!\nTake this TM with you as well.
+
+@@ 04FBE6B
+You’ve got real voltage, kid!\nTake this TM, too!
+
+@@ 04FBE9C
+Are you ready to set off?
+
+@@ 04FBEB6
+{FD 03} contains\n{FD 02}.\pTeach it to your team and shock\nthe competition!
+
+@@ 04FBEF7
+Wait!\nAccept this Mega Stone.\pIt is the hidden power my partner\nused against you. Master it!
+
+@@ 04FBF54
+Something went wrong…
+
+@@ 04FBF6A
+Your Bag has no room.\nMake space for this Mega Stone.
+
+@@ 04FBFA0
+Oh, your Bag appears to be full.\nPlease make room for this TM.
+
+@@ 04FBFDF
+Confirm your trainer’s look.
+
+@@ 04FBFFC
+Style
+
+@@ 04FC002
+Your strength continues to grow.\nPlease, take this TM.
+
+@@ 04FC043
+Leaf, a girl from Pallet Town.
+
+@@ 04FC073
+CATCH100
+
+@@ 04FC07C
+Look forward to a future update!
+
+@@ 04FC09D
+\pAchievements are now\n{FC 01 04}permanently disabled{FC 01 02}.
+
+@@ 04FC0CF
+Um… wait!\nPlease take this Mega Stone!\pMy Pokémon used it in our battle,\nand it wants you to have it.
+
+@@ 04FC135
+{FD 03} contains\n{FD 02}.\pI am sure it will suit your\nPokémon wonderfully.
+
+@@ 04FC17C
+Choose your outfit style.
+
+@@ 04FC196
+I see. Train well, and return\nwhen your will is ready.
+
+@@ 04FC1CD
+{FD 03} contains\n{FD 02}.\pI think your Pokémon will really\nlike it!
+
+@@ 04FC207
+Hold it! Take this Mega Stone!\pIt’s what fired up my partner\njust now. Go make it blaze!
+
+@@ 04FC260
+Hey, you’ve earned this!\nTake another favorite TM of mine!
+
+@@ 04FC2A1
+Take these as well.\nA ninja uses every advantage.
+
+@@ 04FC2D3
+Lucas
+
+@@ 04FC2D9
+Red, a boy from Pallet Town.
+
+@@ 04FC2F6
+Kris
+
+@@ 04FC2FB
+Here, take these, kid!\nKeep your team charged up!
+
+@@ 04FC32D
+You have grown so much.\nPlease, take this TM with you.
+
+@@ 04FC364
+I see… Then our battle will wait\nfor another time.
+
+@@ 04FC397
+Take these, too.\nThey’ll sharpen your team’s edge.
+
+@@ 04FC3CA
+Skin
+
+@@ 04FC3CF
+Whoa, your Bag is packed, kid!\nMake room for this TM!
+
+@@ 04FC433
+Please take these as well.\nA token of a lovely match.
+
+@@ 04FC46F
+MEGASTONES
+
+@@ 04FC47A
+Tutor & Cap Items
+
+@@ 04FC493
+Oh, that’s okay…\nCome talk to me anytime!
+
+@@ 04FC4BD
+Your Bag is full!\nClear space for this technique.
+
+@@ 04FC4FA
+{FD 02} activated!\nYour party heals after every battle!
+
+@@ 04FC52D
+Or are you a girl?
+
+@@ 04FC540
+Oh, and take these!\nThey’ll give your moves a boost!
+
+@@ 04FC575
+Beige
+
+@@ 04FC57B
+Gender
+
+@@ 04FC582
+Your Bag is full.\nMake room for this TM.
+
+@@ 04FC5B5
+{FD 03} contains\n{FD 02}.\pIt will serve a trainer of your\ncaliber well.
+
+@@ 04FC5F3
+So this is you?\nYour journey begins!
+
+@@ 04FC618
+{FD 02} activated!\nRARE CANDIES placed in the BAG!
+
+@@ 04FC64F
+Oh, your Bag is full.\nPlease make room for this stone.
+
+@@ 04FC689
+{FD 02} activated!\nAll Poké Radar POKéMON are visible!
+
+@@ 04FC6BB
+{FD 02} was turned OFF.
+
+@@ 04FC6CE
+Oh, and please take these!\nI found them for you.
+
+@@ 04FC704
+Wait! Take this Mega Stone!\pMy partner used it against you,\nand you totally earned it!
+
+@@ 04FC75B
+Your Bag is packed tight!\nMake room for this TM!
+
+@@ 04FC78C
+Take these.\nThey will amplify your power.
+
+@@ 04FC7B6
+TUTORCAPS
+
+@@ 04FC7C0
+Oh, your Bag is full…\nMake room for this Mega Stone!
+
+@@ 04FC7FB
+This trainer can’t join you yet.
+
+@@ 04FC81C
+There is no room left in the BAG!
+
+@@ 04FC83E
+Hah! That was a scorching match!\nHere, take this TM, too!
+
+@@ 04FC878
+Please, wait a moment.\nI would like you to have this.\pIt is the Mega Stone my partner\nheld in our battle.
+
+@@ 04FC8F5
+There is no room left in the TM CASE!
+
+@@ 04FC91B
+His adventure is about to begin!
+
+@@ 04FC93C
+BOTTLE CAPS, HEART SCALES, and\nMUSHROOMS are now infinite!
+
+@@ 04FC977
+You and your Pokémon are so strong!\nUm… please take this TM, too!
+
+@@ 04FC9B9
+ to set off.
+
+@@ 04FC9C6
+Hilda
+
+@@ 04FC9CC
+Your Bag is full!\nMake room for this Mega Stone!
+
+@@ 04FC9FD
+Choose your skin tone.
+
+@@ 04FCA14
+Hold up, kid!\nTake this Mega Stone!\pIt gave my partner serious juice.\nNow it’s yours, soldier!
+
+@@ 04FCA73
+ can’t join you yet.
+
+@@ 04FCA88
+Nate
+
+@@ 04FCA8D
+Every MEGA STONE was placed\nin your BAG!
+
+@@ 04FCABB
+Free Evolution
+
+@@ 04FCACF
+Your Bag is full.\nMake room for this Mega Stone.
+
+@@ 04FCB31
+{FD 02} activated!\nYour money will never run out!
+
+@@ 04FCB5E
+Aw, come on! Don’t tell me you’re\nafraid of getting wet!
+
+@@ 04FCB97
+Here, take these, too!\nAdd a little extra spark!
+
+@@ 04FCBC8
+{FD 02} activated!\nSelect Evolve in the PARTY menu!
+
+@@ 04FCBF7
+POKERADAR
+
+@@ 04FCC01
+Fwahaha! You have mastered much.\nTake this secret technique, too!
+
+@@ 04FCC43
+Amethyst
+
+@@ 04FCC4C
+No room in your Bag!\nClear space for this Mega Stone!
+
+@@ 04FCC82
+Infinite Money
+
+@@ 04FCC91
+ALLTMS
+
+@@ 04FCC98
+Humph! A wise ninja knows when\nto bide his time.
+
+@@ 04FCCC9
+AUTOHEAL
+
+@@ 04FDD7D
+Training
+
+@@ 04FE287
+SE-SWITCH
+
+@@ 04FE291
+MUS-MT-CHIMNEY
+
+@@ 04FE2A0
+SE-M-STAT-INCREASE
+
+@@ 04FE2B3
+SE-M-VITAL-THROW
+
+@@ 04FE2C4
+MUS-FALLARBOR
+
+@@ 04FE2D2
+SE-M-TAKE-DOWN
+
+@@ 04FE2E1
+SE-M-BUBBLE-BEAM2
+
+@@ 04FE2F3
+SE-M-PSYBEAM
+
+@@ 04FE300
+SE-M-FLAME-WHEEL2
+
+@@ 04FE312
+SE-SUDOWOODO-SHAKE
+
+@@ 04FE325
+SE-M-STAT-DECREASE
+
+@@ 04FE338
+SE-TRUCK-DOOR
+
+@@ 04FE346
+SE-BALL-TRAY-ENTER
+
+@@ 04FE359
+MUS-BIRCH-LAB
+
+@@ 04FE367
+Quantity:
+
+@@ 04FE371
+SE-PC-OFF
+
+@@ 04FE37B
+SE-ROULETTE-BALL
+
+@@ 04FE3A9
+MUS-AQUA-MAGMA-HIDEOUT
+
+@@ 04FE3C0
+MUS-RG-ROUTE1
+
+@@ 04FE3CE
+MUS-RG-ROUTE3
+
+@@ 04FE3DC
+SE-M-BARRIER
+
+@@ 04FE3E9
+MUS-RG-FOLLOW-ME
+
+@@ 04FE3FA
+SE-ITEMFINDER
+
+@@ 04FE408
+MUS-ENCOUNTER-AQUA
+
+@@ 04FE41B
+MUS-RG-SS-ANNE
+
+@@ 04FE42A
+SE-LOW-HEALTH
+
+@@ 04FE438
+MUS-RG-PHOTO
+
+@@ 04FE445
+SE-M-PAY-DAY
+
+@@ 04FE452
+MUS-RG-VS-MEWTWO
+
+@@ 04FE463
+SE-M-WATERFALL
+
+@@ 04FE472
+MUS-SCHOOL
+
+@@ 04FE47D
+MUS-RG-PALLET
+
+@@ 04FE48B
+SE-M-WHIRLPOOL
+
+@@ 04FE49A
+SE-M-REFLECT
+
+@@ 04FE4AE
+SE-M-MINIMIZE
+
+@@ 04FE4BC
+MUS-RG-POKE-FLUTE
+
+@@ 04FE4CE
+MUS-B-FRONTIER
+
+@@ 04FE4DD
+MUS-ENCOUNTER-INTENSE
+
+@@ 04FE4F3
+SE-LAVARIDGE-FALL-WARP
+
+@@ 04FE50A
+SE-TRUCK-STOP
+
+@@ 04FE518
+MUS-B-DOME-LOBBY
+
+@@ 04FE529
+SE-M-TEETER-DANCE
+
+@@ 04FE53B
+SE-M-JUMP-KICK
+
+@@ 04FE54A
+SE-BOO
+
+@@ 04FE551
+MUS-LEVEL-UP
+
+@@ 04FE55E
+SE-M-SAND-ATTACK
+
+@@ 04FE56F
+SE-M-EXPLOSION
+
+@@ 04FE57E
+MUS-RG-NEW-GAME-EXIT
+
+@@ 04FE593
+SE-M-PERISH-SONG
+
+@@ 04FE5A4
+SE-M-CONFUSE-RAY
+
+@@ 04FE5B5
+SE-BALL-TRADE
+
+@@ 04FE5C3
+MUS-VICTORY-GYM-LEADER
+
+@@ 04FE5DA
+MUS-RUSTBORO
+
+@@ 04FE5E7
+MUS-RG-BERRY-PICK
+
+@@ 04FE602
+MUS-ABNORMAL-WEATHER
+
+@@ 04FE617
+MUS-RG-TEACHY-TV-MENU
+
+@@ 04FE62D
+SE-M-GUST2
+
+@@ 04FE638
+SE-SELECT
+
+@@ 04FE642
+SE-M-BLIZZARD
+
+@@ 04FE650
+SE-NOT-EFFECTIVE
+
+@@ 04FE661
+MUS-HEAL
+
+@@ 04FE66A
+SE-M-LEER
+
+@@ 04FE674
+MUS-RG-JIGGLYPUFF
+
+@@ 04FE686
+MUS-AWAKEN-LEGEND
+
+@@ 04FE698
+SE-DEX-SCROLL
+
+@@ 04FE6A6
+SE-CONTEST-ICON-CLEAR
+
+@@ 04FE6BC
+MUS-SOOTOPOLIS
+
+@@ 04FE6CB
+MUS-CONTEST-WINNER
+
+@@ 04FE6DE
+SE-RAIN-STOP
+
+@@ 04FE6EB
+SE-M-SNORE
+
+@@ 04FE6F6
+SE-M-SING
+
+@@ 04FE700
+SE-M-METRONOME
+
+@@ 04FE70F
+SE-M-DIZZY-PUNCH
+
+@@ 04FE720
+MUS-RG-TEACHY-TV-SHOW
+
+@@ 04FE736
+SE-M-GUST
+
+@@ 04FE740
+SE-M-ABSORB-2
+
+@@ 04FE74E
+SE-BRIDGE-WALK
+
+@@ 04FE75D
+MUS-VS-TRAINER
+
+@@ 04FE76C
+MUS-RG-VIRIDIAN-FOREST
+
+@@ 04FE783
+MUS-RG-SEVII-CAVE
+
+@@ 04FE795
+SE-M-SWAGGER
+
+@@ 04FE7A2
+MUS-RG-NEW-GAME-INSTRUCT
+
+@@ 04FE7BB
+SE-M-THUNDERBOLT2
+
+@@ 04FE7CD
+MUS-RG-GAME-CORNER
+
+@@ 04FE7E0
+SE-MUGSHOT
+
+@@ 04FE7EB
+SE-M-HAZE
+
+@@ 04FE7F5
+SE-M-LOCK-ON
+
+@@ 04FE80F
+SE-M-YAWN
+
+@@ 04FE819
+MUS-VICTORY-ROAD
+
+@@ 04FE82A
+SE-DOWNPOUR-STOP
+
+@@ 04FE83B
+MUS-RG-RIVAL-EXIT
+
+@@ 04FE84D
+MUS-OLDALE
+
+@@ 04FE858
+SE-M-COMET-PUNCH
+
+@@ 04FE86E
+SE-RG-SS-ANNE-HORN
+
+@@ 04FE881
+MUS-RG-VERMILLION
+
+@@ 04FE893
+SE-DING-DONG
+
+@@ 04FE8A0
+MUS-RG-NEW-GAME-INTRO
+
+@@ 04FE8B6
+MUS-LILYCOVE
+
+@@ 04FE8C3
+SE-BERRY-BLENDER
+
+@@ 04FE8DF
+SE-M-STRING-SHOT
+
+@@ 04FE8F0
+SE-M-MORNING-SUN
+
+@@ 04FE901
+SE-M-BIND
+
+@@ 04FE912
+SE-M-LICK
+
+@@ 04FE91C
+MUS-RG-ENCOUNTER-BOY
+
+@@ 04FE931
+SE-SUPER-EFFECTIVE
+
+@@ 04FE944
+SE-M-MIST
+
+@@ 04FE94E
+MUS-ENCOUNTER-ELITE-FOUR
+
+@@ 04FE967
+MUS-RG-POKE-CENTER
+
+@@ 04FE97A
+SE-INTRO-BLAST
+
+@@ 04FE989
+SE-M-SWEET-SCENT
+
+@@ 04FE99A
+MUS-RG-CELADON
+
+@@ 04FE9A9
+SE-ICE-STAIRS
+
+@@ 04FE9B7
+SE-M-FLATTER
+
+@@ 04FE9C4
+MUS-HELP
+
+@@ 04FE9CD
+SE-REPEL
+
+@@ 04FE9D6
+MUS-RG-VS-DEOXYS
+
+@@ 04FE9E7
+SE-EXP
+
+@@ 04FE9EE
+SE-M-THUNDER-WAVE
+
+@@ 04FEA00
+SE-CONTEST-MONS-TURN
+
+@@ 04FEA15
+MUS-RG-GAME-FREAK
+
+@@ 04FEA27
+MUS-RG-VS-LEGEND
+
+@@ 04FEA38
+SE-PIN
+
+@@ 04FEA3F
+SE-M-CUT
+
+@@ 04FEA66
+MUS-POKE-MART
+
+@@ 04FEA74
+MUS-ROUTE120
+
+@@ 04FEA81
+MUS-ROUTE122
+
+@@ 04FEA8E
+SE-TRUCK-MOVE
+
+@@ 04FEA9C
+MUS-RG-ENCOUNTER-GIRL
+
+@@ 04FEABD
+SE-ICE-BREAK
+
+@@ 04FEACA
+SE-M-FLAME-WHEEL
+
+@@ 04FEADB
+MUS-RG-CYCLING
+
+@@ 04FEAEA
+MUS-B-FACTORY
+
+@@ 04FEAF8
+MUS-RG-OAK
+
+@@ 04FEB03
+MUS-FOLLOW-ME
+
+@@ 04FEB11
+SE-M-VITAL-THROW2
+
+@@ 04FEB23
+MUS-ROUTE110
+
+@@ 04FEB30
+MUS-ROUTE113
+
+@@ 04FEB3D
+MUS-ROUTE119
+
+@@ 04FEB4A
+SE-LEDGE
+
+@@ 04FEB53
+MUS-CAUGHT
+
+@@ 04FEB5E
+MUS-ENCOUNTER-INTERVIEWER
+
+@@ 04FEB78
+SE-M-POISON-POWDER
+
+@@ 04FEB8B
+MUS-ROUTE104
+
+@@ 04FEB98
+MUS-ROUTE101
+
+@@ 04FEBA5
+SE-THUNDERSTORM-STOP
+
+@@ 04FEBBA
+MUS-RG-INTRO-FIGHT
+
+@@ 04FEBCD
+SE-BALL-BOUNCE-3
+
+@@ 04FEBDE
+SE-BALL-BOUNCE-4
+
+@@ 04FEBEF
+SE-BALL-BOUNCE-1
+
+@@ 04FEC00
+SE-BALL-BOUNCE-2
+
+@@ 04FEC11
+SE-M-DIVE
+
+@@ 04FEC1B
+SE-M-BRICK-BREAK
+
+@@ 04FEC2C
+SE-RG-DOOR
+
+@@ 04FEC37
+MUS-RG-DEX-RATING
+
+@@ 04FEC49
+MUS-RG-PEWTER
+
+@@ 04FEC57
+MUS-RG-UNION-ROOM
+
+@@ 04FEC69
+SE-M-EMBER
+
+@@ 04FEC74
+MUS-RG-SEVII-123
+
+@@ 04FEC85
+MUS-ENCOUNTER-RICH
+
+@@ 04FEC98
+MUS-CAVE-OF-ORIGIN
+
+@@ 04FECAB
+MUS-EVOLUTION
+
+@@ 04FECB9
+MUS-OBTAIN-SYMBOL
+
+@@ 04FECCB
+SE-M-HORN-ATTACK
+
+@@ 04FECDC
+MUS-OCEANIC-MUSEUM
+
+@@ 04FECEF
+SE-M-HAIL
+
+@@ 04FECF9
+MUS-VS-FRONTIER-BRAIN
+
+@@ 04FED0F
+SE-M-SKY-UPPERCUT
+
+@@ 04FED21
+SE-CONTEST-PLACE
+
+@@ 04FED3F
+SE-RG-BALL-CLICK
+
+@@ 04FED50
+MUS-ENCOUNTER-FEMALE
+
+@@ 04FED65
+SE-SHINY
+
+@@ 04FED6E
+MUS-RG-ROUTE11
+
+@@ 04FED7D
+MUS-RG-OAK-LAB
+
+@@ 04FED8C
+SE-EFFECTIVE
+
+@@ 04FED99
+MUS-HALL-OF-FAME-ROOM
+
+@@ 04FEDAF
+SE-M-BITE
+
+@@ 04FEDB9
+SE-PIKE-CURTAIN-OPEN
+
+@@ 04FEDCE
+SE-M-DIG
+
+@@ 04FEDD7
+SE-RG-BAG-CURSOR
+
+@@ 04FEDE8
+MUS-PETALBURG
+
+@@ 04FEDFF
+SE-RG-HELP-CLOSE
+
+@@ 04FEE10
+MUS-RG-ROUTE24
+
+@@ 04FEE1F
+SE-BALL-TRAY-EXIT
+
+@@ 04FEE31
+SE-M-FLAMETHROWER
+
+@@ 04FEE43
+SE-RG-HELP-ERROR
+
+@@ 04FEE54
+MUS-VERDANTURF
+
+@@ 04FEE63
+SE-BALL-THROW
+
+@@ 04FEE71
+SE-BIKE-BELL
+
+@@ 04FEE7E
+MUS-VS-AQUA-MAGMA-LEADER
+
+@@ 04FEE97
+SE-BALL-TRAY-BALL
+
+@@ 04FEEA9
+SE-M-HEAT-WAVE
+
+@@ 04FEEB8
+SE-M-MOONLIGHT
+
+@@ 04FEEC7
+SE-M-SAND-TOMB
+
+@@ 04FEED6
+SE-M-PETAL-DANCE
+
+@@ 04FEEE7
+MUS-RG-NET-CENTER
+
+@@ 04FEEF9
+SE-M-SURF
+
+@@ 04FEF03
+SE-M-SANDSTORM
+
+@@ 04FEF12
+MUS-SLOTS-WIN
+
+@@ 04FEF20
+MUS-RG-VS-TRAINER
+
+@@ 04FEF32
+MUS-UNDERWATER
+
+@@ 04FEF41
+MUS-DESERT
+
+@@ 04FEF4C
+SE-CLICK
+
+@@ 04FEF55
+SE-PUDDLE
+
+@@ 04FEF5F
+MUS-B-PYRAMID-TOP
+
+@@ 04FEF71
+SE-CONTEST-CONDITION-LOSE
+
+@@ 04FEF8B
+MUS-RG-SILPH
+
+@@ 04FEF98
+SE-M-HEAL-BELL
+
+@@ 04FEFA7
+SE-NOTE-C-HIGH
+
+@@ 04FEFB6
+SE-M-SELF-DESTRUCT
+
+@@ 04FEFC9
+SE-M-SCREECH
+
+@@ 04FEFD6
+MUS-RG-VS-WILD
+
+@@ 04FEFE5
+SE-BALLOON-RED
+
+@@ 04FEFF4
+MUS-ENCOUNTER-GIRL
+
+@@ 04FF007
+MUS-OBTAIN-BERRY
+
+@@ 04FF018
+SE-M-TAIL-WHIP
+
+@@ 04FF027
+SE-RG-BAG-POCKET
+
+@@ 04FF038
+SE-M-SWIFT
+
+@@ 04FF043
+SE-FAILURE
+
+@@ 04FF059
+MUS-RG-VS-CHAMPION
+
+@@ 04FF06C
+SE-M-RAZOR-WIND2
+
+@@ 04FF07D
+MUS-ENCOUNTER-MAY
+
+@@ 04FF08F
+SE-ARENA-TIMEUP1
+
+@@ 04FF0A0
+SE-ARENA-TIMEUP2
+
+@@ 04FF0B1
+SE-TAILLOW-WING-FLAP
+
+@@ 04FF0C6
+MUS-ENCOUNTER-SWIMMER
+
+@@ 04FF0DC
+MUS-RG-ENCOUNTER-RIVAL
+
+@@ 04FF0F3
+SE-WARP-IN
+
+@@ 04FF0FE
+MUS-VICTORY-AQUA-MAGMA
+
+@@ 04FF115
+SE-M-REVERSAL
+
+@@ 04FF123
+SE-M-HEADBUTT
+
+@@ 04FF131
+SE-M-MEGA-KICK
+
+@@ 04FF140
+SE-M-WING-ATTACK
+
+@@ 04FF151
+SE-ORB
+
+@@ 04FF158
+MUS-RG-GYM
+
+@@ 04FF163
+MUS-RG-OBTAIN-KEY-ITEM
+
+@@ 04FF17A
+SE-M-SWORDS-DANCE
+
+@@ 04FF18C
+SE-M-TWISTER
+
+@@ 04FF199
+MUS-VS-MEW
+
+@@ 04FF1A4
+MUS-B-PIKE
+
+@@ 04FF1AF
+SE-M-SACRED-FIRE2
+
+@@ 04FF1C1
+SE-GLASS-FLUTE
+
+@@ 04FF1D0
+SE-M-SACRED-FIRE
+

@@ -1,0 +1,882 @@
+@@ 0E1B99C
+{FD 02} feels something and is\nhowling!
+
+@@ 0E1B9C0
+Your Pokémon stumbled and nearly\nfell!
+
+@@ 0E1B9E8
+{FD 02} is peering down.
+
+@@ 0E1B9FC
+{FD 02} doesn’t seem to be used\nto its own name yet.
+
+@@ 0E1BA2C
+{FD 02} bumped into you!
+
+@@ 0E1BA40
+{FD 02} is in danger of falling\nover!
+
+@@ 0E1BA64
+{FD 02} is keeping close to your\nfeet.
+
+@@ 0E1BA88
+{FD 02} got closer to you.
+
+@@ 0E1BAA0
+{FD 02} is regarding you with\nadoration!
+
+@@ 0E1BAC4
+Ah! {FD 02} cuddles you!
+
+@@ 0E1BAD8
+{FD 02} blushes.
+
+@@ 0E1BAE4
+{FD 02} is rubbing against your\nlegs!
+
+@@ 0E1BB08
+Woah! {FD 02} is suddenly\nplayful!
+
+@@ 0E1BB28
+Woah! {FD 02} suddenly hugged\nyou!
+
+@@ 0E1BB48
+{FD 02} cheeks are becoming\nrosy!
+
+@@ 0E1BB68
+{FD 02} suddenly started walking\ncloser!
+
+@@ 0E1BB8C
+{FD 02} is staring straight into\nyour eyes.
+
+@@ 0E1BBB4
+{FD 02} is looking at your\nfootprints.
+
+@@ 0E1BBD8
+{FD 02} seems a bit nervous…
+
+@@ 0E1BBF0
+{FD 02} faced this way and\nnodded.
+
+@@ 0E1BC10
+{FD 02} is concentrating.
+
+@@ 0E1BC28
+{FD 02} focused with a sharp\ngaze!
+
+@@ 0E1BC48
+Your Pokémon is staring intently at\nnothing.
+
+@@ 0E1BC78
+{FD 02} is sniffing at the\nground.
+
+@@ 0E1BC98
+{FD 02} is staring into the\ndepths.
+
+@@ 0E1BCB8
+{FD 02} is focusing its\nattention on you.
+
+@@ 0E1BCE0
+{FD 02} is staring intently at\nyour face.
+
+@@ 0E1BD08
+{FD 02} is staring steadfastly\nat your face.
+
+@@ 0E1BD30
+{FD 02} is relaxing comfortably.
+
+@@ 0E1BD4C
+{FD 02} yawned very loudly!
+
+@@ 0E1BD64
+{FD 02} is looking around\nabsentmindedly.
+
+@@ 0E1BD8C
+{FD 02} seems to be wandering\naround.
+
+@@ 0E1BDB0
+{FD 02} is somehow fighting off\nsleep…
+
+@@ 0E1BDE8
+{FD 02} is surveying the area.
+
+@@ 0E1BE04
+{FD 02} is looking down\nsteadily.
+
+@@ 0E1BE24
+{FD 02} cried out.
+
+@@ 0E1BE34
+Your Pokémon turned to face the\nother way, showing a defiant face.
+
+@@ 0E1BE78
+{FD 02} seems to be angry for\nsome reason.
+
+@@ 0E1BEA0
+{FD 02} is making a face like\nit’s angry!
+
+@@ 0E1BEC8
+{FD 02} let out a roar!
+
+@@ 0E1BEDC
+{FD 02} is taking shelter in the\ngrass from the rain.
+
+@@ 0E1BF10
+…Your Pokémon seems a little\ncold.
+
+@@ 0E1BF34
+{FD 02} is making an unhappy\nface.
+
+@@ 0E1BF54
+{FD 02} seems unhappy somehow…
+
+@@ 0E1BF70
+{FD 02} is nervous.
+
+@@ 0E1BF80
+{FD 02} is trying very hard to\nkeep up with you…
+
+@@ 0E1BFAC
+{FD 02} seems to be about to\nfall over!
+
+@@ 0E1BFD0
+{FD 02} is going to fall down!\n
+
+@@ 0E1BFEC
+{FD 02} is not happy.
+
+@@ 0E1C000
+{FD 02} seems a little tired.
+
+@@ 0E1C01C
+{FD 02} is stepping on your\nfeet!
+
+@@ 0E1C03C
+{FD 02} is dizzy.
+
+@@ 0E1C04C
+{FD 02} looked off into the\ndistance and barked!
+
+@@ 0E1C078
+{FD 02} is on the lookout!
+
+@@ 0E1C090
+{FD 02} is staring intently into\nthe distance.
+
+@@ 0E1C0BC
+{FD 02} is very eager.
+
+@@ 0E1C0D0
+{FD 02} danced a wonderful\ndance!
+
+@@ 0E1C0F0
+{FD 02} let out a battle cry.
+
+@@ 0E1C10C
+{FD 02} is gazing around\nrestlessly.
+
+@@ 0E1C12C
+{FD 02} is looking this way and\nsmiling.
+
+@@ 0E1C150
+Your Pokémon is looking around\nrestlessly.
+
+@@ 0E1C17C
+Your Pokémon yawned loudly!
+
+@@ 0E1C198
+{FD 02} is wandering around.
+
+@@ 0E1C1B0
+{FD 02} is staring patiently at\nnothing at all.
+
+@@ 0E1C1DC
+{FD 02} is standing guard.
+
+@@ 0E1C1F4
+{FD 02} is steadily poking at\nthe ground.
+
+@@ 0E1C21C
+{FD 02} is very composed and\nsure of itself!
+
+@@ 0E1C244
+Your Pokémon seems happy about the\ngreat weather.
+
+@@ 0E1C278
+{FD 02} happily cuddled up to\nyou!
+
+@@ 0E1C298
+{FD 02} faced this way and\ngrinned.
+
+@@ 0E1C2B8
+{FD 02} seems very happy to see\nyou!
+
+@@ 0E1C2D8
+Your Pokémon is smelling the scent\nof flowers.
+
+@@ 0E1C308
+{FD 02} gives you a happy look\nand a smile.
+
+@@ 0E1C330
+{FD 02} gave you a sunny look!
+
+@@ 0E1C34C
+{FD 02} is somehow forcing\nitself to keep going.
+
+@@ 0E1C378
+{FD 02} looks very interested.
+
+@@ 0E1C394
+{FD 02} is wandering around and\nlistening to the different sounds.
+
+@@ 0E1C3D4
+{FD 02} is very eager!
+
+@@ 0E1C3E8
+{FD 02} nodded slowly.
+
+@@ 0E1C3FC
+{FD 02} is so happy that it\ncan’t stand still!
+
+@@ 0E1C428
+{FD 02} seems to be very happy!
+
+@@ 0E1C444
+{FD 02} is full of life!
+
+@@ 0E1C458
+{FD 02} is happily cuddling up\nto you!
+
+@@ 0E1C47C
+{FD 02} is doing its best to\nkeep up with you.
+
+@@ 0E1C4A8
+{FD 02} looks like it wants to\nlead!
+
+@@ 0E1C4C8
+Your Pokémon stretched out its body\nand is relaxing.
+
+@@ 0E1C500
+{FD 02} is poking at your belly.
+
+@@ 0E1C51C
+Your Pokémon has caught the scent of\nsmoke.
+
+@@ 0E1C548
+{FD 02} is still feeling great!
+
+@@ 0E1C564
+{FD 02} is jumping for joy!
+
+@@ 0E1C57C
+{FD 02} is smelling the scents\nof the surrounding air.
+
+@@ 0E1C5B0
+{FD 02} put in extra effort.
+
+@@ 0E1C5C8
+{FD 02} looks very happy.
+
+@@ 0E1C5E0
+{FD 02} is glowing with health.
+
+@@ 0E1C5FC
+{FD 02} seems to be feeling\ngreat about walking with you!
+
+@@ 0E1C634
+{FD 02} is composed.
+
+@@ 0E1C644
+{FD 02} is coming along happily.
+
+@@ 0E1C660
+{FD 02} is happy but shy.
+
+@@ 0E1C678
+{FD 02} began poking you in the\nstomach.
+
+@@ 0E1C69C
+{FD 02} is disturbed by the\nabnormal weather!
+
+@@ 0E1C6E0
+{FD 02}’s burn looks painful!
+
+@@ 0E1C70C
+{FD 02} seems to relax as it\nhears the sound of rustling leaves…
+
+@@ 0E1C748
+{FD 02} is staring at its\nreflection in the water.
+
+@@ 0E1C778
+{FD 02} seems to be happy about\nthe rain!
+
+@@ 0E1C7A0
+{FD 02} is listening to the\nsound of the waterfall.
+
+@@ 0E1C7E0
+{FD 02} seems very cold.
+
+@@ 0E1C834
+{FD 02} is growling softly.
+
+@@ 0E1C84C
+Your Pokémon has a flower petal on\nits face!
+
+@@ 0E1C898
+Your Pokémon is happily looking at\nyour footprints!
+
+@@ 0E1C8CC
+{FD 02} is playing around,\nplucking bits of grass.
+
+@@ 0E1C8FC
+Your Pokémon is blowing sand in the\nair!
+
+@@ 0E1C928
+Waah! Your Pokémon suddenly splashed\nwater!
+
+@@ 0E1C970
+{FD 02} seems very interested in\nthe bicycles.
+
+@@ 0E1C9C8
+Sniff sniff, something smells good!
+
+@@ 0E1C9EC
+Your Pokémon is staring intently at\nthe mountain peak.
+
+@@ 0E1CA24
+{FD 02} is staring straight at\nthe Pokémon League.
+
+@@ 0EF0194
+{FD 01} scurried back home, to regroup\nand reconsider the battle strategy…\p
+
+@@ 0EF01DC
+{FD 01} scurried to a Pokémon Center,\nto regroup and reconsider the battle\nstrategy…\p
+
+@@ 0EF0318
+1 minute +
+
+@@ 0EF0424
+When in danger
+
+@@ 0EF0434
+Underpowered
+
+@@ 0EF0444
+Pokémon moves
+
+@@ 0EF0454
+Pokémon nature
+
+@@ 0EF0464
+Battle basics
+
+@@ 0EF0474
+Battle trainers
+
+@@ 0EF04E0
+Exchange service
+
+@@ 0EF04F4
+Ranking hall
+
+@@ 0EF0504
+Battle Pyramid
+
+@@ 0EF0514
+Battle Pike
+
+@@ 0EF0520
+Battle Factory
+
+@@ 0EF0530
+Battle Arena
+
+@@ 0EF0540
+Battle Palace
+
+@@ 0EF0550
+Battle Dome
+
+@@ 0F00E2C
+Oh! A bite!
+
+@@ 0F2F7DC
+There is no battle record.
+
+@@ 0F2FBAC
+Select one of three paths to battle!\nYour luck will be tested.
+
+@@ 0F2FBF8
+Aim for victory using rental Pokémon!\nYour knowledge will be tested.
+
+@@ 0F2FC50
+Win battles with teamed-up Pokémon!\nYour guts will be tested.
+
+@@ 0F2FCA0
+Watch your Pokémon battle!\nYour spirit will be tested.
+
+@@ 0F2FCE8
+Keep winning at the tournament!\nYour tactics will be tested.
+
+@@ 0F2FD34
+KO opponents and aim for the top!\nYour ability will be tested.
+
+@@ 0F3028C
+Battle Pike - luck symbol
+
+@@ 0F302A8
+Battle Factory - knowledge symbol
+
+@@ 0F302CC
+Battle Arena - guts symbol
+
+@@ 0F302E8
+Battle Palace - spirits symbol
+
+@@ 0F30308
+Battle Dome - tactics symbol
+
+@@ 0F30328
+Battle Tower - ability symbol
+
+@@ 0F30348
+Your collected symbols.
+
+@@ 0F30360
+Your current battle points.
+
+@@ 0F3037C
+Put away the frontier pass.
+
+@@ 0F30398
+View recorded battle.
+
+@@ 0F303B0
+Check trainer card.
+
+@@ 0F303C4
+Check Battle Frontier map.
+
+@@ 0F4ECE4
+Kos in a row: {FD 02}
+
+@@ 0F4ED04
+Floors cleared: {FD 02}
+
+@@ 0F4EDE8
+Open Lv.
+
+@@ 0F4EDFC
+Prev.
+
+@@ 0F4EE0B
+ {FD 01}’s single battle tourney results
+
+@@ 0F4EE2F
+ {FD 01}’s double battle tourney results
+
+@@ 0F4EE68
+Championships: {FD 02}
+
+@@ 0F4EE84
+{FD 01}’s single battle hall results
+
+@@ 0F4EEA4
+{FD 01}’s double battle hall results
+
+@@ 0F4EEE0
+Rooms cleared: {FD 02}
+
+@@ 0F4EEF4
+Times cleared:{FC 11 05}{FD 02}
+
+@@ 0F4EF54
+{FD 01}’s set KO tourney results
+
+@@ 0F4EF70
+{FD 01}’s battle quest results
+
+@@ 0F4EFC0
+ are inelegible
+
+@@ 0F4EFEF
+  and {FD 03} of the Pokémon species\nyou caught are inelegible
+
+@@ 0F4EFF0
+ and {FD 03} of the Pokémon species\nyou caught are inelegible
+
+@@ 0F4F090
+Win streak: {FD 03}
+
+@@ 0F57D34
+Floors cleared: {FD 03}
+
+@@ 0F57D48
+Rooms cleared: {FD 03}
+
+@@ 0F57D5C
+Kos in a row: {FD 03}
+
+@@ 0F57D70
+Clear streak: {FD 03}
+
+@@ 0F57DA4
+{FD 02} multi
+
+@@ 0F60600
+Booted up a TM.
+
+@@ 0F60644
+But the effects of a lure\nlingered from earlier.{FC 09}
+
+@@ 0F60678
+The EXP. share has been turned off.{FC 09}
+
+@@ 0F606A0
+The EXP. share has been turned on.{FC 09}
+
+@@ 0F608D4
+It contained\n{FD 02}.\pTeach {FD 02}\nto a Pokémon?
+
+@@ 0F60988
+Cannot throw a ball!\nThere are two Pokémon out there!\p
+
+@@ 0F609C0
+Cannot throw a ball!\nThere’s no Pokémon in sight!\p
+
+@@ 0F609F4
+Poké balls cannot be used\nright now!\p
+
+@@ 0F656C0
+Seen
+
+@@ 0F81EA8
+Mystery events can’t be used while\nthe wireless adapter is attached.
+
+@@ 0F821D0
+Pyramid floor 7
+
+@@ 0F821E0
+Pyramid floor 6
+
+@@ 0F821F0
+Pyramid floor 5
+
+@@ 0F82200
+Pyramid floor 4
+
+@@ 0F82210
+Pyramid floor 3
+
+@@ 0F82220
+Pyramid floor 2
+
+@@ 0F82230
+Pyramid floor 1
+
+@@ 0FB8378
+Obtained a {FD 03} berry!\nDad has it at Petalburg gym.
+
+@@ 0FB8488
+The in-game clock adjustment system\nis now useable.
+
+@@ 0FB8618
+Teach {FD 03}?\nThis will consume one {FD 04}.
+
+@@ 0FB8668
+Stop trying to learn new\nmoves for {FD 02}?
+
+@@ 0FB86D0
+Loading error.\nEnding session.
+
+@@ 0FB86F0
+Link standby…\n… … B button: Cancel
+
+@@ 0FB8714
+Press the A button to load event.\n… … B button: Cancel
+
+@@ 0FB874C
+Loading event…
+
+@@ 0FB875C
+Don’t remove the Game link cable.\nDon’t turn off the power.
+
+@@ 0FDA3E0
+Toss item
+
+@@ 0FDA428
+Threw away {FD 03}\n{FD 02}.
+
+@@ 0FDA43C
+Withdrew {FD 03}\n{FD 02}.
+
+@@ 0FDA470
+Is it okay to\nthrow away {FD 03}\n{FD 02}?
+
+@@ 0FDA4C0
+Move the\n{FD 02}\nwhere?
+
+@@ 0FDA4D4
+Withdraw how many\n{FD 02}?
+
+@@ 0FDA4EC
+Toss out how many\n{FD 02}?
+
+@@ 0FE9258
+Throw away this\n{FD 02}?
+
+@@ 0FE926C
+The {FD 02}\nwas thrown away.
+
+@@ 0FE9284
+{FD 02} ate the\n{FD 03}.{FC 09}
+
+@@ 0FE9298
+{FD 02} happily ate the\n{FD 03}.{FC 09}
+
+@@ 0FE92B4
+{FD 02} disdainfully ate the\n{FD 03}.{FC 09}
+
+@@ 0FED144
+No matching Pokémon were found.
+
+@@ 0FED1D4
+Searching…\nPlease wait.
+
+@@ 0FED378
+Size compared to 
+
+@@ 0FED428
+Search for Pokémon based on\nselected parameters.
+
+@@ 0FEDE70
+{F8 0A} Evening
+
+@@ 0FF39E0
+Select the Pokédex mode.
+
+@@ 0FF39FC
+Select the Pokédex listing mode.
+
+@@ 0FF3A20
+List by type.\nOwned Pokémon only.
+
+@@ 0FF3A44
+List by body color.\nSpotted Pokémon only.
+
+@@ 0FF3A70
+List by the first letter in the name.\nSpotted Pokémon only.
+
+@@ 0FF3AAC
+Don’t specify.
+
+@@ 0FF3AC0
+Return to the Pokédex.
+
+@@ 0FF3AD8
+Switch Pokédex listings.
+
+@@ 104B310
+In party
+
+@@ 104EBE0
+Elite Four
+
+@@ 1050EEC
+love for Pokémon.
+
+@@ 1050F00
+Ribbon that shows
+
+@@ 1050F14
+for a loved Pokémon.
+
+@@ 1050F2C
+A commemorative ribbon
+
+@@ 1050F44
+Full of energy ribbon
+
+@@ 1050F5C
+Lots of friends ribbon
+
+@@ 1050F74
+Hard worker ribbon
+
+@@ 1050F88
+Special holiday ribbon
+
+@@ 1050FA0
+Evergreen ribbon
+
+@@ 1050FB4
+Spring holidays ribbon
+
+@@ 1050FCC
+Winter holidays ribbon
+
+@@ 1050FE8
+Summer holidays ribbon
+
+@@ 1051000
+Pokémon Center ny
+
+@@ 1051014
+Pokémon Center nagoya
+
+@@ 105102C
+Pokémon Center osaka
+
+@@ 1051044
+Pokémon Center tokyo
+
+@@ 105105C
+Legend-making
+
+@@ 105106C
+Final Tower clear
+
+@@ 1051080
+Blackiron Tower clear
+
+@@ 1051098
+Red Tower clear
+
+@@ 10510A8
+Darkness Tower clear
+
+@@ 10510C0
+100-straight win
+
+@@ 10510D4
+clearing all challenges.
+
+@@ 10510F0
+Ribbon awarded for
+
+@@ 1051104
+Commemorative ribbon
+
+@@ 105111C
+Difficulty-clearing
+
+@@ 1051130
+Pokémon festival
+
+@@ 1051144
+Pokémon event
+
+@@ 1051154
+Participation ribbon
+
+@@ 105116C
+Pokémon tournament
+
+@@ 1051180
+Advance cup
+
+@@ 10511B4
+Pokémon battle cup
+
+@@ 10511C8
+2005 Global cup
+
+@@ 10511D8
+2005 National tourney
+
+@@ 10511F0
+2005 Regional tourney
+
+@@ 1051208
+2004 Global cup
+
+@@ 1051218
+2004 National tourney
+
+@@ 105122E
+  2004 Regional tourney
+
+@@ 1051230
+2004 Regional tourney
+
+@@ 1051248
+Semifinalist ribbon
+
+@@ 105125C
+Runner-up ribbon
+
+@@ 1051270
+2003 Global cup
+
+@@ 1051280
+2003 National tourney
+
+@@ 1051298
+Champion ribbon
+
+@@ 10512A8
+2003 Regional tourney
+
+@@ 10512C0
+being a hard worker.
+
+@@ 10512EB
+ as a super sketch model.
+
+@@ 10512EC
+as a super sketch model.
+
+@@ 1051308
+Ribbon for being chosen
+
+@@ 1051320
+at the battle tower.
+
+@@ 1051338
+For clearing open level
+
+@@ 1051368
+For clearing Lv50
+
+@@ 105137C
+Tough contest
+
+@@ 105138C
+Smart contest
+
+@@ 105139C
+Cute contest
+
+@@ 10513BC
+Master rank winner!
+
+@@ 10513D0
+Hyper rank winner!
+
+@@ 10513E4
+Super rank winner!
+
+@@ 10513F8
+Normal rank winner!
+
+@@ 105140C
+Cool contest
+
+@@ 105141C
+Of fame member ribbon
+
+@@ 1051434
+Champion-beating, hall
+
+@@ 105E3B0
+Mixing records…
+
+@@ 105E4A4
+Record mixing completed.\nThank you for waiting.
+
+@@ 105E5F0
+There is no save file, so the time\ncan’t be set.
+
+@@ 105E624
+Please reset the time.
+

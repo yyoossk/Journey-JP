@@ -1,0 +1,273 @@
+@@ 11EBB50
+be sure there’s some water.
+
+@@ 11EBB6C
+When you light a campfire,
+
+@@ 11EBB88
+Burn-inducing Pokémon.
+
+@@ 11EBBA0
+Burn it all down!
+
+@@ 11EBBB4
+with songs from my heart.
+
+@@ 11EBBD0
+I want to make people cry
+
+@@ 11EBBEC
+They’re electric!
+
+@@ 11EBC00
+I’ll electrify you!
+
+@@ 11EBC14
+you and stun you!
+
+@@ 11EBC28
+My compositions will shock
+
+@@ 11EBC44
+Electric-and-sound combo!
+
+@@ 11EBC60
+Rock to stunning sounds!
+
+@@ 11EBC7C
+the world with bare fists!
+
+@@ 11EBC98
+Let us discuss matters of
+
+@@ 11EBCB4
+My partners in training!
+
+@@ 11EBCD0
+Witness karate power!
+
+@@ 11EBCE8
+ten roof tiles!
+
+@@ 11EBCF8
+Not to brag, but I can bust
+
+@@ 11EBD14
+Fighting type.
+
+@@ 11EBD24
+Grand slam pummeling!
+
+@@ 11EBD3C
+I’ll be pumping weights.
+
+@@ 11EBD58
+If I can’t be out swimming,
+
+@@ 11EBD74
+Funky water type!
+
+@@ 11EBD88
+Ram at full speed!
+
+@@ 11EBD9C
+Pokémon are the best...
+
+@@ 11EBDB4
+Big, burly, and buff
+
+@@ 11EBDCC
+Took all night to catch.
+
+@@ 11EBDE8
+Wrestle down with power.
+
+@@ 11EBE04
+custom Pokémon bed.
+
+@@ 11EBE18
+I, being rich, sleep in a
+
+@@ 11EBE34
+I spent big money on it!
+
+@@ 11EBE50
+Strategy? Who needs it?
+
+@@ 11EBE68
+I seem to end up there.
+
+@@ 11EBE80
+I love the Safari Zone.
+
+@@ 11EBE98
+Cute, of course.
+
+@@ 11EBEAC
+I’ll lead you astray.
+
+@@ 11EBEC4
+the world on a luxury liner.
+
+@@ 11EBEE4
+I dream of cruising around
+
+@@ 11EBF00
+Mature water type.
+
+@@ 11EBF14
+You’ll fall under my spell!
+
+@@ 11EBF30
+my Pokémon at home.
+
+@@ 11EBF44
+I have a pool specially for
+
+@@ 11EBF60
+Gorgeous type!
+
+@@ 11EBF70
+Anything to win.
+
+@@ 11EBF84
+can’t see...
+
+@@ 11EBF94
+I see things that others
+
+@@ 11EBFB0
+Scary to meet at night.
+
+@@ 11EBFC8
+Slow, steady suffering.
+
+@@ 11EBFE0
+Trainer’s school.
+
+@@ 11EBFF4
+I’m a top student at the
+
+@@ 11EC010
+Type doesn’t matter.
+
+@@ 11EC028
+Upset the opponent.
+
+@@ 11EC03C
+Pokémon champion.
+
+@@ 11EC050
+My goal is to become the
+
+@@ 11EC06C
+Balance is crucial.
+
+@@ 11EC080
+Exploit the foe’s weakness.
+
+@@ 11EC09C
+Trainer!
+
+@@ 11EC0A8
+I aim to become the ultimate
+
+@@ 11EC0C8
+A mix of different types.
+
+@@ 11EC0E4
+I finish with power moves!
+
+@@ 11EC100
+as sister and brother.
+
+@@ 11EC118
+We enjoy Pokémon together
+
+@@ 11EC134
+We like friendly Pokémon.
+
+@@ 11EC150
+We split our duties.
+
+@@ 11EC168
+I just like my inner tube.
+
+@@ 11EC184
+It’s not like I can’t swim.
+
+@@ 11EC1A0
+Water Pokémon are buddies.
+
+@@ 11EC1BC
+I don’t know. I’ll try hard.
+
+@@ 11EC1DC
+using an inner tube.
+
+@@ 11EC1F4
+I wish I could swim without
+
+@@ 11EC210
+Good swimmer Pokémon.
+
+@@ 11EC228
+I’m going to try hard!
+
+@@ 11EC240
+I travel the world.
+
+@@ 11EC254
+In search of ancient lore,
+
+@@ 11EC270
+Craggy rock Pokémon.
+
+@@ 11EC288
+Overwhelm with power!
+
+@@ 11EC2A0
+ruins and relics.
+
+@@ 11EC2B4
+I am searching for undersea
+
+@@ 11EC2D0
+Ruin-exploration partners.
+
+@@ 11EC2EC
+I’m not very good at this.
+
+@@ 11EC308
+body and mind healthy.
+
+@@ 11EC320
+Soothing aromas make the
+
+@@ 11EC33C
+Fragrant grass Pokémon.
+
+@@ 11EC354
+Becalm fighting emotions.
+
+@@ 11F8BDC
+{FD 02} mega evolves with {FD 03}
+
+@@ 11F8BF4
+{FD 02} evolves from {FD 03}
+
+@@ 11F948C
+{FD 02} has no evolution.
+
+@@ 11F95CC
+Monster
+
+@@ 11F9604
+Humane
+
+@@ 11F9618
+Mineral
+
+@@ 11F9620
+Amorphous
+

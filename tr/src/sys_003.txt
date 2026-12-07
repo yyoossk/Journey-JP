@@ -1,0 +1,600 @@
+@@ 04A06B7
+I want you to win at the Mossdeep gym\nusing that dynamicpunch!
+
+@@ 04A06F6
+Sigh…\pSootopolis’s Gym Leader is really\nlovably admirable.\pBut that also means I have many\nrivals for his attention.\pHe’s got appeal with a double-edge.\nI couldn’t even catch his eye.\pPlease, let me teach your Pokémon\nthe move double-edge!
+
+@@ 04A07E6
+Oh…\nEven you rejected me…
+
+@@ 04A0800
+Okay, which Pokémon should I teach\ndouble-edge?
+
+@@ 04A0830
+I won’t live for love anymore!\nI’ll become tough!
+
+@@ 04A0862
+I don’t intend to be going nowhere\nfast in the sticks like this forever.\pYou watch me, I’ll get out to the city\nand become a huge hit.\pSeriously, I’m going to cause\na huge explosion of popularity!\pIf you overheard that, I’ll happily\nteach explosion to your Pokémon!
+
+@@ 04A096C
+Gaah! You’re turning me down because\nI live in the country?
+
+@@ 04A09A8
+Fine! An explosion it is!\nWhich Pokémon wants to blow up?
+
+@@ 04A09E2
+For a long time, I’ve taught Pokémon\nhow to use explosion, but I’ve yet\lto ignite my own explosion…\pMaybe it’s because deep down,\nI would rather stay here…
+
+@@ 04A1A25
+The Pokémon got away!\nTry moving more slowly.
+
+@@ 04A1A53
+The Pokémon got away!
+
+@@ 04A1A69
+There is no reaction.\nThe signal was lost!
+
+@@ 04A1A94
+It’s too dark to search\nfor a Pokémon!
+
+@@ 04A1C7F
+{FD 01} put away the\n{FD 02}\lin the {FD 04} pocket.
+
+@@ 04A1CBE
+{FD 01} left the\n{FD 02} unpicked.
+
+@@ 04A56A0
+{FD 0F} can no longer escape because it used no retreat!
+
+@@ 04A56D4
+{FD 05} lost to the opponent {FD 06} in a referee’s decision!
+
+@@ 04A5708
+{FD 0F}’s ability is protected by the effects of its {FD 16}!
+
+@@ 04A573C
+The fire-type attack fizzled out in the heavy rain!
+
+@@ 04A57D8
+Startles the Pokémon that\nappealed before the user.
+
+@@ 04A580C
+{FD 02}’s hot status\nmade it a great appeal!{FC 08 0F}{FC 08 0F}{FC 08 0F}{FC 08 0F}
+
+@@ 04A5840
+Works well if it’s the same\ntype as the one before.
+
+@@ 04A5874
+An appeal that excites the\naudience in any contest.
+
+@@ 04A58A8
+Startles all of the Pokémon\nto act before the user.
+
+@@ 04A58DC
+It worked as much as\nPokémon before it.{FC 08 0F}{FC 08 0F}{FC 08 0F}{FC 08 0F}
+
+@@ 04A63A6
+very tough. It is dry-tasting all over.
+
+@@ 04A63CE
+The flower is dainty. It is rare in its
+
+@@ 04A63F6
+bitter, no one has ever eaten it as is.
+
+@@ 04A641E
+it is awfully sour. Takes time to grow.
+
+@@ 04A6446
+Said to sense human emotions, it swells
+
+@@ 04A646E
+This berry has a vegetable-like flavor,
+
+@@ 04A6496
+It grows a flower at the tip that lures
+
+@@ 04A64BE
+A peculiar berry with a mix of flavors.
+
+@@ 04A64E6
+The flower is small and white. It has a
+
+@@ 04A650E
+contain the power of all living things.
+
+@@ 04A6536
+{FD 0F} is hurt by G-max cannonade’s vortex!
+
+@@ 04A655E
+Prof. Birch: Don’t leave me like this!\p
+
+@@ 04A6586
+{FD 13} boosted its stats using its Z-power!
+
+@@ 04A65AE
+{FD 0F} transformed into its complete forme!
+
+@@ 04A65D6
+{FD 11} is anchored in place with its roots!
+
+@@ 04A65FE
+All screens on the field were cleansed!
+
+@@ 04A6626
+{FD 13} is protected by the psychic terrain!
+
+@@ 04A664E
+The power of {FD 13}’s fire-type moves rose!
+
+@@ 04A6676
+{FD 13} is no longer prevented from healing!
+
+@@ 04A669E
+The effects of the weather disappeared.
+
+@@ 04A66C6
+Both Pokémon will faint in three turns!
+
+@@ 04A6716
+Slightly startles the\nPokémon in front.
+
+@@ 04A673E
+{FD 02}’s appeal\nwent very well.{FC 08 0F}{FC 08 0F}{FC 08 0F}{FC 08 0F}
+
+@@ 04A9DB1
+The sea of fire around {FD 38} side disappeared!
+
+@@ 04A9DDD
+{FD 00} was revived and is ready to fight again!
+
+@@ 04A9E09
+Pointed stones float in the air on {FD 3B} side!
+
+@@ 04A9E35
+The grass disappeared from the battlefield.
+
+@@ 04A9E61
+{FD 10} surrounded itself with a veil of petals!
+
+@@ 04A9E8D
+{FD 10} toughed it out so you wouldn’t feel sad!
+
+@@ 04A9EB9
+{FD 13} restored PP to its move {FD 00} using its {FD 16}!
+
+@@ 04A9F11
+{FD 13} surrounded itself with a veil of petals!
+
+@@ 04A9F3D
+{FD 10} surrounds itself with a protective mist!
+
+@@ 04A9F69
+{FD 0F} cut its own HP and maximized its attack!
+
+@@ 04A9F95
+{FD 46} Pokémon got caught in a vortex of water!
+
+@@ 04A9FC1
+Referee: Judgment: 3 To 3! We have a draw!\p
+
+@@ 04AA019
+{FD 02}’s appeal\nwent slightly well.{FC 08 0F}{FC 08 0F}{FC 08 0F}{FC 08 0F}
+
+@@ 04AA541
+Move Pokémon stored in boxes to\nyour party.
+
+@@ 04ACAF0
+Ups Sp. Atk with minus.
+
+@@ 04ACD30
+Snow continues to fall.
+
+@@ 04ACD48
+{FD 13}’s {FD 14} melted the ice!
+
+@@ 04ACD60
+{FD 13}’s illusion wore off!
+
+@@ 04ACD78
+{FD 0F} had its HP restored.
+
+@@ 04ACD90
+{FD 13}’s {FD 00} was heightened!
+
+@@ 04ACDA8
+You couldn’t get away!\p
+
+@@ 04ACDC0
+{FD 10} received {FD 16} from {FD 3E}!
+
+@@ 04ACDF0
+{FD 13} had its HP restored.
+
+@@ 04ACE08
+{FD 0F} was hurt by {FD 3F}’s {FD 00}!
+
+@@ 04ACE20
+{FD 0F}’s {FD 18} takes its toll!
+
+@@ 04ACE50
+{FD 00} had its HP restored.
+
+@@ 04ACE68
+{FD 13}’s {FD 1A} was taken over!
+
+@@ 04ACEC8
+{FD 0F} lost some of its HP!
+
+@@ 04ACEE0
+{FD 10} took the kind offer!
+
+@@ 04ACF58
+{FD 13} is already poisoned!
+
+@@ 04ACF88
+{FD 13} made it ineffective!
+
+@@ 04ACFA0
+{FD 0F} can use items again!
+
+@@ 04ACFD0
+{FD 13} shook off the taunt!
+
+@@ 04ACFE8
+{FD 0F} bounced the {FD 14} back!
+
+@@ 04AD018
+{FD 11} is being salt cured!
+
+@@ 04AD030
+{FD 0F} put in a substitute!
+
+@@ 04AD048
+{FD 13}’s {FD 16} cured its burn!
+
+@@ 04AD060
+{FD 0F} copied {FD 3F}’s ability!
+
+@@ 04AF34C
+{FD 10} made its shell gleam! It’s distorting type matchups!
+
+@@ 04AF384
+The pieces of steel surrounding {FD 38} Pokémon disappeared!
+
+@@ 04AF3BC
+Spikes were scattered on the ground all around {FD 3B} side!
+
+@@ 04AF3F4
+The two moves have become one! It’s a combined move!{FC 08 10}
+
+@@ 04AF42C
+{FD 13}’s primal reversion! It reverted to its primal state!
+
+@@ 04AF464
+It can’t use the move because it doesn’t have a berry!\p
+
+@@ 04AF544
+It didn’t do as well as the\nPokémon before.{FC 08 0F}{FC 08 0F}{FC 08 0F}{FC 08 0F}
+
+@@ 04AF57C
+It worked as much as the\npreceding Pokémon.{FC 08 0F}{FC 08 0F}{FC 08 0F}{FC 08 0F}
+
+@@ 04AF5B4
+It stopped caring about\nother Pokémon much.{FC 08 0F}{FC 08 0F}{FC 08 0F}{FC 08 0F}
+
+@@ 04AFDDE
+Charges the foe\nwith speed to climb\nwaterfalls.
+
+@@ 04B121E
+{FD 0F} is hoping to take its attacker down with it!
+
+@@ 04B124E
+An electric current ran across the battlefield!
+
+@@ 04B127E
+{FD 0F} regained its true power through ultra burst!
+
+@@ 04B12AE
+The mysterious strong winds blow on regardless!
+
+@@ 04B12DE
+The weirdness disappeared from the battlefield!
+
+@@ 04B133E
+Causes the user to move\nlater on the next turn.
+
+@@ 04B136E
+{FD 02} tripped over\nout of distraction.{FC 08 0F}{FC 08 0F}{FC 08 0F}{FC 08 0F}
+
+@@ 04B139E
+Badly startles Pokémon\nthat made tough appeals.
+
+@@ 04B13FE
+{FD 02}’s appeal did\nnot work very well.{FC 08 0F}{FC 08 0F}{FC 08 0F}{FC 08 0F}
+
+@@ 04B142E
+Slightly startles those\nthat have made appeals.
+
+@@ 04B145E
+It tried to jam Pokémon\ndoing well.{FC 08 0F}{FC 08 0F}{FC 08 0F}{FC 08 0F}
+
+@@ 04B148E
+{FD 02} can’t make an\nappeal after this.{FC 08 0F}{FC 08 0F}{FC 08 0F}{FC 08 0F}
+
+@@ 04B14BE
+Badly startles Pokémon\nthat made smart appeals.
+
+@@ 04B1F0B
+sour flavor. Tastes better chilled.
+
+@@ 04B1F2F
+The hard berry is dense with a rich
+
+@@ 04B1F53
+Slow to grow. If raised with loving
+
+@@ 04B1F77
+two berries blown in from far away.
+
+@@ 04B1F9B
+Appears to have the power of stars.
+
+@@ 04B1FBF
+pop rythmically if handled roughly.
+
+@@ 04B1FE3
+Contains a substance that generates
+
+@@ 04B2007
+for reasons that are still unknown.
+
+@@ 04B202B
+Grows slower than cheri and others.
+
+@@ 04B204F
+The smaller the berry, the tastier.
+
+@@ 04B2073
+This berry has a refreshing dry and
+
+@@ 04B2097
+A berry that is incredibly spicy at
+
+@@ 04B20BB
+Less bitter if enough of this berry
+
+@@ 04B20DF
+Energy drawn from lightning strikes
+
+@@ 04B2103
+Its outside is very bitter, but its
+
+@@ 04B2127
+impossible to taste for three days.
+
+@@ 04B214B
+Very tough with a strong flavor. It
+
+@@ 04B216F
+A very mystifying berry. No telling
+
+@@ 04B2193
+A berry that is widely said to have
+
+@@ 04B21B7
+Old superstitions say it has an odd
+
+@@ 04B21DB
+The bright red berry is very spicy.
+
+@@ 04B21FF
+This berry is said to be a cross of
+
+@@ 04B2223
+makes this berry grow big and rich.
+
+@@ 04B2247
+{FD 0F} switched its attack and defense!
+
+@@ 04B226B
+{FD 13} held up its Red card against {FD 3E}!
+
+@@ 04B228F
+{FD 0F} shrouded itself with magic coat!
+
+@@ 04B22B3
+{FD 11} became trapped by the quicksand!
+
+@@ 04B22D7
+The rainbow on {FD 38} side disappeared!
+
+@@ 04B22FB
+{FD 46} Pokémon were surrounded by fire!
+
+@@ 04B231F
+Mist swirls around the battlefield!
+
+@@ 04B2343
+{FD 0F} is overflowing with space power!
+
+@@ 04B2367
+The trainer blocked your Poké ball!
+
+@@ 04B238B
+{FD 0F} grew huge into its dynamax form!
+
+@@ 04B23AF
+{FD 0F} shed its tail to create a decoy!
+
+@@ 04B23D3
+{FD 13} gained strength from the fallen!
+
+@@ 04B23F7
+{FD 0F} can use sound-based moves again!
+
+@@ 04B241B
+The extremely harsh sunlight faded!
+
+@@ 04B243F
+{FD 0F} is healed by the grassy terrain!
+
+@@ 04B2487
+{FD 0F} levitated with electromagnetism!
+
+@@ 04B24AB
+{FD 0F} became cloaked in a harsh light!
+
+@@ 04B24CF
+{FD 0F} unleashes its full-force Z-move!
+
+@@ 04B2517
+One…{FC 08 0A}Two…{FC 08 0A}And…{FC 08 0A}{FC 08 14}{FC 10 38 00}Ta-da!\p
+
+@@ 04B255F
+Can avoid being startled\nby others.
+
+@@ 04B702E
+No special ability.
+
+@@ 04B70F6
+It started to snow!
+
+@@ 04B710A
+{FD 13} breaks the mold!
+
+@@ 04B711E
+{FD 13}’s {FD 16} woke it up!
+
+@@ 04B7132
+{FD 0F} went back to {FD 35}!
+
+@@ 04B716E
+{FD 0F} was cured of {FD 41}!
+
+@@ 04B7182
+The {FD 16} was used up…
+
+@@ 04B71FA
+{FD 00} cannot be used!\p
+
+@@ 04B7222
+The uproar woke {FD 40}!
+
+@@ 04B725E
+Time to gigantamax!
+
+@@ 04B72AE
+Heal Replacement HP
+
+@@ 04B72C2
+Reset Lowered Stats
+
+@@ 04B7506
+Brightpowder{FC 13 5E}64BP
+
+@@ 04B752E
+Thunderpunch{FC 13 4E}48BP
+
+@@ 04B7556
+Thunder wave{FC 13 4E}48BP
+
+@@ 04B756A
+Swords dance{FC 13 4E}48BP
+
+@@ 04B757E
+Lapras doll{FC 13 58}128BP
+
+@@ 04B7592
+Seismic toss{FC 13 4E}24BP
+
+@@ 04B75A6
+Defense curl{FC 13 4E}16BP
+
+@@ 04B75BA
+Kiss cushion{FC 13 5E}32BP
+
+@@ 04B7632
+Tell him the words.
+
+@@ 04BAF07
+A huge berry, with some over 20
+
+@@ 04BAF27
+The berry is very big and sour.
+
+@@ 04BAF47
+The flesh underneath the custap
+
+@@ 04BAF87
+{FD 37} side’s lucky chant wore off!
+
+@@ 04BAFA7
+{FD 3A} side’s aurora veil wore off!
+
+@@ 04BAFC7
+You sense the presence of many!
+
+@@ 04BAFE7
+{FD 13} started heating up its beak!
+
+@@ 04BB007
+{FD 0F} was hurt by the sea of fire!
+
+@@ 04BB027
+It’s extremely effective on {FD 3F}!
+
+@@ 04BB047
+{FD 00} wants to learn the move {FD 01}.\p
+
+@@ 04BB067
+{FD 0F}’s {FD 18} healed it a little bit!
+
+@@ 04BB087
+The {FD 16} strengthened {FD 3E}’s power!
+
+@@ 04BB0A7
+{FD 11}’s stat changes were removed!
+
+@@ 04BB0C7
+{FD 13} is switched out with the {FD 16}!
+
+@@ 04BB0E7
+{FD 0F} switched {FD 00} with its target!
+
+@@ 04BB167
+{FD 11} used up all its electricity!
+
+@@ 04BB187
+It won’t have any effect on {FD 3F}!
+
+@@ 04BB1A7
+The PP of {FD 00}’s {FD 01} was restored!
+
+@@ 04BB1C7
+{FD 0F} is waiting for {FD 0E}’s move…{FC 08 10}
+
+@@ 04BB1E7
+{FD 37} side’s tailwind petered out!
+
+@@ 04BB227
+{FD 13} is radiating a blazing aura!
+
+@@ 04BB247
+{FD 0F} was prevented from healing!\p
+
+@@ 04BB287
+But it was ignored…{FC 08 0F}{FC 08 0F}{FC 08 0F}{FC 08 0F}
+
+@@ 04BC3E9
+Mysterious strong winds are protecting flying-type Pokémon!
+
+@@ 04BC4D9
+It’s not the same type as\nthe one before--good!{FC 08 0F}{FC 08 0F}{FC 08 0F}{FC 08 0F}
+
+@@ 04BC515
+It moved back in line once\nfor the next appeal.{FC 08 0F}{FC 08 0F}{FC 08 0F}{FC 08 0F}
+
+@@ 04BC551
+It stood out much more\nthan the Pokémon before.{FC 08 0F}{FC 08 0F}{FC 08 0F}{FC 08 0F}
+

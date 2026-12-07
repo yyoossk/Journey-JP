@@ -1,0 +1,519 @@
+@@ 043B827
+Please choose the print type.
+
+@@ 043B845
+A big smile for the photo, please!\nThree… Two… One…\pFlash!
+
+@@ 043B880
+Your Pokémon print is ready!\nCheck your trainer card.
+
+@@ 043B8B6
+Giggle…\nI collected a ton of stickers.\lI wish I could show them off…
+
+@@ 043B8FB
+Oh, excellent!\nYou’ve come to the right place!\pLook, look! See? See?\nThese are my stickers!\lLook how many I got!\pI bet you want some.\nI bet you do!\pI’ll give a sticker if you can tell\nme something awesome about\lyourself.\pWhat will you brag about?
+
+@@ 043B9F2
+Brag about something for me.\nI’ll give you a sticker.
+
+@@ 043BA28
+Oh, hi!\nHere comes the braggart.\pWhat are you going to brag about\ntoday?
+
+@@ 043BA71
+Oh, wow, you made it into the\nHall of Fame.\pThat’s pretty good, yup!\nI’ll give you one of these.
+
+@@ 043BAD2
+Oh, wow, you’ve entered the\nHall of Fame often!\pThat’s impressive, yup!\nI’ll give you one of these.
+
+@@ 043BB36
+Whoa! You’ve made it into the\nHall of Fame that often?\lThat’s seriously incredible, yup!\pYou own the Pokémon League!\nI’ll give you one of these.
+
+@@ 043BBC7
+No way! You’ve gone into the\nHall of Fame that many times?\pYou’re beyond incredible, yup!\nThat’s it, I have to give you this.
+
+@@ 043BC45
+The Hall of Fame sticker was\napplied to the trainer card.
+
+@@ 043BC7F
+Hmm…\pCome back with a better story next\ntime, okay?
+
+@@ 043BCB3
+Oh, no, no can do.\pYou’re practically a living legend.\nI have no sitckers left to give.
+
+@@ 043BD0B
+Oh, wow, there are Pokémon eggs?\nI didn’t know that!\pThat’s pretty good, yup!\nI’ll give you one of these.
+
+@@ 043BD75
+You’ve hatched that many eggs?\nYou really must like them!\pThat’s impressive, yup!\nI’ll give you one of these.
+
+@@ 043BDE3
+Whoa! You’ve hatched a whole\nbunch of eggs!\pYou’re an egg-hatching machine!\nI’ll give you one of these.
+
+@@ 043BE4B
+Wh… You hatched that many eggs?\pWhat’s behind your love of eggs?\nIt’s beyond incredible, yup!\pYou’re too awesome, I tell you.\nThat’s it, I have to give you this.
+
+@@ 043BEED
+The egg sticker was applied\nto the trainer card.
+
+@@ 043BFAA
+Oh, wow, you’ve had success\nlink battling?\pYou’re pretty strong, yup!\nI’ll give you one of these.
+
+@@ 043C00C
+You’ve beaten your friends a lot\nlink battling, huh?\pYou’re impressively strong, yup!\nI’ll give you one of these.
+
+@@ 043C07E
+Whoa! You’ve beaten your friends\na frightful number of times.\pHave you lost friends over this?\nI’ll give you one of these.
+
+@@ 043C0F9
+Wh… Wickedly whoa!\nYou’ve won mind-blowingly often!\pIt just knocks me out thinking\nabout how tough you are.\pYou’re the stuff of nightmares!\nThat’s it, I have to give you this.
+
+@@ 043C1A9
+The victory sticker was applied\nto the trainer card.
+
+@@ 043C460
+Tell me something good about\nyourself. What’s your profile?
+
+@@ 043C49C
+A profile is written using four\nwords or phrases.\pThere’re plenty of words to choose\nfrom for your profile.\pThe words and phrases are placed\nin several convenient groups.\pFirst, choose a group, then choose\na word or phrase.\p…It’s easier than it sounds.\nWhy don’t you try it?
+
+@@ 043C5AF
+What’s your profile?
+
+@@ 043C5C4
+Aww… Don’t be like that.\nYou can tell me your profile.
+
+@@ 043C5FB
+Oh, you’ve decided not to?\nYou’re fickle, aren’t you?
+
+@@ 043C631
+Hi!\nWe meet again!
+
+@@ 043C644
+Would you like to change your\nprofile?
+
+@@ 043C66B
+What are you like now?\nI’d really like to know.
+
+@@ 043C69B
+Okay, you like your profile the\nway it is.\pI think so, too.
+
+@@ 043C6D7
+Hmhm…\pYour profile really says something\nabout who you are.\pNow that I know you better, it \nmakes us better friends than ever!
+
+@@ 043C756
+Oh, I’ve heard that before…\pMy cousin, who lives far away,\nalways used to say that, I think.
+
+@@ 043C7B3
+Please tell me more about\nyourself next time!
+
+@@ 043CA0B
+Ah, it’s you!\pWe were raising your Pokémon, and\nmy goodness, were we surprised!\pYour Pokémon had an egg!\pWe don’t know how it got there,\nbut your Pokémon had it.\pYou do want it, yes?
+
+@@ 043CAC2
+Ah, it’s you! Good to see you.\nYour {FD 02}’s doing fine.
+
+@@ 043CAF7
+Well then, I’ll keep it.\nThanks!
+
+@@ 043CB18
+You have no room for it…\nCome back when you’ve made room.
+
+@@ 043CB52
+{FD 01} received the egg from\nthe day-care man.
+
+@@ 043CB7D
+Take good care of it.
+
+@@ 043CBB1
+Ah, it’s you! Your {FD 02} and\n{FD 03} are doing fine.
+
+@@ 043CBDE
+I really will keep it.\nYou do want this, yes?
+
+@@ 043CC0C
+I’m the day-care lady.\pWe can raise Pokémon for you.\pWould you like us to raise one?
+
+@@ 043CC61
+Which Pokémon should we raise for\nyou?
+
+@@ 043CC88
+Fine, we’ll raise your {FD 02}\nfor a while.\pCome back for it later.
+
+@@ 043CCC7
+We can raise two of your Pokémon.\pWould you like us to raise one\nmore Pokémon for you?
+
+@@ 043CD1E
+My husband was looking for you.
+
+@@ 043CD3E
+Oh, fine, then.\nCome again.
+
+@@ 043CD5A
+You don’t have enough money…
+
+@@ 043CD77
+Will you take back the other one,\ntoo?
+
+@@ 043CD9E
+Fine.\nCome again.
+
+@@ 043CDB0
+Ah, it’s you!\nGood to see you.\pYour Pokémon can only be doing\ngood!
+
+@@ 043CDF4
+By level, your {FD 02} has\ngrown by {FD 03}.
+
+@@ 043CE17
+Your Pokémon party is full.\nMake room, then come see me.
+
+@@ 043CE63
+If you want your {FD 02} back,\nit will cost ¥{FD 03}.
+
+@@ 043CE8F
+Perfect!\nHere’s your Pokémon.
+
+@@ 043CEAD
+{FD 01} took back {FD 02} from\nthe day-care lady.
+
+@@ 043CED5
+Oh? But you have just one\nPokémon.\pCome back another time.
+
+@@ 043CF10
+Will you take your Pokémon back?
+
+@@ 043CF31
+If you leave me that Pokémon,\nwhat will you battle with?\pCome back another time.
+
+@@ 043D3A9
+…Oh. I see.\pWhen you get {FD 02} kinds of Pokémon,\ncome back for the {FD 03}.
+
+@@ 043D3ED
+Oh! I see you don’t have any\nroom for the {FD 03}.
+
+@@ 043DE72
+Rules are rules.\nI can’t let you pass.
+
+@@ 043DE99
+Oh! That is the {FD 02}!\nGo right ahead.
+
+@@ 043DEBD
+You can pass here only if you have\nthe {FD 02}.\pYou don’t have the {FD 02}\nyet.\pYou have to have it to get to\nthe Pokémon League.
+
+@@ 043DF35
+You can pass here only if you have\nthe {FD 02}.\pOh! That is the {FD 02}!{FC 17}{FC 0B 6F 01}{FC 08 60}{FC 18}\pOkay, then.\nPlease, go right ahead.
+
+@@ 043DFA3
+New name
+
+@@ 043DFAC
+Green
+
+@@ 043DFB2
+Red
+
+@@ 043DFBB
+Fire
+
+@@ 043DFC0
+Gary
+
+@@ 043DFC5
+Kaz
+
+@@ 043DFC9
+Toru
+
+@@ 043DFCE
+Ash
+
+@@ 043DFD2
+Kene
+
+@@ 043DFD7
+Geki
+
+@@ 043DFDC
+Jak
+
+@@ 043DFE0
+Janne
+
+@@ 043DFE6
+Jonn
+
+@@ 043DFEB
+Kamon
+
+@@ 043DFF1
+Karl
+
+@@ 043DFF6
+Taylor
+
+@@ 043DFFD
+Oscar
+
+@@ 043E003
+Hiro
+
+@@ 043E008
+Max
+
+@@ 043E00C
+Jon
+
+@@ 043E010
+Ralph
+
+@@ 043E016
+Kay
+
+@@ 043E01A
+Tosh
+
+@@ 043E01F
+Roak
+
+@@ 043E024
+Omi
+
+@@ 043E028
+Jodi
+
+@@ 043E02D
+Amanda
+
+@@ 043E034
+Hillary
+
+@@ 043E03C
+Makey
+
+@@ 043E042
+Michi
+
+@@ 043E048
+Paula
+
+@@ 043E04E
+June
+
+@@ 043E053
+Cassie
+
+@@ 043E05A
+Rey
+
+@@ 043E05E
+Seda
+
+@@ 043E063
+Kiko
+
+@@ 043E068
+Mina
+
+@@ 043E06D
+Norie
+
+@@ 043E073
+Sai
+
+@@ 043E077
+Momo
+
+@@ 043E07C
+Suzi
+
+@@ 043E4CC
+Hello, there!\nGlad to meet you!\pWelcome to the world of Pokémon!\pMy name is Oak.\pPeople affectionately refer to me\nas the Pokémon professor.\p
+
+@@ 043E55A
+This world…
+
+@@ 043E566
+…Is inhabited far and wide by\ncreatures called Pokémon.\p
+
+@@ 043E59F
+For some people, Pokémon are pets.\nOthers use them for battling.\pAs for myself…\pI study Pokémon as a profession.\p
+
+@@ 043E611
+But first, tell me a little about\nyourself.\p
+
+@@ 043E63E
+Let’s begin with your name.\nWhat is it?\p
+
+@@ 043E667
+Right…\nSo your name is {FD 01}.
+
+@@ 043E682
+This is my grandson.\pHe’s been your rival since you both\nwere babies.\p…Erm, what was his name now?
+
+@@ 043E6E5
+Your rival’s name, what was it now?
+
+@@ 043E709
+…Er, was it {FD 06}?
+
+@@ 043E719
+That’s right! I remember now!\nHis name is {FD 06}!\p
+
+@@ 043E748
+{FD 01}!\pYour very own Pokémon legend is\nabout to unfold!\pA world of dreams and adventures\nwith Pokémon awaits! Let’s go!
+
+@@ 04458C6
+Hi! I like shorts!\nThey’re comfy and easy to wear!\pYou should be wearing shorts, too!
+
+@@ 044591C
+Excuse me!\nYou keep looking at me, don’t you?
+
+@@ 044594A
+You’re a trainer, aren’t you?\nLet’s get with it right away!
+
+@@ 0445986
+That look you give me…\nIt intrigues me so!
+
+@@ 04459B1
+Hey! What’s wrong with you?\nYou’re still not wearing shorts!
+
+@@ 04459EE
+I’ll battle you with the Pokémon\nI started raising.
+
+@@ 0445A22
+Eek!\nDid you push me?
+
+@@ 0445A38
+I always catch mushroom Pokémon\non Mt. Moon.
+
+@@ 0445A65
+Oh! You’re that nosy kid who\neavesdropped on us!
+
+@@ 0445A96
+Excuse me! Didn’t I tell you that\nthis is a private conversation?\pYou shouldn’t be listening in,\nyou uncouth person!
+
+@@ 0445B0B
+I’m trying to find something good\nthat’s not a bug Pokémon, but…
+
+@@ 0445B4C
+Huh?\nYou want to go with me again?
+
+@@ 0445B6F
+Me?\nWell, okay. I’ll play this once.
+
+@@ 0445B94
+Hey, long time!\nHave you gotten better?
+
+@@ 0445BBC
+You are good at Pokémon, but how\nis your chemistry grade?
+
+@@ 0445BF6
+All right!\nLet’s play another game!
+
+@@ 0445C1A
+You need strategy to win at\nbattling.\pAre you following my advice?
+
+@@ 0445C5D
+I’ve collected many nidoran.\nI don’t want them to evolve, but…
+
+@@ 0445C9C
+School is fun, but I still think\nPokémon are fun, too.
+
+@@ 0445CD3
+Meowth and Persian are so cute,\nmeow, meow, meow!
+
+@@ 0445D05
+We may look silly standing here\nlike this, but I can still battle.
+
+@@ 0445D48
+I’m a rambling, gaming dude!\nI’m on a winning streak!
+
+@@ 0445D7E
+What’s a cute, round, and fluffy\nPokémon?\pYou already know, don’t you?
+
+@@ 0445DC5
+My bike’s still acting up, man.
+
+@@ 0445DE5
+Okay, kid!\nDon’t expect mercy this time!
+
+@@ 0445E0E
+Eli: Our twin power became even\nbetter!
+
+@@ 0445E36
+Anne: Our twin power powered up!
+
+@@ 0445E57
+We’re to battle again?\nThis time, you’re mine!
+
+@@ 0445E86
+I haven’t forgotten you were with\nthose good-looking Pokémon.
+
+@@ 0445EC4
+I’m taking Rock Tunnel to go to\nLavender…\pBut I keep getting stopped by\neveryone along the way…
+
+@@ 0445F24
+Don’t you dare patronize me today!\nWe’re playing for keeps!
+
+@@ 0445F60
+Bwahaha!\nGreat! I was bored again, eh!
+
+@@ 0445F87
+Hahaha!\nA little toughie, as always!
+
+@@ 0445FAC
+I got up early every day to train\nmy Pokémon from cocoons!
+
+@@ 0445FE7
+Hahahaha!\nI’ll win this time!
+
+@@ 0446005
+Go win, my super bug Pokémon!
+
+@@ 0446023
+Wow, you came here again?\nMaybe you’re a pokémaniac, too?\lWant to see my collection?
+
+@@ 0446078
+Ha-hahah-ah-ha!\nI can’t stop sneezing!
+
+@@ 044609F
+Hi, kid!\nDid I show you my Pokémon?
+
+@@ 04460C3
+I went out to a Pokémon Gym again.\p…But I lost as usual.
+
+@@ 04460FC
+Ah!\nThis mountain air is delicious!\lIt’s so good, I can’t leave!
+
+@@ 044613D
+My head is starting to spin.\nI’ve been hiking for too long…
+
+@@ 0446179
+Win, lose, or draw!\nNow for our rematch!
+
+@@ 04461A2
+Competing is the ultimate thrill.\nI still can’t get enough!
+
+@@ 04461DE
+You know, right?\nLet’s go, but don’t cheat!
+
+@@ 044620A
+Hi, there!\pBut be careful!\nI’m still laying down some cables!
+
+@@ 0446248
+I became a trainer a while ago.\nBut, I think I can win.
+
+@@ 0446280
+Fwahaha!\nI have never lost!\p…And if I did, I’ve forgotten all\nabout it!
+
+@@ 04462C8
+I have never won before…\pPerhaps I am destined to remain\nthat way…
+
+@@ 044630B
+I’m the best in my class.\nI train every morning and night!
+
+@@ 0446346
+Keep your eyes out for live wires!
+
+@@ 0446369
+I raised my Pokémon carefully.\nThey should be ready by now.\lThis time, they should win, too.
+

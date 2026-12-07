@@ -75,3 +75,28 @@ def dec(b):
             out.append('{%02X}' % x)
         i += 1
     return ''.join(out)
+
+
+# 日本語版の ROM を読むとき用（かな・日本語の記号を優先）
+DECJ = dict(DEC)
+_JP_SET = set()
+for _line in open(os.path.join(HERE, 'charmap.txt'), encoding='utf-8'):
+    _line = _line.split('@')[0].strip()
+    _m = re.match(r"^'(.+)'\s*=\s*([0-9A-Fa-f]{2})$", _line)
+    if _m and (ord(_m.group(1)[0]) >= 0x3000 or _m.group(1) in '「」『』・'):
+        _b = int(_m.group(2), 16)
+        if _b not in _JP_SET:
+            DECJ[_b] = _m.group(1)
+            _JP_SET.add(_b)
+DECJ[0x00] = ' '
+DECJ[0xB0] = '…'
+
+
+def decj(b):
+    global DEC
+    save = DEC
+    DEC = DECJ
+    try:
+        return dec(b)
+    finally:
+        DEC = save

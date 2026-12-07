@@ -1,0 +1,255 @@
+@@ 041BC25
+Try to get closer to 21 than the\ndealer without going over.\pNumber cards are worth face value,\nwhile face cards count as ten.\pAn Ace counts as one or eleven.\nChoose Hit to draw, or Stand.\pDouble raises your bet and deals\nyou just one final card.\pIf the dealer shows an Ace, you\nmay also be offered Insurance.
+
+@@ 041BD74
+Flip the cards marked 2 and 3 to\nmultiply your Coin payout.\pThe row and column clues show the\npoint total and Voltorb count.\pPress {F8 00} to flip a card, or use\n{F8 02} and {F8 03} to mark memos.\pFlip a Voltorb and you lose the\nround! Press {F8 01} anytime to quit.
+
+@@ 041BE89
+Pick a wager with {F8 0C}, then\npress {F8 00} to draw a prize.\pEvery draw wins you a Pokémon,\nthough you may get duplicates.\pA higher bet improves your odds\nof pulling a brand-new species.\pHoppip has 80 common species.\nPhanpy has 60 uncommon ones.\pTeddiursa has 50 rare species.\nBellossom has 40 ultra-rare ones.\pPokémon arrive in their base form,\nnear your team’s highest level.\pCosts: Hoppip 50, Phanpy 250,\nTeddiursa 1,000, Bellossom 4,500.\pBellossom unlocks after {FC 01 04}{FC 03 05}seven Gym\nBadges{FC 1D}, revealing its full pool.
+
+@@ 041C0A1
+Watch the signal closely! Press\n{F8 00} for Go and {F8 01} for Stop.\pReact fast to rack up points,\nbecause any slip breaks your run.\pA perfect round advances to a\ntougher stage with better prizes!
+
+@@ 041C15C
+Welcome to the Game Corner!\pWhich game would you like to\nhear about?
+
+@@ 041C1A6
+Have fun playing!
+
+@@ 041CBD3
+Oh!\nI concede defeat.\lYou are remarkably strong.\pI must confer on you the\nRainbow Badge.\p{FD 01} received the Rainbow Badge\nfrom Erika!{FC 17}{FC 0B 71 01}{FC 0A}{FC 18}
+
+@@ 041CCCF
+The Rainbow Badge shines with\nevery color of my garden.\pPlease visit me again for a\nrematch someday.
+
+@@ 041CD34
+Please also take this with you.
+
+@@ 041CD54
+{FD 01} received {FD 03}\nfrom Erika.
+
+@@ 041CD6F
+{FD 03} contains\n{FD 02}.\pWouldn’t you agree that it’s a\nwonderful move?
+
+@@ 041D31A
+{FD 01} received the Mega Bracelet\nfrom Erika.
+
+@@ 041D344
+Have a Pokémon hold its Mega Stone\nand press START in battle.\pIt may Mega Evolve once per match.\nMay your Pokémon bloom even more.
+
+@@ 041D3C7
+Oh, your Bag is quite full.\nPlease make room and return.
+
+@@ 041D4B8
+Oh!\nYou have grown so very strong.
+
+@@ 041D4DB
+It is always a pleasure to battle\na trainer of such grace.\pPlease do visit Celadon Gym again.
+
+@@ 041D784
+Welcome to Celadon restaurant!\nLooking for curry stock or snacks?
+
+@@ 041D7C6
+Thanks! Stop by whenever\nyou’re hungry!
+
+@@ 041D978
+The chef’s recipe?\nHmm…\pSomeone stood by the counter\nfor a long time this morning.\pA big shadow with a plate piled\nhigh with curry!
+
+@@ 041D9FC
+I was fixing the kitchen door\nall morning.\pNobody came through it.\nThat I’m sure of.\pBut there was curry sauce on\nthe counter, right by the card!
+
+@@ 041DA8E
+Me? I’ve been crying at this\ntable all day. Ask anyone!\p…But that guy over there keeps\neating curry he never ordered.\pHe hides a card under his plate\nevery time the chef looks!
+
+@@ 041DB3F
+You talked to everyone?\nSo… Who took my recipe?
+
+@@ 041DB6F
+The regular
+
+@@ 041DB7B
+The repairman
+
+@@ 041DB89
+The gambler
+
+@@ 041DB95
+The hungry man
+
+@@ 041DBA4
+Hmm… No, that doesn’t add up.\nThink about the clues again!
+
+@@ 041DBDF
+Take your time. A good detective\nnever rushes!
+
+@@ 041DC0E
+The hungry man?! Of course!\nHe wanted to cook my curry at home!\p… … …\pHe gave the card back and paid for\nevery plate. Case closed!
+
+@@ 041DC91
+Munch… Munch…\nWh-what? I didn’t take anything!\pThis curry? I… found it!
+
+@@ 041DCD9
+Munch… I’m sorry about the recipe.\pI paid for all the curry I ate.\nIt’s just so good!
+
+@@ 041DEFD
+Which move do you want?
+
+@@ 041DF15
+Which Pokémon should learn\n{FD 02}?
+
+@@ 041DF34
+All done!\nIt’ll help you out in the wild.
+
+@@ 041DF5E
+Okay! Come see me before\nyour next adventure.
+
+@@ 041E438
+We’ll call you on the pa when you\nrun out of safari balls.\pWell, I’ll wish you the best of\nluck!
+
+@@ 041E593
+The Safari Zone actually has\nfour zones in it.\pEach zone has different kinds of\nPokémon, even some rare ones.\pUse the supplied safari balls to\ncatch them.\pYou can also throw bait or rocks\nbesides the safari balls.\pIf you throw bait, the Pokémon\nbecomes less likely to flee, but\lharder to catch.\pIf you throw rocks, the Pokémon\nbecomes more likely to flee, but\leasier to catch.\pWhen you run out of safari\nballs, it’s game over for you!
+
+@@ 041EDE7
+Humph!\nYou have proven your worth!\pHere!\nTake the Soul Badge!\p{FD 01} received the Soul Badge\nfrom Koga!{FC 17}{FC 0B 71 01}{FC 0A}{FC 18}
+
+@@ 041EEE2
+The Soul Badge marks a spirit\nthat does not waver.\pReturn when you have grown, and\nface me again!
+
+@@ 041EF44
+Ah!\nTake this, too!
+
+@@ 041EF58
+{FD 01} received {FD 03}\nfrom Koga.
+
+@@ 041EF72
+{FD 03} contains\n{FD 02}.\pIt is a secret technique of my\nninja art. Use it wisely!
+
+@@ 041F63C
+{FD 01} received the Mega Bracelet\nfrom Koga.
+
+@@ 041F665
+Let a Pokémon hold its Mega Stone,\nthen press START before attacking.\pIt may Mega Evolve once per battle.\nUse it with patience and skill!
+
+@@ 041F6EF
+Your Bag has no room!\nClear space and return to me.
+
+@@ 041F7F8
+Humph!\nYou have proven your worth again!
+
+@@ 041F821
+A true ninja hones his skills\nwithout rest.\pReturn whenever you seek a true\nchallenge. Fwahaha!
+
+@@ 041FED3
+{FD 01} received an Amulet coin\nfrom the warden!
+
+@@ 041FEFF
+Warden: Have a Pokémon hold that\nAmulet coin when it battles.\pIt’ll bring you a little extra\nprize money!\pOh yes, did you find the secret\nhouse in the Safari Zone?
+
+@@ 0420665
+Sniff, sniff…\nHm! You smell of mushrooms!\pDo you want me to teach an egg\nmove to a Pokémon of yours?
+
+@@ 0420703
+Sorry…\pIt doesn’t appear as if I have an\negg move I can teach that Pokémon.
+
+@@ 04207EC
+If your Pokémon need to learn an\negg move, bring me mushrooms!\p{FC 01 04}{FC 03 05}Two tinymushrooms{FC 1D}, or\n{FC 01 04}{FC 03 05}one big mushroom{FC 1D}.
+
+@@ 0420863
+Come back if your Pokémon need\nto learn an egg move.
+
+@@ 0420898
+I’m the egg move tutor.\pThese moves aren’t for beginners!\nCome back with {FC 01 04}{FC 03 05}five Gym badges{FC 1D}.
+
+@@ 04214CD
+I have burned down to nothing!\nNot even ashes remain!\pYou have earned the Volcano Badge.\p{FD 01} received the Volcano Badge\nfrom Blaine!{FC 17}{FC 0B 71 01}{FC 0A}{FC 18}
+
+@@ 042155B
+Hah! That badge burns as hot as\nyour fighting spirit!\pCome back for a rematch, and we’ll\nsee who gets scorched!
+
+@@ 04215CB
+Here, you can have this, too!
+
+@@ 04215E9
+{FD 01} received {FD 03}\nfrom Blaine.
+
+@@ 0421605
+{FD 03} contains\n{FD 02}.\pDon’t waste it on water Pokémon!
+
+@@ 0421E68
+{FD 01} received the Mega Bracelet\nfrom Blaine.
+
+@@ 0421E93
+Give a Pokémon its Mega Stone and\npress START before picking a move.\pOne Mega Evolution per battle!\nGo burn brighter than ever!
+
+@@ 0421F13
+Your Bag is packed tight!\nMake room and come right back!
+
+@@ 0422013
+Hah!\nI have burned down to nothing!
+
+@@ 0422037
+My fire never stays out for long!\pStop by anytime you want another\nscorching battle!
+
+@@ 04226C9
+Oh! Brought me a fossil?\nLet me have a look!
+
+@@ 0422731
+There you are!\nYour {FD 02} is alive and well!
+
+@@ 0422791
+A {FD 03}!\nThere’s a {FD 02} in here!\pWant me to bring it back?
+
+@@ 0422815
+Easy, now! These things take time.\nGo stretch your legs a little.
+
+@@ 0422857
+No rush!\nI’ll be here.
+
+@@ 042286E
+Come back if you find a fossil.\nI’ll see what I can do!
+
+@@ 04228A6
+Where’s that fossil you showed me?\nBring it back so I can finish.
+
+@@ 042396B
+Indeed, I have lost!\pBut, I beseech you, do not take\nour emblem as your trophy!\pIn return, I will give you a prized\nfighting Pokémon!\pTake this Kubfu with you!
+
+@@ 0423A0B
+Grunt!\nStay and train at karate with us!\pIf you seek a true test of strength,\nspeak to my disciple by the door.\pOur Survival Dojo awaits\nthose with {FC 01 04}{FC 03 05}seven Badges{FC 1D} or more!
+
+@@ 0423C96
+{FD 01} obtained a Kubfu from\nthe karate master!
+
+@@ 0423CC2
+It’s a Kubfu.\nIt’s a young fighting Pokémon.\pIt trains from dawn to dusk,\nnever skipping a day.\pI think you will be a good trainer\nfor Kubfu!\pTrain it with all your heart!
+
+@@ 042419E
+Don’t break my focus!\pMachamp and I train together\nevery single day.\pFour arms, one fighting spirit!
+
+@@ 0424203
+Oss!\nMy Hariyama can take any hit!\pA true fighter holds his ground\nand pushes back twice as hard!
+
+@@ 0424265
+Pangoro looks scary, but it\nfights with honor.\pHmph! We won’t lose to\nthat Machamp!
+
+@@ 04242B9
+Hm? You want to take on the\nSurvival Dojo?\pSorry, but only Trainers who have\nearned {FC 01 04}{FC 03 05}seven Badges{FC 1D} may enter.\pCome back once you’ve earned them!
+
+@@ 0424350
+Welcome to the Survival Dojo!\nI oversee the battles here.\pTrainers will come at you one after\nanother, for as long as you last!
+
+@@ 04243D0
+Would you like to take the\nchallenge?
+
+@@ 0424405
+Records
+
+@@ 0424435
+Inverse Battle
+
+@@ 0424444
+Camomons Battle
+
+@@ 0424454
+Come back anytime you want to\ntest your limits!
+

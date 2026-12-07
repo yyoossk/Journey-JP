@@ -1,0 +1,249 @@
+@@ 04341A9
+{FC 01 08}{FC 03 09}What does this person do?\p{FC 06 01}{FC 01 02}{FC 03 03}I lead the Elite Four.\pYou can call me Lance the dragon\ntrainer.
+
+@@ 0435F46
+Young man
+
+@@ 0436116
+Pokémon journal\pSpecial feature: Pewter gym\nleader Brock!\pBrock rarely laughs, but is said to\nbe unable to stop if he starts.
+
+@@ 0436194
+Pokémon journal\pSpecial feature: Cerulean gym\nleader Misty!\pMisty is said to worship Lorelei\nof the Elite Four.
+
+@@ 0436204
+Pokémon journal\pSpecial feature: Vermilion gym\nleader Lt. Surge!\pLt. Surge is rumored to have been\na pilot while home in america.\pHe used the electricity generated\nby Pokémon to power his plane.
+
+@@ 04362C7
+Pokémon journal\pSpecial feature: Celadon gym\nleader Erika!\pRumor has it that if you peek into\nCeladon gym, you can often\lsee Erika snoozing.
+
+@@ 0436354
+Pokémon journal\pSpecial feature: Fuchsia gym\nleader Koga!\pKoga is said to have a thorough\nknowledge of medicine.\pHe even concocts medicine to nurse\nhis Pokémon to health.
+
+@@ 04363FF
+Pokémon journal\pSpecial feature: Saffron gym\nleader Sabrina!\pPeople say that Sabrina can\ncommunicate with her Pokémon\lduring battle without speaking.
+
+@@ 0436495
+Pokémon journal\pSpecial feature: Cinnabar gym\nleader Blaine!\pBlaine is said to remove his dark\nshades only when he is thinking up\lnew quiz questions.
+
+@@ 043652B
+Pokémon journal\pSpecial feature:\nElite Four’s Lorelei!\pKnown for her logical, calculated,\nand cool battling style, Lorelei\lhas a surprising secret!
+
+@@ 04365BF
+Pokémon journal\pSpecial feature:\nElite Four’s Bruno!\pBruno apparently joined the elite\nfour out of his burning ambition to\lbattle the best trainers.
+
+@@ 0436654
+Pokémon journal\pSpecial feature:\nElite Four’s Agatha!\pIn her youth, Agatha and Prof.\nOak were rivals who vied for\lsupremacy as trainers.
+
+@@ 04366DD
+Pokémon journal\pSpecial feature:\nElite Four’s Lance!\pLance’s grandfather is thought to\nbe the elder of a famous clan of\ldragon masters.
+
+@@ 0436765
+Pokémon journal\pSpecial feature: Prof. Oak,\nthe Pokémon researcher!\pProf. Oak reportedly lives with his\ngrandchildren Daisy and {FD 06}.
+
+@@ 04367E9
+This is a Pokémon journal from\nyears ago…\pPokémon journal\ncontest special!\pThe spring Pokémon contest’s\ngrand champion is Daisy Oak of\lPallet Town!
+
+@@ 043687D
+Pokémon journal\pSpecial feature:\nMr. Fuji of Pokémon house!\pEditor: The shy Mr. Fuji turned\ndown our interview requests.\pHe is a kindly man who is adored\nand respected in Lavender Town.
+
+@@ 0437D31
+No!\nIt needs a card key!
+
+@@ 0437D4A
+The door is open…
+
+@@ 04395ED
+Which of our services do you wish\nto use?
+
+@@ 0439698
+For a double battle, you must\nhave at least two Pokémon.
+
+@@ 04396D1
+For trading, you must have at\nleast two Pokémon with you.
+
+@@ 043970B
+A Pokémon holding the {FD 02}\nberry can’t be traded.
+
+@@ 043973B
+Please wait.\n… … B button: Cancel
+
+@@ 043981F
+Please enter.
+
+@@ 043982D
+I’ll direct you to your room now.
+
+@@ 043984F
+Someone is not ready to link.\pPlease come back after everyone\nhas made preparations.
+
+@@ 04398A4
+Sorry, we have a link error…\nPlease reset and try again.
+
+@@ 04398DD
+The link partners appear to have\nmade different selections.
+
+@@ 0439919
+Please do visit again.
+
+@@ 0439930
+The number of participants is\nincorrect.
+
+@@ 0439959
+The single battle mode can’t be\nplayed by {FD 02} players.
+
+@@ 043998F
+The double battle mode can’t be\nplayed by {FD 02} players.
+
+@@ 04399C5
+There must be four players to play\nthis battle mode.
+
+@@ 04399FA
+Please confirm the number of\nplayers and start again.
+
+@@ 0439A30
+The link will be terminated if you\nleave the room. Is that okay?
+
+@@ 0439AB6
+This trainer is too busy to\nnotice…
+
+@@ 0439ADA
+Score! Got to look at {FD 02}’s\ntrainer card!
+
+@@ 0439B03
+Score! Got to look at {FD 02}’s\ntrainer card!\pIt’s a {FD 03} card!
+
+@@ 0439B3C
+Please take your seat and start\nyour battle.
+
+@@ 0439B69
+Please take your seat and start\nyour trade.
+
+@@ 0439BA7
+The trainer card data will\nbe overwritten.
+
+@@ 0439BD2
+I hope to see you again!
+
+@@ 0439BEB
+I’m awfully sorry.\pWe’re not set up to conduct trades\nwith trainers far away in another\lregion yet…
+
+@@ 0439C4F
+The other trainer is not ready.
+
+@@ 0439C6F
+You have at least one Pokémon\nthat can’t be taken.
+
+@@ 0439CA2
+The wireless adapter is not\nconnected properly.
+
+@@ 0439CD2
+Participants are asked to step up\nto the reception counter.
+
+@@ 0439E10
+To use the berry crush service,\nyou must have at least one berry.
+
+@@ 0439E52
+To enter the union room, you must\nhave at least two Pokémon.
+
+@@ 0439E8F
+No Pokémon holding the {FD 02}\nberry may enter the union room.
+
+@@ 0439EC9
+This is the Pokémon wireless club\nunion room.\pUnfortunately, your wireless\nadapter is not connected properly.\pPlease do come again.
+
+@@ 0439F4D
+It appears as if {FD 02} is playing\nright now.\lGo for it!
+
+@@ 0439F82
+I can explain game rules to you,\nif you’d like.\pWhich game should I describe?
+
+@@ 0439FD0
+“Pokémon jump”\pMake your Pokémon skip the\nvine whip rope with the A button.\pOnly mini Pokémon around 28 inches\nor less may participate.\pPokémon that only swim, burrow, or\nfly are not good at jumping.\pAs a result, those Pokémon may not\nparticipate.\pGood things happen if everyone\njumps in time.
+
+@@ 043A0F6
+“Dodrio berry-picking”\pCommand Dodrio’s three heads to\ncatch falling berries.\pPress right, up, or left on the\n{F9 04} control pad to move the heads.\pTo play this game, you must have\na Dodrio.
+
+@@ 043A1B1
+If you want to play a game,\nplease tell the man beside me.
+
+@@ 043A1EC
+Hi, welcome!\nYou can play games over the\lwireless communication system.\pCan you wait just a little bit?
+
+@@ 043A254
+All right, come again!
+
+@@ 043A26B
+The wireless adapter isn’t\nconnected.\pCome back when it’s hooked up!
+
+@@ 043A2B0
+All right, which game did you want\nto play?
+
+@@ 043A2DC
+Which Pokémon would you like to\nenter?
+
+@@ 043A303
+Okay, you’re all good to go.\nDon’t let the others beat you!
+
+@@ 043A352
+It doesn’t look like you have any\nPokémon that you can enter…\pWould you like me to explain what\nkinds of Pokémon can enter?
+
+@@ 043A3CE
+“Pokémon jump” is open to Pokémon\naround 28 inches or less.\pWhat you can’t enter are those\nPokémon that can’t jump.\pYou know, like Pokémon that only\nswim, burrow, or fly.\pThat’s all you need to know.
+
+@@ 043A496
+“Dodrio berry-picking”…\nWell, the name says it all.\pYou have to have a Dodrio to play\nthis game.
+
+@@ 043A510
+Welcome to the Pokémon wireless\nclub direct corner.\pYou may interact directly with\nyour friends here.\pWhich room would you like to\nenter?
+
+@@ 043A59A
+Would you like to trade Pokémon?
+
+@@ 043A5BB
+Which battle mode would you like\nto play?
+
+@@ 043A5E5
+Would you like to use the\nberry crush system?
+
+@@ 043A613
+There are three battle modes.\pSingle battle is for two trainers\nwith one or more Pokémon each.\pEach trainer can have one Pokémon\nin battle at a time.\pDouble battle is for two trainers\nwith two or more Pokémon each.\pEach trainer will send out two\nPokémon in battle at a time.\pMulti battle is for four trainers\nwith one or more Pokémon each.\pEach trainer can have one Pokémon\nin battle at a time.
+
+@@ 043A79E
+Please decide which of you two\nwill become the leader.\pThe other player must then choose\n“join group.”
+
+@@ 043A805
+Please decide which of you four\nwill become the group leader.\pThe other players must then choose\n“join group.”
+
+@@ 043A874
+Please decide which of you will\nbecome the group leader.\pThe other players must then choose\n“join group.”
+
+@@ 043A8DE
+Welcome to the Pokémon wireless\nclub union room.\pYou may interact directly with\nother trainers here, some of\lwhom you may not even know.\pWould you like to enter the room?
+
+@@ 043A989
+The trainers in the union room\nwill be those players around you\lwho have also entered the room.\pYou may do all sorts of things\nhere, such as exchanging greetings.\pYou may enter two Pokémon up to\nLv. 30 for a one-on-one battle.\pYou may take part in a chat with\ntwo to five people.\pOr, you may register a Pokémon for\ntrade.\pWould you like to enter the room?
+
+@@ 043AAED
+I hope you enjoy your time in\nthe union room.
+
+@@ 043AB1B
+Hello!\nMy name is teala.\pThis must be your first time\nup here.\pI’ll show you how the wireless\ncommunication system works.\pFirst, I need to show you this\nfloor of our Pokémon Center.\pRight this way, please.
+
+@@ 043ABE9
+On the top floor, there are two\nrooms.\pFirst, the room on the left.\nIt’s the union room.\pYou may link up with trainers\naround you who have also entered\lthe union room.\pWith them, you may do things like\nchat, battle, and trade.\pSecond, the room on the right is\nthe direct corner.\pYou may trade or battle Pokémon\nwith your friends in this room.\pIf the wireless adapter isn’t\nconnected, you may still link up\lusing a GBA Game link cable.\pIf that is the case, you must go\nto the direct corner.\pI hope you enjoy the wireless \ncommunication system.
+
+@@ 043AE08
+Hello, {FD 01}!\pIt’s me, teala, the Pokémon\ncenter 2f attendant.\pIs there something you needed to\nask me about linking?
+
+@@ 043AE7B
+Let me explain how the Pokémon\nwireless club works.\pOn this, the top floor, there are\ntwo rooms.\pFirst, the room on the left.\nIt’s the union room.\pYou may link up with trainers\naround you who have also entered\lthe union room.\pWith them, you may do things like\nchat, battle, and trade.\pSecond, the room on the right is\nthe direct corner.\pYou may trade or battle Pokémon\nwith your friends in this room.\pSometimes, you may not be able to\nfind your friends in the union room\lor the direct corner.\pIn that case, please move closer\nto your friends.\pIf the wireless adapter isn’t\nconnected, you may still link up\lusing a GBA Game link cable.\pIf that is the case, you must go\nto the direct corner.\pI hope you enjoy the wireless \ncommunication system.
+
+@@ 043B162
+I hope you enjoy the wireless\ncommunication system.
+
+@@ 043B196
+I’m terribly sorry.\nThe Pokémon wireless club is\lundergoing adjustments now.
+
+@@ 043B1E3
+It appears to be undergoing\nadjustments…
+

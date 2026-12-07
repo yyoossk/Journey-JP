@@ -1,0 +1,741 @@
+@@ 04E5076
+Strikes, then swaps\nthe user out.
+
+@@ 04E5487
+Stimulates the brain\nto sharply raise\nSp. Atk.
+
+@@ 04E54B6
+Makes the foe repeat its\nlast move over 3 turns.
+
+@@ 04E5521
+Trade a Pokémon\nwith someone.
+
+@@ 04E553F
+A sinister flame\nthat burns the foe.
+
+@@ 04E55C2
+First Gym Win
+
+@@ 04E597E
+One-Way Ledge
+
+@@ 04E598C
+Miracle Catch
+
+@@ 04E5BBB
+A bitter powder\nthat restores HP\nby 60 points.
+
+@@ 04E5DB0
+Evolve 50 Pokémon.
+
+@@ 04E60C5
+Blows away hazards\nand lowers the foe’s\nevasiveness.
+
+@@ 04E60FA
+Powerful, but leaves the\nuser immobile the next turn.
+
+@@ 04E62CC
+Makes a decoy with\nsome of the user’s\nHP to take hits.
+
+@@ 04E63B7
+Fires three beams.\nMay burn, freeze or\nparalyze.
+
+@@ 04E67FA
+Raises a Pokémon’s level.\nCan be used repeatedly.
+
+@@ 04E6857
+Thorny vines crush the foe.\nMay lower defense.
+
+@@ 04E7136
+Eyes Met!
+
+@@ 04E7335
+Returns double the\ndamage of a physical\nhit.
+
+@@ 04E7362
+The foe is infested and\nattacked for 4 or 5 turns.
+
+@@ 04E7395
+Disabled (Cheats)
+
+@@ 04E76DE
+Still aiming to get through here\nand meet the Elite Four?\pThen let’s have a rematch!\nAre you ready?
+
+@@ 04E77EA
+Herb Curry
+
+@@ 04E7830
+Sharply raises the\nSp. Atk stat\nduring one battle.
+
+@@ 04E834B
+Search 100 times\nwith Poké Radar.
+
+@@ 04E8750
+Evolve a Pokémon\nfor the first time.
+
+@@ 04E87CA
+Coconut Milks
+
+@@ 04E8819
+Raise a party\nPokémon to Lv. 100.
+
+@@ 04E8AED
+Hurls boulders at\nthe foes. May make\nthem flinch.
+
+@@ 04E8E93
+Hearthfire
+
+@@ 04E931F
+Sap siphon
+
+@@ 04E94E8
+Kanto Camper
+
+@@ 04E9A9A
+Charges up power for up to\n3 turns. Raises defenses.
+
+@@ 04E9C67
+Calls down comets.\nSharply lowers the\nuser’s Sp. Atk.
+
+@@ 04EA26F
+The user switches places\nwith another party Pokémon.
+
+@@ 04EA5C8
+Poké Mart VIP
+
+@@ 04EA8B9
+Poké Radar Pro
+
+@@ 04EA921
+Geyser burst
+
+@@ 04EAA12
+A mighty blow that\nlowers the user’s\nAtk and Def.
+
+@@ 04EACA3
+Hurls an electric\norb. Hits harder if\nthe user is faster.
+
+@@ 04EAD2A
+Spicy Curries
+
+@@ 04EAE07
+Sharply raises\nevasiveness\nduring one battle.
+
+@@ 04EAE35
+Traps and hurts the foe in\na whirlpool for 4 or 5 turns.
+
+@@ 04EAEB5
+Infinite candy
+
+@@ 04EAED8
+Battle 100\nPokémon Trainers.
+
+@@ 04EAF02
+Slams with a steel\nhead. May make the\nfoe flinch.
+
+@@ 04EB3AD
+Ember dash
+
+@@ 04EB650
+Walk 1,000 steps.
+
+@@ 04EB729
+Heal at a Pokémon\nCenter 10 times.
+
+@@ 04EBB9D
+Seasoned Curries
+
+@@ 04EBD50
+A held item that\ndefrosts Pokémon\nin battle.
+
+@@ 04EC3B4
+Sweet Curries
+
+@@ 04EC482
+Yells at the foes\nto lower their\nSp. Atk.
+
+@@ 04EC62A
+Poké Ball Ace
+
+@@ 04EC7BC
+Hits and forces the\nfoe to switch out.
+
+@@ 04ECEC4
+Evolution Pro
+
+@@ 04ECFCF
+A strange beam that\nmay confuse the\nfoe.
+
+@@ 04ED410
+Powerful, but needs\nrecharging the\nnext turn.
+
+@@ 04ED881
+Hearty camp curry.\nSets Ability to Clear\nBody for a day.
+
+@@ 04EE0B8
+Blasts the foes with a snowy\ngust. May cause freezing.
+
+@@ 04EE120
+Plants seeds that drain\nhalf the damage dealt.
+
+@@ 04EE41D
+Visit every Fly spot\nin Kanto.
+
+@@ 04EE479
+Ice dynamax attack.\nSummons a hailstorm.
+
+@@ 04EE5C6
+Kanto Legend
+
+@@ 04EEAB0
+Bloom ward
+
+@@ 04EEE96
+See 100 different\nspecies of Pokémon.
+
+@@ 04EF0EA
+A mineral water\nthat restores HP\nby 30 points.
+
+@@ 04EF14B
+Kanto Rising
+
+@@ 04EF4A0
+Causes an uproar for 3\nturns and prevents sleep.
+
+@@ 04EF9F8
+A bizarre area in\nwhich slower moves\ngo first.
+
+@@ 04EFF59
+Bread
+
+@@ 04F034A
+A savory smoked tail.\nGreat for Smoked-Tail\nCurry at a campfire.
+
+@@ 04F0456
+Wild herb curry that\nsets Compound Eyes\nas Ability for a day.
+
+@@ 04F04D6
+Falls on the foe as a huge\nball of water. May flinch.
+
+@@ 04F0517
+Catch all 151 Kanto\nPokédex species.
+
+@@ 04F073A
+Restore a Pokémon\nfrom a fossil.
+
+@@ 04F0897
+Curry
+
+@@ 04F0BFE
+Earn all eight\nKanto Gym Badges.
+
+@@ 04F0E24
+Ride Pager
+
+@@ 04F0E2F
+Rams in a coat of\nelectricity. Hurts\nthe user.
+
+@@ 04F11A5
+An invisible force.\nMay make the foe\nflinch.
+
+@@ 04F12FE
+A bitter root\nthat restores HP\nby 120 points.
+
+@@ 04F14EA
+Seafloor Find
+
+@@ 04F225B
+Earn four\nGym Badges.
+
+@@ 04F238D
+Hurls shards of ice\nthat always strike\nfirst.
+
+@@ 04F24C2
+Draws electr. To up Sp. Atk.
+
+@@ 04F2851
+Draws water to up Sp. Atk.
+
+@@ 04F2C78
+Ups Speed in hail or snow.
+
+@@ 04F2E09
+Ups defense on entry once.
+
+@@ 04F32C9
+Ups evasion in hail or snow.
+
+@@ 04F32E6
+Ups attack on entry once.
+
+@@ 04F3463
+HP recovery in hail or snow.
+
+@@ 04F3647
+Blocks weather and powder.
+
+@@ 04F3700
+Blocks attract and taunt.
+
+@@ 04F3948
+Buffie
+
+@@ 04F394F
+Quick escape\n{F8 01}: Run
+
+@@ 04F3964
+Quick escape\n{F8 02}+{F8 03}+{F8 00}
+
+@@ 04F4C0A
+Falls asleep at the end of\nthe next turn.
+
+@@ 04F4C34
+All stats raised, but it\ncan’t switch out or flee.
+
+@@ 04F4C67
+Can’t switch out or flee.
+
+@@ 04F4C81
+Crit stage
+
+@@ 04F4CA1
+Forced to keep using\n{FD 02}.
+
+@@ 04F4CBA
+Confused until it switches out:\n33% chance to hurt itself.
+
+@@ 04F4CF5
+Fire moves deal less damage.
+
+@@ 04F4D12
+Held items have no effect.
+
+@@ 04F4D34
+{FD 02} {FD 03}: the stat is {FD 04}.\nGone when it switches out.
+
+@@ 04F4D66
+Fire moves are super effective\nagainst it.
+
+@@ 04F4D97
+Poisoned
+
+@@ 04F4DA0
+Loses 1/4 of its max HP every\nturn while asleep.
+
+@@ 04F4DD1
+Evasion {FD 03}: foes land {FD 04} as\noften. Gone when it switches out.
+
+@@ 04F4E0F
+Status move: deals no damage.
+
+@@ 04F4E2D
+Future attack
+
+@@ 04F4E3B
+Fire moves fail. Water moves\ndeal x1.5 damage.
+
+@@ 04F4E6A
+Moves {FD 02} when moves have the same\npriority. Priority moves go before.
+
+@@ 04F4EBB
+Non-Fire Pokémon lose 1/8 HP\nevery turn.
+
+@@ 04F4EE4
+No effect on 
+
+@@ 04F4EF2
+Copied the target’s look,\nstats, type and moves.
+
+@@ 04F4F30
+Electric moves deal less\ndamage.
+
+@@ 04F4F51
+No ability
+
+@@ 04F4F67
+Grass moves x1.3. Grounded\nPokémon heal 1/16 every turn.
+
+@@ 04F4FA0
+It isn’t holding an item.
+
+@@ 04F4FBA
+Stomp, Body Slam and similar\nmoves deal double damage.
+
+@@ 04F4FF1
+Accuracy {FD 03}: its moves land {FD 04}\nas often. Gone when it switches out.
+
+@@ 04F50BD
+My birds just landed here\nafter a long flight.\pWant to battle them?
+
+@@ 04F5101
+Ahoy, there!\nNot seasick this time, I see!\pReady to battle on deck?
+
+@@ 04F5145
+Hey, you bumped into me!\pYou know what that means.\nUp for a battle?
+
+@@ 04F5189
+Oh! I was deep in prayer.\pMy mind is clear now.\nWill you battle me?
+
+@@ 04F51CD
+This is STILL a private\nconversation!\pWill you battle me and leave?
+
+@@ 04F5211
+I found the prettiest seashell\ntoday!\pDo you want to battle for it?
+
+@@ 04F5255
+I said I’d train hard, and I did!\pWatch me now!\nWill you battle me?
+
+@@ 04F5299
+Yo! I caught stronger ones,\njust like I said!\pYou ready to jam out?
+
+@@ 04F52DD
+I got a better rod, just like\nI wanted!\pBe patient… Want to battle?
+
+@@ 04F5321
+The sea cleanses my body and soul!\pWant to cleanse yours in battle?
+
+@@ 04F5365
+I came back here just to\nbattle you!\pWill you face my tiny Pokémon?
+
+@@ 04F53A9
+Win, lose, or draw!\nThat’s still my motto!\pReady for the next game?
+
+@@ 04F53ED
+Hi, kid!\nThink you’re still better than me?\pWant to see my Pokémon?
+
+@@ 04F5431
+Hurts on switch-in; more if\nweak to Steel.
+
+@@ 04F545C
+Can’t use sound-based moves.
+
+@@ 04F5479
+Priority 
+
+@@ 04F5483
+Its held item has no effect\nand items can’t be used on it.
+
+@@ 04F54C8
+Loses more HP every turn:\n1/16, then 2/16, 3/16...
+
+@@ 04F54FB
+Its Fire moves deal x1.5\ndamage.
+
+@@ 04F551C
+A delayed attack will hit\nthis spot.
+
+@@ 04F554B
+It wakes up and acts the next\ntime it tries to move.
+
+@@ 04F5580
+Speed is halved and it has a\n25% chance to not move.
+
+@@ 04F55BB
+, goes first. 
+
+@@ 04F55CA
+No weather, terrain or room\nis active.
+
+@@ 04F55F1
+Infatuated
+
+@@ 04F5606
+Harsh sun
+
+@@ 04F5610
+Recharging
+
+@@ 04F5626
+Raises {FD 02} by 10%\nand lowers {FD 03} by 10%.
+
+@@ 04F564D
+Paralyzed
+
+@@ 04F5657
+Calm field
+
+@@ 04F5674
+Moves {FD 02}: Trick Room makes the\nslowest go first.
+
+@@ 04F56A5
+Must rest and can’t act\nnext turn.
+
+@@ 04F56C8
+Hurts every non-Ice Pokémon\nby 1/16 of its HP every turn.
+
+@@ 04F5702
+Raised 10% by its nature.
+
+@@ 04F571C
+Speed doubled after losing\nits held item.
+
+@@ 04F5752
+Foes can’t lower the stats of\nthis side.
+
+@@ 04F5786
+Burned
+
+@@ 04F5792
+Grounded Pokémon lose HP on\nswitch-in: 1/8, 1/6, 1/4.
+
+@@ 04F57DF
+ turn
+
+@@ 04F5816
+Nothing is affecting this\nPokémon right now.
+
+@@ 04F5843
+, goes last. 
+
+@@ 04F5851
+If it faints from an attack,\nthe attacker faints too.
+
+@@ 04F58A2
+Its next Electric move has\ndouble power.
+
+@@ 04F58DA
+Faints when the count ends.\nSwitching out cancels it.
+
+@@ 04F5910
+{FD 02}: moves of its own type\ndeal x1.5 damage (STAB).
+
+@@ 04F5943
+Resisted by 
+
+@@ 04F5950
+No damage.
+
+@@ 04F5960
+Can’t restore HP.
+
+@@ 04F599A
+ending
+
+@@ 04F59A1
+Can’t escape
+
+@@ 04F59AE
+Heals 1/16 of its max HP\nevery turn.
+
+@@ 04F59D3
+Frozen
+
+@@ 04F59DA
+Defense and Sp. Def are\nswapped for everyone.
+
+@@ 04F5A08
+Asleep
+
+@@ 04F5A14
+Restores half of the max HP\nof the Pokémon in this spot.
+
+@@ 04F5A4D
+Neutral nature: no stat is\nraised or lowered.
+
+@@ 04F5A7B
+Drowsy
+
+@@ 04F5A82
+Its ability is suppressed and\nhas no effect.
+
+@@ 04F5AB6
+No one can switch out or flee\nnext turn.
+
+@@ 04F5ADF
+No effects
+
+@@ 04F5AFA
+Can only use moves that\ndeal damage.
+
+@@ 04F5B1F
+Water moves x1.5, Fire x0.5.\nThunder and Hurricane can’t miss.
+
+@@ 04F5B66
+Loses 1/8 HP every turn and\ncan’t switch out.
+
+@@ 04F5B9D
+Bound
+
+@@ 04F5BA3
+No screens, winds or hazards\non this side.
+
+@@ 04F5BCE
+Foes can’t use moves that it\nalso knows.
+
+@@ 04F5C06
+Identified
+
+@@ 04F5C11
+Badly poisoned
+
+@@ 04F5C20
+Nobody on the field can fall\nasleep.
+
+@@ 04F5C45
+ turns
+
+@@ 04F5C4C
+Water moves fail. Fire moves\ndeal x1.5 damage.
+
+@@ 04F5C7B
+A decoy takes the hits for it\nuntil the decoy breaks.
+
+@@ 04F5CCA
+Grounded
+
+@@ 04F5CD3
+Can’t move. 20% chance to thaw\neach turn; Fire moves thaw it.
+
+@@ 04F5D11
+waking
+
+@@ 04F5D18
+Can’t move for the turns shown;\nthen it wakes up and acts.
+
+@@ 04F5D53
+Neutral damage on 
+
+@@ 04F5D80
+Nothing here
+
+@@ 04F5D8D
+Loses 1/8 HP every turn\n(1/4 if Water or Steel).
+
+@@ 04F5DBE
+Loses 1/8 of its max HP\nat the end of every turn.
+
+@@ 04F5DF0
+Everyone is grounded and moves\nare more accurate.
+
+@@ 04F5E22
+Psychic moves x1.3. Grounded\nPokémon are safe from priority.
+
+@@ 04F5E5F
+Can’t switch out; Defense and\nSp. Def drop every turn.
+
+@@ 04F5E96
+Moves always hit it, but\nGround moves can’t.
+
+@@ 04F5EC3
+Speed of this side is\ndoubled.
+
+@@ 04F5EF3
+Attack and Speed are halved.
+
+@@ 04F5F16
+Knocked down: Ground moves\ncan hit it.
+
+@@ 04F5F54
+Rollout and Ice Ball deal\ndouble damage.
+
+@@ 04F5F7D
+Defense and Sp. Def are raised.\nPowers up Spit Up and Swallow.
+
+@@ 04F5FBC
+Locked into its move; gets\nconfused when it ends.
+
+@@ 04F5FFD
+Every hit it lands is a\ncritical hit.
+
+@@ 04F6034
+Speed of this side is\nquartered.
+
+@@ 04F6055
+Hurts on switch-in; more if\nweak to Rock (up to 1/2 HP).
+
+@@ 04F608E
+Fire moves x1.5, Water x0.5.\nNo one can be frozen.
+
+@@ 04F60C1
+Strong winds
+
+@@ 04F60CE
+Loses 1/16 HP every turn and\nits special damage is halved.
+
+@@ 04F6109
+Special damage taken is\nhalved (x0.67 in doubles).
+
+@@ 04F613C
+Can’t use {FD 02}.
+
+@@ 04F614A
+Heals 1/16 HP every turn but\ncan’t switch out.
+
+@@ 04F6180
+Electric moves x1.3. Grounded\nPokémon can’t fall asleep.
+
+@@ 04F61B9
+Floating: Ground moves\ncan’t hit it.
+
+@@ 04F6208
+Minimized
+
+@@ 04F622B
+, no stage changes
+
+@@ 04F623E
+Physical and special damage\ntaken are reduced.
+
+@@ 04F626D
+Hurts non Rock/Ground/Steel by\n1/16. Rock types: Sp. Def x1.5.
+
+@@ 04F62AC
+Speed drops by one stage\nevery turn.
+
+@@ 04F62D1
+Lowered 10% by its nature.
+
+@@ 04F6319
+Turn
+
+@@ 04F6341
+Resist
+
+@@ 04F6472
+Pow 
+
+@@ 04F6841
+Acc 
+
+@@ 04F69AB
+Resisted
+
+@@ 04F69DE
+Immune
+
+@@ 04F6B30
+No effect
+
+@@ 04F6C36
+Foe Team
+
+@@ 04F6D4C
+Physical
+
+@@ 04F6E57
+Your Team
+
+@@ 04F6EC4
+Neutral damage
+
+@@ 04F70B9
+Clever names are nice, but simple\nnames are easier to remember.
+
+@@ 04F70F9
+Catch one species in a row to raise\nshiny odds and perfect IVs.
+
+@@ 04F7139
+I told my boyfriend about you.\nNow he wants to battle you, too!
+
+@@ 04F7179
+My bird Pokémon flew all the\nway over the sea!\pReady to battle?
+
+@@ 04F71B9
+Yeah!\nI got a big bite this time!\pWant to see what I reeled in?
+
+@@ 04F71F9
+It really does evolve with a Moon\nStone! The journal was right!
+
+@@ 04F7239
+I’m still an artist, not a fighter.\nBut that was good material!
+

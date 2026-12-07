@@ -1,0 +1,621 @@
+@@ 04A5C50
+I’ll keep getting up early.\nOne day, it’ll pay off!
+
+@@ 04A5C84
+My friend’s Pokémon are cute,\nbut yours are strong!
+
+@@ 04A5CB8
+Maybe I’ll try riding a Pokémon.\nSwimming’s tiring!
+
+@@ 04A5CEC
+Did you see the cavern under the\nisland? It’s huge!
+
+@@ 04A5D20
+Then don’t sneak around in the\ndark like that! Eek!
+
+@@ 04A5D54
+{FD 02} ate the Curry!\nClear Body active for 24 hours!{FC 09}
+
+@@ 04A5E06
+Shoots boiling\nwater. May burn the\nfoe.
+
+@@ 04A5E2E
+Get every Poké Ball\nexcept Master Ball.
+
+@@ 04A5F46
+Catch 100 different\nspecies of Pokémon.
+
+@@ 04A5FE6
+Lashes the foe with\nvines or tentacles.
+
+@@ 04A60D6
+Flings the user’s\nheld item at the\nfoe.
+
+@@ 04A6126
+Small logs gathered\nfrom a felled tree.
+
+@@ 04A623E
+Hit a jackpot on the\nGame Corner slots.
+
+@@ 04A6266
+Fires star-shaped\nrays that never\nmiss.
+
+@@ 04A62B6
+Hurls filthy trash.\nMay poison the foe.
+
+@@ 04A6306
+Can’t use the same move twice\nin a row.
+
+@@ 04A632E
+Normal moves become Electric\nthis turn.
+
+@@ 04A6356
+Its next attack is a sure\ncritical hit.
+
+@@ 04A637E
+50% chance to be too in love\nto attack.
+
+@@ 04A678E
+Tell the chef who took\nthe recipe card.
+
+@@ 04A67B6
+He loved the nickname\nyou came up with!
+
+@@ 04A67DE
+Duplicate families count as\nencounters.
+
+@@ 04A6806
+Restore your team after\nMirror battles.
+
+@@ 04A682E
+Ignore encounters from\ncaught families.
+
+@@ 04A6856
+One-on-one, no Pokémon…\nNah, forget it.
+
+@@ 04A687E
+Then leave me alone!\nI’m busy training!
+
+@@ 04A68A6
+Huh? But they’re ready!\nCome back soon!
+
+@@ 04A68CE
+Okay. I’ll keep staring at the\nhorizon.
+
+@@ 04A68F6
+Bye-bye!\nThank you again, and good-bye!
+
+@@ 04A691E
+I’ll fly back home and train\nsome more.
+
+@@ 04A6946
+Aww… We’re still friends,\nright? Right?
+
+@@ 04A696E
+Don’t tell anyone about my\nsecret spot!
+
+@@ 04A6996
+Then hand over the bike!\n…No? Get lost!
+
+@@ 04A69BE
+Okay. Maybe it wasn’t just luck.\nMaybe.
+
+@@ 04A69E6
+Okay. I’ll keep looking for my\npartner.
+
+@@ 04A6A0E
+Passing me again, are you?\nGo on, then.
+
+@@ 04A6A36
+You’ve still got guts, eh?\nI like that!
+
+@@ 04A6A5E
+Whew… So hot!\nSweat’s erupting from me!
+
+@@ 04A6A86
+Not informed enough?\nGo study up, then!
+
+@@ 04A6AAE
+This stinks…\nI still couldn’t beat you…
+
+@@ 04A6AD6
+Hahaha!\nMy offer stands. Join the crew!
+
+@@ 04A6B15
+An electric hit that\nswaps the user out.
+
+@@ 04A6CEE
+Bone Curry
+
+@@ 04A8DC8
+Smoked-tail curry.\nSets Ability to\nRegenerator for a day.
+
+@@ 04A8EBD
+Draws power from\nnature. May lower\nSp. Def.
+
+@@ 04A901D
+A psychic wave that\nhits the foe’s\nDefense.
+
+@@ 04A90A1
+Evades damage and\nlowers attack on contact.
+
+@@ 04A938D
+Restores the HP of\na Pokémon by\n120 points.
+
+@@ 04A9495
+Slams the foe with\na barrage of hard\nseeds.
+
+@@ 04A959D
+Blasts the foe with\na huge volume of\nwater.
+
+@@ 04A9621
+Water weakens fire-\ntype moves for 5 turns.
+
+@@ 04A9755
+A tough horn rams\nthe foe with great\npower.
+
+@@ 04A9781
+A reckless charge\nthat also hurts the\nuser.
+
+@@ 04A9805
+G-max Urshifu attack.\nCan ignore max guard.
+
+@@ 04A985D
+Charms the foe to\nharshly lower its\nAttack.
+
+@@ 04A9A6D
+Doubles in power if\nthe user was hit\nfirst.
+
+@@ 04A9D59
+Added effects of moves are\ntwice as likely.
+
+@@ 04A9D85
+Foes can’t land critical\nhits on this side.
+
+@@ 04A9FED
+{FD 03} contains\n{FD 02}.\pTurn up the heat in battle!
+
+@@ 04AA09D
+Revive a Mt. Moon fossil\nand the old amber.
+
+@@ 04AA0C9
+Another one roams the\n2nd floor after dark.
+
+@@ 04AA0F5
+The fish are back!\nI simply looove fishing!
+
+@@ 04AA121
+Type matchups are reversed in\nevery battle.
+
+@@ 04AA14D
+Chinchou’s light is even\nprettier at night.
+
+@@ 04AA179
+No? Too bad.\nI’ll be here, comfy as always!
+
+@@ 04AA1A5
+Good. I came here for some\npeace and quiet.
+
+@@ 04AA1D1
+That’s okay. We needed a quick\nrest anyway.
+
+@@ 04AA1FD
+Hmm… Suspicious.\nI’m keeping an eye on you!
+
+@@ 04AA229
+Whoa! Then quit shocking me\nlike that, kid!
+
+@@ 04AA255
+I did my best again.\nNo regrets… maybe one.
+
+@@ 04AA281
+Stretching won’t help me beat\nyou, will it?
+
+@@ 04AA2AD
+Oh, okay. I’ll draw them from\nmemory, then.
+
+@@ 04AA2D9
+I’ll raise them even more.\nYou’ll see, kid.
+
+@@ 04AA305
+Then leave! There shouldn’t be\nanyone here.
+
+@@ 04AA331
+Then why did you barge in?\nOut! Out, I say!
+
+@@ 04AA35D
+Not looking for adventure today?\nLame, man.
+
+@@ 04AA389
+I’ll let them rest before\nwe fly off again.
+
+@@ 04AA3B5
+No? More time for just the\ntwo of us, then!
+
+@@ 04AA3E1
+Afraid of a little chemistry?\nI understand.
+
+@@ 04AA40D
+Okay. I’ll go look for more\nelement stones.
+
+@@ 04AA439
+Next time, I’ll eat first and\nbattle later.
+
+@@ 04AA465
+Great! Now we can finally go\nhome and rest!
+
+@@ 04AA491
+Fine. My studies will continue\nwithout you.
+
+@@ 04AA4BD
+No? I’ll get back to my\ntriathlon training.
+
+@@ 04AA4E9
+Then I’ll whistle for my birds\nand go home.
+
+@@ 04AA515
+Still nothing…\nThis has to be a giant pool.
+
+@@ 04AA56D
+Herb Curries
+
+@@ 04ACA30
+Carry ¥500,000\nat once.
+
+@@ 04ACA48
+Use Splash in\na battle.
+
+@@ 04ACA60
+Carry ¥100,000\nat once.
+
+@@ 04AD0D8
+SE-CONTEST-CURTAIN-FALL
+
+@@ 04AD0F0
+SE-CONTEST-CURTAIN-RISE
+
+@@ 04AD108
+MUS-REGISTER-MATCH-CALL
+
+@@ 04AD120
+SE-RG-POKE-JUMP-SUCCESS
+
+@@ 04AD138
+SE-RG-POKE-JUMP-FAILURE
+
+@@ 04AD150
+MUS-RG-ENCOUNTER-DEOXYS
+
+@@ 04AD168
+MUS-RG-ENCOUNTER-ROCKET
+
+@@ 04AD180
+the old man at the gate
+
+@@ 04AD198
+Give every stat 31 IVs.
+
+@@ 04AD1B0
+Allow healing services.
+
+@@ 04AD1C8
+The usual wild species.
+
+@@ 04AD228
+Whoa! Blown right away!
+
+@@ 04AD240
+It’s still\nnot logical!
+
+@@ 04AD258
+Huh? You really did it!
+
+@@ 04AD288
+I saw this coming,\ntoo…
+
+@@ 04AD2A0
+Hey! Don’t be so rough!
+
+@@ 04AD2B8
+Tch! Still a small fry…
+
+@@ 04AD2D0
+Now I’m jealous\nof you!
+
+@@ 04AD2E8
+Yow! Too hot to handle!
+
+@@ 04AD318
+I had a chance…\nreally!
+
+@@ 04AD330
+Whoa! Out like a light!
+
+@@ 04AD348
+Atcho! What discipline!
+
+@@ 04AD360
+Good. Go on home, then!
+
+@@ 04AD378
+Oh! They still beat me!
+
+@@ 04AD390
+Whoa! Swept right away!
+
+@@ 04AD3A8
+Whoa! A touch too much!
+
+@@ 04AD3C0
+Tch! No continues left!
+
+@@ 04AD3D8
+Rats! Lost the big one!
+
+@@ 04AD3F0
+Dang! Nothing’s biting!
+
+@@ 04AD408
+Ooh! Way too dangerous!
+
+@@ 04AD420
+You read my\nevery move!
+
+@@ 04AD438
+I can’t believe\nI lost!
+
+@@ 04AD450
+I bow to your\nstrength!
+
+@@ 04AD468
+Give how many {FD 02}\nto {FD 03}?
+
+@@ 04AD4B0
+{F8 02} Poké Radar  {F8 03} Move 
+
+@@ 04ADF2C
+Deals more damage to a foe\nwith an item and removes it.
+
+@@ 04AE194
+Bad joke summons snowstorm.\nThe user also switches out.
+
+@@ 04AE204
+A held item that\nboosts the Atk and\nSp. Atk of Pikachu.
+
+@@ 04AE62C
+Slashes with a claw\nof shadow. High\ncritical-hit ratio.
+
+@@ 04AE93C
+Savory soup bones.\nGreat for making\nBone Curry at camp.
+
+@@ 04AE974
+Spicy camp curry.\nSets Ability to Super\nLuck for a day.
+
+@@ 04AEA54
+A brutal snow-and-\nwind attack that\nmay freeze the foe.
+
+@@ 04AEC84
+Shoots psychic power from\nthe eyes. May freeze the foe.
+
+@@ 04AEDD4
+A whirlwind that\ndoubles the party’s\nSpeed for 4 turns.
+
+@@ 04AEEB4
+Savory bone curry.\nSets Ability to Rock\nHead for a day.
+
+@@ 04AF11C
+Sets floating rocks\nthat hurt foes when\nthey switch in.
+
+@@ 04AF234
+Loses 1/8 HP every turn and\nthe seeder heals that much.
+
+@@ 04AF26C
+Grounded Pokémon can’t get a\nstatus. Dragon moves x0.5.
+
+@@ 04AF2A4
+Grounded Pokémon get poisoned\non switch-in (x2: badly).
+
+@@ 04AF2DC
+Critical hit chance raised:\n1 in 2 (normal is 1 in 24).
+
+@@ 04AF314
+Critical hit chance raised:\n1 in 8 (normal is 1 in 24).
+
+@@ 04AF49C
+Hah! Getting cold feet?\nCome back when you’re fired up!
+
+@@ 04AF4D4
+{FD 03} contains\n{FD 02}.\pI foresaw you would put it to\ngood use.
+
+@@ 04AF50C
+{FD 03} contains\n{FD 02}.\pWield it with discipline and\nprecision!
+
+@@ 04AF5EC
+Fishing is a way of life!\nIt is like the finest poetry.
+
+@@ 04AF624
+{FD 02} bites out of {FD 03} so far!\nKeep your line in the water!
+
+@@ 04AF65C
+Cubone sleeps every night now.\nThe tower is quiet, too.
+
+@@ 04AF694
+Business is booming again!\nCome back for lunch anytime!
+
+@@ 04AF6CC
+A spirit drifts on the 1st\nfloor of the tower at night.
+
+@@ 04AF704
+NPCs and recipes ignore badges.\nMarts still check them.
+
+@@ 04AF73C
+Copy trainer/double teams;\nrestore your team afterward.
+
+@@ 04AF774
+Run without holding {F8 01} once you\nhave the Running Shoes.
+
+@@ 04AF7AC
+I’m not possessed anymore.\nJust a little scared of you.
+
+@@ 04AF7E4
+I still wish I had a bike!\nMy birds fly for me, though.
+
+@@ 04AF81C
+Raising Pokémon is still a drag,\nman. But I kept at it.
+
+@@ 04AF854
+Haha-ha-choo!\nSnort! Snivel!\pIt’s the mountain flowers…
+
+@@ 04AF88C
+Hey, there!\nThe fun guy is back!\pReady for a good time?
+
+@@ 04AF8C4
+Still conducive to my studies.\nYou were good data, too.
+
+@@ 04AF8FC
+My Corsola’s branches grew\nback!\pDo you want to battle?
+
+@@ 04AF934
+My hair is fine, thank you.\nIt was a malevolent spirit!
+
+@@ 04AF96C
+We caught new Pokémon together!\nTwin power never quits!
+
+@@ 04AF9A4
+Magikarp, Magikarp, Magikarp…\nOne day, one will evolve!
+
+@@ 04AF9DC
+Want to float with me now?\nThe waves are perfect today.
+
+@@ 04AFA14
+Oh, okay. I’ll keep trying to\nget stronger without you.
+
+@@ 04AFA4C
+Take the trail below if you’re in\na hurry for Cerulean.
+
+@@ 04AFA84
+Aww… My bugs wanted to show you\nhow much they’ve grown.
+
+@@ 04AFABC
+Someday I’ll find a rock big\nenough for my biggest bug.
+
+@@ 04AFAF4
+Still watching out for Onix?\nThe big ones squeeze hard!
+
+@@ 04AFB2C
+{FD 02} ate the Bone Curry!\nRock Head active for 24 hours!{FC 09}
+
+@@ 04AFB64
+Slams with water.\nMay lower Defense.
+
+@@ 04B001E
+A warm, gentle flame that\nrestores half its HP.
+
+@@ 04B007E
+Fires an icy cold\nbeam that may\nfreeze the foe.
+
+@@ 04B00DE
+Snaps Pokémon out\nof move-binding\neffects once.
+
+@@ 04B025E
+Raises Attack and\nSp. Atk by getting\npumped up.
+
+@@ 04B03AE
+Plays rough with the\nfoe. May lower its\nAttack.
+
+@@ 04B079E
+Stokes its inner flame.\nUps attack and Sp. Atk.
+
+@@ 04B08EE
+A bitter powder\nthat restores HP\nby 120 points.
+
+@@ 04B0A9E
+Rampages for 2-3\nturns, then confuses\nthe user.
+
+@@ 04B0D3E
+Erupts the ground.\nMay lower the foe’s\nSp. Def.
+
+@@ 04B109E
+Confuses the foe but\nsharply raises its\nAttack.
+
+@@ 04B118E
+Type immunities and evasion\nboosts are ignored.
+
+@@ 04B11BE
+Protected from status\nconditions and confusion.
+
+@@ 04B11EE
+33% chance to hurt itself\ninstead of attacking.
+
+@@ 04B130E
+{FD 02} activated!\nEvery POKé BALL catches for sure!
+
+@@ 04B14EE
+Hook 15 Pokémon for the\nfishing guru’s brother.
+
+@@ 04B151E
+The restaurant reopened\nwith a full drink menu!
+
+@@ 04B154E
+The quiet town under\nthe night sky, after 7 PM.
+
+@@ 04B157E
+Find the Clefairy that ran\noff toward Mt. Moon.
+
+@@ 04B15AE
+Register all 8 of Eevee’s\nevolutions as caught.
+
+@@ 04B15DE
+Busy, eh? Stop and chat another\ntime, stranger.
+
+@@ 04B160E
+Carbos made them fast,\nbut you’re still faster!
+
+@@ 04B163E
+Oh… Just looking, then?\nThat’s intriguing, too.
+
+@@ 04B166E
+Okay. I’ll keep looking for wild\nPokémon, then.
+
+@@ 04B169E
+Just leave me alone for now.\nI’ll train harder.
+
+@@ 04B16CE
+That’s fine. We’re both on\nvacation, after all.
+
+@@ 04B16FE
+Relax, I’m not after your cash!\nWhatever, then.
+
+@@ 04B172E
+My pride can wait.\nIt’s had plenty of practice.
+
+@@ 04B175E
+Aww… Then at least let me look\nat your Pokédex!
+
+@@ 04B178E
+No girls came to see that.\nGood thing, I guess…
+
+@@ 04B17BE
+Keep walking!\nAnd keep training those beauties!
+
+@@ 04B17EE
+Silph’s maze still confuses me.\nWhat about you?
+
+@@ 04B181E
+No? Then I’ll ramble off and\nfind another game!
+
+@@ 04B184E
+The Tentacool still sting.\nWatch out out there.
+
+@@ 04B187E
+Sorry about last time!\nKekeke… Oops. Old habit.
+
+@@ 04B18AE
+Okay… Can I at least look at your\nBadges again?
+
+@@ 04B18DE
+Whisper…\nWhisper…\pYes, it’s the same kid again.
+
+@@ 04B190E
+No? Then our big celebration\nwill have to wait!
+

@@ -1,0 +1,996 @@
+@@ 105E63C
+The clock has been reset.\nData will be saved. Please wait.
+
+@@ 105E678
+Save completed.
+
+@@ 105E688
+Save failed…
+
+@@ 1067EF8
+Save completed.\n{FC 01 04}“Game play cannot be continued.\nReturning to the title screen.”
+
+@@ 1067F7C
+{FC 01 04}“Game play cannot be continued.\nReturning to the title screen…”
+
+@@ 1068224
+Battle Pokémon
+
+@@ 106823C
+Swap: Notes
+
+@@ 1068248
+Swap: Number
+
+@@ 1068258
+Swap: Partner
+
+@@ 1068268
+Basic rules
+
+@@ 1068274
+Judge: Body
+
+@@ 1068280
+Judge: Skill
+
+@@ 1068290
+Judge: Mind
+
+@@ 106829C
+Battle rules
+
+@@ 10682EC
+Record corner
+
+@@ 1068330
+Ready to start
+
+@@ 10683B8
+Registry
+
+@@ 10683C4
+Pack up
+
+@@ 106BDC8
+Can I help you with anything else?
+
+@@ 106BDEC
+Is there anything else I can help\nyou with?
+
+@@ 106C0E8
+Del regist.
+
+@@ 106C0F4
+Is it okay to delete {FD 02}\nfrom the registry?
+
+@@ 106C120
+Sold out
+
+@@ 106EC0C
+You wanted {FD 02}?\nThat’ll be ¥{FD 03}. Will that be okay?
+
+@@ 106EC90
+{FD 02}, is it?\nThat’ll be ¥{FD 03}. Do you want it?
+
+@@ 106ECC8
+I’ll throw in {FD 02} premier balls, too.{FC 09}
+
+@@ 106ECF0
+I’ll throw in a premier ball, too.{FC 09}
+
+@@ 106ED18
+{FD 02}? And you wanted {FD 03}?\nThat will be ¥{FD 04}.
+
+@@ 106ED44
+Thank you!\nI’ll send it to your home PC.
+
+@@ 106ED70
+Thanks!\nI’ll send it to your PC at home.
+
+@@ 106ED9C
+The space for {FD 02} is full.{FC 09}
+
+@@ 107893C
+Turned over the {FD 03}\nand received ¥{FD 02}.
+
+@@ 1078A78
+Important items can’t be\nstored in the PC!
+
+@@ 1078AA4
+Deposited {FD 03}\n{FD 02}.
+
+@@ 1078AD8
+Deposit how many\n{FD 02}?
+
+@@ 1079E8C
+{FD 02}’s frostbite was healed.{FC 09}
+
+@@ 1079F74
+{FD 02}’s stats may have changed due\nto the effects of the {FD 03}!{FC 09}
+
+@@ 107A058
+{FD 02}’s ability became\n{FD 03}!{FC 09}
+
+@@ 107A640
+Return to the waiting room?
+
+@@ 107A670
+Cancel the challenge?
+
+@@ 107A760
+{FD 02} turned friendly.\nThe base {FD 03} fell!{FC 09}
+
+@@ 107A788
+{FD 02} turned friendly.\nThe base {FD 03} can’t fall!{FC 09}
+
+@@ 107A7B8
+{FD 02} adores you!\nThe base {FD 03} fell!{FC 09}
+
+@@ 107A7F8
+{FD 02} gained {FD 03} EXP. points\nand was elevated to Lv. {FD 04}!
+
+@@ 107A84C
+{FD 02}’s Dynamax Level\nincreased by 1!{FC 09}
+
+@@ 107AA02
+  Cannot send a mon that doesn’t\nbelong to you to the box.{FC 09}
+
+@@ 107AA04
+Cannot send a mon that doesn’t\nbelong to you to the box.{FC 09}
+
+@@ 107AD28
+Fourth
+
+@@ 107BCB0
+The {FD 02}\nwas thrown away.{FC 09}
+
+@@ 107BD0C
+That Pokémon can’t be traded.
+
+@@ 107BE24
+You can’t surf here.
+
+@@ 107BEA4
+It might affect {FD 02}’s stats.\nAre you sure you want to use it?
+
+@@ 107BFDC
+{FD 00} is preventing switching out with its {FD 17} ability!\p
+
+@@ 107C030
+No more than {FD 02} Pokémon\nmay enter.{FC 09}
+
+@@ 107C144
+Would you like to change {FD 02}’s\nability to {FD 03}?
+
+@@ 107C1A0
+Move item to where?
+
+@@ 107C1B4
+Send which Pokémon to the PC?
+
+@@ 107C1EC
+Order which\nappliance?
+
+@@ 107C204
+{FD 02} is already holding\none {FD 03}.
+
+@@ 107C254
+Boost PP of which move?
+
+@@ 107C298
+No identical hold items.
+
+@@ 107C2B4
+Pokémon can’t be the same.
+
+@@ 107C2D0
+{FD 02} Pokémon are needed.
+
+@@ 107C30C
+No Pokémon for battle!
+
+@@ 107C754
+There is just one Pokémon with you.
+
+@@ 1081640
+        Rename
+
+@@ 1081648
+Rename
+
+@@ 1081824
+Hideout
+
+@@ 113916C
+W/{FC 01 04}{FC 03 05}{FD 02}{FC 01 02}{FC 03 03}  straight/{FC 01 04}{FC 03 05}{FD 03}
+
+@@ 1139460
+Won contests w/friends
+
+@@ 11394A4
+Steps
+
+@@ 119BC88
+The {FD 02} mode with\nthese members will be canceled.{FC 08 3C}
+
+@@ 119BEA4
+The other trainer appears\nunavailable…\p
+
+@@ 119BF30
+Battle Tower open level!\nPlease choose the leader.
+
+@@ 119BF64
+Battle Tower level 50!\nPlease choose the leader.
+
+@@ 119BF98
+Toughness contest!\nPlease choose the leader.
+
+@@ 119BFC8
+Smartness contest!\nPlease choose the leader.
+
+@@ 119BFF8
+Cuteness contest!\nPlease choose the leader.
+
+@@ 119C024
+Beauty contest!\nPlease choose the leader.
+
+@@ 119C050
+Coolness contest!\nPlease choose the leader.
+
+@@ 119C07C
+Berry blender!\nPlease choose the leader.
+
+@@ 119C0A8
+Record corner!\nPlease choose the leader.
+
+@@ 119C2FC
+Battle Tower Lv. 50
+
+@@ 119C360
+Berry blender
+
+@@ 119C380
+Battle Tower open level
+
+@@ 119C4A4
+1 player\nneeded.
+
+@@ 119FBB8
+Searching for a wireless\ncommunication system. Wait...
+
+@@ 119FC2C
+The wireless communication\nsystem link has been established.
+
+@@ 119FFCC
+Whoops! Sorry, but I have to do\nsomething else.\lAnother time, okay?\p
+
+@@ 11A0A2C
+I’m just showing my trainer card\nas my way of greeting.\p
+
+@@ 11A0B88
+Oh, I see!\nThis is educational!\p
+
+@@ 11A0C40
+Yeahah!\nI really wanted this Pokémon!\p
+
+@@ 11A0DA8
+Whoa!\nI can tell you’re pretty tough!\p
+
+@@ 11A0F68
+Oh, hey! We’re in a chat right now.\nWant to join us?
+
+@@ 11A108C
+Huh? My trainer card…\nWhere’d it go now?\lSorry! I’ll show you another time!\p
+
+@@ 11A1130
+Sorry! My Pokémon don’t seem to\nbe feeling too well right now.\lLet me battle you another time.\p
+
+@@ 11A13B0
+Somebody has contacted you.{FC 08 3C}
+
+@@ 11A1420
+Oh, sorry!\nI just can’t right this instant.\lLet’s chat another time.\p
+
+@@ 11A14D4
+Awaiting a response from\nthe other trainer…
+
+@@ 11A1674
+If you want to do something with\nme, just give me a shout!\p
+
+@@ 11A1764
+Hiya! Is there something that you\nwanted to do?
+
+@@ 11A1F4C
+was enhanced!
+
+@@ 11A1F5C
+Nothing changed!
+
+@@ 11AB440
+the opposing
+
+@@ 11AB458
+The opposing
+
+@@ 11AB470
+Opposing
+
+@@ 11AB970
+Jam
+
+@@ 11EA50C
+well as intelligence.
+
+@@ 11EA524
+I represent beauty as
+
+@@ 11EA53C
+I prefer Pokémon of grace.
+
+@@ 11EA558
+Dignity and respect.
+
+@@ 11EA570
+Pokémon that saved me.
+
+@@ 11EA588
+I dedicate myself to the
+
+@@ 11EA5A4
+The raw power of dragons!
+
+@@ 11EA5C0
+Harness strong abilities.
+
+@@ 11EA5DC
+trained in this hot land.
+
+@@ 11EA5F8
+The ice type can be better
+
+@@ 11EA614
+Flaming passion in icy cold!
+
+@@ 11EA634
+I use items for help.
+
+@@ 11EA64C
+Mt. Pyre is doing?
+
+@@ 11EA660
+I wonder how my grandma at
+
+@@ 11EA67C
+There’s nothing definite.
+
+@@ 11EA698
+Confuse and confound.
+
+@@ 11EA6B0
+I’m one of the Elite Four!
+
+@@ 11EA6CC
+They said I was a punk, but
+
+@@ 11EA6E8
+The dark side’s beauties.
+
+@@ 11EA704
+Offense over defense!
+
+@@ 11EA71C
+ladies fills me with energy!
+
+@@ 11EA73C
+The adulation of beautiful
+
+@@ 11EA758
+Pokémon of elegance!
+
+@@ 11EA770
+I use splendid waterpower.
+
+@@ 11EA78C
+the two of us apart!
+
+@@ 11EA7A4
+Papa has trouble telling
+
+@@ 11EA7C0
+Always friendly Pokémon.
+
+@@ 11EA7DC
+We battle in cooperation.
+
+@@ 11EA7F8
+live as one with nature.
+
+@@ 11EA814
+The ultimate would be to
+
+@@ 11EA830
+Graceful sky dancers.
+
+@@ 11EA848
+I take advantage of speed.
+
+@@ 11EA864
+home to here every day.
+
+@@ 11EA87C
+I walk the 30 minutes from
+
+@@ 11EA898
+Grown in a balanced manner.
+
+@@ 11EA8B4
+I flexibly adapt my style.
+
+@@ 11EA8D0
+fatigue in hot springs!
+
+@@ 11EA8E8
+Completely wash away daily
+
+@@ 11EA904
+Burn with passion!
+
+@@ 11EA918
+Battle aggressively.
+
+@@ 11EA930
+match. Even I must not.
+
+@@ 11EA948
+One must never throw a
+
+@@ 11EA960
+Get shocked by electricity!
+
+@@ 11EA97C
+I choose to electrify.
+
+@@ 11EA994
+next big wave!
+
+@@ 11EA9A4
+The world awaits me as the
+
+@@ 11EA9C0
+Fighting Pokémon rule!
+
+@@ 11EA9D8
+Direct physical action!
+
+@@ 11EA9F0
+a lot of responsibility.
+
+@@ 11EAA0C
+A leader of a big gym bears
+
+@@ 11EAA28
+I prefer rock-hard Pokémon.
+
+@@ 11EAA44
+Rock-type power attack.
+
+@@ 11EAA5C
+stronger together.
+
+@@ 11EAA70
+Pokémon and I have grown
+
+@@ 11EAA8C
+The 1st Pokémon I caught.
+
+@@ 11EAAA8
+We let it all hang out.
+
+@@ 11EAAC0
+Forever lovey-dovey!
+
+@@ 11EAAD8
+We’re lovey-dovey!
+
+@@ 11EAAEC
+Lovey-dovey Pokémon!
+
+@@ 11EAB04
+Lovey-dovey strategy!
+
+@@ 11EAB1C
+I surely like hiking!
+
+@@ 11EAB34
+As much as I love Pokémon,
+
+@@ 11EAB50
+Hot Pokémon!
+
+@@ 11EAB60
+I like it hot!
+
+@@ 11EAB70
+for today’s hike.
+
+@@ 11EAB84
+I’ve been planning a month
+
+@@ 11EABA0
+Hard-bodied Pokémon.
+
+@@ 11EABB8
+I battle with power.
+
+@@ 11EABD0
+Pokémon, wake up early.
+
+@@ 11EABE8
+If you want to catch bug
+
+@@ 11EAC04
+Bug Pokémon are number 1!
+
+@@ 11EAC20
+Lightning-fast attack!
+
+@@ 11EAC38
+bathe with my Pokémon.
+
+@@ 11EAC50
+After a battle, I always
+
+@@ 11EAC6C
+Cute Pokémon are my faves!
+
+@@ 11EAC88
+I’ll show you some guts!
+
+@@ 11EACA4
+must never be forgiven!
+
+@@ 11EACBC
+Those who destroy nature
+
+@@ 11EACD8
+I use different types.
+
+@@ 11EACF0
+Attack in waves!
+
+@@ 11EAD04
+work with my Pokémon.
+
+@@ 11EAD1C
+I’m training for rescue
+
+@@ 11EAD34
+I like strong Pokémon.
+
+@@ 11EAD4C
+I believe in my Pokémon.
+
+@@ 11EAD68
+meet with respect.
+
+@@ 11EAD7C
+Treat every Pokémon you
+
+@@ 11EAD94
+Fun-to-raise Pokémon.
+
+@@ 11EADAC
+I raise Pokémon with care.
+
+@@ 11EADC8
+going after contest titles.
+
+@@ 11EADFC
+Anything. I’ll raise it.
+
+@@ 11EAE18
+Full-on attack!
+
+@@ 11EAE28
+love to raise Pokémon.
+
+@@ 11EAE40
+It takes knowledge and
+
+@@ 11EAE58
+Pokémon are my children.
+
+@@ 11EAE74
+I count on power.
+
+@@ 11EAE88
+world’s rare Pokémon.
+
+@@ 11EAEA0
+I want to collect all the
+
+@@ 11EAEBC
+I love rare Pokémon.
+
+@@ 11EAED4
+Protect Pokémon from harm.
+
+@@ 11EAEF0
+suck in air with your belly!
+
+@@ 11EAF10
+If you want to shout loud,
+
+@@ 11EAF2C
+Water Pokémon are my faves!
+
+@@ 11EAF48
+Up for a fight anytime!
+
+@@ 11EAF60
+Any complaints?
+
+@@ 11EAF70
+Seamen are rough spirits!
+
+@@ 11EAF8C
+Water and fighting types.
+
+@@ 11EAFA8
+I force things with power!
+
+@@ 11EAFC4
+but different desserts.
+
+@@ 11EAFDC
+We like the same Pokémon,
+
+@@ 11EAFF8
+We train together!
+
+@@ 11EB00C
+We battle together!
+
+@@ 11EB020
+yonder hill?
+
+@@ 11EB030
+What lies beyond that
+
+@@ 11EB048
+I like all Pokémon.
+
+@@ 11EB05C
+I think about this & that.
+
+@@ 11EB078
+I was interviewed on TV.
+
+@@ 11EB094
+I have too many fans.
+
+@@ 11EB0AC
+Cute water Pokémon.
+
+@@ 11EB0C0
+No mercy!
+
+@@ 11EB0CC
+enemy. Get protected.
+
+@@ 11EB0E4
+Uv rays are your skin’s
+
+@@ 11EB0FC
+I’ll raise anything.
+
+@@ 11EB114
+Go, go, my Pokémon!
+
+@@ 11EB128
+I’ll carry on the fight!
+
+@@ 11EB144
+If my Pokémon lose,
+
+@@ 11EB158
+Speedy fighting type.
+
+@@ 11EB170
+The first strike wins!
+
+@@ 11EB188
+that I may become a ninja.
+
+@@ 11EB1A4
+I undertake training so
+
+@@ 11EB1BC
+Poisonous Pokémon.
+
+@@ 11EB1D0
+You’ll suffer from poison!
+
+@@ 11EB1EC
+love to that girl!
+
+@@ 11EB200
+My bird Pokémon, deliver my
+
+@@ 11EB21C
+Elegantly wheeling birds.
+
+@@ 11EB238
+I’ll show you my technique!
+
+@@ 11EB254
+strongest one day!
+
+@@ 11EB268
+I’ll become legendary as the
+
+@@ 11EB288
+See the power of dragons!
+
+@@ 11EB2A4
+It’s about Pokémon power!
+
+@@ 11EB2C0
+but don’t neglect yourself.
+
+@@ 11EB2DC
+Training Pokémon is good,
+
+@@ 11EB2F8
+Toughened water Pokémon.
+
+@@ 11EB314
+Draw the power of water.
+
+@@ 11EB330
+fluids into you regularly.
+
+@@ 11EB34C
+If you’re sweating, get
+
+@@ 11EB364
+The strength of steel.
+
+@@ 11EB37C
+Push and push again!
+
+@@ 11EB394
+every day.
+
+@@ 11EB3A0
+I must swim over 6 miles
+
+@@ 11EB3BC
+Water Pokémon rule!
+
+@@ 11EB3D0
+All-out offensive!
+
+@@ 11EB3E4
+become one with the wind.
+
+@@ 11EB400
+If you ran and ran, you’d
+
+@@ 11EB41C
+A fast-running Pokémon!
+
+@@ 11EB434
+Strike before stricken!
+
+@@ 11EB44C
+but I got right into it.
+
+@@ 11EB468
+I started this for dieting,
+
+@@ 11EB484
+My Pokémon is solid.
+
+@@ 11EB49C
+Defense is crucial.
+
+@@ 11EB4B0
+against your own self.
+
+@@ 11EB4C8
+A marathon is a challenge
+
+@@ 11EB4E4
+I use a speedy Pokémon.
+
+@@ 11EB4FC
+Speed above all!
+
+@@ 11EB510
+beach bum swimmer!
+
+@@ 11EB524
+I won’t be beaten by some
+
+@@ 11EB540
+All hail the water type!
+
+@@ 11EB55C
+Exploit the environment!
+
+@@ 11EB578
+catch a huge Pokémon!
+
+@@ 11EB590
+I’m the world’s only guy to
+
+@@ 11EB5AC
+Water Pokémon to battle!
+
+@@ 11EB5C8
+I battle patiently.
+
+@@ 11EB5DC
+until I beat a Gym Leader.
+
+@@ 11EB5F8
+I’m going to keep working
+
+@@ 11EB62C
+I do what I can.
+
+@@ 11EB640
+style of battling.
+
+@@ 11EB654
+Being old, I have my own
+
+@@ 11EB670
+The fighting type.
+
+@@ 11EB684
+Attack while defending.
+
+@@ 11EB69C
+to the young yet!
+
+@@ 11EB6B0
+I’m not ready to give way
+
+@@ 11EB6CC
+The essence of fighting.
+
+@@ 11EB6E8
+I see through your moves!
+
+@@ 11EB704
+trust with your Pokémon.
+
+@@ 11EB720
+It’s important to build
+
+@@ 11EB738
+A Pokémon raised with love!
+
+@@ 11EB754
+I battle with love!
+
+@@ 11EB768
+supper, I battle too.
+
+@@ 11EB780
+While out shopping for
+
+@@ 11EB798
+I have no likes or dislikes.
+
+@@ 11EB7B8
+Go for it, my dears!
+
+@@ 11EB7D0
+students into Pokémon!
+
+@@ 11EB7E8
+We’re senior and junior
+
+@@ 11EB800
+Pokémon that we both like.
+
+@@ 11EB81C
+We talk it over first.
+
+@@ 11EB834
+researcher in the future.
+
+@@ 11EB850
+I want to be a Pokémon
+
+@@ 11EB868
+Any smart Pokémon!
+
+@@ 11EB87C
+My knowledge rules!
+
+@@ 11EB890
+money if I ace a test.
+
+@@ 11EB8A8
+My daddy gives me spending
+
+@@ 11EB8C4
+I love any kind of Pokémon!
+
+@@ 11EB8E0
+I use my head to battle.
+
+@@ 11EB8FC
+every day. It’s imported.
+
+@@ 11EB918
+We enjoy a spot of tea
+
+@@ 11EB930
+Pokémon of distinction.
+
+@@ 11EB948
+Calm and collected.
+
+@@ 11EB95C
+using telepathy.
+
+@@ 11EB970
+When we spoke, I was really
+
+@@ 11EB98C
+Pokémon of many mysteries.
+
+@@ 11EB9A8
+Battle at full power.
+
+@@ 11EB9C0
+what you’re thinking!
+
+@@ 11EB9D8
+I can see through exactly
+
+@@ 11EB9F4
+Ones with weird powers.
+
+@@ 11EBA0C
+Daze and confuse!
+
+@@ 11EBA20
+day to catch bug Pokémon.
+
+@@ 11EBA3C
+I go into the forest every
+
+@@ 11EBA58
+Bug Pokémon are cool.
+
+@@ 11EBA84
+devotedly raised Pokémon.
+
+@@ 11EBAA0
+Married 50 years, we’ve
+
+@@ 11EBAB8
+We’ve had them for years.
+
+@@ 11EBAD4
+Our love lets us prevail.
+
+@@ 11EBAF0
+grow strong!
+
+@@ 11EBB00
+Pokémon raised in the wild
+
+@@ 11EBB1C
+I’ll raise any Pokémon.
+
+@@ 11EBB34
+Hang in and be tenacious!
+

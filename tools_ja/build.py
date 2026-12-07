@@ -7,12 +7,16 @@ import os, sys, struct, zlib
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 from asm import assemble
+from charmap import enc, dec
+from textwriter import TextWriter
 
 ROOT = os.path.join(HERE, '..')
 SRC = os.path.join(ROOT, 'roms', 'journey.gba')
 OUT = os.path.join(ROOT, 'work', 'journey_jp.gba')
 
 CODE_BASE = 0x1F80000
+DATA_BASE = 0x1F90000
+DATA_END = 0x2000000
 
 
 class Rom:
@@ -63,11 +67,108 @@ def patch_japanese_font(r):
     r.put(0x2B255C, b'\x01\x23', b'\x00\x23')
 
 
+def nk(s):
+    """英語の比べ方：Journey は名前を「Speed boost」のように小文字にしているので、大文字小文字と引用符を無視する"""
+    return s.lower().replace('’', "'").replace('‘', "'").replace('“', '"').replace('”', '"')
+
+
+def load_names():
+    """{種類: {英語（nk）: 日本語}} と、全部をまとめたもの（種類で訳がちがうものはまとめから外す）"""
+    import json
+    D = json.load(open(os.path.join(ROOT, 'work', 'names_dict.json')))
+    X = json.load(open(os.path.join(ROOT, 'tr', 'names_extra.json')))
+    kinds, merged, bad = {}, {}, set()
+    for k in D:
+        kinds[k] = {nk(e): j for e, j in D[k].items()}
+    for k in X:
+        kinds[k].update({nk(e): j for e, j in X[k].items()})
+    for k in kinds:
+        for key, j in kinds[k].items():
+            if key in merged and merged[key] != j:
+                bad.add(key)
+            merged.setdefault(key, j)
+    for key in bad:
+        del merged[key]     # 種類によって訳がちがうもの（タイプ名と技名など）は、文章ごとに手で決める
+    return kinds, merged
+
+
+SPECIES_0 = 0xABA760 - 0x2C - 0x108   # 種族の表（0x108 バイトおき）
+NUM_SPECIES = 1575
+ABILITY_0 = 0xB39320 - 0x1C            # 特性の表（0x1C バイトおき、名前 17 バイト）
+NUM_ABILITIES = 320
+
+
+def put_inline(r, off, size, jp, missing, en):
+    b = enc(jp)
+    if len(b) + 1 > size:
+        missing.append(('長すぎ', '%07X' % off, en, jp))
+        return
+    r.put(off, b + b'\xff' * (size - len(b)))
+
+
+def patch_names(r, tw, kinds, names, missing):
+    """ポケモン・技・道具・特性の名前と説明（HeartSoul-JP の日本語）"""
+    for i in range(1, NUM_SPECIES):
+        o = SPECIES_0 + 0x108 * i
+        for off, size in ((0x2C, 13), (0x1F, 13)):
+            en = dec(r.d[o + off:o + off + size])
+            if not en.strip('? ') or en.startswith('{'):
+                continue
+            if nk(en) in kinds['species']:
+                put_inline(r, o + off, size, kinds['species'][nk(en)], missing, en)
+            else:
+                missing.append(('種族', '%07X' % (o + off), en))
+    for i in range(1, NUM_ABILITIES):
+        o = ABILITY_0 + 0x1C * i
+        en = dec(r.d[o:o + 17])
+        if nk(en) in kinds['abilities']:
+            put_inline(r, o, 17, kinds['abilities'][nk(en)], missing, en)
+        elif not en.startswith('-'):
+            missing.append(('特性', '%07X' % o, en))
+    n = 0
+    for t, en in list(tw.strings(3)):
+        j = names.get(nk(en))
+        if j:
+            tw.replace(t, enc(j))
+            n += 1
+    return n
+
+
+def load_tr():
+    """tr/src と tr/ja から {英語: 日本語}"""
+    import glob
+    from check_tr import read_tr
+    out = {}
+    for p in sorted(glob.glob(os.path.join(ROOT, 'tr', 'ja', '*.txt'))):
+        src = read_tr(os.path.join(ROOT, 'tr', 'src', os.path.basename(p)))
+        for k, j in read_tr(p).items():
+            if k in src and j.strip() != '-':
+                out[src[k]] = j
+    return out
+
+
+def patch_text(tw, tr):
+    n = 0
+    for t, en in list(tw.strings(2)):
+        j = tr.get(en)
+        if j is not None:
+            tw.replace(t, enc(j))
+            n += 1
+    return n
+
+
 def main():
     r = Rom(open(SRC, 'rb').read())
     if zlib.crc32(r.d) != 0xE64F66A8:
         raise SystemExit('roms/journey.gba が Journey v1.0.1 ではない')
     patch_japanese_font(r)
+    tw = TextWriter(r, DATA_BASE, DATA_END)
+    missing = []
+    n = patch_names(r, tw, *load_names(), missing)
+    n2 = patch_text(tw, load_tr())
+    import json
+    json.dump(missing, open(os.path.join(ROOT, 'work', 'missing.json'), 'w'), ensure_ascii=False, indent=0)
+    print('名前・説明 %d 件（見つからない %d 件 → work/missing.json）、文章 %d 件、あき領域 %X まで' % (n, len(missing), n2, tw.pos))
     os.makedirs(os.path.dirname(OUT), exist_ok=True)
     open(OUT, 'wb').write(r.d)
     print('できた: work/journey_jp.gba  CRC32 %08X  プログラム %X まで' % (zlib.crc32(r.d), r.code))

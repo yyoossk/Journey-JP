@@ -1,0 +1,819 @@
+@@ 04FF1E1
+MUS-VS-AQUA-MAGMA
+
+@@ 04FF1F3
+SE-M-NIGHTMARE
+
+@@ 04FF202
+SE-POKENAV-ON
+
+@@ 04FF210
+SE-M-THUNDERBOLT
+
+@@ 04FF221
+MUS-RAYQUAZA-APPEARS
+
+@@ 04FF236
+SE-M-PSYBEAM2
+
+@@ 04FF244
+SE-CONTEST-ICON-CHANGE
+
+@@ 04FF25B
+MUS-RG-SEVII-DUNGEON
+
+@@ 04FF270
+SE-ROULETTE-BALL2
+
+@@ 04FF282
+SE-M-SCRATCH
+
+@@ 04FF28F
+MUS-SURF
+
+@@ 04FF298
+SE-BALLOON-YELLOW
+
+@@ 04FF2AA
+SE-M-DOUBLE-SLAP
+
+@@ 04FF2BB
+SE-M-DRAGON-RAGE
+
+@@ 04FF2CC
+SE-M-ENCORE2
+
+@@ 04FF2D9
+MUS-CONTEST-LOBBY
+
+@@ 04FF2EB
+SE-M-BLIZZARD2
+
+@@ 04FF305
+SE-M-FLY
+
+@@ 04FF315
+SE-PIKE-CURTAIN-CLOSE
+
+@@ 04FF32B
+MUS-ABANDONED-SHIP
+
+@@ 04FF33E
+MUS-VS-RIVAL
+
+@@ 04FF34B
+SE-EGG-HATCH
+
+@@ 04FF358
+MUS-VICTORY-WILD
+
+@@ 04FF369
+MUS-C-COMM-CENTER
+
+@@ 04FF37B
+SE-M-ATTRACT2
+
+@@ 04FF389
+MUS-GSC-PEWTER
+
+@@ 04FF398
+SE-M-CHARM
+
+@@ 04FF3A3
+MUS-RG-FUCHSIA
+
+@@ 04FF3B2
+SE-NOTE-A
+
+@@ 04FF3BC
+SE-NOTE-C
+
+@@ 04FF3C6
+SE-NOTE-B
+
+@@ 04FF3D0
+SE-NOTE-E
+
+@@ 04FF3DA
+SE-NOTE-D
+
+@@ 04FF3E4
+SE-FU-ZAKU
+
+@@ 04FF3EF
+SE-NOTE-G
+
+@@ 04FF3F9
+SE-NOTE-F
+
+@@ 04FF403
+SE-EXP-MAX
+
+@@ 04FF40E
+MUS-ROULETTE
+
+@@ 04FF41B
+MUS-RG-CREDITS
+
+@@ 04FF42A
+MUS-RG-VICTORY-GYM-LEADER
+
+@@ 04FF444
+SE-BREAKABLE-DOOR
+
+@@ 04FF456
+MUS-RG-SEVII-ROUTE
+
+@@ 04FF469
+MUS-B-PYRAMID
+
+@@ 04FF477
+SE-M-SWAGGER2
+
+@@ 04FF485
+SE-M-STRENGTH
+
+@@ 04FF493
+SE-M-VICEGRIP
+
+@@ 04FF4A1
+SE-M-SPIT-UP
+
+@@ 04FF4AE
+SE-M-TRI-ATTACK2
+
+@@ 04FF4C6
+SE-ICE-CRACK
+
+@@ 04FF4D3
+SE-M-FAINT-ATTACK
+
+@@ 04FF4E5
+MUS-VICTORY-LEAGUE
+
+@@ 04FF4F8
+MUS-INTRO
+
+@@ 04FF502
+SE-POKENAV-OFF
+
+@@ 04FF511
+SE-M-DOUBLE-TEAM
+
+@@ 04FF522
+MUS-TITLE
+
+@@ 04FF52C
+MUS-ENCOUNTER-MALE
+
+@@ 04FF53F
+MUS-RG-VS-GYM-LEADER
+
+@@ 04FF554
+MUS-C-VS-LEGEND-BEAST
+
+@@ 04FF56A
+SE-UNLOCK
+
+@@ 04FF574
+MUS-OBTAIN-BADGE
+
+@@ 04FF585
+MUS-SLATEPORT
+
+@@ 04FF593
+SE-M-STRING-SHOT2
+
+@@ 04FF5A5
+MUS-MOVE-DELETED
+
+@@ 04FF5B6
+SE-SUCCESS
+
+@@ 04FF5C1
+SE-RG-DEOXYS-MOVE
+
+@@ 04FF5D3
+MUS-RG-TITLE
+
+@@ 04FF5E0
+MUS-MT-PYRE-EXTERIOR
+
+@@ 04FF5F5
+MUS-RG-MT-MOON
+
+@@ 04FF604
+SE-RG-SHOP
+
+@@ 04FF61E
+SE-M-ICY-WIND
+
+@@ 04FF62C
+SE-FAINT
+
+@@ 04FF635
+SE-CONTEST-HEART
+
+@@ 04FF646
+MUS-ENCOUNTER-COOL
+
+@@ 04FF659
+MUS-RG-TRAINER-TOWER
+
+@@ 04FF66E
+SE-ESCALATOR
+
+@@ 04FF67B
+SE-THUNDER
+
+@@ 04FF686
+SE-DEX-SEARCH
+
+@@ 04FF694
+MUS-ENCOUNTER-BRENDAN
+
+@@ 04FF6AA
+MUS-RG-POKE-TOWER
+
+@@ 04FF6BC
+MUS-RG-SLOW-PALLET
+
+@@ 04FF6CF
+MUS-RG-CAUGHT
+
+@@ 04FF6DD
+MUS-B-TOWER-RS
+
+@@ 04FF6EC
+MUS-B-PALACE
+
+@@ 04FF6F9
+SE-M-TOXIC
+
+@@ 04FF704
+SE-ROTATING-GATE
+
+@@ 04FF715
+SE-M-HYPER-BEAM2
+
+@@ 04FF726
+SE-M-COSMIC-POWER
+
+@@ 04FF738
+SE-M-TELEPORT
+
+@@ 04FF746
+MUS-SEALED-CHAMBER
+
+@@ 04FF759
+SE-M-ATTRACT
+
+@@ 04FF766
+SE-M-GRASSWHISTLE
+
+@@ 04FF778
+MUS-LITTLEROOT
+
+@@ 04FF787
+SE-POKENAV-HANG-UP
+
+@@ 04FF79A
+SE-M-BUBBLE-BEAM
+
+@@ 04FF7AB
+MUS-ENCOUNTER-SUSPICIOUS
+
+@@ 04FF7C4
+MUS-SLOTS-JACKPOT
+
+@@ 04FF7D6
+SE-BALL-OPEN
+
+@@ 04FF7E3
+MUS-ENCOUNTER-CHAMPION
+
+@@ 04FF7FA
+MUS-CABLE-CAR
+
+@@ 04FF808
+MUS-B-DOME
+
+@@ 04FF813
+MUS-RG-ROCKET-HIDEOUT
+
+@@ 04FF829
+MUS-VS-GYM-LEADER
+
+@@ 04FF849
+MUS-RG-VICTORY-TRAINER
+
+@@ 04FF860
+MUS-RG-POKE-JUMP
+
+@@ 04FF871
+MUS-VS-ELITE-FOUR
+
+@@ 04FF883
+MUS-INTRO-BATTLE
+
+@@ 04FF894
+SE-M-BUBBLE2
+
+@@ 04FF8A1
+SE-M-BUBBLE3
+
+@@ 04FF8AE
+MUS-VS-KYOGRE-GROUDON
+
+@@ 04FF8C4
+MUS-HALL-OF-FAME
+
+@@ 0500EC0
+Mirage Island
+
+@@ 0500F36
+Mt. Silver
+
+@@ 0500F41
+Amber Town
+
+@@ 0500F9B
+Dewford Town
+
+@@ 0500FB5
+Mauville City
+
+@@ 0500FF9
+Fallarbor Town
+
+@@ 050106D
+Lostelle
+
+@@ 0501076
+Sevii 1-3
+
+@@ 050108D
+Mossdeep City
+
+@@ 050114A
+Grunt
+
+@@ 0501170
+Artisan Cave
+
+@@ 0501183
+Petalburg City
+
+@@ 05011AA
+Sunset Shore
+
+@@ 05011B7
+Route 133
+
+@@ 05011C1
+Route 134
+
+@@ 05011CB
+Route 131
+
+@@ 05011D5
+Route 132
+
+@@ 05011DF
+Route 130
+
+@@ 05011F8
+Sevii 6-7
+
+@@ 0501202
+Fortree City
+
+@@ 0501274
+Route 113
+
+@@ 050127E
+Route 114
+
+@@ 0501288
+Route 115
+
+@@ 0501292
+Route 116
+
+@@ 050129C
+Route 110
+
+@@ 05012A6
+Route 111
+
+@@ 05012B0
+Route 112
+
+@@ 05012BA
+Route 117
+
+@@ 05012CF
+Route 118
+
+@@ 05012D9
+Route 119
+
+@@ 05012F7
+Warden
+
+@@ 0501375
+Route 126
+
+@@ 050137F
+Route 125
+
+@@ 0501389
+Route 124
+
+@@ 0501393
+Route 123
+
+@@ 050139D
+Route 122
+
+@@ 05013A7
+Route 121
+
+@@ 05013B1
+Route 120
+
+@@ 05013BB
+Route 129
+
+@@ 05013C5
+Route 128
+
+@@ 05013CF
+Route 127
+
+@@ 0501422
+Route 28
+
+@@ 0501480
+Route 108
+
+@@ 050148A
+Route 107
+
+@@ 0501494
+Route 109
+
+@@ 050149E
+Route 104
+
+@@ 05014A8
+Route 103
+
+@@ 05014B2
+Route 106
+
+@@ 05014BC
+Route 105
+
+@@ 05014C6
+Route 102
+
+@@ 05014D0
+Route 101
+
+@@ 05014DA
+Rocket
+
+@@ 05014E1
+Terra Cave
+
+@@ 050150B
+Aqua Hideout
+
+@@ 0501567
+Lavaridge Town
+
+@@ 05015A2
+Nurse Joy
+
+@@ 05015B6
+Special Area
+
+@@ 05015D1
+Rustboro City
+
+@@ 05015DF
+Executive
+
+@@ 05015E9
+Sevii 4-5
+
+@@ 05015F9
+Ever Grande City
+
+@@ 05019B4
+Our lab can revive fossils.\nAsk in the room next door!
+
+@@ 05019EB
+the girl in Lavender
+
+@@ 0501A0E
+Find Clefairy
+
+@@ 0501A1C
+At night I hear singing from the\ntower. A lullaby, in pieces…\pMy Cubone can’t sleep. It keeps\nlooking at the tower.\pThey say spirits drift on the\nlower floors after dark.\pWill you listen to them and\ntell me the song?
+
+@@ 0501AF5
+Pokémon learn new techniques as\nthey grow.\pBut some moves must be taught to\nthem by people.\pWhen I was young, I traveled\nKanto to learn from the tutors.\pWill you walk the same road?\nLearn 5 moves from tutors!
+
+@@ 0501BC6
+Ahh! That’s everything!\nNow we can open again!\pHere! This is for your trouble!
+
+@@ 0501C15
+A huge Gyarados scares\nthe fish in Vermilion.
+
+@@ 0501C43
+the lab scientist
+
+@@ 0501C55
+Find who took the chef’s\nsecret curry recipe.
+
+@@ 0501C83
+the boy at the Celadon hotel
+
+@@ 0501CA0
+Hurry! Down Cycling road to the\ngate by Route 18!
+
+@@ 0501CD2
+Mansion journals
+
+@@ 0501CE3
+Vermilion sunset
+
+@@ 0501CF4
+Battle items are disabled.
+
+@@ 0501D0F
+The lab’s evolution study\nis finally complete!
+
+@@ 0501D3E
+That Gyarados is still out\nthere…
+
+@@ 0501D60
+Golden mornings, red skies over\nthe harbor, a silver night…\pI can see them already!\nThis stone has the dusk in it.
+
+@@ 0501DD3
+Level up a friendly\nEevee during the day.
+
+@@ 0501DFD
+I’m the fishing guru!\n…But I haven’t fished in days.\pA huge, raging Gyarados has made\nthe harbor its home!\pAll the fish are scared away!\nWill you deal with it for me?
+
+@@ 0501EA4
+The stolen recipe
+
+@@ 0501EB6
+You’re a true angler\nin the guru’s family!
+
+@@ 0501EEE
+The boy can’t stop talking\nabout your adventures!
+
+@@ 0501F29
+Coming up with nicknames is fun,\nbut it’s not so easy to do.\p…I’ve run out of ideas!\pWill you show me a Pokémon\nwith a nickname?
+
+@@ 0501FAA
+Look at those happy eyes!\nThis Pokémon simply adores you!\pOur chairman wants you to have\nthis!
+
+@@ 0502009
+Learn 5 moves from the\nmove tutors of Kanto.
+
+@@ 0502036
+When I grow up, I’m going to\nexplore caves just like you!
+
+@@ 0502070
+I wrote the story!\nIsn’t Erika cute?\p…But I’m stuck on the next one.\nI need some inspiration!\pThey say a burned mansion on\nCinnabar hides some old diaries.\pWill you read them all and tell\nme what they say?
+
+@@ 050213E
+Oh, no… Oh, no, no, no!\pMy secret curry recipe!\nIt was right here on the counter!\pSomeone in here took it!\nI’m sure of it!\pYou look sharp. Will you find\nthe thief for me?
+
+@@ 05021E9
+Read the 4 diaries in\nCinnabar’s burned mansion.
+
+@@ 050221A
+Our chairman still talks about\nyour Pokémon!
+
+@@ 0502247
+Name the thief
+
+@@ 0502256
+My grandson guards the gate at\nthe bottom of Cycling road.\pHe works the cold night shift.\nI warmed up some Moomoo milk…\pBut it cools in 3 minutes, and\nthese legs can’t ride a bike!\pWill you race it down to him?
+
+@@ 0502329
+the girl in Cerulean
+
+@@ 050233E
+Campfire tales
+
+@@ 050234D
+Explore 4 caves for the\nboy at the Celadon hotel.
+
+@@ 050239C
+The harbor terror
+
+@@ 05023AE
+Someone at the Mt. Moon\nPokémon center saw it.
+
+@@ 05023DD
+He got it while it was warm?\nHo ho! That’s my grandson!\pYou’re a fast one. Wear this.\nIt’ll make you even faster!
+
+@@ 050244F
+Your Pokémon know moves\nfrom all over Kanto!
+
+@@ 050247C
+You’ve learned from {FD 02} tutors.\pThere’s one right here in the\nPewter museum, you know.
+
+@@ 05024DF
+All 8! That’s incredible!\pThe whole lab chipped in for this.\nPlease, accept it!
+
+@@ 050252F
+Me again?\nWell, okay. I’ll play!\pI’ve been trying to get stronger.\nWant to see?
+
+@@ 050257F
+Hahaha!\nThe little toughie is back!\pGot even tougher, did you?\nCare to show me?
+
+@@ 05025CF
+I’m still floating with the fishes\namong the waves.\pWill you join me in battle?
+
+@@ 050261F
+Mt. Ember is still active, ready\nto erupt at any time!\pAre you ready to battle?
+
+@@ 050266F
+Wait! Slow down!\nYou’ll have a heart attack!\pHow about a battle while you rest?
+
+@@ 05026BF
+Stones, friendship, the time\nof day…\pEevee is full of surprises!
+
+@@ 0502700
+Diary: July 5
+
+@@ 050270E
+Evolve Eevee with a\nThunder Stone.
+
+@@ 0502731
+The fire bird
+
+@@ 050273F
+Eeveelution study
+
+@@ 0502751
+Ask around the restaurant.\nSomeone must have seen something!\pTell me when you know who did it.
+
+@@ 05027B9
+Hear the 3 old tales told\nby campfires at night.
+
+@@ 05027EA
+Show the fan club a\nPokémon that adores you.
+
+@@ 0502817
+A move taught with care is never\ntruly forgotten.
+
+@@ 0502849
+Ask the woman who eats\nhere every day.
+
+@@ 0502870
+Evolve Eevee with a\nWater Stone.
+
+@@ 0502891
+Pallet Town at dawn,\nfrom 5 to 7 AM.
+
+@@ 05028B6
+The campfire in the\nRoute 16 woods, at night.
+
+@@ 05028E4
+The Fan Club made you an\nhonorary member!
+
+@@ 050290E
+The thief confessed and the\nrecipe is back home.
+
+@@ 050293F
+We study Pokémon extensively\nevery day.\pOur latest research is on Eevee.\nIt can evolve in 8 different ways!\pIf you register all 8 in your\nPokédex, our study is complete!
+
+@@ 05029E9
+Lavender moonlight
+
+@@ 05029FC
+Race warm milk down Cycling\nroad in 3 minutes.
+
+@@ 0502A2B
+Kitchen crisis
+
+@@ 0502A3A
+A loving Eevee that knows\na Fairy-type move.
+
+@@ 0502A67
+Dawn in Pallet
+
+@@ 0502A76
+The story of Mew and\nMewtwo is finally told.
+
+@@ 0502AA3
+I found this most remarkable fossil\ninside Mt. Moon.\p…But bones are only bones!\nI want to see them alive!\pRevive a Mt. Moon fossil and\nthe old amber, won’t you?
+
+@@ 0502B44
+Second whisper
+
+@@ 0502B53
+Race down the road
+
+@@ 0502B66
+See 3 towns in the light\nthe graphic artist needs.
+
+@@ 0502B99
+I draw the backgrounds for our\ngames. Light is everything!\pI need references: Pallet Town\nat dawn, Vermilion at sunset…\p…and Lavender Town under the\nmoon.\pWill you go see them at those\nhours and tell me about them?
+
+@@ 0502C70
+Hi!\pSorry, but we’re taking a break\nright now.\p…Our drinks never came!\nWe can’t open without them!\pThe vending machines on the\nDept. store roof sell them.\pWill you bring me 3 Fresh water,\n2 Soda pop and 1 Lemonade?
+
+@@ 0502D5A
+Look for your scenes in our\nnext game. I painted them all!
+
+@@ 0502D95
+Clefairy is home, still\nhumming its moon song.
+
+@@ 0502DC4
+The last diary waits in\nthe basement.
+
+@@ 0502DEA
+3 Fresh water, 2 Soda pop\nand 1 Lemonade, please!\pThe Dept. store roof has\nvending machines.
+
+@@ 0502E47
+Revive the helix or dome\nfossil at Cinnabar’s lab.
+
+@@ 0502E7A
+Bring the milk to the\nFuchsia-side gate, warm!
+
+@@ 0502EA9
+Clefairy! You came home!\pIt keeps humming a song I’ve never\nheard. Was it singing to the moon?\pThank you so much!\nPlease, take these!
+
+@@ 0502F2F
+Show a man in Viridian a\nPokémon with a nickname.
+
+@@ 0502F61
+A pitch-dark cave north\nof Lavender Town.
+
+@@ 0502F8B
+You know {FD 02} of the {FD 03} tales.\pLight the fire, wait for the\nstars, and listen.
+
+@@ 0502FD8
+The spirits’ lullaby is\nwhole again.
+
+@@ 0502FFD
+None of your Pokémon have a\nnickname?\pThe Name Rater in Lavender Town\ncan help you with that!
+
+@@ 050305B
+Ask around
+
+@@ 0503066
+Vending machines on the\nDept. store roof sell it.
+
+@@ 0503098
+A diary lies on the 2nd\nfloor of the mansion.
+
+@@ 05030C6
+Oh! What a lovely name!\nSimple names are the best!\pHere, take these.\nYour Pokémon will love them!
+
+@@ 0503128
+The guard drank it warm.\nGrandpa is beaming!
+
+@@ 0503155
+The sea, the giant and the\nfire bird… You heard them all!\pThis stone kept our fires warm\nfor years. Keep it close.
+
+@@ 05031C8
+When I was young, travelers\nshared tales by the campfires.\pThree tales belong to three\nfires: the Route 13 shore…\p…the Route 16 woods and\nthe hill on Route 24.\pSit by those fires at night,\nand the tales will come to you.
+
+@@ 05032A5
+the writer in Celadon
+
+@@ 05032BB
+the old man in Pewter
+
+@@ 05032D1
+Listen to 3 spirits in\nthe Pokémon Tower at night.
+
+@@ 050330E
+Three new backgrounds,\npainted from your memories.
+
+@@ 0503341
+You’ve heard {FD 02} of the {FD 03} verses.\pThe spirits only show up\nat night…
+
+@@ 0503386
+Diary: July 10
+
+@@ 0503395
+Diary: Sept. 1
+
+@@ 05033B2
+Express delivery
+
+@@ 05033C3
+You know the tales the old\ntravelers told.
+

@@ -1,0 +1,264 @@
+@@ 04295B2
+Fishing is a way of life!\nIt is like the finest poetry.\pFrom the seas to rivers, go out\nand land the big one, my friend.\pNow, I have a request.\pIf you catch a big Magikarp \nwith that rod, I want to see it.\pAs much as I love to fish, I also\nlove seeing gigantic Magikarp.
+
+@@ 04296DE
+Hello there, {FD 01}!\nHave you been fishing?\pTry fishing with the super rod in\nany body of water.\pYou’ll find different Pokémon in\ndifferent places.\pOh, and don’t forget to bring me\n{FC 01 04}{FC 03 05}gigantic Magikarp{FC 1D}.
+
+@@ 04297AA
+Oh? {FD 01}?\nWhy, if it isn’t a Magikarp!\pAllow me to see it, quick!
+
+@@ 042985D
+I’ll look forward to seeing greater\nrecords from you!
+
+@@ 042991D
+Uh… That doesn’t look much like\na Magikarp.
+
+@@ 0429949
+Oh, no!\pI had a gift for you, but you have\nno room for it.
+
+@@ 04299BA
+It’s a blank chart of some sort.\pIt has spaces for writing in\nrecords of some kind.
+
+@@ 0429ACA
+Let’s see what the binoculars have\nto show…\pIt looks like a small island on\nthe horizon!
+
+@@ 0429C0D
+{FD 01} received HM02\nfrom the girl.
+
+@@ 0429C2D
+HM02 is fly.\nIt’s a wonderfully convenient move.\pPlease, put it to good use.
+
+@@ 0429C7A
+You don’t have any room for this.
+
+@@ 0429E3D
+Cycling road is a downhill course\nby the sea. It’s a great ride.
+
+@@ 0429E7E
+Excuse me!\nWait up, please!
+
+@@ 0429E9A
+How’d you get in?\nGood effort!
+
+@@ 0429FA4
+We’re going riding together on our\nnew bikes.
+
+@@ 0429FD2
+Let’s see what the binoculars have\nto show…\pIt’s the Celadon dept. Store!
+
+@@ 042A01C
+Let’s see what the binoculars have\nto show…\pThere’s a long path over water far\naway.
+
+@@ 042A1EF
+Cycling road is all uphill from\nhere.
+
+@@ 042A215
+Excuse me!
+
+@@ 042A3ED
+Let’s see what the binoculars have\nto show…\pThere are people swimming.
+
+@@ 042AB7B
+Hiya! I’m a Pokémon…\n…No I’m not!\pCall me Bill!\nI’m a true-blue pokémaniac!\pHey!\nWhat’s with that skeptical look?\pI’m not joshing you, lady.\pI screwed up an experiment and got\ncombined with a Pokémon!\pSo, how about it?\nHelp me out here!
+
+@@ 042AC68
+Wait till I get inside the\nteleporter.\pWhen I do, go to my PC and run\nthe cell separation system.
+
+@@ 042ACCA
+No!?\nNow don’t be so cold!\pCome on, you gotta help a guy in\ndeep, deep trouble!\pWhat do you say, chief?\nPlease?\lOkay?\lAll right!
+
+@@ 042AD4B
+No!?\nNow don’t be so cold!\pCome on, you gotta help a guy in\ndeep, deep trouble!\pWhat do you say, beautiful?\nPlease?\lOkay?\lAll right!
+
+@@ 042ADD0
+Bill: Yeehah!\nThanks, bud! I owe you one!\pSo, did you come to see my\nPokémon collection?\pYou didn’t?\nThat’s a bummer.\pI’ve got to thank you…\nOh, here, maybe this’ll do.
+
+@@ 042AE79
+Bill: Yeehah!\nThanks, lady! I owe you one!\pSo, did you come to see my\nPokémon collection?\pYou didn’t?\nThat’s a bummer.\pI’ve got to thank you…\nOh, here, maybe this’ll do.
+
+@@ 042AF23
+{FD 01} received an S.S. Ticket\nfrom Bill.
+
+@@ 042AF49
+You’ve got too much stuff!
+
+@@ 042AF64
+That cruise ship S.S. Anne is in\nVermilion City.\pI hear there are lots of trainers\non board, too.\pThey invited me to their party, but\nI can’t stand fancy do’s.\pWhy don’t you go instead of me?\nGo on and have a good time.
+
+@@ 042B040
+Bill: Feel like checking out some\nof my rare Pokémon on my PC?\pGo on, check out my PC.
+
+@@ 042B097
+Teleporter is displayed on the PC\nmonitor.
+
+@@ 042B0C2
+{FD 01} initiated the teleporter’s\ncell separator.
+
+@@ 042B0F0
+Bill’s favorite Pokémon list!
+
+@@ 042B10E
+Which Pokémon do you want to see?
+
+@@ 042B176
+Quit looking.
+
+@@ 042B444
+There is a slight breeze blowing\naround the box.
+
+@@ 042B475
+Ah!\nWelcome, my friend!\pLet me tell you something. There’s\na hidden room in the basement.\pA trainer named {FD 02} is\nwaiting there now.\pTell me, you did come to challenge\n{FD 02}, am I right?
+
+@@ 042B52B
+Oh…\nYou won’t battle…\pI see, I see.\n… …\pWell, perhaps if you change your\nmind, do come back.
+
+@@ 042B588
+Ah!\nYou will battle for me?\pIt was worth my time moving the\nbox aside, then.\p… …\nBut there is one slight problem.\pThis hidden room is not built very\nsturdy.\pCan I get you to limit it to\nbattles of three Pokémon per side?
+
+@@ 042B665
+Fine! Before your battle, would\nyou like to save your game?
+
+@@ 042B6A1
+All right.\nDon’t hold anything back!
+
+@@ 042B6E4
+A draw, was it?\pHowever, let me say that it was\na worthy spectacle.\pI’d say it was a wonderful battle\nwith a real sense of depth!
+
+@@ 042B769
+Bravo!\pBravo, indeed!\nWhat an astounding battle!\pIt was so astounding, why, it keeps\nfilling my eyes with tears!\pThe thrust and parry of expertly\nused techniques!\pThe clash of power upon power!\pYes!\nIt was sheer magnificence!
+
+@@ 042B84E
+Too bad!\nI feel your disappointment.\pHowever, that disappointment is\nwhat will make you better.\pUse it, learn from it, and make it\nmotivate you to seek greatness.\pForget not this disappointment\nand redouble your training!
+
+@@ 042BABC
+Okay, preparations are complete\nfor me to explore the ruins.
+
+@@ 042BAF9
+I need to fish on Seven Island.\pThat will complete my fishing tour\nof the Sevii Islands.\pI’d better stock up on some\nPoké balls first, though.
+
+@@ 042BC42
+Did you ride a seagallop ferry\nto get here?\pThere are at least ten of those\nhigh-speed ships.\pI don’t know where they all go,\nthough.
+
+@@ 042BCC8
+If you’re confident, you should\ncheck out Trainer Tower.
+
+@@ 042C4B4
+Celio: Bill!\nI can’t believe you came out here.
+
+@@ 042C4E4
+Bill: Well, absolutely!\nHow’s your research coming along?\p…Oh, wait a sec.
+
+@@ 042C52F
+{FD 01}, this is my buddy Celio.\nHe’s one dedicated PC maniac!
+
+@@ 042C569
+Celio, this is {FD 01}, a rising\ncontender as the Pokémon champ!
+
+@@ 042C5A5
+Celio, this is {FD 01}, the\nreigning Pokémon champ!
+
+@@ 042C5D4
+Celio: That’s really impressive.\pI hate to say it, but I have zero\naptitude for battling.\pAnyways, I’m glad to meet you.
+
+@@ 042C64D
+Bill: So, bring me up to speed.\nHow’s your machine running?
+
+@@ 042C689
+Celio: It’s running fine, but we’re\ntoo remote out here.\pThe pcs on this island just can’t\nlink with your PC, Bill.
+
+@@ 042C6FD
+Bill: Oh, yeah?\nOkay, let me take a look-see.\p…Hang on here…\nI think we can make it work.\lLet me help you, okay?
+
+@@ 042C76E
+{FD 01}, can I get you to wait for\nme just a bit?\p…Actually, can I get you to do\nme a favor?\pThe island next to this one’s\ncalled Two Island.\pThere’s a guy there that runs\na Game Corner.\pHe has this thing for rare rocks\nand gems.\pWe keep in touch, being fellow\nmaniacs.\pSo, can I get you to deliver this\nmeteorite to him?
+
+@@ 042C8AB
+{FD 01} accepted the meteorite\nfrom Bill.
+
+@@ 042C8D0
+Celio: {FD 01}, if you are going\nto Two Island, please take this.
+
+@@ 042C90D
+It’s a pass for the ferry service\nserving the local islands.\pIt will let you travel between the\nislands one, two, and three.\pOh, you should have this, too.
+
+@@ 042C9A9
+{FD 01} received an extra page\nfor the town map!
+
+@@ 042C9D5
+{FD 01} received\na town map!
+
+@@ 042C9ED
+Bill: I’ll catch you later!\nSay hi to the guy for me!
+
+@@ 042CA23
+Hmm…\pHow about we try this like this…
+
+@@ 042CA49
+Oh, hey, {FD 01}!\pDid you see?\nWe got the PC working!\pI’ve got a few things to show\nCelio here.\pCan you go out on a stroll or\nsomething for a while more?
+
+@@ 042CADE
+I’m sorry for taking up so much of\nBill’s time.\pI’m also sorry for being such a \npoor host on your visit here.
+
+@@ 042CB75
+Bill: Oh, hey!\n{FD 01}!
+
+@@ 042CB88
+Bill: What kept you so long?\nBeen out having a good time?\pWe got it done.\nThe pcs are up and running!
+
+@@ 042CBEE
+Celio: The job went incredibly\nquick.\pBill is one amazing guy…
+
+@@ 042CC2D
+Bill: No, no! There was almost\nnothing left for me to do.\pCelio, I have to hand it to you.\nYou’ve learned a lot.
+
+@@ 042CC9E
+Celio: Oh, really?\nEhehe…
+
+@@ 042CCB8
+Bill: Well, there you have it.\nI’m finished with the job.\lWe should head back to Kanto.\pCelio, I’ll be seeing you again.
+
+@@ 042CD31
+Celio: {FD 01}, I’m really sorry\nthat we sent you off alone today.\pI promise, I will show you around\nthese islands sometime.
+
+@@ 042CDA9
+Celio: Hello!\nYou look awfully busy as always.\pHow am I doing?\pWell, I’m modifying my network\nmachine.\pWhen I get done with the machine,\nI hope you’ll be first to use it,\l{FD 01}.
+
+@@ 042CE58
+Celio: {FD 01}, how have things\nbeen for you?\pOh, is that right?\nYou’ve caught more Pokémon.\pDo you know what?\nMaybe I can be useful to you.
+
+@@ 042CEE0
+I’m modifying the network machine\nright now.\pI’m changing it so it can handle\ntrades over long distances.\pWhen I get finished, you’ll be\ntrading for exotic Pokémon from\ltrainers far away.
+
+@@ 042CF9C
+But, there is a slight catch.\pFor the link to work, the machine\nneeds a special gemstone.\pIt’s supposed to be on One Island,\nbut I haven’t found one yet.\pWho knows where it could be.
+
+@@ 042D053
+I was trying to find the gem\neven while I was studying.\pAs a result, I’ve made no headway\nin both my search and studies…\pIf I relied on Bill, I’m sure my\nresearch would progress.\pBut this time, I want to try to do\nthings by myself.
+
+@@ 042D13B
+Oh!\nTh-that’s…
+
+@@ 042D14A
+{FD 01} handed the ruby\nto Celio.
+
+@@ 042D167
+Thank you!\n{FD 01}, you’re simply amazing.\p… … …  … … …\pUm… May I ask one more giant favor\nof you?
+
+@@ 042D1C5
+It… It’s not anything weird.\nPlease, I need your help.
+
+@@ 042D1FC
+While I was studying gemstones,\nI discovered something important.\pThere is another gem that forms\na pair with this ruby.\pThat other gemstone is supposed to\nbe in the Sevii Islands.\p{FD 01}, please, I need you to go\nfind the other gem.\p{FD 01}, may I have your ferry\npass and the town map?
+
+@@ 042D313
+{FD 01} returned the tri-pass and\nreceived the rainbow pass.
+
+@@ 042D34B
+Obtained an extra page for the\ntown map!
+
+@@ 042D374
+This is my own ferry pass.\pIt will let you get to all the\nSevii Islands.\p{FD 01}, please, I can’t do\nit without your help.
+
+@@ 042D3EA
+{FD 01} handed the sapphire\nto Celio.
+

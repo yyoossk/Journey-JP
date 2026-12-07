@@ -1,0 +1,435 @@
+@@ 03E7086
+Want to take another swing?\nIt’s ¥500 a try.
+
+@@ 03E70B3
+Suit yourself!\nCome back if you want to dig.
+
+@@ 03E70E0
+Done already?\nDigging is hard on the arms, huh?
+
+@@ 03E7110
+You dug out everything in that\nwall! You’ve got good hands, kid!
+
+@@ 03E7151
+Whoa! The whole wall came down!\pThat’s what happens when you swing\nthat hammer too hard.\pDon’t worry. There’s always another\nwall to dig.
+
+@@ 03E71DB
+Hey, is that a fossil?!\pThat’s the real thing, {FD 01}!\pTake it to the Pokémon Lab on\nCinnabar Island! The scientists\lthere can bring it back to life!
+
+@@ 03E726D
+You’re a little short.\nCome back with {FC 01 04}{FC 03 05}¥500{FC 1D}.
+
+@@ 03E72A1
+Hold on. My tools need a tune-up.\nKeep your money for now.
+
+@@ 03E73EC
+Clefairy hopped happily away,\nback toward Cerulean City!
+
+@@ 03E7DDE
+Captain: Whew! Thank you!\nI’m feeling much better now.\pI know! You can have this!\nI found it on my voyages!
+
+@@ 03E7E4A
+Captain: Oh, and wait!\nI nearly forgot.\pI found this on my voyages.\nPlease, take it with you!
+
+@@ 03E7EA8
+{FD 01} obtained the Dowsing\nmachine from the captain!
+
+@@ 03E7EDA
+The Dowsing machine is a live\nradar for hidden treasures.\pToggle it on while you explore:\nits signal, arrow, and pings\lguide you straight to the spot!
+
+@@ 03E7F71
+Captain: …Whew!\pNow that I’m not sick anymore,\nI feel like a new man.\pThe S.S. Anne will stay moored in\nVermilion City’s harbor.\pCome aboard whenever you like!
+
+@@ 03ECA0E
+A Rotom Catalog? I don’t know\nanything about what’s downstairs.
+
+@@ 03ED966
+Welcome back!\pAnswer three Pokémon cry questions\ncorrectly, and our campaign prize\lis yours!\pHere we go!
+
+@@ 03ED9CF
+First question!\nListen closely to this cry…
+
+@@ 03ED9FB
+Second question!\nListen closely to this cry…
+
+@@ 03EDA28
+Final question!\nListen closely to this cry…
+
+@@ 03EDA54
+Which Pokémon made that cry?
+
+@@ 03EDA7A
+You’re absolutely correct!\nThat cry was {FD 02}!\pOn to the second question!
+
+@@ 03EDAC1
+You’re absolutely correct!\nThat cry was {FD 02}!\pJust one more to go!\nHere is the final question!
+
+@@ 03EDB1E
+You’re absolutely correct!\nThat cry was {FD 02}!\pCongratulations!\nYou have won!
+
+@@ 03EDB69
+Sorry! Bad call!\nThat cry was {FD 02}!\pPlease try again!
+
+@@ 03EDB9D
+Please come try our campaign\nchallenge anytime!
+
+@@ 03EDBFA
+That’s a Ride Pager!\pPokémon in your party will let you\nride on them when you use it.\pAnd, this pager isn’t disposable,\nso you can use it over and over.\pYou’re super lucky for winning this\nfabulous prize!
+
+@@ 03F2616
+{FD 01} pulled the lever!\pSomewhere in the cave, a heavy\niron gate slid open!
+
+@@ 03F265F
+The lever has already been pulled.\nThe passage ahead is open.
+
+@@ 03F6D07
+Ahh, I’ve had my coffee now and\nI feel great!
+
+@@ 03F7DAB
+This is Cerulean Cave.\pHorribly strong Pokémon live inside\nthere.\pIt takes a very special trainer to\nbe allowed inside there.\pCome back when you have become\nthe Pokémon League Champion.
+
+@@ 03F86C5
+The S.S. Anne is a famous luxury\ncruise ship.\pShe’s moored in Vermilion’s harbor\nfor good now.
+
+@@ 03F8724
+Ah, you have a pass for the\nseagallop ferries!\pWould you rather take a seagallop\nferry than board the S.S. Anne?
+
+@@ 03FA815
+Survival Dojo
+
+@@ 03FAB9A
+Keep it on the down-low.\nThe League would freak out!
+
+@@ 03FEA59
+The tunnel coming up is long and\nfull of trainers.\pStock up on Potions before you\ngo through.
+
+@@ 03FFF1B
+I chased a bug Pokémon into\nthis maze of fences…\pNow I’m lost! Let’s battle!
+
+@@ 03FFF68
+Lost the battle, too!
+
+@@ 03FFF7E
+Bug Pokémon slip right through\nthese fences. Not fair!
+
+@@ 04000A6
+My bugs wilted!
+
+@@ 04000B6
+Butterfly Pokémon love these\nflowers. So do I, honestly.
+
+@@ 0400231
+The sea wind that turns these\nwindmills blows bugs in, too!\pI just wait here and catch them!
+
+@@ 040029A
+When the wind dies down, the\nbugs land on the flowers here.
+
+@@ 04013C9
+The DAY CARE has moved to ROUTE 16.\pYour POKéMON and any waiting EGG\nare safe with the couple there.
+
+@@ 0402F96
+Aww, man!\nPikachu, are you okay?
+
+@@ 0402FB7
+Man, you’re strong!\pLooks like Pikachu and I finally\nfound someone to surpass!\pI hope we can battle again\nsomeday!
+
+@@ 04030F4
+This is the last Pokémon Center\nbefore the mountain.\pHeal up here every time you\ncome back down.
+
+@@ 0403308
+Thanks for stopping by!\nCome back anytime.
+
+@@ 040363A
+Did you know Moomoo Milk heals\nmore HP than a Super Potion?\pAnd the farm sells it right here\nin town!
+
+@@ 04036A0
+My Pokémon got poisoned out in\nthe tall grass, so I ran here!\pGood thing Pokémon Centers heal\nstatus problems, too.
+
+@@ 04037CD
+You should always keep a few extra\nPoké Balls in your bag.\pYou never know when a rare Pokémon\nmight show up!
+
+@@ 0403A14
+You don’t have a {FC 01 04}{FC 03 05}Heart Scale{FC 1D}!\nCome back once you find one.
+
+@@ 0403A57
+Oh! That’s a {FC 01 04}{FC 03 05}Heart Scale{FC 1D}!\nWant me to change a Nature for it?
+
+@@ 0403A9C
+Which Pokémon should I look at?
+
+@@ 0403ABC
+What Nature do you want it to have?
+
+@@ 0403AE0
+That’s an Egg!\nI can’t change its Nature yet.
+
+@@ 0403B0E
+Changed your mind?\nCome back anytime.
+
+@@ 0403B34
+All done! Your Pokémon’s Nature\nhas been changed.
+
+@@ 0403B66
+Hardy (Neutral)
+
+@@ 0403B76
+Lonely {FC 01 06}{FC 03 07}+Atk{FC 01 02}{FC 03 03}/{FC 01 04}{FC 03 05}-Def
+
+@@ 0403B99
+Brave {FC 01 06}{FC 03 07}+Atk{FC 01 02}{FC 03 03}/{FC 01 04}{FC 03 05}-Spe
+
+@@ 0403BBB
+Adamant {FC 01 06}{FC 03 07}+Atk{FC 01 02}{FC 03 03}/{FC 01 04}{FC 03 05}-SpA
+
+@@ 0403BDF
+Naughty {FC 01 06}{FC 03 07}+Atk{FC 01 02}{FC 03 03}/{FC 01 04}{FC 03 05}-SpD
+
+@@ 0403C03
+Bold {FC 01 06}{FC 03 07}+Def{FC 01 02}{FC 03 03}/{FC 01 04}{FC 03 05}-Atk
+
+@@ 0403C24
+Docile (Neutral)
+
+@@ 0403C35
+Relaxed {FC 01 06}{FC 03 07}+Def{FC 01 02}{FC 03 03}/{FC 01 04}{FC 03 05}-Spe
+
+@@ 0403C59
+Impish {FC 01 06}{FC 03 07}+Def{FC 01 02}{FC 03 03}/{FC 01 04}{FC 03 05}-SpA
+
+@@ 0403C7C
+Lax {FC 01 06}{FC 03 07}+Def{FC 01 02}{FC 03 03}/{FC 01 04}{FC 03 05}-SpD
+
+@@ 0403C9C
+Timid {FC 01 06}{FC 03 07}+Spe{FC 01 02}{FC 03 03}/{FC 01 04}{FC 03 05}-Atk
+
+@@ 0403CBE
+Hasty {FC 01 06}{FC 03 07}+Spe{FC 01 02}{FC 03 03}/{FC 01 04}{FC 03 05}-Def
+
+@@ 0403CE0
+Serious (Neutral)
+
+@@ 0403CF2
+Jolly {FC 01 06}{FC 03 07}+Spe{FC 01 02}{FC 03 03}/{FC 01 04}{FC 03 05}-SpA
+
+@@ 0403D14
+Naive {FC 01 06}{FC 03 07}+Spe{FC 01 02}{FC 03 03}/{FC 01 04}{FC 03 05}-SpD
+
+@@ 0403D36
+Modest {FC 01 06}{FC 03 07}+SpA{FC 01 02}{FC 03 03}/{FC 01 04}{FC 03 05}-Atk
+
+@@ 0403D59
+Mild {FC 01 06}{FC 03 07}+SpA{FC 01 02}{FC 03 03}/{FC 01 04}{FC 03 05}-Def
+
+@@ 0403D7A
+Quiet {FC 01 06}{FC 03 07}+SpA{FC 01 02}{FC 03 03}/{FC 01 04}{FC 03 05}-Spe
+
+@@ 0403D9C
+Bashful (Neutral)
+
+@@ 0403DAE
+Rash {FC 01 06}{FC 03 07}+SpA{FC 01 02}{FC 03 03}/{FC 01 04}{FC 03 05}-SpD
+
+@@ 0403DCF
+Calm {FC 01 06}{FC 03 07}+SpD{FC 01 02}{FC 03 03}/{FC 01 04}{FC 03 05}-Atk
+
+@@ 0403DF0
+Gentle {FC 01 06}{FC 03 07}+SpD{FC 01 02}{FC 03 03}/{FC 01 04}{FC 03 05}-Def
+
+@@ 0403E13
+Sassy {FC 01 06}{FC 03 07}+SpD{FC 01 02}{FC 03 03}/{FC 01 04}{FC 03 05}-Spe
+
+@@ 0403E35
+Careful {FC 01 06}{FC 03 07}+SpD{FC 01 02}{FC 03 03}/{FC 01 04}{FC 03 05}-SpA
+
+@@ 0403E59
+Quirky (Neutral)
+
+@@ 0403FC8
+{FD 01} received an Egg\nfrom the woman!
+
+@@ 0403FEB
+Keep it together with your Pokémon\nand walk about with it.\pI’m sure it will hatch into a\nwonderful partner!
+
+@@ 0404057
+I received that Egg from a traveler\npassing through town.\pI’m glad I could entrust it to\nsomeone like you.
+
+@@ 04040C2
+Oh, I see…\nDo come back if you change your mind.
+
+@@ 04040F3
+Oh, dear… You don’t have space\nfor it in your party.\pPlease come back for it after\nmaking room.
+
+@@ 0404153
+Every Pokémon Egg takes a different\nnumber of steps to hatch.\pIf you keep a Flame Body Pokémon\nin your party, it goes much faster.
+
+@@ 04041D6
+ Brr! The wind from that island\nis freezing!
+
+@@ 0404203
+My teeth are chattering!
+
+@@ 040421C
+There’s a cave on that island.\nCold air keeps blowing out.
+
+@@ 0404257
+Hey! Don’t scare away the fish!
+
+@@ 0404277
+Rats! I lost the big one!
+
+@@ 0404291
+Qwilfish puff up when they get\nangry. Just like me!
+
+@@ 04042C5
+I came all this way to have a\npicnic on the beach!
+
+@@ 04042F8
+My sandwiches got all sandy!
+
+@@ 0404315
+Next time, I’ll bring a\nbigger blanket.
+
+@@ 040433D
+Look at all the Corsola living\nin the reef!
+
+@@ 0404371
+Corsola’s branches grow back\nif they break off.
+
+@@ 04043A1
+My Bird Pokémon can fly over\nthe sea. Can yours?
+
+@@ 04043D2
+Shot down!
+
+@@ 04043DD
+When I get tired of walking,\nI just fly somewhere.
+
+@@ 0404410
+I’m swimming from Vermilion to\nCeladon! No breaks!
+
+@@ 0404443
+I need… a break…
+
+@@ 0404454
+Maybe I should have taught my\nPokémon Surf instead.
+
+@@ 0404488
+I’m working on my tan!\nDon’t block my sun!
+
+@@ 04044B3
+You blocked my sun!
+
+@@ 04044C7
+I’ll be as red as a Krabby\nby the time I get home.
+
+@@ 04044FA
+I came out here to look for\nbug Pokémon on the rocks!\pYou came all this way, too?
+
+@@ 040454C
+Swept out to sea!
+
+@@ 040455E
+Dwebble carry rocks as their\nhomes. Lots of rocks out here!\pThey never run out of homes!
+
+@@ 04045B7
+Vermilion’s right over there!\nI’ll race you to the docks!
+
+@@ 04045F1
+I lost the race!
+
+@@ 0404602
+The S.S. Anne docks in\nVermilion. It’s huge!
+
+@@ 040462F
+ I always stretch on the sand\nbefore I go for a swim.
+
+@@ 0404630
+I always stretch on the sand\nbefore I go for a swim.
+
+@@ 0404665
+Whoa! I pulled a muscle!
+
+@@ 040467E
+You should stretch too.\nThe sea’s colder than it looks.
+
+@@ 04046B6
+Horsea and I swim together\nevery single day!
+
+@@ 04046E3
+Glub… Horsea!
+
+@@ 04046F1
+Seadra was a tiny Horsea when\nI first met it.
+
+@@ 040471F
+Isn’t Chinchou’s light pretty\nwhen it gets cloudy?
+
+@@ 0404752
+My lights went out!
+
+@@ 0404766
+I swim out here at night just\nto watch Chinchou glow.
+
+@@ 040479C
+Swimming’s fun, but my legs\nare getting so tired…
+
+@@ 04047CE
+I’m sinking…
+
+@@ 04047DB
+I think I’ll rest on that\nsandbar for a while.
+
+@@ 040480A
+This sandbar is my secret\nfishing spot!
+
+@@ 0404832
+Not even a nibble!
+
+@@ 0404845
+Fish bite better when the\ntide is coming in.
+
+@@ 0404872
+I’m collecting seashells!\nDo you want to see?
+
+@@ 04048A0
+Oh! My seashells!
+
+@@ 04048B2
+Cherubi loves the sunshine\nout here on the beach.
+
+@@ 04048E4
+My Bird Pokémon rest on this\nsandbar after a long flight.
+
+@@ 040491E
+Wings clipped!
+
+@@ 040492D
+Wingull always know where\nthe fish are swimming.
+
+@@ 040495E
+Mae: My little brother wanted to\nswim out to sea, so I came too.
+
+@@ 040499F
+Mae: Oh! Don’t be so rough with\nmy little brother!
+
+@@ 04049D2
+Mae: Tim gets tired fast, so we\nrest on the sandbars.
+
+@@ 0404A08
+Mae: My brother and I battle\ntogether.\pDon’t you have two Pokémon?
+
+@@ 0404A4B
+Tim: My big sis is the best\nswimmer ever!
+
+@@ 0404A75
+Tim: Waaah! Big sis!
+
+@@ 0404A8A
+Tim: Someday I’ll swim faster\nthan my big sis!
+
+@@ 0404AB9
+Tim: I only battle with my\nbig sis!\pDon’t you have two Pokémon?
+
+@@ 0404C3B
+A Big Nugget is worth a fortune\nat any Poké Mart.\pYou truly earned it!
+

@@ -1,0 +1,20 @@
+{
+ "species": {
+  "Unown": "アンノーン", "Symbol": "シンボル",
+  "Mothim": "ガーメイル", "Moth": "ガ",
+  "Arceus": "アルセウス", "Alpha": "そうぞう",
+  "Genesect": "ゲノセクト", "Paleozoic": "こせいだい",
+  "Scatterbug": "コフキムシ", "Spewpa": "コフーライ", "Vivillon": "ビビヨン",
+  "Flabébé": "フラベベ", "Floette": "フラエッテ", "Florges": "フラージェス",
+  "Furfrou": "トリミアン", "Poodle": "プードル",
+  "Silvally": "シルヴァディ", "Minior": "メテノ", "Alcremie": "マホイップ",
+  "Ogerpon": "オーガポン", "Mask": "おめん", "DNA": "DNA",
+  "Mime jr.": "マネネ"
+ },
+ "abilities": {
+  "Synchronize": "シンクロ", "Battery": "バッテリー", "Dancer": "おどりこ",
+  "Aura guard": "オーラガード", "Dragonize": "ドラゴンスキン", "Eelevate": "ふゆうブースト",
+  "Fire mane": "ほのおのたてがみ", "Mega sol": "メガソーラー", "Piercing drill": "かんつうドリル",
+  "Spicy spray": "スパイシースプレー"
+ }
+}

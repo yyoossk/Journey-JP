@@ -1,0 +1,555 @@
+@@ 0449030
+Hi!\nDo you have a {FC 01 04}{FC 03 05}{FD 02}{FC 1D}?\pWant to trade it for my\n{FD 03}?
+
+@@ 044906A
+That’s too bad.
+
+@@ 044907A
+…This is no {FC 01 04}{FC 03 05}{FD 02}{FC 1D}.\pIf you get one, trade it with me.
+
+@@ 04490B4
+Thanks, you’re a pal!
+
+@@ 04490CA
+How is my old\n{FD 03}?\pMy {FD 02} is doing great!
+
+@@ 044939D
+Wow!\nTons of Pokémon stuff!
+
+@@ 04493B9
+Dishes and plates are neatly\nlined up.
+
+@@ 04493E0
+It smells delicious!\nSomebody’s been cooking here.
+
+@@ 0449413
+It’s a nicely made dresser.\nIt will hold a lot of stuff.
+
+@@ 044944C
+There’s a pile of snacks here.
+
+@@ 044946B
+All your item needs fulfilled!\nPokémon mart
+
+@@ 0449497
+Heal your Pokémon!\nPokémon Center
+
+@@ 04494B9
+Indigo Plateau\pThe ultimate goal of trainers!\nPokémon League hq
+
+@@ 04494F9
+Indigo Plateau\pThe highest Pokémon authority!\nPokémon League hq
+
+@@ 0449539
+It should be packed with all kinds\nof delicious things to eat.
+
+@@ 0449578
+It’s a blueprint of some sort.\nIt’s filled with diagrams and text.
+
+@@ 04495BB
+It’s a pretty picture of a Pokémon.\nIt looks like it’s feeling good.
+
+@@ 0449600
+What could this machine be?\nBetter not mess around with it!
+
+@@ 044963C
+It’s a telephone.\nBetter not use it.
+
+@@ 0449661
+It’s all complicated words and\nnumbers that make no sense…
+
+@@ 044969C
+It’s an advertising poster about\nall kinds of products.
+
+@@ 04496D4
+Oh, that smells tasty!\nIt might get the stomach growling!
+
+@@ 044970E
+Inside this…\n……\pThere’s nothing here!
+
+@@ 0449734
+It’s a cup with a Pokémon mark\non it.
+
+@@ 044975A
+The window is very well polished.
+
+@@ 044977C
+Outside the window…\pThe sky looks fantastically\nbeautiful.
+
+@@ 04497B7
+Lights in different colors are\nflashing on and off.
+
+@@ 04497EB
+All sorts of tools are lined up\nneatly.
+
+@@ 0449813
+It’s a machine of some sort.\nIt sure is impressive.
+
+@@ 0449847
+It’s the latest video game!\nIt sure looks fun!
+
+@@ 0449876
+There are obvious signs of burglary\nhere…
+
+@@ 04498A0
+There’s a Pokémon on TV!\nIt looks like it’s having fun.
+
+@@ 0449A9E
+Okay, I’ll take your Pokémon for a\nfew seconds.
+
+@@ 0449ACE
+We hope to see you again!
+
+@@ 0449AE8
+Thank you for waiting.\nWe’ve restored your Pokémon to\lfull health.
+
+@@ 044B01C
+Close
+
+@@ 044B022
+Poison
+
+@@ 044B029
+Paralysis
+
+@@ 044B033
+Sleep
+
+@@ 044B039
+Burn
+
+@@ 044B05F
+Brave
+
+@@ 044B065
+Adamant
+
+@@ 044B06D
+Naughty
+
+@@ 044B075
+Bold
+
+@@ 044B07A
+Docile
+
+@@ 044B081
+Relaxed
+
+@@ 044B089
+Impish
+
+@@ 044B090
+Lax
+
+@@ 044B094
+Timid
+
+@@ 044B09A
+Hasty
+
+@@ 044B0A0
+Serious
+
+@@ 044B0AE
+Naive
+
+@@ 044B0B4
+Modest
+
+@@ 044B0BB
+Mild
+
+@@ 044B0C0
+Quiet
+
+@@ 044B0C6
+Bashful
+
+@@ 044B0CE
+Rash
+
+@@ 044B0D8
+Gentle
+
+@@ 044B0DF
+Sassy
+
+@@ 044B0E5
+Careful
+
+@@ 044B0ED
+Quirky
+
+@@ 044D397
+Please come again!
+
+@@ 044D42F
+{FD 01} booted up the PC.
+
+@@ 044D444
+Which PC should be accessed?
+
+@@ 044D461
+Accessed someone’s PC.
+
+@@ 044D478
+Pokémon storage system opened.
+
+@@ 044D497
+Accessed {FD 01}’s PC.
+
+@@ 044D4C0
+Accessed Bill’s PC.
+
+@@ 044D551
+Okay, I’ll take your Pokémon\nfor a few seconds.
+
+@@ 044D581
+Thank you for waiting.\pWe’ve restored your Pokémon\nto full health.
+
+@@ 044D80A
+Obtained the {FD 03}!
+
+@@ 044D81B
+The bag is full…
+
+@@ 044D851
+{FD 01} found one {FD 03}!
+
+@@ 044D862
+Too bad!\nThe bag is full…
+
+@@ 044D8AC
+Too bad! There’s no room left for\nanother {FD 03}…
+
+@@ 044D8DA
+The {FD 03} was transferred\nto the PC.
+
+@@ 044D90C
+{FD 01} found {FD 02} {FD 03}!
+
+@@ 044D91C
+{FD 01} put the coins away in\nthe coin case.
+
+@@ 044D944
+{FD 01} found\n{FD 02} {FD 03}!
+
+@@ 044D954
+{FD 01} found\n{FD 02} {FD 03}(s)!
+
+@@ 044D967
+Too bad!\nThe coin case is full…
+
+@@ 044D987
+Too bad!\nThere’s nothing to put them in…
+
+@@ 044DA1D
+See ya!
+
+@@ 044DB17
+Move
+
+@@ 044DC98
+An item in the bag can be\nregistered to select for easy use.
+
+@@ 044DDE3
+{FD 01} is out of usable\nPokémon!\p{FD 01} whited out!
+
+@@ 044DE0F
+First, you should restore your\nPokémon to full health.
+
+@@ 044DE46
+Your Pokémon have been healed\nto perfect health.\pIf your Pokémon’s energy, HP,\nis down, please come see us.\pIf you’re planning to go far in the\nfield, you should buy some potions\lat the Pokémon mart.\pWe hope you excel!
+
+@@ 044DF21
+Your Pokémon have been healed\nto perfect health.\pWe hope you excel!
+
+@@ 044DF65
+Mom: {FD 01}!\nWelcome home.\pIt sounds like you had quite\nan experience.\pMaybe you should take a quick\nrest.
+
+@@ 044E322
+The current is much too fast!\nSurf can’t be used here…
+
+@@ 044E49F
+{FD 01} handed over the\n{FD 02}.
+
+@@ 044E4B6
+Thank you for accessing the\nmystery gift system.
+
+@@ 044E4E7
+{FD 01} found one {FD 02}\n{FD 03}!
+
+@@ 044E4FB
+{FD 01} found {FD 04} {FD 02}\n{FD 03}!
+
+@@ 044E555
+The {FD 02} flew away!
+
+@@ 044E567
+Which floor do you want?
+
+@@ 044E580
+{FD 03} was transferred to\nsomeone’s PC.\pIt was placed in \nbox “{FD 02}.”
+
+@@ 044E5C0
+{FD 03} was transferred to\nBill’s PC.\pIt was placed in \nbox “{FD 02}.”
+
+@@ 044E5FD
+Box “{FD 04}” on\nsomeone’s PC was full.\p{FD 03} was transferred to\nbox “{FD 02}.”
+
+@@ 044E640
+Box “{FD 04}” on\nBill’s PC was full.\p{FD 03} was transferred to\nbox “{FD 02}.”
+
+@@ 044E6B2
+{FD 01} obtained\nthe {FD 02}!
+
+@@ 044E6C6
+There’s no more room for Pokémon!\pThe Pokémon boxes are full and\ncan’t accept any more!
+
+@@ 044E71E
+Do you want to give a nickname to\nthis {FD 02}?
+
+@@ 044E749
+There is a questionnaire.\nWould you like to fill it out?
+
+@@ 044E782
+Thank you for taking the time to\nfill out our questionnaire.\pYour feedback will be used for\nfuture reference.
+
+@@ 044E7F0
+Oh, hello!\nYou know those words?\pThat means you must know about\nthe mystery gift.\pFrom now on, you should be\nreceiving mystery gifts!
+
+@@ 044E876
+Once you save your game, you can\naccess the mystery gift.
+
+@@ 044EBA7
+Gyaoo!
+
+@@ 0451D3A
+What would you like to do?
+
+@@ 045343B
+Trade Pokémon with another player\nusing a GBA Game link cable.
+
+@@ 045347A
+You may battle another trainer\nusing a GBA Game link cable.
+
+@@ 04535D3
+When all players are ready…\nA button: Confirm\lB button: Cancel
+
+@@ 0453612
+Start link with {FD 02} players.\nA button: Confirm\lB button: Cancel
+
+@@ 0453651
+Awaiting linkup…\n… … B button: Cancel
+
+@@ 0453909
+Terminating link…\nYou will be escorted out of\lthe room. Please wait.
+
+@@ 0453CBF
+You may trade your Pokémon here\nwith another trainer.
+
+@@ 0453CF5
+You may battle with your friends\nhere.
+
+@@ 0453D1C
+Two to five trainers can make\nberry powder together.
+
+@@ 0453DBC
+Cancels the selected menu item.
+
+@@ 0453FEB
+“Pokémon jump”\pMake your Pokémon skip the vine whip\nrope with the A button.\pOnly mini Pokémon around 28 inches\nor less may participate.\pPokémon that only swim, burrow,\nor fly are not good at jumping.\pAs a result, those Pokémon may not\nparticipate.\pGood things happen if everyone\njumps in time.
+
+@@ 0454288
+The wireless adapter isn’t connected.\nCome back when it’s hooked up!
+
+@@ 0456975
+Which Pokémon would you like to enter?
+
+@@ 0459329
+None
+
+@@ 0469AC8
+{FD 02} used {FD 03}!
+
+@@ 0469AD4
+This tree looks like it can be\ncut down!
+
+@@ 0469CDE
+It’s a rugged rock, but a Pokémon\nmay be able to smash it.
+
+@@ 0469DFE
+It’s a big boulder, but a Pokémon\nmay be able to push it aside.
+
+@@ 0469E3E
+Strength made it possible to move\nboulders around.
+
+@@ 046A03C
+Light is filtering down from above.\nA Pokémon may be able to surface.
+
+@@ 046AD54
+Ah, it’s you!\pWe were raising your Pokémon,\nand my goodness, were we surprised!\pYour Pokémon had an egg!\pWe don’t know how it got there,\nbut your Pokémon had it.\pYou do want it, yes?
+
+@@ 046B17F
+Ah, it’s you! Good to see you.\nYour Pokémon can only be doing good!
+
+@@ 046B35F
+Huh?
+
+@@ 046D556
+Ow! Down and out!
+
+@@ 047DA78
+{FD 01} used the\n{FD 03}.
+
+@@ 047E022
+Excuse me!\nYour PC box is full.
+
+@@ 047F289
+The amount of progress you’ve made\non your Pokédex is:\p{FD 02} Pokémon seen and\n{FD 03} Pokémon owned.\p{FC 06 01}Prof. Oak’s rating:
+
+@@ 047F2FD
+You still have lots to do.\pGo into every patch of grass you\nsee and look for Pokémon!
+
+@@ 047F353
+It looks as if you’re getting on\nthe right track!\pI’ve given one of my aides a flash\nHM. make sure you go get it!
+
+@@ 047F3C5
+Your Pokédex could use a bit more\nvolume still!\pTry to catch other species of\nPokémon!
+
+@@ 047F41C
+Good, it’s apparent that you’re\ntrying hard!\pI’ve given one of my aides an\nitemfinder. Be sure to collect it!
+
+@@ 047F48A
+Your Pokédex is coming along quite\nwell!\pI’ve given one of my aides an\namulet coin. Be sure to get it!
+
+@@ 047F4F1
+Ah, you’ve finally topped 50\nspecies!\pI’ve given one of my aides an EXP.\nshare. Be sure to go get it!
+
+@@ 047F557
+Hoho! This is turning into quite the\nrespectable Pokédex!
+
+@@ 047F591
+Very good!\pI think you’ll collect even more\nPokémon by going fishing!
+
+@@ 047F5D7
+Wonderful! Let me guess… You\nlike to collect things, don’t you?
+
+@@ 047F617
+I’m impressed!\nIt must have been difficult to do!
+
+@@ 047F649
+You’ve finally hit 100 species!\nI can’t believe how good you are!
+
+@@ 047F68B
+You even have the evolved forms\nof Pokémon! Super!
+
+@@ 047F6BE
+Excellent! Trade with friends to\nget some more!
+
+@@ 047F6EE
+Outstanding!\nYou’ve become a real pro at this!
+
+@@ 047F71D
+I have nothing left to say!\nYou’re the Pokémon professor now!
+
+@@ 047F75B
+Your Pokédex is entirely complete!\nCongratulations!!
+
+@@ 047F790
+And your national Pokédex is:\p{FD 02} Pokémon seen and\n{FD 03} Pokémon owned.
+
+@@ 047F7D4
+I’ll be looking forward to seeing\nyou fill the national Pokédex!
+
+@@ 047F815
+Finally…\pYou’ve finally completed the\nPokédex!\pIt’s magnificent!\nTruly, this is a fantastic feat!
+
+@@ 047F877
+Wroooooooaaaaaarrrr!
+
+@@ 047F88C
+Thank you, {FD 01}!\nSincerely, thank you!\lYou’ve made my dream a reality!
+
+@@ 047F8D1
+Oak: Ah, welcome!\pTell me, how is your Pokédex\ncoming along?\pWahaha!\pActually, I know how it is, but I\nlove seeing it anyway!\pLet’s see…
+
+@@ 049F96D
+This move can be learned only\nonce. Is that okay?
+
+@@ 04A1419
+There is already a saved file.\nIs it okay to overwrite it?
+
+@@ 04A1454
+Saving…\nDon’t turn off the power.
+
+@@ 04A1476
+{FD 01} saved the game.
+
+@@ 04A1489
+Warning!\pThere is a different game file that\nis already saved.\pIf you save now, the other file’s\nadventure, including items and\lPokémon, will be entirely lost.\pAre you sure you want to save now\nand overwrite the other save file?
+
+@@ 04A156E
+Save error.\pPlease exchange the\nbackup memory.
+
+@@ 04A4E80
+A mat designed with\na surf image.\nPut items on top.
+
+@@ 04A5ECE
+A large, impressive\nplant in a big pot.
+
+@@ 04A5F96
+A small poster\nprinted with Poké\nballs.
+
+@@ 04A605E
+A large pot with\nmany colorful\nflowers.
+
+@@ 04A6086
+An odd mat that\nglitters if stepped\non.
+
+@@ 04A6AFE
+A pot of cute\nflowers.
+
+@@ 04A6BCF
+A small fence that\nblocks passage.
+
+@@ 04A8E91
+A Togepi doll.\nPlace it on a mat\nor a desk.
+
+@@ 04A9049
+A Meowth doll.\nPlace it on a mat\nor a desk.
+
+@@ 04A90F9
+A mat that plays\nan e note when\nstepped on.
+
+@@ 04A91D5
+A mat that plays\nan a note when\nstepped on.
+
+@@ 04A95F5
+A Skitty doll.\nPlace it on a mat\nor a desk.
+
+@@ 04A9679
+A Gulpin doll.\nPlace it on a mat\nor a desk.
+
+@@ 04A97D9
+A Mudkip doll.\nPlace it on a mat\nor a desk.
+
+@@ 04A9A15
+A Seedot doll.\nPlace it on a mat\nor a desk.
+
+@@ 04A9AC5
+A Baltoy doll.\nPlace it on a mat\nor a desk.
+
+@@ 04A9B75
+A Swablu doll.\nPlace it on a mat\nor a desk.
+
+@@ 04A9C51
+A mat that plays\nan f note when\nstepped on.
+
+@@ 04A9CA9
+A Marill doll.\nPlace it on a mat\nor a desk.
+
+@@ 04A9D2D
+A Wynaut doll.\nPlace it on a mat\nor a desk.
+

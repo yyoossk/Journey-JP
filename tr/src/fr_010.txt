@@ -1,0 +1,411 @@
+@@ 0407ABA
+Green Path\nthink green, keep nature clean!
+
+@@ 0407B2A
+Giggle… You’re so cute when you’re\ndetermined.
+
+@@ 0407B59
+I want to go to the woods over\nthere, but…\pThere are lots of bug Pokémon.\nThey scare me a little.
+
+@@ 0407BBB
+I’m practicing in secret so no one\ncan see me.
+
+@@ 0407BEA
+Nobody saw me losing, right?
+
+@@ 0407C07
+As a performer, I don’t want people\nto know about the effort I put in.
+
+@@ 0407C4E
+What, you’re suggesting that you’re\nsick of seeing swimmers like me?\pAww, don’t be hatin’!
+
+@@ 0407CB9
+I couldn’t lift the stigma of being\na swimmer…
+
+@@ 0407CE8
+My boyfriend’s always busy, so I\ncome swimming by myself.
+
+@@ 0407D22
+Awww, I knew this would happen!
+
+@@ 0407D42
+When I can’t be with my boyfriend,\nI spend time with the Pokémon he\lgave me.
+
+@@ 0407D8F
+Tell me, where are the mountains\naround these parts?
+
+@@ 0407DC4
+I lost my way while I was busy\nbattling!
+
+@@ 0407DED
+Aren’t there any mountains around\nthese parts?
+
+@@ 0407E1C
+Miu: Hello, Pokémon!\nIt’s time to play!
+
+@@ 0407E44
+Miu: Oh, no!\nMommy!
+
+@@ 0407E58
+Miu: It makes me all sad inside\nwhen we lose…
+
+@@ 0407E86
+Miu: Mia and I are twins.\nWe want to battle together.
+
+@@ 0407EBC
+Mia: Hello, Pokémon!\nIt’s time to battle!
+
+@@ 0407EE6
+Mia: You’re mean!\nYou’re bad for winning!
+
+@@ 0407F10
+Mia: Ohh…\nI’m sorry, my Pokémon…
+
+@@ 0407F31
+Mia: Oh, you only have one\nPokémon?\pDon’t you feel lonesome?
+
+@@ 0407F6E
+Wanted!\nThe ultimate horn!
+
+@@ 0407F89
+Water Path\nleads to Ruin Valley
+
+@@ 040805F
+Let me tell you, I found this\nplace.\pDon’t look so envious, will you?
+
+@@ 04080A5
+The door doesn’t budge at all.\nCheck it more thoroughly?
+
+@@ 04080DE
+{FD 01} left the door alone.
+
+@@ 04080F6
+On closer inspection, there are\nseveral dots on the door…
+
+@@ 0408142
+There appear to be many secrets\nstill unsolved in this world.
+
+@@ 0408185
+I suggest to you that you, too,\ngive a thought to the secrets and\lmysteries of our world once a day.
+
+@@ 04081EA
+I’m curious, what compelled you to\ncome here?
+
+@@ 0408218
+It’s been so long since I battled,\nmy instincts are off.
+
+@@ 0408251
+There are several ruins on the\nSevii Islands.\pThe majority of them date back\na long way.
+
+@@ 04082AA
+It’s been said that there are\nmysterious stones on this island.\pI suspect it has something to do\nwith the ruins here.
+
+@@ 0408320
+Oh, interesting.
+
+@@ 0408331
+Those ruins over there…\pI haven’t had any luck in finding\nhow I can get inside.
+
+@@ 0408381
+A battle with you, so high up!
+
+@@ 04083A0
+Oh, the heartbreak of losing so\neasily to you!
+
+@@ 04083CF
+Experience the joy of climbing!
+
+@@ 04083EF
+I’m pretty familiar with the land\naround these parts.
+
+@@ 0408425
+You don’t need to be so pushy.\nI’ll be happy to tell you.
+
+@@ 040845F
+The door to the ruins…\nIt has these strange patterns\lengraved on the outside.\pI don’t know what they mean,\nthough.
+
+@@ 0408508
+Give up…
+
+@@ 0408511
+In your future, I sense that you\nwill meet many others.\pI think you will be linked to each\nother by a strange power.
+
+@@ 0408586
+Somewhere on this island, peculiar\nPokémon are sleeping.
+
+@@ 04085BF
+What an amazing trainer!
+
+@@ 04085D8
+Somewhere on this island, peculiar\nPokémon are sleeping.\pCould it be that they’re waiting\nfor you?
+
+@@ 040863B
+Trainer Tower entrance\nrise to the challenge, trainers!
+
+@@ 0408673
+Trainer Tower ahead
+
+@@ 04086BC
+Tch!\nToo strong for me!
+
+@@ 04086D4
+What’s that?\nI don’t act the way I look?\pHeh, that’s a part of my strategy!
+
+@@ 0408720
+Howdy!\nAre you a member of my fan club?
+
+@@ 0408748
+Oh, so you’re not a fan…\pWell, I can change that.\nLet me sing for you!
+
+@@ 040878F
+Lalalah…\nMy Pokémon, I send them out,\lall the girls scream and shout!
+
+@@ 04087D5
+This island is too spread out…\nIt’s not easy patrolling the place.
+
+@@ 0408820
+Trainers like you from cities,\nthey sure are tough.\pYou’ll be headed for the tower,\nwon’t you?
+
+@@ 040887F
+I punish people who abuse\nPokémon!
+
+@@ 04088A2
+You don’t seem to be a problem\ntrainer.
+
+@@ 04088CA
+If you treat your Pokémon with\nkindness, they’ll understand.
+
+@@ 0408907
+Eve: I’ll team up with Jon and\nbattle together.
+
+@@ 0408937
+Eve: Me and Jon, we lost.\nEhehe.
+
+@@ 0408958
+Eve: I’m going to work harder with\nJon.
+
+@@ 0408980
+Eve: I want to team up with Jon\nwhen I battle you.\pCome back with two Pokémon, okay?
+
+@@ 04089D5
+Jon: When I’m with Eve, it feels\nlike we could never lose.
+
+@@ 0408A10
+Jon: When I’m with Eve,\nit doesn’t feel like I’ve lost!
+
+@@ 0408A48
+Jon: When I’m with Eve, I feel\ngiddy whether I win or lose.\pIt’s magical!
+
+@@ 0408A92
+Jon: If it’s with Eve, I’ll be\nhappy to battle with you.\pSo, I’d like to make it a\ntwo-on-two battle, if I may.
+
+@@ 0408B02
+Sevault Canyon entrance\pTrainers are asked to refrain from\ndamaging plants in the canyon.
+
+@@ 0408B85
+Huh?\nSomething’s not right…
+
+@@ 0408BA1
+The way I am now, I may have to\nhold off on Trainer Tower…
+
+@@ 0408BDC
+It doesn’t matter if you happen to\nhave the strongest Pokémon…\pIt doesn’t mean a thing if you don’t\nknow how to use them properly!
+
+@@ 0408C5F
+You’re a master at this.
+
+@@ 0408C78
+You see them every so often,\ntrainers with awesome Pokémon\lwho have no idea what to do.\pBefore training Pokémon, trainers\nthemselves need to grow up.
+
+@@ 0408D0E
+I work to protect the environment.\nIn turn, nature protects me!
+
+@@ 0408D4E
+Whoa! You’re tough!\nHow about protecting me?
+
+@@ 0408D7B
+From far out among the stars, our\nplanet is just a drop of water.\pBut we want to protect that drop\nof water for everyone.
+
+@@ 0408DF5
+Those shoes you have are pretty\nsnazzy.
+
+@@ 0408E1D
+You’re hot stuff in spite of your\ncute looks.
+
+@@ 0408E4B
+Your mom bought those snazzy\nrunning shoes for you?\pShe must adore you.
+
+@@ 0408E93
+You look strong.\nLet me battle you, please!
+
+@@ 0408EBF
+I knew it!\nYou’re as tough as I thought!
+
+@@ 0408EE8
+The way you battle has given me\na lot of useful data.\pThanks so much!
+
+@@ 0408F2E
+I was given the best possible\neducation to become this strong.\pI don’t want to lose to anyone!
+
+@@ 0408F8D
+Thank you. I feel like I’ve been\nset free by losing to you.
+
+@@ 0408FC9
+For some reason, I get furious\nover the slightest thing.\pI’ll calm myself by breathing\ndeeply.
+
+@@ 0409028
+Lex: My darling Nya, together\nwe could win!
+
+@@ 0409054
+Lex: I seem to have been too\ncareless…
+
+@@ 040907B
+Lex: I think it was a good\nexperience for Nya.\pYou have my gratitude.
+
+@@ 04090C1
+Lex: May I ask you to battle the\nboth of us at the same time?
+
+@@ 04090FF
+Nya: I’ll do my best so I won’t\ndrag down my mentor, Lex!
+
+@@ 0409139
+Nya: Oh, no…\nI’m so sorry, I…
+
+@@ 0409157
+Nya: I think I’m going to need\nmuch more seasoning and tutoring\lunder Lex…\p…So, Lex, please, may I stay with\nyou like this?
+
+@@ 04091D3
+Nya: I’m sorry, but may we battle\nin two-on-two style?
+
+@@ 040920A
+Sevault Canyon\nTanoby Ruins ahead
+
+@@ 040922C
+Training by oneself is certainly\nnot a bad thing.\pBut it’s also not bad to aim for\nthe top with a partner.\pEven Bruno…\nHe trained with a fellow by the\lname of Brawly before.
+
+@@ 04092DA
+ Do you know anything about this\nstone chamber?
+
+@@ 040930A
+That was uncalled for.\nYou didn’t have to be so rough.
+
+@@ 0409341
+The Tanoby Ruins date back at\nleast 1,500 years.\pBut it’s a baffling mystery as to\nwhy it was built in the first place.
+
+@@ 04093B9
+A mystic Pokémon is said to sleep\ninside here.
+
+@@ 04093E8
+I’m not much good in battle.
+
+@@ 0409405
+I hear there are other ruins like\nthe one here.\pMight they be the resting places\nof other mystic Pokémon?
+
+@@ 040946F
+Clifford is teaching me how to\npaint.
+
+@@ 0409495
+We might get in trouble for being\nnoisy here.
+
+@@ 04094C3
+I said that I wanted to paint an\nold building.\pSo Clifford brought me here.
+
+@@ 040950F
+Today, in addition to our lesson,\nwe came to see the chamber.
+
+@@ 040954D
+My, how extraordinary.
+
+@@ 0409564
+Ah, so you are studying Pokémon\non your own…\pYes, you certainly are quite the\nextraordinary person, indeed.
+
+@@ 0409722
+Mom: …Right.\nAll girls dream of traveling.\lIt said so on TV.\pOh, yes. Prof. Oak, next door, was\nlooking for you.
+
+@@ 0409793
+Mom: {FD 01}!\nYou should take a quick rest.
+
+@@ 04097BA
+Mom: Oh, good! You and your\nPokémon are looking great.\lTake care now!
+
+@@ 04098FA
+There’s a movie on TV.\nFour boys are walking on railroad\ltracks.\p…I better go, too.
+
+@@ 040994E
+There’s a movie on TV.\nA girl with her hair in pigtails is\lwalking up a brick road.\p…I better go, too.
+
+@@ 04099B5
+Oops, wrong side…
+
+@@ 0409A68
+It’s a posted notice…\pIf you’re confused, ask for help!\nPress the L or R button!
+
+@@ 0409C33
+Daisy: {FD 01}, I heard you had\na battle against {FD 06}.\pI wish I’d seen that!
+
+@@ 040A136
+It’s a big map of the Kanto region.\nNow this would be useful!
+
+@@ 040A174
+The shelves are crammed full of\nbooks on Pokémon.
+
+@@ 040A1A6
+“The lovely and sweet\nClefairy”
+
+@@ 040B3A2
+{FD 06}: Gramps!\nI’m fed up with waiting!
+
+@@ 040B3C7
+{FD 06}: Hey! Gramps! No fair!\nWhat about me?
+
+@@ 040B3F0
+{FD 06}: Heh, I don’t need to be\ngreedy like you. I’m mature!\pGo ahead and choose, {FD 01}!
+
+@@ 040B442
+{FD 06}: I’ll take this one, then!
+
+@@ 040B460
+{FD 06} received the {FD 02}\nfrom Prof. Oak!
+
+@@ 040B483
+{FD 06}: My Pokémon looks a lot\ntougher than yours.
+
+@@ 040B54D
+{FD 06}: Gramps!
+
+@@ 040B559
+{FD 06}: I almost forgot!\nWhat did you call me for?
+
+@@ 040B588
+{FD 06}: All right, gramps!\nLeave it all to me!
+
+@@ 040B5B3
+{FD 01}, I hate to say it, but you\nwon’t be necessary for this.\pI know! I’ll borrow a town map\nfrom my sis!\pI’ll tell her not to lend you one,\n{FD 01}! Hahaha!\pDon’t bother coming around to\nmy place after this!
+
+@@ 040B67C
+Oak: {FD 06}?\nLet me think…\pOh, that’s right, I told you to\ncome! Just wait!\pHere, {FD 01}.\pThere are three Pokémon here.\pHaha!\pThe Pokémon are held inside\nthese Poké balls.\pWhen I was young, I was a serious\nPokémon trainer.\pBut now, in my old age, I have\nonly these three left.\pYou can have one.\nGo on, choose!
+
+@@ 040B7AA
+Oak: Be patient, {FD 06}.\nYou can have one, too!
+
+@@ 040B7D6
+Oak: Now, {FD 01}.\pInside those three Poké balls are\nPokémon.\pWhich one will you choose for\nyourself?
+
+@@ 040B837
+Oak: Hey!\nDon’t go away yet!
+
+@@ 040B854
+Ah! Charmander is your choice.\nYou should raise it patiently.\pSo, {FD 01}, you’re claiming the\nfire Pokémon Charmander?
+
+@@ 040B8C7
+Hm! Squirtle is your choice.\nIt’s one worth raising.\pSo, {FD 01}, you’ve decided on the\nwater Pokémon Squirtle?
+
+@@ 040B932
+I see! Bulbasaur is your choice.\nIt’s very easy to raise.\pSo, {FD 01}, you want to go with\nthe grass Pokémon Bulbasaur?
+
+@@ 040B9A5
+This Pokémon is really quite\nenergetic!
+
+@@ 040B9CD
+{FD 01} received the {FD 02}\nfrom Prof. Oak!
+

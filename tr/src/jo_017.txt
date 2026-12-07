@@ -1,0 +1,1248 @@
+@@ 050F757
+I raised my Pokémon even more\ncarefully this time!\pThey’re ready. Are you?
+
+@@ 050F7B3
+My tan is coming along nicely!\pWant to battle while I soak\nup the sun?
+
+@@ 050F7FA
+It’s still off-limits here!\nYou really won’t go home?\pThen let’s settle this.\nAre you ready?
+
+@@ 050F857
+Fine. I’ll keep fishing, then.
+
+@@ 050F87C
+The sea wind blew in some new\nbug Pokémon for me!\pWant to see what I caught?
+
+@@ 050F8C9
+Did you go in the Pokémon Mansion?\nIt still gives me chills.
+
+@@ 050F906
+Hey, matey!\nI’ve practiced my steps!\pHow about a little jig?
+
+@@ 050F943
+Hey! You blocked my sun!
+
+@@ 050F95C
+Hahahaha!\nFair and square again!
+
+@@ 050F97D
+My cute Pokémon remember you!\pThey’d love another match.\nWill you battle us?
+
+@@ 050F9CA
+Splash! Wipeout!
+
+@@ 050F9DB
+Okay. It’s all insignificant\nanyway.
+
+@@ 050FA00
+Then leave me alone!\nEek!
+
+@@ 050FA1A
+This is still my turf!\pWant to battle me for it?
+
+@@ 050FA51
+Huh? Another battle out here?\pFine, we’ll take you on together.\nAre you ready?
+
+@@ 050FAA0
+What?\nStill a waste of time?!
+
+@@ 050FABE
+I still beat you at Pokémon\nknowledge. I’m sure of it!
+
+@@ 050FAF5
+Fishing works much better than\ndiving. Lesson learned.
+
+@@ 050FB2C
+Oh, sweetie.\nYou’re no fun today.
+
+@@ 050FB4E
+Okay. We’ll keep standing here,\nlooking silly.
+
+@@ 050FB7D
+Hwa! What a strong spirit!
+
+@@ 050FB98
+Oh, my! What a splash!
+
+@@ 050FBAF
+Holding back? I’ll see how good\nyou are another time.
+
+@@ 050FBE5
+Then let us have our private\nconversation, please!
+
+@@ 050FC18
+Chicken!\nOutlaws don’t back down!
+
+@@ 050FC3A
+Be patient, then.\nFishing is a waiting game.
+
+@@ 050FC67
+Hey! It’s you from Viridian Forest!\pMy bugs grew up since then.\nWant to see?
+
+@@ 050FCB4
+When you finish your Pokédex,\ncan I have it? Please?
+
+@@ 050FCE9
+Aww… Was it because I was\npossessed last time?
+
+@@ 050FD18
+Okay. The sea will cleanse me\nalone.
+
+@@ 050FD3D
+Argh! You got me!
+
+@@ 050FD4F
+Then shut up and move along.
+
+@@ 050FD6C
+Tiny Pokémon are still the best.\nBig ones are too scary!
+
+@@ 050FDA5
+Winning, losing… Still\ninsignificant under this sky.
+
+@@ 050FDF2
+Need another dose?\nDon’t be shy!
+
+@@ 050FE13
+Trophy unlocked!
+
+@@ 050FE24
+Platinum trophy!
+
+@@ 050FE35
+Mabel
+
+@@ 050FE3B
+Diana
+
+@@ 050FE41
+Most unusual.\nWell played.
+
+@@ 050FE62
+Rina
+
+@@ 050FE6D
+Kenshiro
+
+@@ 050FE76
+Marina
+
+@@ 050FE7D
+Sora
+
+@@ 050FE82
+Hideo
+
+@@ 050FE8E
+Vera
+
+@@ 050FE93
+Takumi
+
+@@ 050FE9A
+Completely shut\ndown! Nice work!
+
+@@ 050FEBB
+Enzo
+
+@@ 050FEC7
+Yuma
+
+@@ 050FECC
+Yumi
+
+@@ 050FED1
+Asuka
+
+@@ 050FED7
+Maya
+
+@@ 050FEDC
+Masaru
+
+@@ 050FEE3
+Akane
+
+@@ 050FEE9
+I didn’t foresee\nthis outcome.
+
+@@ 050FF16
+My team needs\nmore training…
+
+@@ 050FF33
+Miyu
+
+@@ 050FF38
+Bianca
+
+@@ 050FF45
+Rowan
+
+@@ 050FF51
+Whoa! I got\nflattened!
+
+@@ 050FF6F
+Kaede
+
+@@ 050FF75
+Zane
+
+@@ 050FF7A
+Daigo
+
+@@ 050FF80
+Naomi
+
+@@ 050FF86
+Lydia
+
+@@ 050FF8C
+Keiko
+
+@@ 050FF92
+I couldn’t keep\nup with your pace!
+
+@@ 050FFB5
+Hoo-ah!\nYou’ve got guts!
+
+@@ 050FFCE
+Sakura
+
+@@ 050FFDB
+Makoto
+
+@@ 050FFE2
+Nozomi
+
+@@ 050FFE9
+What a fierce\nrhythm you have!
+
+@@ 0510008
+Hmph. You know\nyour stuff.
+
+@@ 0510023
+Orson
+
+@@ 0510029
+Isamu
+
+@@ 051002F
+Akira
+
+@@ 0510035
+Reina
+
+@@ 051003B
+Freya
+
+@@ 0510041
+Wren
+
+@@ 0510046
+Alden
+
+@@ 051004C
+Yuto
+
+@@ 051005C
+Jiro
+
+@@ 0510061
+Ryota
+
+@@ 0510067
+Ugh! My strategy\nwas too slow!
+
+@@ 0510086
+That’s a\nreal Trainer!
+
+@@ 051009D
+Did you think it’d\nbe that easy?
+
+@@ 05100C4
+Celine
+
+@@ 05100CB
+Shinji
+
+@@ 05100D2
+Bram
+
+@@ 05100D7
+Hikaru
+
+@@ 05100DE
+Victor
+
+@@ 05100E5
+Hector
+
+@@ 05100EC
+My training\nwasn’t enough…
+
+@@ 0510107
+Sera
+
+@@ 051010C
+Fumiko
+
+@@ 0510113
+Back to the\ndrawing board!
+
+@@ 0510133
+Vance
+
+@@ 0510139
+My strongest strikes\nwere blocked!
+
+@@ 0510163
+Haruka
+
+@@ 051016A
+Goro
+
+@@ 051016F
+Cora
+
+@@ 0510174
+Hayato
+
+@@ 0510180
+Oharu
+
+@@ 0510186
+Sonia
+
+@@ 0510191
+Lina
+
+@@ 0510196
+Felix
+
+@@ 051019C
+Edward
+
+@@ 05101A3
+Tessa
+
+@@ 05101A9
+Mizuki
+
+@@ 05101B0
+Alice
+
+@@ 05101B6
+My combo got\nall mixed up!
+
+@@ 05101D1
+My mind went\ncompletely blank!
+
+@@ 05101F6
+Hyah! I lost?\nNo way!
+
+@@ 051020C
+Cyrus
+
+@@ 0510212
+Hah! That’s the way\nof the fist!
+
+@@ 0510233
+Axel
+
+@@ 0510238
+Taro
+
+@@ 051023D
+A true master!\nI salute you!
+
+@@ 051025A
+My Pokémon gave\nit their all.
+
+@@ 0510283
+Well fought!\nKeep that streak going!
+
+@@ 05102A8
+Kana
+
+@@ 05102AD
+Such power!\nI concede!
+
+@@ 05102C4
+Nolan
+
+@@ 05102CA
+Shiori
+
+@@ 05102D1
+Noboru
+
+@@ 05102D8
+Gonzo
+
+@@ 05102DE
+Tomoe
+
+@@ 05102E4
+Haruto
+
+@@ 05102EB
+Talia
+
+@@ 05102F1
+You still have much\nto learn.
+
+@@ 051031A
+Lyra
+
+@@ 051032A
+Your strength is\nquite something.
+
+@@ 0510353
+Kieran
+
+@@ 051035A
+Kenji
+
+@@ 0510367
+Riku
+
+@@ 051036C
+Klara
+
+@@ 0510372
+Sachi
+
+@@ 0510378
+Yuki
+
+@@ 051037D
+Koji
+
+@@ 0510388
+Mariko
+
+@@ 051038F
+Kaito
+
+@@ 0510395
+My team…\ncompletely overwhelmed!
+
+@@ 05103B6
+Soren
+
+@@ 05103BC
+Outclassed?!\nUnbelievable!
+
+@@ 05103DE
+Ayaka
+
+@@ 05103E4
+Iris
+
+@@ 05103E9
+Rhea
+
+@@ 05103EE
+Tetsu
+
+@@ 05103F4
+You broke right\nthrough my guard!
+
+@@ 0510420
+Evo. & Forms
+
+@@ 0510436
+Price
+
+@@ 051046C
+Battle Items
+
+@@ 0510485
+This item can’t be registered.
+
+@@ 05104B3
+Press a direction on the\nD-Pad to register it.
+
+@@ 05104E2
+Medicine
+
+@@ 0510543
+{FD 02} ate the Smoked-Tail Curry!\nRegenerator active for 24 hours!{FC 09}
+
+@@ 0510584
+{FD 02} already has\n{FD 03}.\pIt won’t have any effect.{FC 09}
+
+@@ 05105C2
+{FD 02} ate the Coconut Curry!\nShell Armor active for 24 hours!{FC 09}
+
+@@ 0510605
+Curry 
+
+@@ 051060C
+Tail 
+
+@@ 0510612
+Toast 
+
+@@ 0510619
+Bone 
+
+@@ 051061F
+{FD 02} already has an\nactive Curry!{FC 09}
+
+@@ 0510641
+{FD 02} ate the Spicy Curry!\nSuper Luck active for 24 hours!{FC 09}
+
+@@ 0510686
+{FD 02} ate the Golden Curry!\nGood as Gold active for 24 hours!{FC 09}
+
+@@ 05106CA
+Seasoned 
+
+@@ 05106D4
+{FD 02} ate the Toast Curry!\nShield Dust active for 24 hours!{FC 09}
+
+@@ 0510716
+Can’t change {FD 02}’s\nAbility while Curry is active!{FC 09}
+
+@@ 0510749
+Apple 
+
+@@ 0510775
+{FD 02} ate the Seasoned Curry!\nWonder Guard active for 24 hours!{FC 09}
+
+@@ 0510827
+Edit stats
+
+@@ 0510A2E
+This Pokémon cannot\njoin your party.
+
+@@ 0510A80
+Continue P.C. operations?
+
+@@ 0510E74
+scribable
+
+@@ 0510E81
+bolt
+
+@@ 0510E86
+riat
+
+@@ 0510E93
+ckle
+
+@@ 0510E98
+Incine
+
+@@ 0510E9F
+motes
+
+@@ 0510EA5
+Decidu
+
+@@ 0510EAC
+ating
+
+@@ 0510EBD
+Elec
+
+@@ 0510EC2
+tric
+
+@@ 0510EC7
+Marsha
+
+@@ 0510ECE
+inde
+
+@@ 0510F63
+Gotcha!
+
+@@ 0510FFB
+Lantern
+
+@@ 05111EB
+Rampage
+
+@@ 05111F3
+Charged
+
+@@ 05111FB
+Evasion
+
+@@ 051126B
+Hilbert
+
+@@ 0511273
+Classic
+
+@@ 0511293
+Curries
+
+@@ 051129B
+Healing
+
+@@ 05112CB
+SE-FALL
+
+@@ 05112DB
+SE-SHOP
+
+@@ 05112E3
+SE-BANG
+
+@@ 05112EB
+SE-RAIN
+
+@@ 05112F3
+SE-FLEE
+
+@@ 05112FB
+MUS-GYM
+
+@@ 0511303
+SE-EXIT
+
+@@ 0511313
+MUS-END
+
+@@ 051131B
+SE-VEND
+
+@@ 0511323
+SE-SHIP
+
+@@ 051132B
+SE-BALL
+
+@@ 0511333
+SE-CARD
+
+@@ 0511343
+SE-SAVE
+
+@@ 051134B
+SE-DOOR
+
+@@ 051171B
+Captain
+
+@@ 051177B
+Autorun
+
+@@ 0511793
+Options
+
+@@ 051180B
+Natsumi
+
+@@ 0511813
+Takeshi
+
+@@ 051181B
+Daisuke
+
+@@ 0511823
+Hiroshi
+
+@@ 0511833
+Chihiro
+
+@@ 0511883
+invigor
+
+@@ 0511923
+Ripple shot
+
+@@ 0511983
+Toast Curry
+
+@@ 05119B3
+Tide shroud
+
+@@ 0511A67
+Ace Trainer
+
+@@ 0511BC3
+Seed volley
+
+@@ 0511BFF
+Apple Curry
+
+@@ 0511CCB
+Tree Cutter
+
+@@ 0511D1F
+Elite Ready
+
+@@ 0511E4B
+Link Trader
+
+@@ 0511ECF
+Kanto Hiker
+
+@@ 0511F53
+Celadon 777
+
+@@ 051210F
+Sweet Curry
+
+@@ 0512133
+Spicy Curry
+
+@@ 0512247
+Tidal crash
+
+@@ 0512367
+Oh? An Egg!
+
+@@ 051249F
+Fancy Apple
+
+@@ 05126F7
+Silph Mogul
+
+@@ 051292B
+Transformed
+
+@@ 0512943
+Extreme sun
+
+@@ 051298B
+Sharp Steel
+
+@@ 0512A3F
+New Trainer
+
+@@ 0512A4B
+COMING SOON
+
+@@ 0512ACF
+MUS-VS-WILD
+
+@@ 0512ADB
+MUS-CREDITS
+
+@@ 0512AE7
+MUS-CYCLING
+
+@@ 0512AF3
+SE-M-ABSORB
+
+@@ 0512AFF
+SE-M-BUBBLE
+
+@@ 0512B0B
+MUS-DEWFORD
+
+@@ 0512B17
+MUS-MT-PYRE
+
+@@ 0512B23
+SE-THUNDER2
+
+@@ 0512B3B
+SE-WIN-OPEN
+
+@@ 0512B47
+MUS-RG-HEAL
+
+@@ 0512B53
+SE-DEX-PAGE
+
+@@ 0512B5F
+MUS-EVOLVED
+
+@@ 0512B6B
+SE-M-SKETCH
+
+@@ 0512B77
+MUS-RG-SURF
+
+@@ 0512B83
+MUS-FORTREE
+
+@@ 0512B8F
+SE-BIKE-HOP
+
+@@ 0512B9B
+SE-DOWNPOUR
+
+@@ 0512BA7
+SE-M-CHARGE
+
+@@ 0512BB3
+MUS-B-TOWER
+
+@@ 0512BBF
+SE-MUD-BALL
+
+@@ 0512BCB
+SE-ELEVATOR
+
+@@ 0512BD7
+MUS-B-ARENA
+
+@@ 0512BE3
+SE-WALL-HIT
+
+@@ 0512BEF
+MUS-SAILING
+
+@@ 0512BFB
+SE-M-UPROAR
+
+@@ 0512C07
+MUS-CONTEST
+
+@@ 0512C13
+MUS-TOO-BAD
+
+@@ 0512C1F
+SE-WARP-OUT
+
+@@ 0512C2B
+SE-M-ENCORE
+
+@@ 0512C37
+SE-APPLAUSE
+
+@@ 0512C43
+SE-PC-LOGIN
+
+@@ 0512C4F
+SE-M-HARDEN
+
+@@ 0512C5B
+MUS-VS-REGI
+
+@@ 0512C73
+SE-USE-ITEM
+
+@@ 0512C7F
+SE-M-DETECT
+
+@@ 0512DF3
+Marine Cave
+
+@@ 0512DFF
+Oldale Town
+
+@@ 0512E53
+Mt. Chimney
+
+@@ 0512EE3
+Golden hour
+
+@@ 0512EEF
+Soda pop x2
+
+@@ 0512EFB
+Lemonade x1
+
+@@ 0512F07
+Stat editor
+
+@@ 0512F13
+Bad weather
+
+@@ 0512F1F
+Trainer IVs
+
+@@ 0512F2B
+Legendaries
+
+@@ 0512F37
+Trainer EVs
+
+@@ 0512F43
+Mirror mode
+
+@@ 0512F4F
+Catch combo
+
+@@ 0512F5B
+Party limit
+
+@@ 0512F73
+Battle info
+
+@@ 0512F7F
+Ball prompt
+
+@@ 0512F8B
+Frame color
+
+@@ 0512F97
+Unit system
+
+@@ 0512FAF
+Wild spawns
+
+@@ 0513093
+Glub! Glub!
+
+@@ 051309F
+Mega Stones
+
+@@ 05131C0
+FRB
+
+@@ 05131F8
+Tan
+
+@@ 0513340
+Tim
+
+@@ 0513344
+Lea
+
+@@ 0513348
+Eli
+
+@@ 051334C
+Mae
+
+@@ 0513354
+Jes
+
+@@ 0513358
+Jed
+
+@@ 051335C
+Eve
+
+@@ 0513368
+Gia
+
+@@ 051338C
+Dex
+
+@@ 05133DC
+Emi
+
+@@ 05133E0
+Ren
+
+@@ 05133EC
+Kai
+
+@@ 05133F0
+Mei
+
+@@ 05133F4
+Aoi
+
+@@ 05133F8
+Sho
+
+@@ 0513400
+Thu
+
+@@ 0513404
+Sat
+
+@@ 051340C
+Tue
+
+@@ 0513410
+Fri
+
+@@ 0513414
+Wed
+
+@@ 0513418
+Mon
+
+@@ 051341C
+Thi
+
+@@ 0513420
+eye
+
+@@ 0513424
+pro
+
+@@ 0513428
+ing
+
+@@ 051342C
+mon
+
+@@ 0513430
+dow
+
+@@ 0513434
+Sha
+
+@@ 05137E7
+Coconut Curries
+
+@@ 0513947
+Super effective
+
+@@ 0513A77
+100% Catch Rate
+
+@@ 0513A87
+Full Poké Radar
+
+@@ 0513A97
+All Mega Stones
+
+@@ 0513AA7
+Auto-Heal Party
+
+@@ 0513B37
+SE-SLIDING-DOOR
+
+@@ 0513B47
+MUS-GAME-CORNER
+
+@@ 0513B57
+SE-RG-CARD-OPEN
+
+@@ 0513B67
+MUS-GSC-ROUTE38
+
+@@ 0513B77
+SE-POKENAV-CALL
+
+@@ 0513B87
+MUS-OBTAIN-TMHM
+
+@@ 0513B97
+SE-RG-CARD-FLIP
+
+@@ 0513BA7
+SE-M-BONEMERANG
+
+@@ 0513BB7
+SE-M-MILK-DRINK
+
+@@ 0513BC7
+SE-M-BATON-PASS
+
+@@ 0513BD7
+SE-THUNDERSTORM
+
+@@ 0513BE7
+SE-M-GIGA-DRAIN
+
+@@ 0513BF7
+SE-M-TRI-ATTACK
+
+@@ 0513C07
+SE-M-ROCK-THROW
+
+@@ 0513C17
+SE-M-RAIN-DANCE
+
+@@ 0513C27
+MUS-SAFARI-ZONE
+
+@@ 0513C37
+SE-M-EARTHQUAKE
+
+@@ 0513C47
+MUS-RG-CINNABAR
+
+@@ 0513C57
+SE-FIELD-POISON
+
+@@ 0513C67
+MUS-EVER-GRANDE
+
+@@ 0513C77
+SE-TRUCK-UNLOAD
+
+@@ 0513C87
+MUS-VS-CHAMPION
+
+@@ 0513C97
+SE-M-ACID-ARMOR
+
+@@ 0513CA7
+MUS-RG-SEVII-67
+
+@@ 0513CB7
+MUS-RG-SEVII-45
+
+@@ 0513CC7
+SE-M-CRABHAMMER
+
+@@ 0513CD7
+MUS-TRICK-HOUSE
+
+@@ 0513CE7
+SE-M-SUPERSONIC
+
+@@ 0513CF7
+SE-BALLOON-BLUE
+
+@@ 0513D07
+SE-RG-HELP-OPEN
+
+@@ 0513D17
+MUS-POKE-CENTER
+
+@@ 0513D27
+MUS-VS-RAYQUAZA
+
+@@ 0513D37
+SE-M-HYPER-BEAM
+
+@@ 0513D47
+SE-M-MEGA-KICK2
+
+@@ 0513D57
+SE-M-FIRE-PUNCH
+
+@@ 0513D67
+MUS-OBTAIN-ITEM
+
+@@ 0513D77
+MUS-RG-LAVENDER
+
+@@ 0513D87
+SE-M-BELLY-DRUM
+
+@@ 0513D97
+SE-M-RAZOR-WIND
+
+@@ 0513DA7
+SE-M-SOLAR-BEAM
+
+@@ 0513DB7
+SE-M-HYDRO-PUMP
+
+@@ 0513DE7
+Pacifidlog Town
+
+@@ 0513E27
+Littleroot Town
+
+@@ 0513E37
+Verdanturf Town
+
+@@ 0513E47
+Inside of Truck
+
+@@ 0513EA7
+Sootopolis City
+
+@@ 0513F77
+Mt. Moon fossil
+
+@@ 0513F87
+Little explorer
+
+@@ 0513F97
+Song of the sea
+
+@@ 0513FA7
+Journey summary
+
+@@ 0513FB7
+EXP. multiplier
+
+@@ 0513FC7
+Permanent items
+
+@@ 0513FD7
+Start adventure
+
+@@ 0513FE7
+Permanent megas
+
+@@ 0513FF7
+Inverse battles
+
+@@ 0514007
+Esc. Rope / Dig
+
+@@ 0514017
+Partner Pikachu
+
+@@ 0514027
+Manual trainers
+
+@@ 05140D7
+What a shocker!
+
+@@ 05140E7
+Argh! I’m done!
+
+@@ 05140F7
+Arrg! Get lost!
+
+@@ 0514107
+No… I lost out!
+
+@@ 06D9920
+     Fll     ÀÂÂlF      ÂÀ                                                                                                                                                                                     :  :í :·z ▶Ù9:ÙÙ0     
+
+@@ 07A63CA
+      zttzttzzt
+
+@@ 07DC0D0
+    Fll:    ÀÂÂÊ::l     ÊÊÂ                                                                                                                                                                                    
+
+@@ 0806114
+                                 ETR:ADT EAD ▶AA :wD  
+
+@@ 087ECF4
+     Fll     ÂÂÊllFF    ÊÊÊÂ                                                                                                                                                                             : 
+
+@@ 088CFE4
+     Fll     ÂÊÊllF     ÊÊÂ                                                                                                                                                                               :
+
+@@ 08AFE74
+     Fll     ÂÊÊllF     ÊÊÂ                                                                                                                                                                                                :  
+
+@@ 0908310
+                                                                                                                                      ::  Uk :Uh kC{FC 00}:i\p UhE :RU       
+
+@@ 09BB704
+     Fll     ÀÂÂlllF    ÂÂÀ                                                                                                                                                                               
+
+@@ 09C110C
+     l::     ÊÔÔ::llF   ÔÔÊÊÂ                                                                                                                                                                                          
+
+@@ 0A38074
+                                                                                          :   UÔ                                                                           :   :   :              UÔ :R\pÔ:R\p\pUBAATBAETRA▶IRA:‘RR        
+
+@@ 0A38094
+                                                          :   UÔ                                                                           :   :   :              UÔ :R\pÔ:R\p\pUBAATBAETRA▶IRA:‘RR        
+
+@@ 0A38D10
+                                                                                                                                                                                                              AÎ ARB…R{FC}
+
+@@ 0A38D30
+                                                                                                                                                                              AÎ ARB…R{FC}
+
+@@ 0C2C6C0
+ÂÁ  This move can’t be used.\nIts effect is in development.
+
+@@ 0C68814
+    Á   Would you like to record your battle\non your frontier pass?
+
+@@ 0CA01C4
+9999/!/!9999RRRRRRRRiiii
+
+@@ 0CB0000
+                                                                                            ÈÀPoochy
+
+@@ 0CB19B4
+No recipes
+
+@@ 0CB19C0
+Needs Silph data
+
+@@ 0CB19D4
+Study the Master Ball prototype\nfrom Silph Co. to unlock this.
+
+@@ 0CB1A14
+Earn {FD 02} Gym badges and study\nSilph’s Master Ball prototype.
+
