@@ -1,3 +1,18 @@
+@@ 05139B7
+{FD 13} transformed!
+
+@@ 05139C7
+{FD 0F} calmed down.
+
+@@ 05139E7
+A critical hit!
+
+@@ 05139F7
+{FD 0F} turned away!
+
+@@ 0513A07
+was too bitter!
+
 @@ 0513A37
 {FD 0F} obtained {FD 00}.
 
@@ -102,6 +117,9 @@ evasiveness
 
 @@ 0C37A08
 accuracy
+
+@@ 0C3831C
+{PKMN} Trainer
 
 @@ 0C45B10
  a ground move
@@ -697,6 +715,12 @@ Too bad!\nThe BAG is full…
 @@ 0F5A3E4
 {F8 0A}Pick {F8 00}Next {F8 01}Cancel
 
+@@ 0F5A3FC
+No. 
+
+@@ 0F5A404
+Lv. 
+
 @@ 0F60610
 But the effects of a repel\nlingered from earlier.{FC 09}
 
@@ -756,10 +780,4 @@ This data can’t be used in\nthis version.
 
 @@ 0FB83AC
 The {FD 02} berry transformed into\none {FD 03} berry.
-
-@@ 0FB83D8
-The {FD 02} berry has already been\nobtained.
-
-@@ 0FB8400
-A special ribbon was awarded to\nyour party Pokémon.
 

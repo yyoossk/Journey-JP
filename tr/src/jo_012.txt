@@ -229,6 +229,9 @@ Set each base stat to 255.
 @@ 0504161
 Trainers pay x1.5 prize money.
 
+@@ 0504185
+Starter {PKMN}
+
 @@ 0504195
 Set each base stat to 500.
 

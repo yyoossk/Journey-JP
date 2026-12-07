@@ -160,6 +160,41 @@ def patch_text(tw, tr):
     return n
 
 
+def patch_inline_first_char(r, tw):
+    """コンパイラが文のコピーを展開して、最初の1文字を命令（movs rX,#文字）に書きこんでいる所を直す。
+    形：ldr r1,=文 ; adds r1,#1 で2文字目からコピーし、1文字目は movs か subs（0xFF から引く）で作る"""
+    d = r.d
+    fixed, left = 0, []
+    for t, (eb, jb) in tw.first.items():
+        for p in tw.refs[t]:
+            if p % 4 or p >= 0x1000000:
+                continue
+            for a in range(max(0, p - 1020) & ~1, p, 2):
+                h = d[a] | d[a + 1] << 8
+                if h & 0xF800 != 0x4800 or ((a + 4) & ~3) + (h & 0xFF) * 4 != p:
+                    continue
+                rd = (h >> 8) & 7
+                if not any((d[a + 2 * k] | d[a + 2 * k + 1] << 8) == 0x3000 | rd << 8 | 1 for k in range(1, 4)):
+                    continue
+                done = False
+                for k in range(-8, 9):
+                    b = a + 2 * k
+                    x = d[b] | d[b + 1] << 8
+                    if x & 0xF800 == 0x2000 and x & 0xFF == eb:          # movs rX,#英語の1文字目
+                        d[b] = jb
+                        done = True
+                        break
+                    if x & 0xF800 == 0x3800 and x & 0xFF == 0xFF - eb:   # subs rX,#(FF-1文字目)
+                        d[b] = 0xFF - jb
+                        done = True
+                        break
+                if done:
+                    fixed += 1
+                else:
+                    left.append('%07X' % t)
+    return fixed, left
+
+
 def main():
     r = Rom(open(SRC, 'rb').read())
     if zlib.crc32(r.d) != 0xE64F66A8:
@@ -169,6 +204,8 @@ def main():
     missing = []
     n = patch_names(r, tw, *load_names(), missing)
     n2 = patch_text(tw, load_tr())
+    nf, left = patch_inline_first_char(r, tw)
+    print('最初の1文字を命令に書きこんでいる所 %d か所（直せない %s）' % (nf, left[:10]))
     import json
     json.dump(missing, open(os.path.join(ROOT, 'work', 'missing.json'), 'w'), ensure_ascii=False, indent=0)
     print('名前・説明 %d 件（見つからない %d 件 → work/missing.json）、文章 %d 件、あき領域 %X まで' % (n, len(missing), n2, tw.pos))

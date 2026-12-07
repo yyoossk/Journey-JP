@@ -18,6 +18,8 @@ for line in open(os.path.join(HERE, 'charmap.txt'), encoding='utf-8'):
     if m:
         MACRO.setdefault(m.group(1), bytes(int(x, 16) for x in m.group(2).split()))
 
+DECJ_REF = [None]
+
 # FC の後ろにつく引数の数（pokeemerald の sExtCtrlCodeLengths - 1）
 FC_ARGS = [0, 1, 1, 1, 3, 1, 1, 0, 1, 0, 0, 2, 1, 1, 1, 0, 2, 1, 1, 1, 1, 0, 0, 0, 0]
 DEC[0x00] = ' '
@@ -65,6 +67,10 @@ def dec(b):
             out.append('{%s}' % ' '.join('%02X' % y for y in b[i:i + 2 + n]))
             i += 2 + n
             continue
+        if x == 0x53 and i + 1 < len(b) and b[i + 1] == 0x54 and DEC is not DECJ_REF[0]:
+            out.append('{PKMN}')           # ポケモンの記号（英語版）
+            i += 2
+            continue
         if x in (0xFD, 0xF9, 0xF8) and i + 1 < len(b):
             out.append('{%02X %02X}' % (x, b[i + 1]))
             i += 2
@@ -79,6 +85,7 @@ def dec(b):
 
 # 日本語版の ROM を読むとき用（かな・日本語の記号を優先）
 DECJ = dict(DEC)
+DECJ_REF[0] = DECJ
 _JP_SET = set()
 for _line in open(os.path.join(HERE, 'charmap.txt'), encoding='utf-8'):
     _line = _line.split('@')[0].strip()

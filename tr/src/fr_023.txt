@@ -103,6 +103,9 @@ Brock
 @@ 04FC469
 MONEY
 
+@@ 04FC686
+No
+
 @@ 04FC6FF
 Gold
 
@@ -709,6 +712,15 @@ Okay
 @@ 04FFEF2
 These were
 
+@@ 04FFF04
+Mc
+
+@@ 04FFF07
+Me
+
+@@ 04FFF0A
+My
+
 @@ 04FFF0D
 Which
 
@@ -805,6 +817,9 @@ Learn
 @@ 0500030
 Worry
 
+@@ 0500036
+Go
+
 @@ 0500046
 Leader
 
@@ -892,8 +907,20 @@ Above
 @@ 050014A
 Excuse me
 
+@@ 0500154
+If
+
+@@ 0500157
+In
+
 @@ 050015A
 People
+
+@@ 0500161
+Is
+
+@@ 0500164
+It
 
 @@ 0500179
 Late
@@ -946,8 +973,14 @@ Upbeat
 @@ 050020E
 Near
 
+@@ 0500216
+Hi
+
 @@ 0500219
 Preposterous
+
+@@ 0500226
+He
 
 @@ 050022E
 Hear
@@ -1014,6 +1047,9 @@ Yahoo
 
 @@ 05002EC
 Genius
+
+@@ 05002F3
+So
 
 @@ 05002F6
 Brag
@@ -1093,8 +1129,14 @@ Always
 @@ 05003F2
 A tiny bit
 
+@@ 05003FD
+Up
+
 @@ 0500400
 Conversation
+
+@@ 050040D
+Um
 
 @@ 050041A
 Lukewarm
@@ -1155,6 +1197,9 @@ Fear
 
 @@ 05004E2
 Wonder
+
+@@ 05004E9
+To
 
 @@ 05004EC
 Happening
@@ -1263,6 +1308,21 @@ Berry
 
 @@ 0500609
 See ya
+
+@@ 0500619
+Oh
+
+@@ 050061C
+Oi
+
+@@ 050061F
+Of
+
+@@ 0500622
+Or
+
+@@ 0500625
+On
 
 @@ 050062F
 Guard
@@ -1567,6 +1627,9 @@ Sadly
 @@ 05009AE
 Steel
 
+@@ 05009B4
+Be
+
 @@ 05009B7
 Money
 
@@ -1696,6 +1759,9 @@ Spring
 @@ 0500B53
 Lady
 
+@@ 0500B58
+Do
+
 @@ 0500B5B
 Child’s play
 
@@ -1704,6 +1770,9 @@ Match
 
 @@ 0500B6E
 Spectator
+
+@@ 0500B78
+We
 
 @@ 0500B7B
 Shredded
@@ -1846,6 +1915,9 @@ Count on
 @@ 0500D1F
 Graaah
 
+@@ 0500D26
+Yo
+
 @@ 0500D29
 Awful
 
@@ -1857,6 +1929,18 @@ Works
 
 @@ 0500D40
 Inside
+
+@@ 0500D47
+At
+
+@@ 0500D4A
+An
+
+@@ 0500D4D
+Am
+
+@@ 0500D50
+As
 
 @@ 0500D53
 Losing
@@ -2218,8 +2302,14 @@ Revival herb{FC 13 6C}{FC 06 00}300
 @@ 0501968
 Protein{FC 13 63}{FC 06 00}1,000
 
+@@ 0503F36
+{PKMN}center
+
 @@ 05043CF
 First
+
+@@ 0504E67
+Static {PKMN}
 
 @@ 0504F48
 Celadon dept.
@@ -2301,6 +2391,9 @@ TM24{FC 13 48}{FC 06 00}4,000 coins
 
 @@ 050632C
 TM35{FC 13 48}{FC 06 00}4,000 coins
+
+@@ 0506342
+Battle {PKMN}
 
 @@ 050635A
 Clefairy{FC 13 55}{FC 06 00} 500 coins
@@ -2872,6 +2965,9 @@ Version
 @@ 0511713
 Lorelei
 
+@@ 0511763
+Wild {PKMN}
+
 @@ 05117BB
 Symbols
 
@@ -3118,6 +3214,9 @@ Rpg
 @@ 0513270
 Man
 
+@@ 0513274
+Eh?
+
 @@ 0513278
 Nap
 
@@ -3187,6 +3286,9 @@ Hah
 @@ 05132D8
 For
 
+@@ 05132DC
+Mr.
+
 @@ 05132E0
 Yup
 
@@ -3204,6 +3306,9 @@ Tch
 
 @@ 05132F4
 Got
+
+@@ 05132F8
+Oh?
 
 @@ 05132FC
 Way
@@ -3276,19 +3381,4 @@ Buy
 
 @@ 0513997
 {FD 11} fell asleep!
-
-@@ 05139B7
-{FD 13} transformed!
-
-@@ 05139C7
-{FD 0F} calmed down.
-
-@@ 05139E7
-A critical hit!
-
-@@ 05139F7
-{FD 0F} turned away!
-
-@@ 0513A07
-was too bitter!
 

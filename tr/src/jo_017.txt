@@ -529,6 +529,9 @@ bolt
 @@ 0510E86
 riat
 
+@@ 0510E8B
+La
+
 @@ 0510E93
 ckle
 
@@ -684,6 +687,9 @@ Kanto Hiker
 
 @@ 0511F53
 Celadon 777
+
+@@ 0512037
+{PKMN} Box link
 
 @@ 051210F
 Sweet Curry
@@ -1242,7 +1248,4 @@ Needs Silph data
 
 @@ 0CB19D4
 Study the Master Ball prototype\nfrom Silph Co. to unlock this.
-
-@@ 0CB1A14
-Earn {FD 02} Gym badges and study\nSilph’s Master Ball prototype.
 

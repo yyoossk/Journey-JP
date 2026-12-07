@@ -109,6 +109,9 @@ I wish there were a thief Pokémon.\nI’d use that!
 @@ 04218D0
 I know why Blaine became a\ntrainer.
 
+@@ 04218F4
+Ow!
+
 @@ 04218F8
 Our leader, Blaine, became lost\nin the mountains but good.\pNight fell when a fiery bird\nPokémon appeared.\pIts light allowed Blaine to find\nhis way down safely.
 

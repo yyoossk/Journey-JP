@@ -72,7 +72,8 @@ def looks_text(s):
         return False
     words = re.findall(r'[A-Za-z]{3,}', t)
     if not words:
-        return False
+        # 「No」「On」のような短い1語（メニューの項目）
+        return bool(re.fullmatch(r'\s*[A-Z][a-z]{1,2}[.!?]?\s*', t)) and t.strip() not in ('Ab', 'Cd')
     if len(t.strip()) < 8 and not re.fullmatch(r"[A-Z]?[a-z’'.!? -]+|[A-Z0-9 .’'!?-]+", t.strip()):
         return False
     return True
@@ -111,7 +112,7 @@ def main():
         if len(k) >= 15 and k not in us and k not in fr_maps and k not in other and k in em_all:
             skipped += len(s)                # エメラルドの文章を少し変えたもの
             continue
-        if k in names:
+        if k in names and '{' not in s:
             continue
         if k in us:
             g = 'fr'

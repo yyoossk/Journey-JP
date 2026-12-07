@@ -259,6 +259,9 @@ Oh, you were looking at Erika…\nYou weren’t looking at me…
 @@ 041CF5C
 Look, look!\nSee my Pokémon!\pI like the grass type.\nI like how they’re easy to raise.
 
+@@ 041CFB1
+No!
+
 @@ 041CFB5
 We only use grass-type Pokémon at\nour gym.\pWhy? We also use them for making\nflower arrangements!
 

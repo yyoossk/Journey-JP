@@ -16,6 +16,7 @@ class TextWriter:
         self.pos = data_base
         self.end = data_end
         self.done = {}            # 元の場所 → 新しい場所
+        self.first = {}           # 元の場所 → (英語の最初のバイト, 日本語の最初のバイト)
         self._index()
 
     def _index(self):
@@ -52,6 +53,8 @@ class TextWriter:
     def replace(self, t, jp_bytes):
         """t（ROM オフセット）から始まる文章を jp_bytes（FF なし）にする"""
         e = self._end(t)
+        if jp_bytes and self.r.d[t] != jp_bytes[0]:
+            self.first[t] = (self.r.d[t], jp_bytes[0])
         if len(jp_bytes) <= e - t and not self._inner_ref(t, e):
             self.r.d[t:t + len(jp_bytes)] = jp_bytes
             self.r.d[t + len(jp_bytes)] = 0xFF

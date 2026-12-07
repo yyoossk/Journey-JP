@@ -682,8 +682,14 @@ Hoenn dex
 @@ 0505DCB
 Heaviest mode
 
+@@ 0505DE6
+Yz
+
 @@ 0505E8B
 Champion
+
+@@ 0505F58
+{PKMN} Prof.
 
 @@ 0505F81
 Ocean current
@@ -771,6 +777,9 @@ About e-mode
 
 @@ 0506513
 Red tent
+
+@@ 0506526
+{PKMN} Type & No.
 
 @@ 0506534
 Open level
@@ -1032,19 +1041,4 @@ Not day
 
 @@ 0510F13
 Trading
-
-@@ 0510F1B
- in bag
-
-@@ 0510F23
-Evening
-
-@@ 051122B
-Emerald
-
-@@ 051124B
-Confirm
-
-@@ 051179B
-Tristan
 

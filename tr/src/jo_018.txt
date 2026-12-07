@@ -1,3 +1,6 @@
+@@ 0CB1A14
+Earn {FD 02} Gym badges and study\nSilph’s Master Ball prototype.
+
 @@ 0CB1A50
 Earn {FD 02} Gym badges to\nunlock this recipe.
 
@@ -135,10 +138,4 @@ RRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRSRRBBhRRSSSRRBRRSSRRRRhRRRRRRRRRSRRBBhRRSSS
 
 @@ 0F00EA0
 Do you want to let this one go?
-
-@@ 0F00EE8
-Use {F8 0B} to keep the POKéMON\ninside the fishing bar!
-
-@@ 0F02B0C
-It sure is a fighter!
 

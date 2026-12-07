@@ -1,3 +1,9 @@
+@@ 0E1B958
+{FD 02} suddenly turned around\nand started barking!
+
+@@ 0E1B988
+{FD 02} seems refreshed!
+
 @@ 0E1B99C
 {FD 02} feels something and is\nhowling!
 
@@ -873,10 +879,4 @@ Mixing records…
 
 @@ 105E4A4
 Record mixing completed.\nThank you for waiting.
-
-@@ 105E5F0
-There is no save file, so the time\ncan’t be set.
-
-@@ 105E624
-Please reset the time.
 

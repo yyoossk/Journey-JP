@@ -1,3 +1,18 @@
+@@ 0510F1B
+ in bag
+
+@@ 0510F23
+Evening
+
+@@ 051122B
+Emerald
+
+@@ 051124B
+Confirm
+
+@@ 051179B
+Tristan
+
 @@ 05117A3
 Roberto
 
@@ -292,6 +307,9 @@ Battle tourney
 @@ 0C48654
 Rent
 
+@@ 0C48690
+Can’t select same {PKMN}.
+
 @@ 0C486C4
 Rechoose
 
@@ -432,6 +450,9 @@ Normal tag match
 
 @@ 0C79994
 Mind
+
+@@ 0C799AC
+{FD 00}{FC 11 0D}judgment{FC 11 0D}{FD 01}
 
 @@ 0CA0D18
 1, {FC 08 0F}2, and{FC 08 0F}… {FC 08 0F}… {FC 08 0F}… {FC 08 0F}{FC 10 38 00}Poof!\p{FD 02} forgot how to\nuse {FD 03}.\pAnd…{FC 09}
@@ -825,10 +846,4 @@ Your Pokémon was surprised that you\nsuddenly spoke to it!
 
 @@ 0E1B93C
 {FD 02} suddenly turned around!
-
-@@ 0E1B958
-{FD 02} suddenly turned around\nand started barking!
-
-@@ 0E1B988
-{FD 02} seems refreshed!
 

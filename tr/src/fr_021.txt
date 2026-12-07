@@ -397,6 +397,9 @@ Ah, it’s you! Good to see you.\nYour Pokémon can only be doing good!
 @@ 046B35F
 Huh?
 
+@@ 046D00C
+ Is
+
 @@ 046D556
 Ow! Down and out!
 

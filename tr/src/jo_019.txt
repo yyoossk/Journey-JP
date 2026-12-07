@@ -1,3 +1,9 @@
+@@ 0F00EE8
+Use {F8 0B} to keep the POKéMON\ninside the fishing bar!
+
+@@ 0F02B0C
+It sure is a fighter!
+
 @@ 0F02B24
 Uh oh!\nIt’s about to escape!
 

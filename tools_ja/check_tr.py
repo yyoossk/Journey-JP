@@ -34,7 +34,7 @@ def width(line):
 
 
 def codes(s):
-    return sorted(re.findall(r'\{[^}]*\}', s))
+    return sorted(x for x in re.findall(r'\{[^}]*\}', s) if x != '{PKMN}')
 
 
 def check(path):

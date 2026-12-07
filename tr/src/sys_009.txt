@@ -1,3 +1,9 @@
+@@ 105E5F0
+There is no save file, so the time\ncan’t be set.
+
+@@ 105E624
+Please reset the time.
+
 @@ 105E63C
 The clock has been reset.\nData will be saved. Please wait.
 
@@ -168,6 +174,9 @@ Move item to where?
 
 @@ 107C1B4
 Send which Pokémon to the PC?
+
+@@ 107C1D4
+Choose {PKMN} to fuse with.
 
 @@ 107C1EC
 Order which\nappliance?
@@ -981,16 +990,4 @@ We’ve had them for years.
 
 @@ 11EBAD4
 Our love lets us prevail.
-
-@@ 11EBAF0
-grow strong!
-
-@@ 11EBB00
-Pokémon raised in the wild
-
-@@ 11EBB1C
-I’ll raise any Pokémon.
-
-@@ 11EBB34
-Hang in and be tenacious!
 

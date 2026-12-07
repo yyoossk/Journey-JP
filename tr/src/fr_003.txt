@@ -262,6 +262,9 @@ I was possessed.
 @@ 03F11C4
 Zombies!
 
+@@ 03F11CD
+Ha?
+
 @@ 03F11D1
 I regained my senses.
 
