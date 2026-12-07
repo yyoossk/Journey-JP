@@ -51,3 +51,7 @@
 - ゆれ（最後にそろえる）：Wood = まき／もくざい、Smoked-Tail Curry = いぶしシッポカレー／くんせいシッポカレー
 - Mirror battles = ミラーバトル　element stones = げんそのいし　recipe card = レシピカード　Gigantamax = キョダイマックス
 - ゆれ（最後にそろえる）：Herb Curry = ハーブカレー／やくそうカレー
+- 戦闘メッセージ（fr_022）は日本版ファイアレッドの戦闘の文の表から公式の言い回しを使った
+- Soul Badge = ピンクバッジ　Volcano Badge = クリムゾンバッジ　曜日 = げつ か すい もく きん ど
+- Stat editor = ステータスへんこう　Edit stats = ステへんこう　New Trainer = しんじんトレーナー
+- あとで確かめる：jo_017 のカレーの名前を組み立てる切れ端の並び
