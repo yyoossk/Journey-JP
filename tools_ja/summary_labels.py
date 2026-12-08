@@ -21,6 +21,7 @@ PAGES = {
     0x1080828: [(4, 1, 4, 'なまえ', -1, 12), (6, 1, 4, 'タイプ', -1, 12),
                 (8, 1, 4, 'おや', -1, 12), (10, 1, 4, 'せいかく', -1, 12)],
     0x108072C: [(11, 1, 4, 'とくせい', 2, 0)],
+    0x107F8F8: [(15, 0, 4, 'いりょく', 2, None, 3, 7), (18, 0, 4, 'めいちゅう', 0, None, 1, 6)],   # 技のくわしい所（BG1）
 }
 # 見出しの外にはみ出していた英語の字の所（配置図の 行, 列 → 字の絵の番号）
 EXTRA = {0x1080828: [(8, 5, 0x44)]}      # Trainer の r → 何もない右はし
@@ -38,19 +39,24 @@ def glyph(d, code):
     return rows
 
 
-def box_tiles(d, codes, ncols, ytop, sep_row):
+def box_tiles(d, codes, ncols, ytop, sep_row, x0=None, adv=None):
     w = ncols * 8
     px = [[BG] * w for _ in range(16)]
-    px[sep_row] = [SEP] * w
-    x0 = (w - 8 * len(codes)) // 2
+    if sep_row is not None:
+        px[sep_row] = [SEP] * w
+    if adv is None:
+        adv = 8 if 8 * len(codes) <= w else 6       # 入りきらないときは字の間をつめる
+    if x0 is None:
+        x0 = (w - adv * (len(codes) - 1) - 7) // 2
     for i, c in enumerate(codes):
         g = glyph(d, c)
         for y in range(16):
             yy = y + ytop
             if 0 <= yy < 16 and yy != sep_row:
                 for x in range(8):
-                    if g[y][x]:
-                        px[yy][x0 + 8 * i + x] = FG if g[y][x] == 1 else SHADOW
+                    xx = x0 + adv * i + x
+                    if g[y][x] and 0 <= xx < w and (g[y][x] == 1 or px[yy][xx] != FG):
+                        px[yy][xx] = FG if g[y][x] == 1 else SHADOW
     out = bytearray()
     for row in (0, 8):
         for t in range(ncols):
@@ -90,8 +96,8 @@ def patch(r, tw, enc, alloc_raw):
     n = TILE0
     for src, boxes in PAGES.items():
         ent = []
-        for row, col, ncols, text, ytop, sep in boxes:
-            tiles += box_tiles(d, enc(text), ncols, ytop, sep)
+        for row, col, ncols, text, ytop, sep, *pos in boxes:
+            tiles += box_tiles(d, enc(text), ncols, ytop, sep, *pos)
             for k in range(ncols):
                 ent.append(((row * 32 + col + k) * 2, n + k))
                 ent.append((((row + 1) * 32 + col + k) * 2, n + ncols + k))
