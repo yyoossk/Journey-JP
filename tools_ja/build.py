@@ -705,6 +705,34 @@ def patch_shop_money(r, alloc_raw, tw):
     return S.replace(r, alloc_raw, tw, 0x10790F8, 128, edit)
 
 
+def patch_ptr_auto(r, tw, tr):
+    """4 バイトそろえのポインタ（表・プログラムの定数）が指す英語の文で、訳があるのにまだ英語のもの → 日本語へ付けかえる"""
+    import numpy as np
+    d0 = open(SRC, 'rb').read()
+    a = np.frombuffer(d0[:len(d0) // 4 * 4], dtype=np.uint32)
+    idx = np.nonzero((a > 0x08340000) & (a < 0x0A000000))[0]
+    done = {}
+    n = 0
+    for i in idx.tolist():
+        slot = i * 4
+        v = int(a[i])
+        if struct.unpack_from('<I', r.d, slot)[0] != v:
+            continue
+        t = v - 0x08000000
+        e = d0.find(b'\xff', t, t + 400)
+        if e < 0 or e - t < 4 or bytes(r.d[t:e]) != d0[t:e]:
+            continue
+        en = dec(d0[t:e])
+        j = tr.get(en)
+        if j is None or j == en:
+            continue
+        if t not in done:
+            done[t] = tw.alloc(enc(j))
+        r.put(slot, struct.pack('<I', 0x08000000 + done[t]))
+        n += 1
+    return n
+
+
 def patch_ptr_text(r, tw):
     for slot, en, jp in PTR_TEXT:
         v = struct.unpack_from('<I', r.d, slot)[0] - 0x08000000
@@ -735,7 +763,8 @@ def main():
     tw = TextWriter(r, DATA_BASE, DATA_END)
     missing = []
     n = patch_names(r, tw, *load_names(), missing)
-    n2 = patch_text(tw, strip_speaker(load_tr()))
+    tr_all = strip_speaker(load_tr())
+    n2 = patch_text(tw, tr_all)
     # 「Lv」の字（0x34）は日本語の字では「ゃ」。文の頭の 0x34 は F9 05（日本語フォントの Lv）にする
     nlv = 0
     for t in list(tw.starts):
@@ -746,6 +775,7 @@ def main():
     print('Lv の字 %d か所' % nlv)
     patch_inplace(r)
     patch_ptr_text(r, tw)
+    print('表から指される文（自動）%d か所' % patch_ptr_auto(r, tw, tr_all))
     patch_item_plural(r)
     import naming_kb, naming_labels
     naming_labels.patch(r)

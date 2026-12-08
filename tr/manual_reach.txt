@@ -1180,3 +1180,37 @@ E-M-バブル
 わしは そだてやの じいさんじゃ\pトレーナーの だいじな\nポケモンを あずかっておる\pポケモンを そだてて ほしいなら\nばあさんに はなしかけて くれ
 @@ It’s soft, loamy soil.
 やわらかい つちだ
+@@ In this form, it draws on the power\nof stone. Its body is rock-solid,\nprotecting it from all manner of\nattacks.
+いしの ちからを ひきだした すがた\nいわのように かたい からだで\lあらゆる こうげきを ふせぐ
+@@ This form is the most aggressive,\nbombarding enemies with the intensity\nof flames blazing within a hearth.
+もっとも こうげきてきな すがた\nかまどで もえさかる ほのおの\lはげしさで てきを せめたてる
+@@ This Pokémon’s type changes based on\nwhich mask it’s wearing. It confounds\nits enemies with nimble movements\nand kicks.
+かぶる おめんに よって\nタイプが かわる ポケモン\lみがるな うごきと けりで\lてきを ほんろうする
+@@ Your Pokémon is happily gazing at\nthe beautiful, starry sky!
+ポケモンは うれしそうに\nきれいな ほしぞらを みあげている！
+@@ This can’t be used until a new\nbadge is obtained.{FC 09}
+あたらしい バッジを てにいれるまで\nつかうことが できない{FC 09}
+@@ Aw!\nYou almost had it.
+ああ！\nもうすこしで つかまえられたのに！
+@@ Keep playing?
+つづけますか？
+@@ Jackpot!
+おおあたり！
+@@ It’s a hit!
+あたり！
+@@ Nothing doing!
+はずれ！
+@@ The roulette board will be cleared.
+ルーレットの ばんを リセットします
+@@ Your coin case is full!\nCoins can be exchanged for prizes.
+コインケースが いっぱいです！\nコインは けいひんと こうかん できます
+@@ You’ve won {FD 02} coins!
+コインを {FD 02}まい かくとく！
+@@ Special rate table right now!
+いまは とくべつ ばいりつの だいです！
+@@ You don’t have three coins.
+コインが 3まい ありません
+@@ Quit the game?
+ゲームを やめますか？
+@@ You’ve got 9,999 coins.
+コインが 9999まい たまりました
