@@ -662,6 +662,8 @@ def main():
     r.put(0x20C9FC, b'\x00\xe0', b'\x00\xd0')
     r.put(0x20C9F8, b'\x00\x21', b'\x19\x40')
     r.put(0x20CA16, b'\xff\x22', b'\x2e\x3a')          # 「kg.」の「.」をやめる（subs r2,#0x2E → movs r2,#0xFF）
+    # ずかんの進化の「{LV}{UP_ARROW}」（日本語では「ゃル」）→ 日本語フォントの Lv
+    r.put(0x513129, b'\xf9\x05', b'\x34\x79')
     # ずかんの分類「たね ポケモン」→「たねポケモン」（CopyMonCategoryText の空白の後の adds r1,#1 を消す）
     r.put(0x1ADD7E, b'\xc0\x46', b'\x01\x31')
     print('最初の1文字を命令に書きこんでいる所 %d か所（直せない %s）' % (nf, left[:10]))
