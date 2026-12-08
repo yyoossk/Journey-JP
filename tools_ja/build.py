@@ -224,6 +224,28 @@ def patch_japanese_font(r):
         bx r12
         .ltorg
     '''.replace('LVBUF', '0x%X' % struct.unpack_from('<I', r.d, 0x2AD1C8)[0]))
+    # バッグの手持ちの「Lv5」
+    r.hook(0x27F9C8, bytes.fromhex('cc234a4668465b42'), '''
+        mov r2, r9
+        movs r3, #0xF9
+        strb r3, [r2]
+        movs r3, #5
+        strb r3, [r2, #1]
+        adds r0, r2, #2
+        mov r1, r8
+        movs r2, #0
+        movs r3, #3
+        push {r4}
+        ldr r4, =0x0826DFBD
+        mov r12, r4
+        pop {r4}
+        bl 8f
+        ldr r3, =0x0827F9DF
+        bx r3
+    8:
+        bx r12
+        .ltorg
+    ''')
     for a in (0x26E0C4, 0x2F754E, 0x2E6C46, 0x1CDFF6, 0x20CBE0, 0x20CBEE, 0x222C8A, 0xCC776, 0x2EB2A4, 0x2EB310):
         r.put(a, b'\x00', b'\x77')
 
