@@ -158,6 +158,11 @@ def patch_japanese_font(r):
         r.put(0xF81C2C + 8 * i + 4, struct.pack('<I', 0x08000001 + wrap[f]))
     # GetStringWidth の isJapanese を 1 に（movs r3,#0 → movs r3,#1）
     r.put(0x2B255C, b'\x01\x23', b'\x00\x23')
+    # expansion の「幅 0 の空白」CHAR_ZWS（0x3A）は日本語では「げ」。RenderText で読みとばしていたので
+    # （do { … } while (currChar == CHAR_ZWS)）、その beq を消す。自動の折り返しの区切りにもしない
+    r.put(0x2B01A0, b'\xc0\x46', b'\xf8\xd0')
+    for a in (0x1C831E, 0x1C8380, 0x1C83EE):
+        r.put(a, b'\x00', b'\x3a')
     # Journey が足した大きい英語フォント 14・15（体力ゲージの名前など）は日本語の字がないので、
     # 描くときは FONT_SMALL（0）の日本語の字で描く（FontFunc の「movs r2,#14/15」→「movs r2,#0」）
     r.put(0x2B0D14 + 12, b'\x00\x22', b'\x0e\x22')
