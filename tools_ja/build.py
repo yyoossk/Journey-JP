@@ -567,6 +567,16 @@ INPLACE = [
     (0xC45D10, 'Dark', 'あく', 9),
     (0xC45D38, 'Fairy', 'フェアリー', 9),
     (0xC45D60, 'Stellar', 'ステラ', 9),
+    # ポケトレ（DexNav）の画面
+    (0xD159A0, 'Loot', 'もちもの'),
+    (0xD159E8, 'Find it ', 'みつけて', 8),          # 後ろの「to scan」（0xD159F0）は別に指されていて、tr で「しらべる」
+    (0xD159F8, 'its loot.', 'もちものを みよう'),
+    (0xD15A04, 'It never drops', 'なにも もっていない'),
+    (0xD15A14, 'items.', 'ようだ'),
+    (0xD15A2C, 'No signal here.', 'ここでは つかえない'),
+    (0xD15E20, 'Chain {FD 02}', 'れんさ {FD 02}'),
+    (0xD15E2C, '{F8 00}Find {F8 03}Mark {F8 01}Exit', '{F8 00}さがす {F8 03}しるし {F8 01}やめる'),
+    (0xCEF960, 'Trees', 'き'),
     # トレーナーカード（.rodata の中。プログラムからじかに指されていない）
     (0x11392A8, 'TIME', 'じかん'),
     (0x11392D8, 'Time', 'じかん'),
@@ -700,6 +710,8 @@ def patch_inplace(r):
         size = room[0] if room else len(e)
         assert len(j) <= size, jp
         if bytes(r.d[off:off + len(e)]) != e:
+            if bytes(r.d[off:off + len(j)]) != j:
+                print('INPLACE とばした', hex(off), en)
             continue        # 文章の差しかえですでに日本語になっている
         r.put(off, j + b'\xff' * (size - len(j)), e)
 
