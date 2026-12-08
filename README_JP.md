@@ -116,9 +116,16 @@
 - 済み：.xdelta（`python3 -I tools_ja/make_patch.py`）。xdelta3 は ../xdelta のソースからビルド。Journey の ROM は日本版ファイアレッドとほぼ共通の所がない（rev0 を元にしても 5% しか小さくならない）ので、元の ROM を使わない形で作る → 初期版・後期版のどちらに当てても同じ ROM（両方で CRC 一致を確かめる）。約 21MB
 - 道具：`tools_ja/disasm.py ROM 開始 長さ`（llvm-objdump で Thumb の逆アセンブル）、テスト道具に `watch 先頭 終わり` / `wlog ファイル`（メモリへの書きこみを PC つきで記録。どこで文字を書いているか探すのに使う）、`DEBUG_TP=1 python3 tools_ja/build.py`（スプライト用のテキストプリンタを 0x0203F000 に記録。0 ならウィンドウ用）
 
+## 進み具合（2026-12-08 午後）
+- 「げ」が全部消えていた：expansion は 0x3A を幅 0 の空白（CHAR_ZWS）として RenderText で読みとばす → beq を消した（0x2B01A0）、折り返しの区切りからも外した
+- 数字・英字・「/」「:」（0xA1-0xAA・0xBA-0xEE・0xF0）は英語の字（幅がせまい）で描く。RenderText の入口で次の字を見て japanese の bit を決め、文字の幅の表（0xF81C2C）の関数も同じ決まりにした。HP・PP・時計・ずかん番号が入りきるようになった
+- Lv の字：手持ち・バッグなど strh 0xFF34（{LV}+FF）で書く所 4 か所をフック
+- 能力の画面・技のくわしい所の見出し（BG の絵）：tools_ja/summary_labels.py。配置図の展開 bl 0x8145D34 を全部（202 か所）あき領域の関数へまわし、決まった配置図のときだけ見出しの所を新しい字の絵（0x180 番〜、VRAM 0x0600B000）にする。字は ROM の中の日本語フォント（0x10BEC34）から描く
+- ポインタで指されていない文（構造体・.rodata の中）は INPLACE で書きかえる（能力の画面の下の帯、ずかんのステータス・ぶんぷ ふめい など）
+- 道具：テスト道具の watch は書きこんだ時のレジスタ r0-r14 も出す（どこから来た文か追える）
+
 ## 残り（2026-12-08）
-1. 能力の画面（つよさをみる）の見出し Name／Type／Trainer／Nature／Ability／Sheen、TOUGH／CUTE など、タイプの絵（GRS・PSN・NRM）、戦闘の M-INFO：画像なので描きかえが必要
-2. 能力の画面で ずかん番号「001」と PP「32/35」が日本語の字の幅で切れる
-3. スタートメニューの時計「ど。 01。 10：」が切れる（日本語の字の幅 8 で入りきらない。作っている所はまだ見つけていない）
-4. ずかんの見出し（HOENN/SEEN/OWN など）、高さ・重さ（ヤード・ポンド）
-5. tr/glossary.md の「あとで確かめる」、ゲームを先へ進めて表示を確かめる（攻略を先に調べる）
+1. 画像のまま英語：タイプの絵（GRS・PSN・NRM、ずかんの GRASS／POISON）、戦闘の M-INFO、ずかんの見出し（HOENN／SEEN／OWN／NATIONAL、INFO AREA STATS EVO CRY SIZE、メニューの BACK TO LIST など）、コンテストの TOUGH／CUTE・Sheen
+2. ずかんの Ht／Wt（2 バイトしか場所がない）、ヤード・ポンドの単位、分類の「たね Pケモン」（{PKMN} の字）
+3. ー のあとの改行が CHAR_ZWS（＝げ）になる所（StripLineBreaks）をまだ見つけていない
+4. tr/glossary.md の「あとで確かめる」、ゲームを先へ進めて表示を確かめる（攻略を先に調べる）
