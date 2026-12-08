@@ -694,6 +694,17 @@ PTR_TEXT = [
 ]
 
 
+def patch_shop_money(r, alloc_raw, tw):
+    """ショップの左上の「MONEY」（32x8 のスプライト、0x10790F8）を「おかね」に"""
+    import sprite_text as S
+
+    def edit(buf):
+        px = S.get(buf, 0, 4, 1)
+        S.text(px, r.d, list(enc('おかね')), 0, 31, 0, 7, -3, 5, 3)
+        S.put(buf, 0, 4, 1, px)
+    return S.replace(r, alloc_raw, tw, 0x10790F8, 128, edit)
+
+
 def patch_ptr_text(r, tw):
     for slot, en, jp in PTR_TEXT:
         v = struct.unpack_from('<I', r.d, slot)[0] - 0x08000000
@@ -748,6 +759,7 @@ def main():
     print('ずかんの一覧の下 （指している所 %d、足した字の絵 %d）' % dex_gfx.patch_bg(r, enc, alloc_raw, tw))
     print('ずかんのけんさく （指している所 %d、足した字の絵 %d）' % dex_gfx.patch_search(r, enc, alloc_raw, tw))
     print('ずかんの絵 （指している所 %d）' % dex_gfx.patch(r, enc, alloc_raw, tw))
+    print('ショップの MONEY （指している所 %d）' % patch_shop_money(r, alloc_raw, tw))
     print('能力の画面の見出し 字の絵 %d 枚（飛び先 %X、呼び出し %d か所）' % summary_labels.patch(r, tw, enc, alloc_raw))
     print('文のつなげ（1文字目が命令）%d か所' % patch_inline_strcat(r))
     print('文のつなげ（空白のあと adds）%d か所' % patch_inline_strcat_adds(r))
