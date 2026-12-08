@@ -35,6 +35,7 @@
 #include <mgba/internal/arm/isa-inlines.h>
 
 static uint32_t wlo, whi;
+static long climit = 200000000;
 static FILE* wtmp;
 static void (*o8)(struct ARMCore*, uint32_t, int8_t, int*);
 static void (*o16)(struct ARMCore*, uint32_t, int16_t, int*);
@@ -197,6 +198,7 @@ int main(void) {
 			if (core->readRegister && core->readRegister(core, name, &v)) printf("OK %X\n", (uint32_t) v);
 			else puts("ERR");
 		}
+		else if (!strcmp(cmd, "climit")) { climit = strtol(a1, 0, 0); puts("OK"); }
 		else if (!strcmp(cmd, "call")) {
 			struct ARMCore* c = core->cpu;
 			int32_t save[16]; memcpy(save, c->gprs, sizeof(save));
@@ -214,7 +216,7 @@ int main(void) {
 			c->gprs[ARM_PC] = fn & ~1;
 			ThumbWritePC(c);
 			long n = 0;
-			while (_ARMPCAddress(c) != SENT && n < 200000000) { core->step(core); ++n; }
+			while (_ARMPCAddress(c) != SENT && n < climit) { core->step(core); ++n; }
 			uint32_t r0 = c->gprs[0];
 			memcpy(c->gprs, save, sizeof(save));
 			c->cpsr = cpsr;
