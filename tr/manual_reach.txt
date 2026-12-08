@@ -709,3 +709,366 @@
 ぼくの しんちょうは\n１６９・９センチ\pなんで そんなに\nこまかいかと いうと\lとなりの ねーちゃんが\lはかってくれたのだ
 @@ Hi, glad to meet you!\p…That’s unfriendly of you.\nHow about saying hi back?\pSo, come on, tell me about\nyourself.\pI’d love to hear your profile!
 ハーイ はじめまして！\p……って\nこっちが あいさつ したんだから\lあなただって あいさつ かえしてよ！\pそうよ せっかく だから\nじこしょうかい してほしいな\lなにか プロフィールを きかせて！
+
+@@ Captain: Ooargh…\nI feel hideous…\lUrrp! Seasick…
+せんちょう『うおぇ…\nきもちわるい…\lうっぷ！ ふなよい…
+@@ Oh! Hi! You’re not a Rocket!\nYou came to save us?\lWhy, thank you!\pI want you to have this Pokémon\nfor saving us.
+あっ！ こんにちは！ ロケットだんじゃ ないのね！\nたすけに きてくれたの？\lまあ ありがとう！\pたすけて くれた おれいに\nこの ポケモンを あげるわ
+@@ I am Agatha of the Elite Four.\pI hear Oak’s taken a lot of\ninterest in you, child.\pThat old duff was once tough and\nhandsome.\pBut that was decades ago.\nHe’s a shadow of his former self.\pNow he just wants to fiddle with\nhis Pokédex.\pHe’s wrong.\nPokémon are for battling!\p{FD 01}! I’ll show you how a real\ntrainer battles!
+わたしは してんのうの キクコ！\pオーキドが ずいぶん おまえを\nきにかけて いるそうだね\pあの じじいも むかしは\nつよくて いいおとこ だった\pでも それは なんじゅうねんも まえ\nいまは みるかげも ない\pいまじゃ ポケモンずかんを\nいじくりまわしてる だけ\pあいつは まちがってる！\nポケモンは たたかわせる ものさ！\p{FD 01}！ ほんとうの\nトレーナーの たたかいを みせてやる！
+@@ Giiimmighoul!
+コレクレーーー！
+@@ There is a heavy lever here.\nPull it?
+おもい レバーが ある\nひいてみますか？
+@@ Hello!\pWelcome to Trainer Tower where\ntrainers gather from all over!
+こんにちは！\pここは トレーナータワー\nかくちから トレーナーが あつまります！
+@@ A mysterious rumble echoed\nsomewhere far away.
+どこか とおくで\nふしぎな じひびきが した
+@@ Silph Co.’s doors are locked…\nThere is a notice posted.\pNotice!\pDue to a recent break-in and theft,\nthis building is temporarily closed\lfor investigation.\pSilph Co. Head office
+シルフカンパニーの ドアは\nかぎが かかっている… はりがみが ある\pおしらせ！\pさいきんの しんにゅう・とうなん じけんの\nため この ビルは しばらく\lそうさの ために へいさ します\pシルフカンパニー ほんしゃ
+@@ See that little tree?\nIt grows Apricorns.\pPeople use them to make\nall sorts of special Poké Balls.\pGo on, pick a few!\nThere’ll be more tomorrow.
+あの ちいさな きが みえるかい？\nぼんぐりが なるんだ\pぼんぐりで いろんな とくべつな\nモンスターボールが つくれるんだよ\pさあ いくつか とって いきな！\nあしたに なれば また なるから
+@@ Pokémon League\nfront gate
+ポケモンリーグ\nせいもん
+@@ MT. SILVER\nOnly the strongest may climb.
+シロガネやま\nつよい ものだけが のぼれる
+@@ Welcome to the farm stand!\nWe have fresh goods and herbs.
+ファームの ばいてんへ ようこそ！\nとれたての しなものと ハーブが あるよ
+@@ My daddy helps take care of the\nMiltank up at the farm!\pSometimes he lets me brush them\nafter lunch.
+ぼくの パパは ぼくじょうで\nミルタンクの せわを してるんだ！\pときどき おひるの あとに\nブラッシングを させて くれるの
+@@ Hm? They don’t sell Moomoo Milk\nin this shop?\pI suppose I’ll have to walk up\nto the farm for it.
+ん？ この みせには\nモーモーミルクが ないのか？\pしかたない ぼくじょうまで\nあるいて かいに いくか
+@@ Bold {FC 01 06}{FC 03 07}+Def{FC 01 02}{FC 03 03}/{FC 01 04}{FC 03 05}-Atk
+ずぶとい {FC 01 06}{FC 03 07}+ぼう{FC 01 02}{FC 03 03}/{FC 01 04}{FC 03 05}-こう
+@@ Naive {FC 01 06}{FC 03 07}+Spe{FC 01 02}{FC 03 03}/{FC 01 04}{FC 03 05}-SpD
+むじゃき {FC 01 06}{FC 03 07}+すば{FC 01 02}{FC 03 03}/{FC 01 04}{FC 03 05}-とくぼう
+@@ Calm {FC 01 06}{FC 03 07}+SpD{FC 01 02}{FC 03 03}/{FC 01 04}{FC 03 05}-Atk
+おだやか {FC 01 06}{FC 03 07}+とくぼう{FC 01 02}{FC 03 03}/{FC 01 04}{FC 03 05}-こう
+@@ Brr! The wind from that island\nis freezing!
+ブルル！ あの しまから ふく かぜは\nこおりつく ように つめたい！
+@@ Lying back, rocked by the waves…\nIt’s exquisite.
+なみに ゆられて ねころぶ…\nさいこうの きぶん
+@@ You travel all over the place,\ndon’t you?\pYou’re not driving your Pokémon\ntoo harshly, are you?\pLet me take a look.\n… … …   … … …
+あなた あちこち\nたびを してるのね？\pポケモンに むりを\nさせて ないかしら？\pちょっと みせてね\n… … …   … … …
+@@ I let a pleasant breeze lead me\nall the way here.
+ここちよい かぜに さそわれて\nここまで きて しまった
+@@ Howdy!\nAre you a member of my fan club?
+やあ！\nきみは わたしの ファンクラブの かいいん かね？
+@@ Do you know anything about this\nstone chamber?
+この いしの へやに ついて\nなにか しってる？
+@@ Yes, yes.\nIt’s {FC 01 04}{FC 03 05}¥50{FC 1D} for a child’s ticket.\pWould you like to come in?
+はい はい\nこどもは {FC 01 04}{FC 03 05}50円{FC 1D}です\pはいって いきますか？
+@@ Cerulean’s water is the finest\naround, you know.\pWater Pokémon raised here grow\nup tough and full of spirit!\pI’ve got a TM I’d like to pass\non, but only to a strong one.\pBring me the {FC 01 04}{FC 03 05}cascadebadge{FC 1D}\nfrom Misty’s Gym, all right?
+ハナダの みずは このあたりで\nいちばん なんだよ\pここで そだった みずポケモンは\nたくましく げんきに なるんだ！\pゆずりたい わざマシンが あるけど\nつよい ひとに しか あげない\pカスミの ジムで\n{FC 01 04}{FC 03 05}ブルーバッジ{FC 1D}を もらって おいで！
+@@ Sigh…\nToo much time, too little to do…\pIs nothing entertaining happening\nanywhere?
+はあ…\nひまは あるのに やることが ない…\pどこかで おもしろい ことでも\nおきて ないかなあ？
+@@ Hello, hello!\nI am Mr. Hyper!\pI can put your Pokémon through\nHyper Training to maximize its\lindividual potential!
+はい はい こんにちは！\nわたしが ミスター・ハイパー！\pあなたの ポケモンに すごいとっくんを\nさせて こたいの ちからを\lさいだいまで ひきだして あげますよ！
+@@ Hey, kid! What do you think you’re\ndoing here?\pYou won’t live long in combat!\nNot with your puny power!\pI tell you, kid, electric Pokémon\nsaved me during the war!\pThey zapped my enemies into\nparalysis!\pThe same as I’ll do to you!
+おい ぼうず！ こんな ところで\nなにを しとるか！\pそんな ひよわな ちからでは\nたたかいで いきのこれんぞ！\pいいか ぼうず わしは せんそうで\nでんきポケモンに たすけられた！\pやつらは てきを しびれさせて\nうごけなく したのだ！\pおまえも おなじ めに あわせてやる！
+@@ Me?\nI’m the programmer!
+わたし？\nわたしは プログラマー だよ！
+@@ Slot Machines
+スロットマシン
+@@ Pinball: Diglett
+ピンボール: ディグダ
+@@ Flutterfree
+フラッターフリー
+@@ Lottery Machines
+くじびきマシン
+@@ Welcome to the Safari Zone!
+サファリゾーンへ ようこそ！
+@@ Warden: Hif fuff hefifoo!\pHa lof ha feef ee hafahi ho.\nHeff hee fwee!
+えんちょう『ふぉふぉ ふぉふぁふぃふぉ！\pふぁふぉ ふぁ ふぃふぃ ふぉふぁふぁ\nふぇふぁ ふぃー！
+@@ I’m the egg move tutor.\pI know the special moves that\nPokémon are born knowing.\pI’m also a mushroom maniac!\pBring me {FC 01 04}{FC 03 05}two tinymushrooms{FC 1D},\nor {FC 01 04}{FC 03 05}one big mushroom{FC 1D}.\pIf you do that for me, I’ll teach\nan egg move to one Pokémon.
+わしは タマゴわざ おしえじいさん\pポケモンが うまれつき おぼえている\nとくべつな わざを しっておる\pそれに わしは キノコマニア でもある！\p{FC 01 04}{FC 03 05}ちいさなキノコ 2こ{FC 1D}か\n{FC 01 04}{FC 03 05}おおきなキノコ 1こ{FC 1D}を もってきて\pくれたら ポケモン 1ぴきに\nタマゴわざを おしえて やろう
+@@ {FD 01}: Hi!\nDo you like Pokémon?\p{FD 01}: Uh, no, I just asked you.\p{FD 01}: Huh?\nYou’re strange!\pCopycat: Hmm? Quit mimicking?\nBut, that’s my favorite hobby!
+{FD 01}『こんにちは！\nポケモン すき？\p{FD 01}『え？ いや わたしが きいたのよ\p{FD 01}『え？\nあなた へんな ひと！\pものまねむすめ『ん？ まねを やめて？\nだって それが いちばんの しゅみ なのよ！
+@@ …Wait! Don’t say a word!\pYou seek my gift, but your mind\nis not yet ready for it.\pFace the psychic power of the\nSaffron City Gym Leader first.\pThen come back to me.
+…まって！ なにも いうな！\pわたしの おくりものが ほしいのだな\nだが まだ こころの じゅんびが ない\pまずは ヤマブキジムの リーダーの\nエスパーの ちからに いどむのだ\pそれから また くるがよい
+@@ I run the day-care service.\pWould you like me to raise one of\nyour Pokémon?
+わたしは そだてやを やってます\pあなたの ポケモンを 1ぴき\nそだてて みましょうか？
+@@ Are you the kid who’s working on\na Pokédex?\pKeep up the hard work!
+きみが ポケモンずかんを\nつくってる こかい？\pその ちょうしで がんばりなさい！
+@@ I’m the Pokémon move maniac.\pI know every single move that\nPokémon learn growing up.\pI’m also a mushroom maniac.\pBring me two tinymushrooms,\nor one big mushroom.\pIf you do that for me, I’ll teach\na move to one Pokémon.
+わしは\nポケモンの わざマニア\pポケモンが そだつ うちに おぼえる\nわざは ぜんぶ しっておる\pそれに わしは キノコマニア でもある\pちいさなキノコ 2こか\nおおきなキノコ 1こを もってきて\pくれたら ポケモン 1ぴきに\nわざを おしえて やろう
+@@ Me?\nI’m not lostelle.\pShe’s probably gone to the\nBerry Forest, I think.\pShe picks berries there for making\nlunch.
+わたし？\nわたしは マヨじゃ ないわよ\pたぶん きのみのもりに\nいってると おもうけど\pおべんとうを つくるのに\nあそこで きのみを とってるの
+@@ I perfected the ultimate move of\nits type…\pBut will no one take it for\nfuture use?\p…Hm? Hmmm!\pY-you…\nTh-that {FD 02}…
+わしは その タイプの\nきゅうきょくの わざを あみだした…\pだが それを うけついで\nくれる ものは おらんのか…\p…ん？ んんん！\pお おまえ…\nそ その {FD 02}…
+@@ Welcome to the Pokémon cable\nclub.\pWhich of our services do you wish\nto use?
+ポケモン ケーブルクラブへ\nようこそ\pどの サービスを\nごりよう ですか？
+@@ Healing services are disabled\nfor this journey.
+この たびでは かいふくの\nサービスは つかえません
+@@ Prof. Birch: Ah, {FD 01}{FD 05}!\pAre you curious about how your\nPokédex is coming along?
+オダマキはかせ『おお {FD 01}{FD 05}！\pポケモンずかんの ようすが\nきに なるかい？
+@@ M-BUBBLE
+-
+@@ I’m digging for fossils under\nMt. Moon. Sometimes, Brock of the\lPewter Gym lends me a hand.\pHear that? There’s something in\nthis wall!\pWant to take a swing at it? I’ll\nlend you my tools for ¥500.
+ぼくは おつきみやまの したで\nかせきを ほってるんだ\pときどき ニビジムの タケシも\nてつだって くれるよ\pきこえた？ この かべの なかに\nなにか あるみたいだ！\pきみも ほってみる？\n500円で どうぐを かしてあげるよ
+@@ I went inside Rock Tunnel, but it’s\na real maze in there.\pI wish I had brought more Potions\nfor the long way through…
+イワヤマトンネルに はいったけど\nなかは まるで めいろだったよ\pながい みちのりだから キズぐすりを\nもっと もってくれば よかった…
+@@ Ah! Finally!\pYou’re the first person to reach\nthe Secret House!\pAlthough I made a campaign\nfor our grand opening,\pI was getting worried that no one\nwould win our campaign prize.\pAnswer three Pokémon cry questions\ncorrectly, and the prize is yours!\pHere we go!
+あっ！ ついに！\pあなたが シークレットハウスに\nたどりついた さいしょの かたです！\pオープンきねんの キャンペーンを\nはじめたのは いいけれど\pだれも しょうひんを もらえないかと\nしんぱいして いたんです！\pポケモンの なきごえクイズに\n3もん せいかいすれば しょうひんです！\pでは いきますよ！
+@@ Ghost! No!\nKwaaah!
+ゴースト！ いやー！\nクワァーッ！
+@@ {FD 01} found a ruby!
+{FD 01}は ルビーを みつけた！
+@@ {FD 01} found a sapphire!
+{FD 01}は サファイアを みつけた！
+@@ I think there is a mysterious power\nat work in this cave.
+この どうくつには なにか ふしぎな\nちからが はたらいている きがする
+@@ We’re careful about pollution here.\pWe’ve heard Grimer multiplies in\ntoxic sludge.
+ここでは おせんに きをつけてるんだ\pベトベターは どくの ヘドロで\nふえるって きいたからね
+@@ Not many people come out here.\pIf I train here, I’m convinced that\nI’ll get stronger and stronger.\pYep, stronger and stronger…\pHow would you like to learn a move\nlike that? It’s swords dance.
+ここまで くるひとは あまり いない\pここで きたえれば つよく\nなれるって しんじてるんだ\pそう どんどん つよく…\pそんな わざを おぼえてみないか？\nつるぎのまい って いうんだ
+@@ These flowers draw bug Pokémon\nfrom all over Kanto!\pThat’s why I came here, too!
+この はなは カントー じゅうから\nむしポケモンを よびよせるんだ！\pだから ぼくも ここに きたのさ！
+@@ …Huh?\nWhoa! A trainer, way up here?\pNobody ever makes it to the top\nof Mt. Silver!\pIf you made it past the League\nto get here, you must be strong.\pAll right!\nPikachu, let’s battle!
+…ん？\nうわっ！ こんな ところに トレーナー？\pシロガネやまの ちょうじょうまで\nきた ひとは いままで いないのに！\pリーグを こえて ここまで きたなら\nきっと つよいんだろうね\pよし！\nピカチュウ しょうぶだ！
+@@ ROUTE 28\nMT. SILVER AHEAD
+28ばんどうろ\nこのさき シロガネやま
+@@ It’s nice and quiet out here.\pHardly anyone makes the trip up\nfrom Route 25 anymore.
+ここは しずかで いいところだよ\pいまでは 25ばんどうろから\nのぼって くるひとは ほとんど いない
+@@ The Miltank behind the fence are\nso calm and friendly.\pThe milk and honey from this\nfarm are great for campfires!
+さくの なかの ミルタンクは\nとても おとなしくて ひとなつっこいの\pこの ぼくじょうの ミルクと ハチミツは\nキャンプファイヤーに ぴったりよ！
+@@ Lonely {FC 01 06}{FC 03 07}+Atk{FC 01 02}{FC 03 03}/{FC 01 04}{FC 03 05}-Def
+さみしがり {FC 01 06}{FC 03 07}+こうげき{FC 01 02}{FC 03 03}/{FC 01 04}{FC 03 05}-ぼうぎょ
+@@ Timid {FC 01 06}{FC 03 07}+Spe{FC 01 02}{FC 03 03}/{FC 01 04}{FC 03 05}-Atk
+おくびょう {FC 01 06}{FC 03 07}+すばやさ{FC 01 02}{FC 03 03}/{FC 01 04}{FC 03 05}-こうげき
+@@ Quiet {FC 01 06}{FC 03 07}+SpA{FC 01 02}{FC 03 03}/{FC 01 04}{FC 03 05}-Spe
+れいせい {FC 01 06}{FC 03 07}+とくこう{FC 01 02}{FC 03 03}/{FC 01 04}{FC 03 05}-すばやさ
+@@ Sassy {FC 01 06}{FC 03 07}+SpD{FC 01 02}{FC 03 03}/{FC 01 04}{FC 03 05}-Spe
+なまいき {FC 01 06}{FC 03 07}+とくぼう{FC 01 02}{FC 03 03}/{FC 01 04}{FC 03 05}-すばやさ
+@@ The weather’s gorgeous!\nPerfect for a battle!
+すばらしい てんき！\nしょうぶに もってこいだ！
+@@ We’re the Kanto rider federation!\nVroom! Vavavavooom! Vroom!\pMy bike’s wimpy, so I have to\nmake exhaust noises myself!
+おれたちゃ カントー ライダーれんごう！\nブーン！ バババババーン！ ブーン！\pおれの バイクは しょぼいから\nエンジンの おとは じぶんで だすのさ！
+@@ There’re no rare Pokémon around\nthese parts! Not a one!\pThat burns me up, man.\nI’ll take it out on you!
+この あたりには めずらしい\nポケモンが いねえ！ 1ぴきもだ！\pまったく ムカつくぜ\nおまえで うさばらしだ！
+@@ What’s that?\nI don’t act the way I look?\pHeh, that’s a part of my strategy!
+なんだって？\nみためと ちがう？\pへへ それも さくせんの うちさ！
+@@ Eve: I’ll team up with Jon and\nbattle together.
+イブ『ジョンと くんで\nいっしょに たたかうわ
+@@ {FD 06}: What, it’s only {FD 01}?\nGramps isn’t around.
+{FD 06}『なんだ {FD 01}か\nじいさんなら いないぜ
+@@ So, you’re here. I’m Brock.\nI’m Pewter’s Gym Leader.\pMy rock-hard willpower is evident\neven in my Pokémon.\pMy Pokémon are all rock hard, and\nhave true-grit determination.\pThat’s right - my Pokémon are all\nthe rock type!\pFuhaha! You’re going to challenge\nme knowing that you’ll lose?\pThat’s the trainer’s honor that\ncompels you to challenge me.\pFine, then!\nShow me your best!
+きたか！ おれは タケシ\nニビジムの ジムリーダーだ\pおれの かたい いしは\nポケモンにも あらわれている\pおれの ポケモンは みんな いしの\nように かたく こんじょうが ある\pそうだ！ おれの ポケモンは\nみんな いわタイプ なのさ！\pフハハ！ まけると わかっていて\nおれに ちょうせん するのか？\pそれも トレーナーの ほこりが\nそうさせるんだろうな\pよし わかった！\nきみの ちからを みせてくれ！
+@@ Hi, you’re a new face!\pOnly those trainers who have a\npolicy about Pokémon can turn pro.\pWhat is your approach when you\ncatch and train Pokémon?\pMy policy is an all-out offensive\nwith water-type Pokémon!
+やあ みない かおだね！\pポケモンに たいする ポリシーを\nもつ トレーナーだけが プロに なれる\pきみは ポケモンを つかまえて\nそだてるとき どう かんがえてる？\pぼくの ポリシーは みずタイプでの\nぜんりょく こうげき だよ！
+@@ I recently moved to this town.\pI hear that Mr. Fuji’s not from\nthese parts originally, either.
+さいきん この まちに ひっこして きたの\pフジろうじんも もともと この\nあたりの ひとじゃないって きいたわ
+@@ Won’t you admire my Pikachu’s\nadorable tail?
+わたしの ピカチュウの かわいい\nしっぽ みてくれない？
+@@ I’m thirsty!\nI want {FC 01 04}{FC 03 05}something to drink{FC 1D}!\p{FC 06 01}Give her a drink?
+のど かわいた！\n{FC 01 04}{FC 03 05}なにか のみもの{FC 1D}が ほしい！\p{FC 06 01}のみものを あげますか？
+@@ This is Celadon Game Corner.
+ここは タマムシ ゲームコーナー
+@@ Pinball: Meowth
+ピンボール: ニャース
+@@ Dropspin
+ドロップスピン
+@@ Blackjack
+ブラックジャック
+@@ Hello…\nLovely weather, isn’t it?\lIt’s so pleasant…\p…Oh, dear…\nI must have dozed off. Welcome.\pMy name is Erika.\nI am the leader of Celadon gym.\pI am a student of the art of\nflower arranging.\pMy Pokémon are solely of the\ngrass type.\p…Oh, I’m sorry, I had no idea that\nyou wished to challenge me.\pVery well, but I shall not lose.{FC 0B 2A 02}
+こんにちは…\nいい おてんきですね\lとても ここちよくて…\p…あら いけない…\nつい うとうとしてしまいました\pわたくしは エリカ\nタマムシジムの リーダーです\pわたくし いけばなを\nたしなんで おります\pわたくしの ポケモンは\nくさタイプ だけですの\p…まあ ごめんなさい ちょうせんしに\nいらしたとは しりませんでした\pよろしいですわ でも まけません{FC 0B 2A 02}
+@@ Don’t they have any pennants\npromoting the Safari Zone?\pHow about some paper lanterns?\nAren’t there even any calendars?
+サファリゾーンを せんでんする\nペナントは ないのか？\pちょうちんは どうだ？\nカレンダーも ないのか？
+@@ Hah!\pI am Blaine, the red-hot leader\nof Cinnabar gym!\pMy fiery Pokémon are all rough\nand ready with intense heat!\pThey incinerate all challengers!\pHah!\nYou better have burn heal!
+うおーっ！\pわしは グレンジムの\nもえる リーダー カツラ！\pわしの ほのおポケモンは\nはげしい ねつで あばれまわる！\pちょうせんしゃは みな もえつきる！\pうおーっ！\nやけどなおしは もってきたか！
+@@ Hwaa!\nMy Annihilape never stops raging!\pIts fury grows with every blow.\nWatch and learn!
+ハーッ！\nおれの コノヨザルは いかりが とまらねえ！\pいちげき ごとに いかりが ふくらむ\nよく みてな！
+@@ Okay, set six Poké balls in my\nbelt…\pYeah, that’ll do it. At most, you\ncan have six Pokémon with you.
+よし ベルトに モンスターボールを\n6こ セットして…\pうん これで いい てもちに\nできる ポケモンは 6ぴき までだ
+@@ Let’s see what the binoculars have\nto show…\pWhat a breathtaking view!
+そうがんきょうで なにが\nみえるかな…\pなんて すばらしい ながめ！
+@@ No pedestrians are allowed on\ncycling road!
+サイクリングロードは\nあるいて とおれません！
+@@ Lorelei: There’s something weighing\nheavily on my mind.\pIf anything were to happen on\nthe island where I was born…\pI wouldn’t know about it if I were\nin the Pokémon League.\pI wonder if that would make me\nirresponsible to my home…
+カンナ『きに かかる ことが あるの\pもし わたしの うまれた しまで\nなにか あったら…\pポケモンリーグに いたら\nわたしには わからないわ\pそれって ふるさとに たいして\nむせきにん なのかしら…
+@@ Dance, dance!\nChansey dance!\pYou join in, too!\nDance, dance!
+おどれ おどれ！\nラッキーの おどり！\pきみも いっしょに！\nおどれ おどれ！
+@@ I’m the day-care man.\pI help take care of the precious\nPokémon of trainers.\pIf you’d like me to raise your\nPokémon, have a word with my wife.
+わしは そだてやの じいさんじゃ\pトレーナーの だいじな ポケモンを\nあずかって そだてて おるんじゃ\pポケモンを そだててほしければ\nばあさんに はなしかけて くれ
+@@ {FD 01} found one {FD 03}!
+{FD 01}は {FD 03}を みつけた！
+@@  warm milk down Cycling\nroad in 3 minutes.
+-
+@@ Mew!
+ミュウ！
+@@ Atcho!
+ハクション！
+@@ Welcome to the Pokémon League.\pI am Lorelei of the Elite Four.\pNo one can best me when it comes\nto icy Pokémon.\pFreezing moves are powerful.\pYour Pokémon will be at my mercy\nwhen they are frozen solid.\pHahaha!\nAre you ready?
+ポケモンリーグへ ようこそ！\pわたしは してんのうの カンナ\pこおりポケモンを つかわせたら\nわたしの みぎに でるものは いない\pこおらせる わざは きょうりょくよ\pカチカチに こおった ポケモンは\nもう わたしの おもうがまま\pフフフ…\nじゅんびは いいかしら？
+@@ Give…Me…\nBlood…
+ち… を…\nよこせ…
+@@ A heavy iron gate blocks the\npassage.\pIt seems to be linked to a lever\nsomewhere inside this cave.
+おもい てつの もんが\nゆくてを ふさいでいる\pこの どうくつの どこかにある\nレバーと つながっている ようだ
+@@ I’m curious, how do you raise your\nPokémon?
+ねえ きみは どうやって\nポケモンを そだてて いるの？
+@@ Hey, there!\nHow’s it going?\pWhat am I doing here, you ask?\nWhy, I’m prospecting for gold!\pWhen I strike it rich, I’m buying\na house in Kanto.
+やあ！\nげんきかい？\pここで なにを してるかって？\nきんを さがして いるのさ！\pおおもうけ したら\nカントーに いえを かうんだ
+@@ I sell BERRIES that come in on\nthe ships from far-off lands.\pHow may I serve you?
+とおい くにから ふねで とどいた\nきのみを うって います\pなにに なさいますか？
+@@ Hi!\nI work at a Pokémon mart.\pIt’s part of a convenient chain\nselling all sorts of items.\pPlease, visit us in Viridian City.\pI know, I’ll give you a sample.\nHere you go!
+やあ！\nぼくは フレンドリィショップの てんいん\pなんでも そろう べんりな\nチェーンてん なんだ\pトキワシティの おみせにも\nぜひ きてね！\pそうだ おためしに\nこれを あげるよ！
+@@ POKéMON DAY CARE\nLet us raise your POKéMON!
+ポケモン あずかりや\nあなたの ポケモン そだてます！
+@@ I trained in the caves of\nMt. Silver for a whole year.\pThe higher you go, the colder\nit gets. And the stronger the\lPokémon become!
+シロガネやまの どうくつで\nまる 1ねん しゅぎょう したんだ\pうえに いくほど さむくなる\nそして ポケモンも\lつよく なっていくんだ！
+@@ Amber Town\nThe serene amber village
+アンバータウン\nしずかな こはくの さと
+@@ The Miltank up at the farm give\nthe best milk in Kanto!\pMy Pokémon always perk right up\nafter drinking Moomoo Milk.
+ぼくじょうの ミルタンクの ミルクは\nカントーで いちばんさ！\pぼくの ポケモンは モーモーミルクを\nのむと すぐに げんきに なるんだ
+@@ I came all the way out here to\nfind rare Pokémon in the grass.\pDidn’t catch any yet, though!
+めずらしい ポケモンを さがしに\nくさむらまで はるばる きたんだ\pでも まだ 1ぴきも つかまえてない！
+@@ Brave {FC 01 06}{FC 03 07}+Atk{FC 01 02}{FC 03 03}/{FC 01 04}{FC 03 05}-Spe
+ゆうかん {FC 01 06}{FC 03 07}+こうげき{FC 01 02}{FC 03 03}/{FC 01 04}{FC 03 05}-すばやさ
+@@ Hasty {FC 01 06}{FC 03 07}+Spe{FC 01 02}{FC 03 03}/{FC 01 04}{FC 03 05}-Def
+せっかち {FC 01 06}{FC 03 07}+すばやさ{FC 01 02}{FC 03 03}/{FC 01 04}{FC 03 05}-ぼうぎょ
+@@ Rash {FC 01 06}{FC 03 07}+SpA{FC 01 02}{FC 03 03}/{FC 01 04}{FC 03 05}-SpD
+うっかりや {FC 01 06}{FC 03 07}+とくこう{FC 01 02}{FC 03 03}/{FC 01 04}{FC 03 05}-とくぼう
+@@ Oh, my… You look like a kind\nTrainer who cares for Pokémon.\pI was given this Pokémon Egg by a\ntraveler, you see.\pA Grass, Fire, or Water Pokémon\nshould hatch from it, I’m told.\pPlease, will you take this Egg\nand raise it?
+あら… あなた ポケモンを\nだいじにする やさしい トレーナーね\pじつは たびの ひとから\nポケモンの タマゴを もらったの\pくさか ほのおか みずの ポケモンが\nうまれるって きいたわ\pおねがい この タマゴを\nもらって そだてて くれない？
+@@ I like that cap you have.\nMaybe I should wear one, too…
+その ぼうし いいね！\nぼくも かぶろう かな…
+@@ With these hands, I will create\nmy victory!
+この てで しょうりを\nつかみとって みせる！
+@@ …Huh?\pI was envisioning my house, but\nthis is where I teleport?
+…あれ？\pいえを おもいうかべたのに\nテレポートしたら ここ？
+@@  a part of my strategy!
+ も さくせんの うち！
+@@ My conditioning’s in top form!
+ちょうしは さいこうだ！
+@@ Oh!\nA challenger…\pUm… Welcome to Viridian gym.\nMy name is Yellow.\pI grew up in Viridian Forest,\njust north of this city.\pThe bug Pokémon there taught me\neverything I know.\pThey may look small and weak…\nBut together, they’re strong!\pI don’t really like fighting.\nBut I won’t lose, either!{FC 0B 2A 02}
+あっ！\nちょうせんしゃ…\pえっと… トキワジムへ ようこそ\nわたしは イエロー\pこの まちの きたにある\nトキワのもりで そだったの\pそこの むしポケモンたちが\nなんでも おしえて くれたんだ\pちいさくて よわそう だけど…\nみんな いっしょなら つよいよ！\pたたかうのは すきじゃない\nでも まけないよ！{FC 0B 2A 02}
+@@ Only skilled trainers can collect\nPokémon badges.\pI see you have at least one.\pEvery badge comes from a different\nGym, did you know?
+ポケモンバッジを あつめられるのは\nうでの いい トレーナーだけ\pきみも すくなくとも\n1こは もってるね\pバッジは ジムごとに\nちがうって しってた？
+@@ Hi!\nWelcome to our bike shop.\pHave we got just the bike for\nyou!
+いらっしゃい！\nじてんしゃやへ ようこそ！\pきみに ぴったりの じてんしゃが\nあるよ！
+@@ Those horrible rockets!\nThey deserve no mercy!\pThat poor Cubone’s mother…\pIt was killed trying to escape from\nTeam Rocket.
+ひどい ロケットだん！\nゆるせない！\pあの カラカラの おかあさん…\pロケットだんから にげようとして\nころされて しまったの
+@@ I just adore my Seel!\nIt’s so lovable!\pIt squeals, “kyuuuh,” when I\nhug it!
+わたしの パウワウ だいすき！\nとっても かわいいの！\pぎゅっと すると\n「きゅうう」って なくのよ！
+@@ Game freak meeting room
+ゲームフリーク かいぎしつ
+@@ Test your reactions for 500 Coins?\nWatch the cues and earn an item!
+コイン 500まいで はんのう テスト？\nあいずを みて どうぐを ゲット！
+@@ Pinball: Seel
+ピンボール: パウワウ
+@@ Derby
+ダービー
+@@ Voltorb Flip
+ビリリダマ めくり
+@@ Go ahead! Laugh!\nI’m flat-out busted!\pNo more slots for me!\nI’m going straight!\pHere!\nI won’t be needing this anymore!
+さあ わらえ！\nすっからかんだ！\pもう スロットは やめだ！\nまじめに いきる！\pほら！\nこれは もう いらない！
+@@ Koga: Fwahahaha!\pA mere child like you dares to\nchallenge me?\pThe very idea makes me shiver\nwith mirth!\pVery well, I shall show you true\nterror as a ninja master.\pPoison brings steady doom.\nSleep renders foes helpless.\pDespair to the creeping horror of\npoison-type Pokémon!
+キョウ『ファファファ！\pおまえの ような こどもが\nせっしゃに いどむ とは！\pかんがえた だけで\nわらいで ふるえるわ！\pよかろう にんじゃの おそろしさ\nとくと みせて くれよう！\pどくは じわじわと しを まねき\nねむりは てきを むりょくに する\pどくポケモンの おそろしさに\nぜつぼう するがよい！
+@@ No rush!\nI’ll be here.
+いそがんでも いい\nわしは ここに おるからの
+@@ I had a vision of your arrival.\pI have had psychic powers since\nI was a child.\pIt started when a spoon I\ncarelessly tossed, bent.\pI dislike battling, but if you wish,\nI will show you my powers!
+あなたが くることは みえていました\pわたしは こどもの ころから\nちょうのうりょくが あるのです\pなげた スプーンが\nまがった ことが はじまりでした\pたたかいは すきでは ないけれど\nのぞむなら ちからを みせましょう！
+@@ Heading into Mt. Moon?\nTake this rope with you.\pIt’s seen me through more caves\nthan I can count!
+おつきみやまへ いくのかい？\nこの ロープを もっていきな\pかぞえきれない どうくつで\nたすけて くれた ロープさ！
+@@ I’m the fishing guru’s younger\nbrother.\pI simply looove fishing!\nI can’t bear to go without.\pTell me, do you like to fish?
+わしは つりの めいじんの おとうと\pつりが だーいすき なんじゃ！\nつりなしでは いられん！\pところで きみは つりは すきかね？
+@@ West of here lie Route 28 and\nMt. Silver.\pThe wild Pokémon there are fierce.\nOnly the Pokémon League Champion\lmay pass.
+この にしには 28ばんどうろと\nシロガネやまが ある\pやせいの ポケモンは とても つよい\nポケモンリーグ チャンピオンしか\lとおれないんだ
+@@ We’ve had a great and powerful\ntrainer grow up on this island.\pI bet even you’d know her.\nIt’s Lorelei of the Elite Four!\pWhen Lorelei was just a tyke,\nI taught her about Pokémon.
+この しまで すごい トレーナーが\nそだったんだよ\pきみも しってる はずさ\nしてんのうの カンナだよ！\pカンナが ちいさい ころ\nポケモンの ことを おしえたのは わしさ
+@@ Bingo!\nThe card key opened the door!
+ピンポーン！\nカードキーで ドアが ひらいた！
+@@ Someone’s voice rang out,\n“don’t run away!”
+「にげるな！」と だれかの\nこえが ひびいた
+@@ Hello there, trainer!\nYou’ve got a wonderful smile, there.\pI have a hobby--collecting the profiles\nof Pokémon trainers.
+やあ トレーナー！\nすてきな えがおだね\pわたしの しゅみは トレーナーの\nじこしょうかいを あつめること なんだ
+@@ E-M-BUBBLE
+E-M-バブル
+@@ Waiter, I would like a cherry pie,\nplease!
+ウェイターさん！\nチェリーパイを ください！
+@@ President: Oh, dear boy!\nThank you for saving Silph.\pI will never forget you saved us in\nour moment of peril.\pI have to thank you in some way.\pBecause I am rich, I can give you\nanything.\pHere, maybe this will do.
+しゃちょう『おお きみ！\nシルフを すくって くれて ありがとう！\pききの ときに たすけて くれた ことは\nけっして わすれないよ\pなにか おれいを しなくては\pわたしは おかねもち だから\nなんでも あげられるぞ\pさあ これで どうかな
+@@ Urrg… Awaa…\nHuhu… Graa…
+ウゥ… アワァ…\nフフ… グラァ…
+@@ Mr. Fuji:…Heh? You came to save\nme?\pThank you. But, I came here of my\nown free will.\pI came to calm the spirit of\nCubone’s mother.\pI think Marowak’s spirit has\nfinally left us.\pI must thank you for your kind\nconcern.\pFollow me to my home, Pokémon\nhouse, at the foot of this tower.
+フジろうじん『…ほ？ わしを\nたすけに きて くれたのか？\pありがとう だが わしは\nじぶんの いしで ここへ きたのじゃ\pカラカラの ははおやの\nたましいを しずめる ために な\pガラガラの たましいも\nようやく てんに のぼったようじゃ\pしんぱい して くれて\nほんとうに ありがとう\pこの とうの ふもとに ある\nわしの いえ ポケモンハウスへ\lついて きなさい
+@@ Laaapras!
+ラァァプラァ！
+@@ Aiyeeeeeh!\pI thought this was an ancient ruin.\nBut it’s teeming with ghosts!
+ひぃぃぃぃっ！\pふるい いせきだと おもってたのに\nゆうれいが うじゃうじゃ いる！
+@@ Oak: Hey! Wait!\nDon’t go out!
+オーキド『おーい！ まて！\nそとに でるんじゃない！
+@@ Psst! Hey, you!\nYeah, you, the Trainer!\pWant your Pokémon to get\nmuscles like my Gurdurr?\pX items, the real stuff!\nOne dose and BAM!
+おい！ そこの きみ！\nそう きみだよ トレーナーさん！\pきみの ポケモンも ドテッコツ みたいに\nムキムキに したくないか？\pプラスパワー とかの ほんものだぜ！\nいっぱつで ドカン！
+@@ Win, lose, or draw!
+かっても まけても ひきわけても！
+@@ Victory Road gate -\nPokémon League
+チャンピオンロード ゲート -\nポケモンリーグ
+@@ I came out here to get away from\nthe bustle of the cities.\pEven in autumn, the peak of\nMt. Silver stays white with snow.\pThey say only the strongest\ntrainers ever reach the summit.
+まちの さわがしさから はなれたくて\nここまで きたんだ\pあきでも シロガネやまの\nいただきは ゆきで まっしろさ\pいただきまで たどりつけるのは\nいちばん つよい トレーナーだけ らしい
+@@ Miltank: Moooo!
+ミルタンク『モーーー！
+@@ That Pokémaniac Bill used to live\nin this house right here!\pHe moved down to the cape on\nRoute 25 to work on his PC system.
+あの ポケモンマニアの マサキは\nむかし この いえに すんでたんだ！\p25ばんどうろの みさきに ひっこして\nパソコンの システムを つくってるよ
+@@ I’ve been studying Pokémon Natures\nfor years.\pBring me a {FC 01 04}{FC 03 05}Heart Scale{FC 1D}, and\nI can change your Pokémon’s Nature.
+わたしは なんねんも ポケモンの\nせいかくを けんきゅう しているの\p{FC 01 04}{FC 03 05}ハートのウロコ{FC 1D}を もってくれば\nポケモンの せいかくを かえてあげる
+@@ Lax {FC 01 06}{FC 03 07}+Def{FC 01 02}{FC 03 03}/{FC 01 04}{FC 03 05}-SpD
+のうてんき {FC 01 06}{FC 03 07}+ぼう{FC 01 02}{FC 03 03}/{FC 01 04}{FC 03 05}-とくぼう
+@@ Mild {FC 01 06}{FC 03 07}+SpA{FC 01 02}{FC 03 03}/{FC 01 04}{FC 03 05}-Def
+おっとり {FC 01 06}{FC 03 07}+とくこう{FC 01 02}{FC 03 03}/{FC 01 04}{FC 03 05}-ぼう
+@@ Gentle {FC 01 06}{FC 03 07}+SpD{FC 01 02}{FC 03 03}/{FC 01 04}{FC 03 05}-Def
+おとなしい {FC 01 06}{FC 03 07}+とくぼう{FC 01 02}{FC 03 03}/{FC 01 04}{FC 03 05}-ぼう
+@@ Welcome to the Nugget Bridge!\pDefeat all five trainers on this\nbridge, then come talk to me for\la fabulous prize!
+ゴールデンボールブリッジへ ようこそ！\pこの はしの トレーナー 5にんを\nたおしてから はなしかけてくれたら\lすてきな しょうひんを あげるよ！
+@@ The salty tang of the sea…\nIt tickles my heart.
+うみの しおの かおり…\nむねが くすぐったく なるね
+@@ I’m the eldest of the bird\nbrothers.\pThe best thing about birds…\nIt has to be the beak.
+ぼくは とりポケモン きょうだいの\nいちばん うえ\pとりの いちばん いい ところ…\nそれは くちばし だね
+@@ Kyahaha!\nI’ll flick you away effortlessly!
+キャハハ！\nかるく はじきとばして あげる！
+@@ If you treat your Pokémon with\nkindness, they’ll understand.
+やさしく せっすれば\nポケモンも わかって くれるよ
+@@ Mom: …Right.\nAll boys leave home someday.\lIt said so on TV.\pOh, yes. Prof. Oak, next door, was\nlooking for you.
+ママ『…そうね\nおとこのこは いつか いえを でるもの\lテレビでも そう いってたわ\pそうそう となりの オーキドはかせが\nあなたを さがしてたわよ
+@@ The secrets of space…\nThe mysteries of earth…\pThere are so many things about\nwhich we know so little.\pBut that should spur us to study\nharder, not toss in the towel.\pThe only thing you should toss…\pWell, how about seismic toss?\nShould I teach that to a Pokémon?
+うちゅうの ひみつ…\nちきゅうの なぞ…\pわたしたちが ほとんど しらない ことは\nたくさん あるのだ\pだが それこそ あきらめずに\nもっと べんきょうする りゆう なのだ\pなげだして いいのは…\pそうだ ちきゅうなげ なんて どうだ？\nポケモンに おしえて やろうか？
+@@ {FD 01} received TM109!
+{FD 01}は\nわざマシン109を もらった！
+@@ Ah, a young Trainer! Welcome.\pI collect colored shards from all\nover Kanto, you see.\pBring me five shards of one color,\nand I’ll part with a Pokémon Egg.\p{FC 01 04}{FC 03 05}Red Shards{FC 1D} hatch a Fire type,\n{FC 01 04}{FC 03 05}Blue Shards{FC 1D} a Water type,\pand {FC 01 04}{FC 03 05}Green Shards{FC 1D} a Grass type.\nAll of them first partners!
+おや わかい トレーナーだね！ ようこそ\pわしは カントー じゅうの\nいろつきの かけらを あつめていてね\pおなじ いろの かけらを 5こ もってきたら\nポケモンの タマゴと こうかん しよう\p{FC 01 04}{FC 03 05}あかいかけら{FC 1D}なら ほのおタイプ\n{FC 01 04}{FC 03 05}あおいかけら{FC 1D}なら みずタイプ\p{FC 01 04}{FC 03 05}みどりのかけら{FC 1D}なら くさタイプが\nうまれる！ どれも さいしょの あいぼうさ！
+@@ I’m the fishing guru!\pI simply looove fishing!\nI can’t bear to go without.\pTell me, do you like to fish?
+わしは つりの めいじん！\pつりが だいだい だいすき！\nつりを しないと たえられん！\pどうだ きみも つりは すきか？
+@@ Sorry! Nature Mints are sold to\ntrainers with {FC 01 04}{FC 03 05}three or more Badges{FC 1D}.
+ごめんなさい！ せいかくミントは\n{FC 01 04}{FC 03 05}バッジ 3こいじょう{FC 1D}の\lトレーナーにしか うれないの
+@@ There is no room for this prize.\nYour Coins were returned.
+けいひんが もう もてません\nコインは おかえし しました
+@@ Roulette
+ルーレット
+@@ Pinball: Gengar
+ピンボール: ゲンガー
+@@ Block Stacker
+ブロック つみ
+@@ Reaction Game
+はんのう ゲーム
+@@ Good luck!
+がんばって！
+@@ I’m the fishing guru’s older\nbrother.\pMy good rod is for seasoned\nanglers only!\pCome back with\n{FC 01 04}{FC 03 05}three Gym badges{FC 1D}.
+わしは つりの めいじんの あにじゃ\pわしの いいつりざおは\nうでの いい つりびと せんよう！\p{FC 01 04}{FC 03 05}ジムバッジを 3こ{FC 1D}\nもってから また きなさい
+@@ Grunt!\pI am the karate master!\nI am the leader here!\pYou wish to challenge us?\nExpect no mercy!\pFwaaa!
+おっす！\pわしが カラテの だいおう！\nここの リーダーだ！\pわしらに いどむ つもりか？\nようしゃは せんぞ！\pチェストー！
+@@ Once a Pokémon learns flash, you\ncan get through Rock Tunnel.
+ポケモンが フラッシュを おぼえたら\nイワヤマトンネルを とおれるよ
+@@ I’m a Pikachu maniac.\nI love dressing them in costumes.\pI’m also looking for\n{FC 01 04}{FC 03 05}Yellow Shards{FC 1D}.\pBring me five {FC 01 04}{FC 03 05}Yellow Shards{FC 1D}.\pIf you do that for me, I’ll give\nyou one of my costumed Pikachu.
+わたしは ピカチュウ マニア\nピカチュウに コスプレさせるのが すき\pそれに {FC 01 04}{FC 03 05}きいろいかけら{FC 1D}も\nさがしてるの\p{FC 01 04}{FC 03 05}きいろいかけら{FC 1D}を\n5こ もってきて\pそうしたら コスプレした\nピカチュウを 1ぴき あげるわ
+@@ Oh, dear.\nYou’ve found my secret retreat.\pPlease don’t tell anyone I’m here.\nI’ll make it up to you with this!
+あらあら\nわたしの かくれがを みつけたのね\pここに いることは ないしょに してね\nかわりに これを あげるから！
+@@ Ready?\nBoing!\pWe’re having a body slam match\nto see who wimps out first.\pIf you were to join us, you’d be\nsquashed like a bug, though…\pHow about I teach body slam to\na Pokémon of yours instead?
+いいか？\nボヨーン！\pだれが さきに まいるか\nのしかかり しょうぶ してるんだ\pきみが まざったら\nむしみたいに つぶれちゃうけどね…\pかわりに きみの ポケモンに\nのしかかりを おしえて あげようか？
+@@ Hera, hera, Heracross!\nBig and shiny, it’s the bug boss!\lLove it, need it, Heracross!
+ヘラ ヘラ ヘラクロス！\nでかくて ぴかぴか むしの ボス！\lだいすき ほしいぞ ヘラクロス！
+@@ It’s a Pokémon printer!\pIt can put a print of your Pokémon\non the back of your trainer card.\pIt costs only ¥50.\nWould you like to try it?
+ポケモンプリンターだ！\pトレーナーカードの うらに\nポケモンの えを いんさつ できる\pたったの 50円！\nためして みる？
+@@ Welcome!\pHow may I serve you?
+いらっしゃいませ！\pなにに なさいますか？
+@@ It’s an Apricorn tree.
+ぼんぐりの きだ
