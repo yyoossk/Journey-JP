@@ -106,7 +106,9 @@ def main():
         s = J[t]
         if not looks_text(s):
             continue
-        if not starts_text(d, t):           # 別の文章の途中（ポインタに見えるだけのデータ）
+        # 文章の始まりかどうかは romscan.find_refs で調べ済み。
+        # ただし前のバイトが文字なら、文の途中をたまたま指しているだけ
+        if 0xA1 <= d[t - 1] <= 0xEE:       # 前が文字（単語の途中）
             continue
         k = nk(s)
         if len(k) >= 15 and k not in us and k not in fr_maps and k not in other and k in em_all:

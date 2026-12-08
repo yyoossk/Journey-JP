@@ -19,6 +19,9 @@ Thank you, {FD 01}!\nSincerely, thank you!\lYou’ve made my dream a reality!
 @@ 047F8D1
 Oak: Ah, welcome!\pTell me, how is your Pokédex\ncoming along?\pWahaha!\pActually, I know how it is, but I\nlove seeing it anyway!\pLet’s see…
 
+@@ 04A13F8
+Would you like to save the game?
+
 @@ 04A1419
 There is already a saved file.\nIs it okay to overwrite it?
 
@@ -207,6 +210,9 @@ Awarded for 50\nstraight wins at\nthe battle tower.
 
 @@ 04B6D39
 A ball cushion.\nPlace it on a mat\nor a desk.
+
+@@ 04B702E
+No special ability.
 
 @@ 04B70E2
 {FD 10} endured the hit!
@@ -693,7 +699,4 @@ was too sweet!
 
 @@ 04F8C8E
 {FD 10} transformed into the {FD 00} type!
-
-@@ 04F8CAF
-There’s no PP left for this move!\p
 

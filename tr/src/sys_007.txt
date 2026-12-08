@@ -301,8 +301,17 @@ Battle{FC 13 38}bag\nPokémon{FC 13 38}run
 @@ 0C2C664
 What will\nWally do?
 
+@@ 0C2C6C4
+This move can’t be used.\nIts effect is in development.
+
 @@ 0C464C8
 Battle tourney
+
+@@ 0C485C4
+Are these three Pokémon OK?
+
+@@ 0C485EC
+Quit swapping?
 
 @@ 0C48651
    Rent
@@ -316,11 +325,17 @@ Can’t select same {PKMN}.
 @@ 0C486C4
 Rechoose
 
+@@ 0C4874C
+Same {PKMN} in party already.
+
 @@ 0C48768
 Select Pokémon to accept.
 
 @@ 0C48954
 Rental Pokémon
+
+@@ 0C48AB8
+Select Pokémon to swap.
 
 @@ 0C48AD0
 Pokémon swap
@@ -334,8 +349,17 @@ Select the second Pokémon.
 @@ 0C48F70
 Select the first Pokémon.
 
+@@ 0C686A0
+Enigma
+
+@@ 0C6881C
+Would you like to record your battle\non your frontier pass?
+
 @@ 0C68858
 {FD 23}’s battle result was recorded\non the frontier pass.
+
+@@ 0C68ACC
+You are challenged by {FD 20} and {FD 21}!
 
 @@ 0C68B00
 You are challenged by {FD 20}!
@@ -460,6 +484,9 @@ Mind
 @@ 0CA0D18
 1, {FC 08 0F}2, and{FC 08 0F}… {FC 08 0F}… {FC 08 0F}… {FC 08 0F}{FC 10 38 00}Poof!\p{FD 02} forgot how to\nuse {FD 03}.\pAnd…{FC 09}
 
+@@ 0CAB650
+Announcing the results!
+
 @@ 0CAB668
 The preliminary results!
 
@@ -489,6 +516,12 @@ Coolness contest
 
 @@ 0CB0DFC
        Darryl
+
+@@ 0CB78DC
+Not defined!!!
+
+@@ 0CE5A04
+Place it here?
 
 @@ 0CE5A14
 It can’t be placed here.
@@ -555,6 +588,9 @@ Put out the selected decoration item.
 
 @@ 0CEC498
 Put away
+
+@@ 0CEEFD4
+This {FD 02} will be discarded.\nIs that okay?
 
 @@ 0CEF000
 This decoration is in use.\nIt can’t be thrown away.
@@ -822,31 +858,4 @@ Your Pokémon is looking around\nrestlessly for something.
 
 @@ 0E1B7A4
 {FD 02} is feeling an unusual\npresence…
-
-@@ 0E1B7C8
-{FD 02} is scared and snuggled\nup to you!
-
-@@ 0E1B7F0
-{FD 02} sensed something strange\nand was surprised!
-
-@@ 0E1B84C
-{FD 02} is walking along\ncautiously.
-
-@@ 0E1B86C
-{FD 02} is in danger of falling\nover.
-
-@@ 0E1B890
-{FD 02} is wobbling and seems\nabout to fall over.
-
-@@ 0E1B8C0
-{FD 02} feels refreshed.
-
-@@ 0E1B8D4
-Sniff sniff, something smells really\ngood!
-
-@@ 0E1B900
-Your Pokémon was surprised that you\nsuddenly spoke to it!
-
-@@ 0E1B93C
-{FD 02} suddenly turned around!
 

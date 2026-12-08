@@ -1,3 +1,6 @@
+@@ 0412695
+Hm…\nYou need five {FC 01 04}{FC 03 05}{FD 02}{FC 1D}.
+
 @@ 04126B3
 Oh, your party is full.\pCome back after you store a\nPokémon in a PC.
 

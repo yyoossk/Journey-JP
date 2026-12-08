@@ -1237,6 +1237,9 @@ No… I lost out!
 @@ 0A38D30
                                                                                                                                                                               AÎ ARB…R{FC}
 
+@@ 0B5CBE8
+Debugger
+
 @@ 0C2C6C0
 ÂÁ  This move can’t be used.\nIts effect is in development.
 
@@ -1248,6 +1251,9 @@ No… I lost out!
 
 @@ 0CB0000
                                                                                             ÈÀPoochy
+
+@@ 0CB19A0
+Close recipe book
 
 @@ 0CB19B4
 No recipes

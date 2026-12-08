@@ -454,9 +454,6 @@ One…{FC 08 0A}Two…{FC 08 0A}And…{FC 08 0A}{FC 08 14}{FC 10 38 00}Ta-da!\p
 @@ 04B255F
 Can avoid being startled\nby others.
 
-@@ 04B702E
-No special ability.
-
 @@ 04B70F6
 It started to snow!
 

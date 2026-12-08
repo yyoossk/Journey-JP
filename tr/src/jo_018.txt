@@ -40,6 +40,9 @@ Land
 @@ 0D152A8
     AIR BISCUIT
 
+@@ 0D159F0
+to scan
+
 @@ 0D159F8
 its loot.
 

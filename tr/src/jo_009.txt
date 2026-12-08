@@ -1,3 +1,9 @@
+@@ 04E47ED
+Finely seasoned curry.\nSets Ability to Wonder\nGuard for a day.
+
+@@ 04E4B3E
+Heals the user by\nup to half of its\nfull HP.
+
 @@ 04E5076
 Strikes, then swaps\nthe user out.
 
@@ -738,7 +744,4 @@ Yeah!\nI got a big bite this time!\pWant to see what I reeled in?
 
 @@ 04F71F9
 It really does evolve with a Moon\nStone! The journal was right!
-
-@@ 04F7239
-I’m still an artist, not a fighter.\nBut that was good material!
 

@@ -94,6 +94,9 @@ Oh…\nI lost…\pI could feel it the whole time.\nYour Pokémon really trust yo
 @@ 040D0B8
 Pokémon have feelings, too.\nJust like people do.\pIf you listen to them, they will\nalways answer you.\pUm… That’s what the forest\ntaught me, anyway.
 
+@@ 040D100
+they will\nalways answer you.\pUm… That’s what the forest\ntaught me, anyway.
+
 @@ 040D14B
 I hope the Forest Badge reminds\nyou to listen to your Pokémon.\pIf you ever want a rematch, um…\nI’ll be right here.\pWith all eight badges, you can\nchallenge the Pokémon League.
 
@@ -312,7 +315,4 @@ Five {FC 01 04}{FC 03 05}{FD 02}{FC 1D} for one Egg.\nIs that a deal?
 
 @@ 0412640
 I can’t say what will hatch\nfrom it.\pRaise it with care, and it will\nserve you well!
-
-@@ 0412695
-Hm…\nYou need five {FC 01 04}{FC 03 05}{FD 02}{FC 1D}.
 

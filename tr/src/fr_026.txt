@@ -1,17 +1,257 @@
+@@ 10F4938
+Is this trade okay?
+
+@@ 1138F44
+{FD 03} will be\nsent to {FD 02}.
+
+@@ 1138F5C
+Bye-bye, {FD 03}!
+
+@@ 1138FE8
+{FD 02} sent over {FD 04}.
+
+@@ 1138FFC
+Take good care of {FD 04}!
+
+@@ 1139134
+{FD 02}’s trainer card
+
+@@ 11392F8
+Name: 
+
+@@ 113931C
+NAME
+
+@@ 1139350
+Waiting for the other trainer to\nfinish reading your trainer card.
+
+@@ 1139418
+Pokémon trades
+
+@@ 1139448
+Union trades & battles
+
+@@ 1139540
+Link battles
+
+@@ 119B9B0
+{FD 03} contacted you for\n{FD 02}. Accept?
+
+@@ 119B9D4
+{FD 03} contacted you.\nWill you share {FD 02}?
+
+@@ 119B9FC
+{FD 03} contacted you.\nAdd to the members?
+
+@@ 119BBC0
+{FD 02}! Awaiting link!\nPress start when everyone’s ready.
+
+@@ 119BBF8
+{FD 02}! Awaiting\ncommunication from another player.
+
+@@ 119BC30
+An “OK” was sent\nto {FD 02}.
+
+@@ 119BC48
+{FD 02}!\nAre these members OK?
+
+@@ 119BC64
+Cancel {FD 02} mode\nwith these members?
+
+@@ 119BC88
+The {FD 02} mode with\nthese members will be canceled.{FC 08 3C}
+
+@@ 119BD60
+Awaiting {FD 02}’s response…
+
+@@ 119BD78
+{FD 02} has been asked to register\nyou as a member. Please wait.
+
+@@ 119BDB4
+{FD 02} sent back an “OK”!
+
+@@ 119BDCC
+{FD 02} ok’d your registration as\na member.
+
+@@ 119BDF4
+{FD 02}!\nAwaiting other members!
+
+@@ 119BE10
+Quit being a member?
+
+@@ 119BE90
+{FD 02} replied, “no…”\p
+
+@@ 119BECC
+The other trainer(s) is/are not\nready yet.\p
+
+@@ 119BEF8
+You can’t transmit with a trainer\nwho is too far away.\p
+
+@@ 119C0D4
+Please choose the trainer who is\nsharing wonder news.
+
+@@ 119C10C
+Please choose the trainer who is\nsharing wonder cards.
+
+@@ 119C144
+Dodrio berry-picking!\nPlease choose the leader.
+
+@@ 119C174
+Berry crush!\nPlease choose the leader.
+
+@@ 119C19C
+Jump with mini Pokémon!\nPlease choose the leader.
+
+@@ 119C1D0
+Please choose the trainer to\ntrade with.
+
+@@ 119C1FC
+Please choose the leader\nfor a multi battle.
+
+@@ 119C22C
+Please choose a trainer for\na double battle.
+
+@@ 119C25C
+Please choose a trainer for\na single battle.
+
+@@ 119C28C
+There is a member who can no\nlonger remain available.\p
+
+@@ 119C2C4
+The other trainer doesn’t appear\nto be available now…\p
+
+@@ 119C3A0
+Berry-picking
+
+@@ 119C3D4
+Wonder news
+
+@@ 119C3E0
+Wonder cards
+
+@@ 119C43C
+5-Player\nmode
+
+@@ 119C44C
+3-Player\nmode
+
+@@ 119C45C
+4-Player\nmode
+
+@@ 119C46C
+2 players\nneeded.
+
+@@ 119C480
+3 players\nneeded.
+
+@@ 119C494
+2-Player\nmode
+
+@@ 119FB24
+                        {F7}  joined the chat!
+
+@@ 119FB3C
+{F7}  joined the chat!
+
+@@ 119FB50
+{F7}  left the chat.
+
+@@ 119FB64
+The link with your friend has been\ndropped…
+
+@@ 119FB90
+Please start over from the beginning.
+
+@@ 119FBB8
+Searching for a wireless\ncommunication system. Wait...
+
+@@ 119FBF0
+Awaiting a response from the\nwireless communication system.
+
+@@ 119FC2C
+The wireless communication\nsystem link has been established.
+
+@@ 119FC6C
+The wireless communication\nsystem link has been dropped…
+
+@@ 119FCA8
+The wireless communication\nsystem search has been canceled.
+
+@@ 119FCEC
+Please choose a trainer.
+
+@@ 119FD30
+There is an offer to trade your\nregistered egg.\lWill you accept this trade offer?
+
+@@ 119FD84
+The other trainer challenges you\nto battle.\pWill you accept the battle\nchallenge?
+
+@@ 119FDD8
+The other trainer invites you\nto chat.\pWill you accept the chat\ninvitation?
+
+@@ 119FE24
+There is an offer to trade your\nregistered Lv. {F7}  {F7}À\pIn exchange for a\nLv. {F7}Á {F7}Â.\pWill you accept this trade\noffer?
+
+@@ 119FE98
+The other trainer showed\nyou their trainer card.\pWould you like to show your\ntrainer card?
+
+@@ 119FEF4
+The chat has been dropped.\p
+
+@@ 119FF10
+Egg trade
+
+@@ 119FFA8
+……\nThe trainer appears to be busy…\p
+
+@@ 119FFCC
+Whoops! Sorry, but I have to do\nsomething else.\lAnother time, okay?\p
+
+@@ 11A0014
+The chat was ended.\p
+
+@@ 11A002C
+Cancel the registration of your\negg?
+
+@@ 11A0080
+Registration has been canceled.\p
+
 @@ 11A00A4
 Please choose the type of Pokémon\nthat you would like in the trade.\n
 
 @@ 11A00EC
 The trade has been canceled.\p
 
+@@ 11A012C
+Awaiting {FD 02}’s response about\nthe trade…
+
+@@ 11A0214
+Your trade offer was rejected.\p
+
+@@ 11A0254
+For a battle, you need two\nPokémon that are below Lv. 30.\p
+
 @@ 11A0290
 You declined the offer.\p
+
+@@ 11A0300
+Cancel the registration of your\nLv. {FD 03} {FD 02}?
+
+@@ 11A034C
+Which of your party Pokémon will\nyou offer in trade?\p
+
+@@ 11A03A4
+Registration has been completed.\p
 
 @@ 11A03C8
 The registration has been canceled.\p
 
 @@ 11A03F0
 {FD 02} checked the\ntrading board.\p
+
+@@ 11A0454
+Would you like to ask {FD 02} to\nmake a trade?
 
 @@ 11A0480
 You don’t have a {FD 03}-type\nPokémon that {FD 02} wants.\p
@@ -207,6 +447,9 @@ No cards appear to be shared \nright now.
 
 @@ 11A17E8
 {FD 02} replied, “no…”
+
+@@ 11A19A4
+This trading board is used for\noffering a Pokémon for a trade.\pAll you need to do is register a\nPokémon for a trade.\pAnother trainer may offer a party\nPokémon in return for the trade.\pWe hope you will register Pokémon\nand trade them with many, many\lother trainers.\pWould you like to register one of\nyour Pokémon?
 
 @@ 11A1AE0
 Welcome to the trading board.\pYou may register your Pokémon\nand offer it up for a trade.\pWould you like to register one of\nyour Pokémon?

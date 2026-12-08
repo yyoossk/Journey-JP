@@ -1,3 +1,6 @@
+@@ 04F8CAF
+There’s no PP left for this move!\p
+
 @@ 04F8D47
 {FD 00} grew to Lv. {FD 01}!{FC 0A}\p
 
@@ -2775,7 +2778,4 @@ Which one will you take?
 
 @@ 0510AB1
 Put this item in the bag?
-
-@@ 0510AD4
-Was it worried about you?
 

@@ -586,6 +586,9 @@ Traps the foe in a cage of\nelectricity for 4 or 5 turns.
 @@ 04C0406
 A ghost’s curse or a\nstat-shifting move.
 
+@@ 04C1A40
+according to reports. But for some reason\nits droppings have never been found.
+
 @@ 04C1B9D
 Bites with cold-\ncloaked fangs. May\nfreeze or flinch.
 
@@ -648,13 +651,4 @@ Swings the tail like\na crashing wave.
 
 @@ 04C44E1
 Forces the body to grow and\nraises attack and Sp. Atk.
-
-@@ 04C46E5
-Rains embers on all foes.\nMay inflict a burn.
-
-@@ 04C4ADF
-Shiny Hunter
-
-@@ 04C4BE4
-Bites with charged\nfangs. May paralyze\nor flinch.
 

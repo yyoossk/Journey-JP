@@ -1,3 +1,12 @@
+@@ 04C46E5
+Rains embers on all foes.\nMay inflict a burn.
+
+@@ 04C4ADF
+Shiny Hunter
+
+@@ 04C4BE4
+Bites with charged\nfangs. May paralyze\nor flinch.
+
 @@ 04C51C3
 Curry Master
 
@@ -645,10 +654,4 @@ Nurse Joy Fan
 
 @@ 04E45F6
 Bone Curries
-
-@@ 04E47ED
-Finely seasoned curry.\nSets Ability to Wonder\nGuard for a day.
-
-@@ 04E4B3E
-Heals the user by\nup to half of its\nfull HP.
 

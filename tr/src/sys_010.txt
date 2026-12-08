@@ -1,3 +1,153 @@
+@@ 11EB5AC
+Water Pokémon to battle!
+
+@@ 11EB5C8
+I battle patiently.
+
+@@ 11EB5DC
+until I beat a Gym Leader.
+
+@@ 11EB5F8
+I’m going to keep working
+
+@@ 11EB62C
+I do what I can.
+
+@@ 11EB640
+style of battling.
+
+@@ 11EB654
+Being old, I have my own
+
+@@ 11EB670
+The fighting type.
+
+@@ 11EB684
+Attack while defending.
+
+@@ 11EB69C
+to the young yet!
+
+@@ 11EB6B0
+I’m not ready to give way
+
+@@ 11EB6CC
+The essence of fighting.
+
+@@ 11EB6E8
+I see through your moves!
+
+@@ 11EB704
+trust with your Pokémon.
+
+@@ 11EB720
+It’s important to build
+
+@@ 11EB738
+A Pokémon raised with love!
+
+@@ 11EB754
+I battle with love!
+
+@@ 11EB768
+supper, I battle too.
+
+@@ 11EB780
+While out shopping for
+
+@@ 11EB798
+I have no likes or dislikes.
+
+@@ 11EB7B8
+Go for it, my dears!
+
+@@ 11EB7D0
+students into Pokémon!
+
+@@ 11EB7E8
+We’re senior and junior
+
+@@ 11EB800
+Pokémon that we both like.
+
+@@ 11EB81C
+We talk it over first.
+
+@@ 11EB834
+researcher in the future.
+
+@@ 11EB850
+I want to be a Pokémon
+
+@@ 11EB868
+Any smart Pokémon!
+
+@@ 11EB87C
+My knowledge rules!
+
+@@ 11EB890
+money if I ace a test.
+
+@@ 11EB8A8
+My daddy gives me spending
+
+@@ 11EB8C4
+I love any kind of Pokémon!
+
+@@ 11EB8E0
+I use my head to battle.
+
+@@ 11EB8FC
+every day. It’s imported.
+
+@@ 11EB918
+We enjoy a spot of tea
+
+@@ 11EB930
+Pokémon of distinction.
+
+@@ 11EB948
+Calm and collected.
+
+@@ 11EB95C
+using telepathy.
+
+@@ 11EB970
+When we spoke, I was really
+
+@@ 11EB98C
+Pokémon of many mysteries.
+
+@@ 11EB9A8
+Battle at full power.
+
+@@ 11EB9C0
+what you’re thinking!
+
+@@ 11EB9D8
+I can see through exactly
+
+@@ 11EB9F4
+Ones with weird powers.
+
+@@ 11EBA0C
+Daze and confuse!
+
+@@ 11EBA20
+day to catch bug Pokémon.
+
+@@ 11EBA3C
+I go into the forest every
+
+@@ 11EBA58
+Bug Pokémon are cool.
+
+@@ 11EBA84
+devotedly raised Pokémon.
+
+@@ 11EBAA0
+Married 50 years, we’ve
+
 @@ 11EBAB8
 We’ve had them for years.
 
@@ -268,11 +418,17 @@ Fragrant grass Pokémon.
 @@ 11EC354
 Becalm fighting emotions.
 
+@@ 11F8B30
+{F8 0A}Evos  {F8 00}Check  {F8 04}Forms
+
 @@ 11F8BDC
 {FD 02} mega evolves with {FD 03}
 
 @@ 11F8BF4
 {FD 02} evolves from {FD 03}
+
+@@ 11F9470
+{FD 02} has no alternate forms.
 
 @@ 11F948C
 {FD 02} has no evolution.

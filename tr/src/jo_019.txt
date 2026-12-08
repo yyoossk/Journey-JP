@@ -1,3 +1,6 @@
+@@ 0F00EC8
+Oh, no!\nThe POKéMON got away…{FC 09}
+
 @@ 0F00EE8
 Use {F8 0B} to keep the POKéMON\ninside the fishing bar!
 
@@ -40,8 +43,17 @@ Whew!\nThat was close!
 @@ 0F04BF4
                                                                                                                                                                                      Vii {FD}
 
+@@ 0F4ECE8
+in a row: {FD 02}
+
 @@ 0F4ED18
 NEW POKéMON : {FD 02}%
+
+@@ 0F4ED68
+battle room results
+
+@@ 0F4EF68
+results
 
 @@ 0F4F324
 Your current\nbet is ¥0.
@@ -66,6 +78,12 @@ Your current\nbet is ¥{FD 02}.
 
 @@ 0F4F3A0
 BLACKJACK!
+
+@@ 0F5A54C
+You got {FD 02}!
+
+@@ 0F60A80
+{FD 01} received {FD 04} {FD 03}\nand ¥{FD 02}!
 
 @@ 0F60A9C
 {FD 01} received {FD 03}\nand ¥{FD 02}!
@@ -100,8 +118,23 @@ Clue
 @@ 0F81314
  ÀÁ Move closer to your link partner(s).\nAvoid obstacles between partners.
 
+@@ 0FB8048
+special move
+
+@@ 0FB8E48
+a new card anyway?
+
+@@ 0FB8FC8
+thrown away.
+
 @@ 0FBC414
 abcdef .ghijkl ,mnopqrs tuvwxyz ABCDEF .GHIJKL ,MNOPQRS TUVWXYZ 01234   56789   !?♂♀/-  …“”‘’   zi
+
+@@ 0FE9270
+{FD 02}\nwas thrown away.
+
+@@ 104B628
+mon jump records
 
 @@ 10542B4
 Reward
@@ -117,6 +150,9 @@ Close the Quest Menu and return to your journey.
 
 @@ 10544A0
 Return to the quest list.
+
+@@ 10544E4
+done yet.
 
 @@ 1054503
  Rumors
@@ -145,11 +181,17 @@ TOO SLOW!\n+0
 @@ 105E464
 PERFECT!\nBONUS ROUND!
 
+@@ 105F328
+REACTION TEST!\n\nA BUTTON = GO\nB BUTTON = STOP\n\nRespond before time runs out.\n\nRapid response for extra points!\n\nPRESS A TO START
+
 @@ 1062300
     iiiiRRRR                        iii RRhÒ                                                                                                  :E  :
 
 @@ 1063CF8
             iiiiRRRR                        iii RRhÒ                                                                                                  :E  :
+
+@@ 106E954
+Oh, and we’ve just gotten some\nnew items in stock!
 
 @@ 10705EC
                    V  Vi  Vi  ii       i Viiiiiiiiiiiiiiiiiiiiii  iiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiii  iiiiiiiiiiiiiiiiiiiiiiiiiiii    i   iiÒ iiiiiiiiiiiiiiiiiiii                Ò   iÒ  iÒ  ii    ii  Vi  Vi   V                iiiiiiiiiiiiiiiiiiii Vii   i    iiiiiiiiiiiiiiiiiiiiiiiiiiii  iiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiii  iiiiiiiiiiiiiiiiiiiiiiÒ i       ii  iÒ  iÒ  Ò                   
@@ -166,6 +208,9 @@ PERFECT!\nBONUS ROUND!
 @@ 1070708
     iiiiiiiiiiiiiiiiiiii Vii   i    iiiiiiiiiiiiiiiiiiiiiiiiiiii  iiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiii  iiiiiiiiiiiiiiiiiiiiiiÒ i       ii  iÒ  iÒ  Ò                   
 
+@@ 1078A28
+Throw away {FD 03} {FD 02}?
+
 @@ 1078A3C
 This item cannot be used\nfor crafting.
 
@@ -174,6 +219,12 @@ Place how many\n{FD 02}?
 
 @@ 1079140
 Inverse
+
+@@ 107A1A8
+to hold.{FC 09}
+
+@@ 107A204
+How many do you want to use?
 
 @@ 107A8A4
 {FD 02} cannot learn\n{FD 03}.{FC 09}
@@ -192,6 +243,9 @@ Boxes
 
 @@ 107AD50
 NO USE
+
+@@ 107BB90
+message will be lost. Okay?
 
 @@ 107F8BC
 View Stats
@@ -298,6 +352,9 @@ FüFgFgFg                FgFgFrF\lF
 @@ 1083748
             FgFgFrF\lF
 
+@@ 1138E68
+Alolan 
+
 @@ 1138E70
 Galarian 
 
@@ -330,6 +387,15 @@ Kanto Dex
 
 @@ 1144CF4
      zzzl\n
+
+@@ 119BCAC
+be canceled.{FC 08 3C}
+
+@@ 11A0128
+Ñ & Awaiting {FD 02}’s response about\nthe trade…
+
+@@ 11A0428
+offer{FC 13 C6}Lv.
 
 @@ 11A419C
 The wild {FD 04} dropped\n{FD 03}!

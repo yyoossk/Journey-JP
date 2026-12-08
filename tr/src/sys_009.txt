@@ -1,3 +1,111 @@
+@@ 1051144
+Pokémon event
+
+@@ 1051154
+Participation ribbon
+
+@@ 105116C
+Pokémon tournament
+
+@@ 1051180
+Advance cup
+
+@@ 10511B4
+Pokémon battle cup
+
+@@ 10511C8
+2005 Global cup
+
+@@ 10511D8
+2005 National tourney
+
+@@ 10511F0
+2005 Regional tourney
+
+@@ 1051208
+2004 Global cup
+
+@@ 1051218
+2004 National tourney
+
+@@ 105122E
+  2004 Regional tourney
+
+@@ 1051230
+2004 Regional tourney
+
+@@ 1051248
+Semifinalist ribbon
+
+@@ 105125C
+Runner-up ribbon
+
+@@ 1051270
+2003 Global cup
+
+@@ 1051280
+2003 National tourney
+
+@@ 1051298
+Champion ribbon
+
+@@ 10512A8
+2003 Regional tourney
+
+@@ 10512C0
+being a hard worker.
+
+@@ 10512EB
+ as a super sketch model.
+
+@@ 10512EC
+as a super sketch model.
+
+@@ 1051308
+Ribbon for being chosen
+
+@@ 1051320
+at the battle tower.
+
+@@ 1051338
+For clearing open level
+
+@@ 1051368
+For clearing Lv50
+
+@@ 105137C
+Tough contest
+
+@@ 105138C
+Smart contest
+
+@@ 105139C
+Cute contest
+
+@@ 10513BC
+Master rank winner!
+
+@@ 10513D0
+Hyper rank winner!
+
+@@ 10513E4
+Super rank winner!
+
+@@ 10513F8
+Normal rank winner!
+
+@@ 105140C
+Cool contest
+
+@@ 105141C
+Of fame member ribbon
+
+@@ 1051434
+Champion-beating, hall
+
+@@ 105E3B0
+Mixing records…
+
 @@ 105E4A4
 Record mixing completed.\nThank you for waiting.
 
@@ -61,11 +169,23 @@ Registry
 @@ 10683C4
 Pack up
 
+@@ 10699E0
+{FC 01 04}Error! {FC 01 02}Flash memory not detected!\n\nIf playing on an emulator, set your\nsave type setting to\nflash 1mb/128k and reload the rom.\n\nIf playing on hardware, your cart\ndoes not have a working flash chip.
+
+@@ 106BDA4
+The registered data was deleted.{FC 09}
+
 @@ 106BDC8
 Can I help you with anything else?
 
 @@ 106BDEC
 Is there anything else I can help\nyou with?
+
+@@ 106BEB4
+’s base
+
+@@ 106C030
+There is no registry.{FC 09}
 
 @@ 106C0E8
 Del regist.
@@ -75,6 +195,9 @@ Is it okay to delete {FD 02}\nfrom the registry?
 
 @@ 106C120
 Sold out
+
+@@ 106EBC4
+I’m sorry, but that item is sold out.{FC 09}
 
 @@ 106EC0C
 You wanted {FD 02}?\nThat’ll be ¥{FD 03}. Will that be okay?
@@ -100,8 +223,20 @@ Thanks!\nI’ll send it to your PC at home.
 @@ 106ED9C
 The space for {FD 02} is full.{FC 09}
 
+@@ 1074CF0
+Battle Pyramid\n{FD 02}
+
+@@ 1076A28
+Prof. Birch is in trouble!\nRelease a Pokémon and rescue him!
+
 @@ 107893C
 Turned over the {FD 03}\nand received ¥{FD 02}.
+
+@@ 1078968
+Here you go!\nThank you very much.
+
+@@ 10789CC
+There’s nothing to sort!
 
 @@ 1078A78
 Important items can’t be\nstored in the PC!
@@ -121,11 +256,20 @@ Deposit how many\n{FD 02}?
 @@ 107A058
 {FD 02}’s ability became\n{FD 03}!{FC 09}
 
+@@ 107A0B8
+The bag is full. The Pokémon’s\nitem could not be removed.{FC 09}
+
 @@ 107A640
 Return to the waiting room?
 
 @@ 107A670
 Cancel the challenge?
+
+@@ 107A6EC
+It might affect {FD 02}’s stats.\nAre you sure you want to use it?{FC 09}
+
+@@ 107A734
+{FD 02}’s base points\nwere all reset to zero!{FC 09}
 
 @@ 107A760
 {FD 02} turned friendly.\nThe base {FD 03} fell!{FC 09}
@@ -202,6 +346,9 @@ Pokémon can’t be the same.
 @@ 107C30C
 No Pokémon for battle!
 
+@@ 107C740
+Your party is full!
+
 @@ 107C754
 There is just one Pokémon with you.
 
@@ -214,6 +361,9 @@ Rename
 @@ 1081824
 Hideout
 
+@@ 11332AC
+Dots
+
 @@ 113916C
 W/{FC 01 04}{FC 03 05}{FD 02}{FC 01 02}{FC 03 03}  straight/{FC 01 04}{FC 03 05}{FD 03}
 
@@ -222,9 +372,6 @@ Won contests w/friends
 
 @@ 11394A4
 Steps
-
-@@ 119BC88
-The {FD 02} mode with\nthese members will be canceled.{FC 08 3C}
 
 @@ 119BEA4
 The other trainer appears\nunavailable…\p
@@ -268,15 +415,6 @@ Battle Tower open level
 @@ 119C4A4
 1 player\nneeded.
 
-@@ 119FBB8
-Searching for a wireless\ncommunication system. Wait...
-
-@@ 119FC2C
-The wireless communication\nsystem link has been established.
-
-@@ 119FFCC
-Whoops! Sorry, but I have to do\nsomething else.\lAnother time, okay?\p
-
 @@ 11A0A2C
 I’m just showing my trainer card\nas my way of greeting.\p
 
@@ -313,11 +451,20 @@ If you want to do something with\nme, just give me a shout!\p
 @@ 11A1764
 Hiya! Is there something that you\nwanted to do?
 
+@@ 11A1CD8
+Peekaboo!
+
+@@ 11A1D58
+It won’t eat anymore…
+
 @@ 11A1F4C
 was enhanced!
 
 @@ 11A1F5C
 Nothing changed!
+
+@@ 11AB310
+Ferry
 
 @@ 11AB440
 the opposing
@@ -837,154 +984,4 @@ catch a huge Pokémon!
 
 @@ 11EB590
 I’m the world’s only guy to
-
-@@ 11EB5AC
-Water Pokémon to battle!
-
-@@ 11EB5C8
-I battle patiently.
-
-@@ 11EB5DC
-until I beat a Gym Leader.
-
-@@ 11EB5F8
-I’m going to keep working
-
-@@ 11EB62C
-I do what I can.
-
-@@ 11EB640
-style of battling.
-
-@@ 11EB654
-Being old, I have my own
-
-@@ 11EB670
-The fighting type.
-
-@@ 11EB684
-Attack while defending.
-
-@@ 11EB69C
-to the young yet!
-
-@@ 11EB6B0
-I’m not ready to give way
-
-@@ 11EB6CC
-The essence of fighting.
-
-@@ 11EB6E8
-I see through your moves!
-
-@@ 11EB704
-trust with your Pokémon.
-
-@@ 11EB720
-It’s important to build
-
-@@ 11EB738
-A Pokémon raised with love!
-
-@@ 11EB754
-I battle with love!
-
-@@ 11EB768
-supper, I battle too.
-
-@@ 11EB780
-While out shopping for
-
-@@ 11EB798
-I have no likes or dislikes.
-
-@@ 11EB7B8
-Go for it, my dears!
-
-@@ 11EB7D0
-students into Pokémon!
-
-@@ 11EB7E8
-We’re senior and junior
-
-@@ 11EB800
-Pokémon that we both like.
-
-@@ 11EB81C
-We talk it over first.
-
-@@ 11EB834
-researcher in the future.
-
-@@ 11EB850
-I want to be a Pokémon
-
-@@ 11EB868
-Any smart Pokémon!
-
-@@ 11EB87C
-My knowledge rules!
-
-@@ 11EB890
-money if I ace a test.
-
-@@ 11EB8A8
-My daddy gives me spending
-
-@@ 11EB8C4
-I love any kind of Pokémon!
-
-@@ 11EB8E0
-I use my head to battle.
-
-@@ 11EB8FC
-every day. It’s imported.
-
-@@ 11EB918
-We enjoy a spot of tea
-
-@@ 11EB930
-Pokémon of distinction.
-
-@@ 11EB948
-Calm and collected.
-
-@@ 11EB95C
-using telepathy.
-
-@@ 11EB970
-When we spoke, I was really
-
-@@ 11EB98C
-Pokémon of many mysteries.
-
-@@ 11EB9A8
-Battle at full power.
-
-@@ 11EB9C0
-what you’re thinking!
-
-@@ 11EB9D8
-I can see through exactly
-
-@@ 11EB9F4
-Ones with weird powers.
-
-@@ 11EBA0C
-Daze and confuse!
-
-@@ 11EBA20
-day to catch bug Pokémon.
-
-@@ 11EBA3C
-I go into the forest every
-
-@@ 11EBA58
-Bug Pokémon are cool.
-
-@@ 11EBA84
-devotedly raised Pokémon.
-
-@@ 11EBAA0
-Married 50 years, we’ve
 

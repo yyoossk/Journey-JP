@@ -1,3 +1,30 @@
+@@ 0E1B7C8
+{FD 02} is scared and snuggled\nup to you!
+
+@@ 0E1B7F0
+{FD 02} sensed something strange\nand was surprised!
+
+@@ 0E1B84C
+{FD 02} is walking along\ncautiously.
+
+@@ 0E1B86C
+{FD 02} is in danger of falling\nover.
+
+@@ 0E1B890
+{FD 02} is wobbling and seems\nabout to fall over.
+
+@@ 0E1B8C0
+{FD 02} feels refreshed.
+
+@@ 0E1B8D4
+Sniff sniff, something smells really\ngood!
+
+@@ 0E1B900
+Your Pokémon was surprised that you\nsuddenly spoke to it!
+
+@@ 0E1B93C
+{FD 02} suddenly turned around!
+
 @@ 0E1B958
 {FD 02} suddenly turned around\nand started barking!
 
@@ -352,6 +379,15 @@ Your Pokémon is staring intently at\nthe mountain peak.
 @@ 0E1CA24
 {FD 02} is staring straight at\nthe Pokémon League.
 
+@@ 0EEA91C
+{FD 02} survived the poisoning.\nThe poison faded away!\p
+
+@@ 0EF00C4
+Wallace
+
+@@ 0EF0174
+Samplecode
+
 @@ 0EF0194
 {FD 01} scurried back home, to regroup\nand reconsider the battle strategy…\p
 
@@ -402,6 +438,9 @@ Battle Palace
 
 @@ 0EF0550
 Battle Dome
+
+@@ 0F00E24
+        Oh! A bite!
 
 @@ 0F00E2C
 Oh! A bite!
@@ -462,6 +501,9 @@ Check trainer card.
 
 @@ 0F303C4
 Check Battle Frontier map.
+
+@@ 0F4ECD4
+Win streak: {FD 02}
 
 @@ 0F4ECE4
 Kos in a row: {FD 02}
@@ -532,6 +574,9 @@ Clear streak: {FD 03}
 @@ 0F57DA4
 {FD 02} multi
 
+@@ 0F605EC
+Booted up an HM.
+
 @@ 0F60600
 Booted up a TM.
 
@@ -543,6 +588,9 @@ The EXP. share has been turned off.{FC 09}
 
 @@ 0F606A0
 The EXP. share has been turned on.{FC 09}
+
+@@ 0F6086C
+Dad’s advice…\n{FD 01}, there’s a time and place for\leverything!{FC 09}
 
 @@ 0F608D4
 It contained\n{FD 02}.\pTeach {FD 02}\nto a Pokémon?
@@ -561,6 +609,9 @@ Seen
 
 @@ 0F81EA8
 Mystery events can’t be used while\nthe wireless adapter is attached.
+
+@@ 0F82008
+The save file has been erased\ndue to corruption or damage.
 
 @@ 0F821D0
 Pyramid floor 7
@@ -583,8 +634,8 @@ Pyramid floor 2
 @@ 0F82230
 Pyramid floor 1
 
-@@ 0FB8378
-Obtained a {FD 03} berry!\nDad has it at Petalburg gym.
+@@ 0FB8334
+Teach which {FD 04} to\n{FD 02}?
 
 @@ 0FB8488
 The in-game clock adjustment system\nis now useable.
@@ -622,6 +673,9 @@ Withdrew {FD 03}\n{FD 02}.
 @@ 0FDA470
 Is it okay to\nthrow away {FD 03}\n{FD 02}?
 
+@@ 0FDA498
+That’s much too\nimportant to toss\nout!
+
 @@ 0FDA4C0
 Move the\n{FD 02}\nwhere?
 
@@ -646,6 +700,12 @@ The {FD 02}\nwas thrown away.
 @@ 0FE92B4
 {FD 02} disdainfully ate the\n{FD 03}.{FC 09}
 
+@@ 0FE9494
+????? Pokémon
+
+@@ 0FED130
+Search completed.
+
 @@ 0FED144
 No matching Pokémon were found.
 
@@ -657,6 +717,9 @@ Size compared to
 
 @@ 0FED428
 Search for Pokémon based on\nselected parameters.
+
+@@ 0FED4DC
+Cry of
 
 @@ 0FEDE70
 {F8 0A} Evening
@@ -684,6 +747,9 @@ Return to the Pokédex.
 
 @@ 0FF3AD8
 Switch Pokédex listings.
+
+@@ 104B208
+Marco
 
 @@ 104B310
 In party
@@ -771,112 +837,4 @@ Difficulty-clearing
 
 @@ 1051130
 Pokémon festival
-
-@@ 1051144
-Pokémon event
-
-@@ 1051154
-Participation ribbon
-
-@@ 105116C
-Pokémon tournament
-
-@@ 1051180
-Advance cup
-
-@@ 10511B4
-Pokémon battle cup
-
-@@ 10511C8
-2005 Global cup
-
-@@ 10511D8
-2005 National tourney
-
-@@ 10511F0
-2005 Regional tourney
-
-@@ 1051208
-2004 Global cup
-
-@@ 1051218
-2004 National tourney
-
-@@ 105122E
-  2004 Regional tourney
-
-@@ 1051230
-2004 Regional tourney
-
-@@ 1051248
-Semifinalist ribbon
-
-@@ 105125C
-Runner-up ribbon
-
-@@ 1051270
-2003 Global cup
-
-@@ 1051280
-2003 National tourney
-
-@@ 1051298
-Champion ribbon
-
-@@ 10512A8
-2003 Regional tourney
-
-@@ 10512C0
-being a hard worker.
-
-@@ 10512EB
- as a super sketch model.
-
-@@ 10512EC
-as a super sketch model.
-
-@@ 1051308
-Ribbon for being chosen
-
-@@ 1051320
-at the battle tower.
-
-@@ 1051338
-For clearing open level
-
-@@ 1051368
-For clearing Lv50
-
-@@ 105137C
-Tough contest
-
-@@ 105138C
-Smart contest
-
-@@ 105139C
-Cute contest
-
-@@ 10513BC
-Master rank winner!
-
-@@ 10513D0
-Hyper rank winner!
-
-@@ 10513E4
-Super rank winner!
-
-@@ 10513F8
-Normal rank winner!
-
-@@ 105140C
-Cool contest
-
-@@ 105141C
-Of fame member ribbon
-
-@@ 1051434
-Champion-beating, hall
-
-@@ 105E3B0
-Mixing records…
 
