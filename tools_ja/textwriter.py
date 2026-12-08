@@ -34,22 +34,15 @@ class TextWriter:
                 if d[k - 1] in (2, 3) and d[k] not in (0xff, 0xfe) \
                         and d.find(struct.pack('<I', ROM_BASE + k)) >= 0:
                     reach.add(k)
+        # たどれる文章は、ROM のどこにあるポインタも（そろっていないものも）書きかえる
         for t in sorted(reach):
-            if t in self.refs:
-                continue
-            if t not in self.refs and d.find(struct.pack('<I', ROM_BASE + t), SCRIPT_LO, SCRIPT_HI) < 0:
-                # スクリプトの外（プログラムの表）からだけ指されている
-                ptr = struct.pack('<I', ROM_BASE + t)
-                i = d.find(ptr)
-                while i >= 0:
-                    self.refs[t].append(i)
-                    i = d.find(ptr, i + 1)
-                continue
             ptr = struct.pack('<I', ROM_BASE + t)
-            i = d.find(ptr, SCRIPT_LO, SCRIPT_HI)
+            have = set(self.refs.get(t, []))
+            i = d.find(ptr)
             while i >= 0:
-                self.refs[t].append(i)
-                i = d.find(ptr, i + 1, SCRIPT_HI)
+                if i not in have:
+                    self.refs[t].append(i)
+                i = d.find(ptr, i + 1)
         self.starts = sorted(self.refs)
 
     def strings(self, minlen=1):

@@ -1072,3 +1072,29 @@ E-M-バブル
 いらっしゃいませ！\pなにに なさいますか？
 @@ It’s an Apricorn tree.
 ぼんぐりの きだ
+@@ This is Mauville Game Corner.
+ここは キンセツ ゲームコーナー
+@@ It appears to need a {FC 01 04}{FC 03 05}key{FC 1D}.
+{FC 01 04}{FC 03 05}かぎ{FC 1D}が ひつようらしい
+@@ When you’re up on a rocky mountain\nlike this, rockslides are a threat.\pCan you imagine?\nBoulders tumbling down on you?\pThat’d be, like, waaaaaaaaaaah!\nTotal terror!\pYou don’t seem to be scared.\nWant to try using rock slide?
+こんな いわやまに いると\nらくせきが こわいんだよ\pそうぞう してみて！\nいわが ゴロゴロ おちてくるの\pもう うわあああああ！ って\nかんじで ほんとに こわい！\pきみは こわくなさそう だね\nいわなだれ つかって みる？
+@@ Daisy: Hi, {FD 01}!\pMy brother, {FD 06}, is out at\ngrandpa’s lab.
+ナナミ『あら {FD 01}！\pおとうとの {FD 06}なら\nおじいちゃんの けんきゅうじょよ
+@@ Super repel keeps weak Pokémon at\nbay…\pHmm, it’s a more powerful repel.
+シルバースプレーは よわい\nポケモンを よせつけない…\pふむ もっと つよい\nむしよけスプレー だね
+@@ Mega Stones are useless without\na Mega bracelet.\pCome back once a Gym Leader\ntrusts you with one!
+メガストーンは メガバングルが\nないと つかえないよ\pジムリーダーに メガバングルを\nまかされたら また おいで！
+@@ Sorry! This machine is only for\ntrainers with {FC 01 04}{FC 03 05}seven gym badges{FC 1D}.
+ごめんね！ この きかいは\n{FC 01 04}{FC 03 05}バッジ 7こ{FC 1D}の ひと せんよう
+@@ Tch-tch-tch!\nI’ll teach you a nifty move.\pTeach it to a Pokémon, and watch\nthe fun unfold!\pIt’s a move called metronome.\nDoes it strike your fancy?
+チッチッチッ！\nいい わざを おしえて あげる\pポケモンに おぼえさせたら\nおもしろい ことに なるよ！\pゆびをふる って わざ\nどう？ おぼえさせて みる？
+@@ Oh, you don’t have five\n{FC 01 04}{FC 03 05}{FD 02}{FC 1D}.\pCome back when you have five\n{FC 01 04}{FC 03 05}{FD 02}{FC 1D}.
+あら {FC 01 04}{FC 03 05}{FD 02}{FC 1D}が\n5こ ないみたい\p{FC 01 04}{FC 03 05}{FD 02}{FC 1D}を\n5こ もって また きてね
+@@ Lostelle: Hi, {FD 01}!\nYou’re always so cool!\pI’ll make lunch for you, too, one\nday, {FD 01}.
+マヨ『わー {FD 01}だ\nいっつも かっこいいねえ\pいつか {FD 01}にも\nおべんとう つくって あげるね
+@@ Selphy: Oh?\nDo I know you from somewhere?\pOh, but that doesn’t matter.\pI am exquisitely bored.\nPlease, hear my wish.
+アキホ『あら？\nどこかで おあいしたかしら？\pまあ どうでも いいですわ\pわたくし とっても たいくつなの\nおねがいを きいて くださる？
+@@ The fire has died down to ashes.\pIt needs {FC 01 04}{FC 03 05}Wood{FC 01 02}{FC 03 03} to burn again,\nbut you don’t have any.
+ひが きえて はいに なっている\pもう いちど もやすには\n{FC 01 04}{FC 03 05}まき{FC 01 02}{FC 03 03}が いるが もっていない
+@@ The spirit smiled and faded into\nthe dark.
+たましいは ほほえんで\nやみの なかへ きえていった
