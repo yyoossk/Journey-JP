@@ -233,6 +233,7 @@ def patch_inline_first_char(r, tw):
 # ポインタで直接指されていない文（メインメニューの項目など）。同じ場所に、英語より短い日本語を書く
 INPLACE = [
     (0xF8209C, 'Player', 'しゅじんこう'),
+    (0xF820A8, 'Pokédex', 'ずかん'),
     (0xF820B0, 'Time', 'じかん'),
     (0xF820B8, 'Badges', 'バッジ'),
     (0xF820C0, 'New Game', 'さいしょから'),
@@ -248,6 +249,18 @@ INPLACE = [
     (0xC486A8, 'Yes', 'はい'),
     (0xC486B0, 'No', 'いいえ', 3),
     (0xF8567C, 'Yes\\nNo', 'はい\\nいいえ'),     # はい／いいえの窓（gText_YesNo）
+    # 最初の町を選ぶ一覧（名前 16 バイト＋4 バイト）
+    (0xFBE970, 'Pallet Town', 'マサラタウン'),
+    (0xFBE984, 'Viridian City', 'トキワシティ'),
+    (0xFBE998, 'Pewter City', 'ニビシティ'),
+    (0xFBE9AC, 'Cerulean City', 'ハナダシティ'),
+    (0xFBE9C0, 'Amber Town', 'アンバータウン'),
+    (0xFBE9D4, 'Vermilion City', 'クチバシティ'),
+    (0xFBE9E8, 'Lavender Town', 'シオンタウン'),
+    (0xFBE9FC, 'Celadon City', 'タマムシシティ'),
+    (0xFBEA10, 'Fuchsia City', 'セキチクシティ'),
+    (0xFBEA24, 'Saffron City', 'ヤマブキシティ'),
+    (0xFBEA38, 'Cinnabar Island', 'グレンじま'),
 ]
 
 

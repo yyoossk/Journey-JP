@@ -74,7 +74,7 @@ def looks_text(s):
     if not words:
         # 「No」「On」のような短い1語（メニューの項目）
         return bool(re.fullmatch(r'\s*[A-Z][a-z]{1,2}[.!?]?\s*', t)) and t.strip() not in ('Ab', 'Cd')
-    if len(t.strip()) < 8 and not re.fullmatch(r"[A-Z]?[a-z’'.!?: -]+|[A-Z0-9 .’'!?:-]+", t.strip()):
+    if len(t.strip()) < 8 and not re.fullmatch(r"[A-Z]?[a-zé’'.!?: -]+|[A-Z0-9 .’'!?:-]+", t.strip()):
         return False
     return True
 

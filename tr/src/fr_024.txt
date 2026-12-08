@@ -172,6 +172,9 @@ Forgive
 @@ 0511483
 Gourmet
 
+@@ 051148B
+Pokénav
+
 @@ 0511493
 Wannabe
 
@@ -271,6 +274,9 @@ Flowers
 @@ 05115A3
 Becomes
 
+@@ 05115AB
+Pokémon
+
 @@ 05115B3
 Give me
 
@@ -369,6 +375,9 @@ Give up
 
 @@ 05116BB
 Version
+
+@@ 05116C3
+Pokédex
 
 @@ 0511713
 Lorelei
@@ -1410,10 +1419,4 @@ Your feeling at the battle’s start
 
 @@ 0D1CFF4
 At the battle’s start:
-
-@@ 0D1D00C
-is as shown. Okay?
-
-@@ 0D1D020
-Your profile
 
