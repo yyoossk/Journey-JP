@@ -1178,3 +1178,5 @@ E-M-バブル
 いまの じこしょうかいが\nきにいってるのね\pわかるわ いまの ままでも\nすてきな じこしょうかい だもの
 @@ I’m the day-care man.\pI help take care of the precious\nPokémon of trainers.\pIf you’d like me to raise your Pokémon,\nhave a word with my wife.
 わしは そだてやの じいさんじゃ\pトレーナーの だいじな\nポケモンを あずかっておる\pポケモンを そだてて ほしいなら\nばあさんに はなしかけて くれ
+@@ It’s soft, loamy soil.
+やわらかい つちだ
