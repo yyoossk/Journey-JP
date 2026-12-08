@@ -1,3 +1,12 @@
+@@ 1139448
+Union trades & battles
+
+@@ 1139540
+Link battles
+
+@@ 119B9B0
+{FD 03} contacted you for\n{FD 02}. Accept?
+
 @@ 119B9D4
 {FD 03} contacted you.\nWill you share {FD 02}?
 

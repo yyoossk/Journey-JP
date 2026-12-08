@@ -46,6 +46,40 @@ class Rom:
         self.put(off, assemble('ldr r3, [pc, #0]\nbx r3\n.word 0x%X' % (0x08000000 + stub + 1), off), expect)
 
 
+DEBUG_TP = """
+        ldrb r1, [r0, #4]
+        cmp r1, #1
+        bne 9f
+        ldr r3, =0x0203F000
+        ldr r1, [r3]
+        adds r1, #64
+        lsls r1, #21
+        lsrs r1, #21
+        str r1, [r3]
+        adds r3, r3, r1
+        adds r3, #64
+        mov r12, r0
+        movs r1, #0
+8:
+        ldr r2, [r0, r1]
+        str r2, [r3, r1]
+        adds r1, #4
+        cmp r1, #0x30
+        bne 8b
+        ldr r0, [r0]
+        subs r0, #8
+8:
+        ldrb r2, [r0]
+        strb r2, [r3, r1]
+        adds r0, #1
+        adds r1, #1
+        cmp r1, #0x40
+        bne 8b
+        mov r0, r12
+9:
+"""
+
+
 def patch_japanese_font(r):
     """文字を全部日本語フォントで表示する（HeartSoul-JP の text.c の変更と同じ）"""
     # RenderText（0x2B010C）の入口で TextPrinter の japanese（0x23 バイト目の bit5）を立てる
@@ -59,6 +93,7 @@ def patch_japanese_font(r):
         movs r1, #0x20
         orrs r2, r1
         strb r2, [r0, r3]
+''' + (DEBUG_TP if os.environ.get('DEBUG_TP') else '') + '''
         ldr r3, =RET
         bx r3
         .ltorg
@@ -71,6 +106,16 @@ def patch_japanese_font(r):
             r.put(f + 6, b'\x02\xe0', b'\x02\xd0')
     # GetStringWidth の isJapanese を 1 に（movs r3,#0 → movs r3,#1）
     r.put(0x2B255C, b'\x01\x23', b'\x00\x23')
+    # Journey が足した大きい英語フォント 14・15（体力ゲージの名前など）は日本語の字がないので、
+    # 描くときは FONT_SMALL（0）の日本語の字で描く（FontFunc の「movs r2,#14/15」→「movs r2,#0」）
+    r.put(0x2B0D14 + 12, b'\x00\x22', b'\x0e\x22')
+    r.put(0x2B0D38 + 12, b'\x00\x22', b'\x0f\x22')
+    # 16x16 の英語フォント 16（戦闘のコマンドなど）は FONT_NORMAL（1）の日本語の字で描く
+    r.put(0x2B0D5C + 12, b'\x01\x22', b'\x10\x22')
+    # 右寄せの空白 CHAR_SPACER（0x77）は日本語の字では「ラ」になるので 0x00（空白）にする
+    # （HeartSoul-JP の characters.h と同じ。数字の右寄せ・お金・StringFill などで文字として書くところだけ）
+    for a in (0x26E0C4, 0x2F754E, 0x2E6C46, 0x1CDFF6, 0x20CBE0, 0x20CBEE, 0x222C8A, 0xCC776, 0x2EB2A4, 0x2EB310):
+        r.put(a, b'\x00', b'\x77')
 
 
 def nk(s):
@@ -161,6 +206,12 @@ def load_tr():
                 if re.match(r'^[^『』{]{1,10}『', j) and j.endswith('』') and j.count('『') == 1:
                     j = j[:-1]
                 out[src[k]] = j
+    # 短くて取り出しから外れる文（tr/manual.txt）
+    lines = [l for l in open(os.path.join(ROOT, 'tr', 'manual.txt'), encoding='utf-8').read().split('\n')
+             if not l.startswith('#')]
+    for i, l in enumerate(lines):
+        if l.startswith('@@ '):
+            out.setdefault(l[3:], lines[i + 1])
     return out
 
 

@@ -484,6 +484,9 @@ Area 1\nwest: Center area
 @@ 03ED10E
 Trainer tips\pThe secret house is still ahead.
 
+@@ 03ED13C
+Area 2
+
 @@ 03ED143
 Trainer tips\pPokémon hide in tall grass.\pZigzag through grassy areas to\nflush them out.
 

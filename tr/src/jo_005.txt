@@ -247,6 +247,24 @@ How long would you like to\nstay by the fire?
 @@ 044C2EA
 {FD 01} watched the flames with\nthe team. {FD 02} hours went by…
 
+@@ 044C321
+4 hours
+
+@@ 044C329
+5 hours
+
+@@ 044C331
+6 hours
+
+@@ 044C339
+7 hours
+
+@@ 044C341
+8 hours
+
+@@ 044C349
+9 hours
+
 @@ 044C351
 10 hours
 

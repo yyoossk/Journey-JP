@@ -1,3 +1,12 @@
+@@ 0E1BF54
+{FD 02} seems unhappy somehow…
+
+@@ 0E1BF70
+{FD 02} is nervous.
+
+@@ 0E1BF80
+{FD 02} is trying very hard to\nkeep up with you…
+
 @@ 0E1BFAC
 {FD 02} seems to be about to\nfall over!
 
@@ -885,13 +894,4 @@ Thank you!\nI’ll send it to your home PC.
 
 @@ 106ED70
 Thanks!\nI’ll send it to your PC at home.
-
-@@ 106ED9C
-The space for {FD 02} is full.{FC 09}
-
-@@ 1074CF0
-Battle Pyramid\n{FD 02}
-
-@@ 1076A28
-Prof. Birch is in trouble!\nRelease a Pokémon and rescue him!
 

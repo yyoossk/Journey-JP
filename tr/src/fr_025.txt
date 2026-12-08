@@ -1,3 +1,9 @@
+@@ 0CDE380
+Programmers\n\n\n\n\n
+
+@@ 0CDE394
+\nTetsuya watanabe\n\nKoji nishino\n\nTakao unno\n
+
 @@ 0CDE3C4
 Program leader\n\nplanning leader\n\ngraphic design leader\n\n
 
@@ -876,13 +882,4 @@ Waiting for the other trainer to\nfinish reading your trainer card.
 
 @@ 1139418
 Pokémon trades
-
-@@ 1139448
-Union trades & battles
-
-@@ 1139540
-Link battles
-
-@@ 119B9B0
-{FD 03} contacted you for\n{FD 02}. Accept?
 

@@ -478,6 +478,12 @@ Scorched Slab
 @@ 050160A
 Venusaur doll{FC 13 58}256BP
 
+@@ 0501620
+20 pts
+
+@@ 0501629
+50 pts
+
 @@ 0501630
 Togepi doll{FC 13 5E}48BP
 
@@ -498,6 +504,9 @@ Softboiled{FC 13 4E}16BP
 
 @@ 05016C5
 Leftovers{FC 13 5E}48BP
+
+@@ 05016D6
+70 pts
 
 @@ 05016E7
 Endure{FC 13 4E}48BP
@@ -523,6 +532,12 @@ Choice band{FC 13 5E}64BP
 @@ 050178E
 King’s rock{FC 13 5E}64BP
 
+@@ 05017A1
+60 pts
+
+@@ 05017A8
+80 pts
+
 @@ 05017AF
 Zinc{FC 13 64}1BP
 
@@ -531,6 +546,9 @@ Snorlax doll{FC 13 58}128BP
 
 @@ 05017CF
 Chikorita doll{FC 13 5E}80BP
+
+@@ 05017E5
+10 pts
 
 @@ 05017FF
 Smoochum doll{FC 13 5E}32BP
@@ -546,6 +564,9 @@ Quick claw{FC 13 5E}48BP
 
 @@ 0501847
 Swift{FC 13 4E}24BP
+
+@@ 0501854
+90 pts
 
 @@ 050185B
 Clefairy doll{FC 13 5E}48BP
@@ -565,6 +586,9 @@ Body slam{FC 13 4E}48BP
 @@ 05018CB
 Kiss poster{FC 13 5E}16BP
 
+@@ 05018EB
+0 pts
+
 @@ 05018F1
 Mental herb{FC 13 5E}48BP
 
@@ -574,6 +598,9 @@ Fire punch{FC 13 4E}48BP
 @@ 0501916
 Blastoise doll{FC 13 58}256BP
 
+@@ 050192D
+30 pts
+
 @@ 0501934
 Iron{FC 13 64}1BP
 
@@ -582,6 +609,9 @@ Charizard doll{FC 13 58}256BP
 
 @@ 0501956
 Scope lens{FC 13 5E}64BP
+
+@@ 050197B
+40 pts
 
 @@ 0501982
 Pretty chair
@@ -1020,25 +1050,4 @@ Move items held by any Pokémon\nin a box or your party.
 
 @@ 0510985
 Organize the Pokémon in boxes and\nin your party.
-
-@@ 05109B6
-Store Pokémon in your party in boxes.
-
-@@ 0510B9D
-Select
-
-@@ 0510E4F
-Debug
-
-@@ 0510ED3
-defeat 
-
-@@ 0510EEB
-out of 
-
-@@ 0510EFB
-Not day
-
-@@ 0510F13
-Trading
 

@@ -1,3 +1,6 @@
+@@ 0505AFB
+Use the normal Pokémon Center\ndialogue and healing animation.
+
 @@ 0505B46
 Use {F8 02}/{F8 03} as directional buttons\non supported screens.
 
@@ -546,7 +549,4 @@ Better rod, better Pokémon.\nBut you’re still better.
 
 @@ 0508CBE
 Lost… In every sense!
-
-@@ 0508CD4
-Fine! My Nidoran didn’t want to\nbattle you anyway!
 

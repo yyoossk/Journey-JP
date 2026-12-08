@@ -1,3 +1,33 @@
+@@ 106ED9C
+The space for {FD 02} is full.{FC 09}
+
+@@ 1074CF0
+Battle Pyramid\n{FD 02}
+
+@@ 1074D9C
+Floor 7
+
+@@ 1074DA4
+Floor 6
+
+@@ 1074DAC
+Floor 5
+
+@@ 1074DB4
+Floor 4
+
+@@ 1074DBC
+Floor 3
+
+@@ 1074DC4
+Floor 2
+
+@@ 1074DCC
+Floor 1
+
+@@ 1076A28
+Prof. Birch is in trouble!\nRelease a Pokémon and rescue him!
+
 @@ 107893C
 Turned over the {FD 03}\nand received ¥{FD 02}.
 
@@ -1011,28 +1041,4 @@ I, being rich, sleep in a
 
 @@ 11EBE34
 I spent big money on it!
-
-@@ 11EBE50
-Strategy? Who needs it?
-
-@@ 11EBE68
-I seem to end up there.
-
-@@ 11EBE80
-I love the Safari Zone.
-
-@@ 11EBE98
-Cute, of course.
-
-@@ 11EBEAC
-I’ll lead you astray.
-
-@@ 11EBEC4
-the world on a luxury liner.
-
-@@ 11EBEE4
-I dream of cruising around
-
-@@ 11EBF00
-Mature water type.
 

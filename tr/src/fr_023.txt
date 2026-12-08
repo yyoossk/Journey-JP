@@ -955,6 +955,12 @@ Sister
 @@ 04FFF81
 Although
 
+@@ 04FFF8A
+Move 1
+
+@@ 04FFF91
+Move 2
+
 @@ 04FFF98
 Excess
 
@@ -2775,7 +2781,4 @@ That’s your last Pokémon!
 
 @@ 0510A5E
 Which one will you take?
-
-@@ 0510AB1
-Put this item in the bag?
 

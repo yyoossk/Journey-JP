@@ -1,8 +1,35 @@
+@@ 05109B6
+Store Pokémon in your party in boxes.
+
+@@ 0510B9D
+Select
+
+@@ 0510E4F
+Debug
+
+@@ 0510ED3
+defeat 
+
+@@ 0510EEB
+out of 
+
+@@ 0510EFB
+Not day
+
+@@ 0510F13
+Trading
+
 @@ 0510F1B
  in bag
 
 @@ 0510F23
 Evening
+
+@@ 05111C3
+Round 2
+
+@@ 05111CB
+Round 1
 
 @@ 0511223
 Power: 
@@ -12,6 +39,9 @@ Emerald
 
 @@ 051124B
 Confirm
+
+@@ 0511723
+100 pts
 
 @@ 051179B
 Tristan
@@ -1014,13 +1044,4 @@ Your Pokémon turned to face the\nother way, showing a defiant face.
 
 @@ 0E1BF34
 {FD 02} is making an unhappy\nface.
-
-@@ 0E1BF54
-{FD 02} seems unhappy somehow…
-
-@@ 0E1BF70
-{FD 02} is nervous.
-
-@@ 0E1BF80
-{FD 02} is trying very hard to\nkeep up with you…
 

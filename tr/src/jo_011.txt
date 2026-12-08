@@ -1,3 +1,15 @@
+@@ 04FF158
+MUS-RG-GYM
+
+@@ 04FF163
+MUS-RG-OBTAIN-KEY-ITEM
+
+@@ 04FF17A
+SE-M-SWORDS-DANCE
+
+@@ 04FF18C
+SE-M-TWISTER
+
 @@ 04FF199
 MUS-VS-MEW
 
@@ -828,7 +840,4 @@ Diary: Sept. 1
 
 @@ 05033B2
 Express delivery
-
-@@ 05033C3
-You know the tales the old\ntravelers told.
 

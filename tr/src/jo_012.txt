@@ -1,3 +1,6 @@
+@@ 05033C3
+You know the tales the old\ntravelers told.
+
 @@ 05033EE
 A new Pokémon named Mew…\nAnd a clone that grew too strong…\pThat’s it! My next story!\nPlease, take this as thanks!
 
@@ -816,7 +819,4 @@ Pokémon overworld glowing parts\nstay lit in darkness.
 
 @@ 0505AED
 Partner Eevee
-
-@@ 0505AFB
-Use the normal Pokémon Center\ndialogue and healing animation.
 

@@ -1,3 +1,6 @@
+@@ 0510AB1
+Put this item in the bag?
+
 @@ 0510AD4
 Was it worried about you?
 
@@ -381,6 +384,33 @@ Version
 
 @@ 05116C3
 Pokédex
+
+@@ 05116CB
+Route 7
+
+@@ 05116D3
+Route 8
+
+@@ 05116DB
+Route 9
+
+@@ 05116E3
+Route 1
+
+@@ 05116EB
+Route 2
+
+@@ 05116F3
+Route 3
+
+@@ 05116FB
+Route 4
+
+@@ 0511703
+Route 5
+
+@@ 051170B
+Route 6
 
 @@ 0511713
 Lorelei
@@ -1344,10 +1374,4 @@ System programmers\n\n\n\n\n\n
 
 @@ 0CDE334
 \nHiroyuki nakamura\nmasao taya\nsatoshi nohara\nmiyuki iwasawa\nDaisuke goto\n
-
-@@ 0CDE380
-Programmers\n\n\n\n\n
-
-@@ 0CDE394
-\nTetsuya watanabe\n\nKoji nishino\n\nTakao unno\n
 

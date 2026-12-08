@@ -1,3 +1,6 @@
+@@ 04F71F9
+It really does evolve with a Moon\nStone! The journal was right!
+
 @@ 04F7239
 I’m still an artist, not a fighter.\nBut that was good material!
 
@@ -1050,16 +1053,4 @@ SE-M-WING-ATTACK
 
 @@ 04FF151
 SE-ORB
-
-@@ 04FF158
-MUS-RG-GYM
-
-@@ 04FF163
-MUS-RG-OBTAIN-KEY-ITEM
-
-@@ 04FF17A
-SE-M-SWORDS-DANCE
-
-@@ 04FF18C
-SE-M-TWISTER
 

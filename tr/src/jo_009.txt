@@ -703,6 +703,12 @@ Pow
 @@ 04F662D
 Lv
 
+@@ 04F66BB
+You 1
+
+@@ 04F66C1
+You 2
+
 @@ 04F6841
 Acc 
 
@@ -717,6 +723,12 @@ No effect
 
 @@ 04F6C36
 Foe Team
+
+@@ 04F6CE5
+Foe 2
+
+@@ 04F6CEB
+Foe 1
 
 @@ 04F6D4C
 Physical
@@ -741,7 +753,4 @@ My bird Pokémon flew all the\nway over the sea!\pReady to battle?
 
 @@ 04F71B9
 Yeah!\nI got a big bite this time!\pWant to see what I reeled in?
-
-@@ 04F71F9
-It really does evolve with a Moon\nStone! The journal was right!
 
