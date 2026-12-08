@@ -66,3 +66,34 @@ def patch_bg(r, enc, alloc_raw, tw):
             enumerate(['いちらんに もどる', 'いちばん うえ', 'いちばん した', 'ずかんを とじる'])]
     return bg_relabel.relabel(r, alloc_raw, tw, 0x11FC930,
                               {0x11FAAC8: [(14, 17, 10, 3, menu_search)], 0x11FAC88: menu})
+
+
+def pill(d, enc, word, x0, x1, y0, y1, fg=3, border=6):
+    """丸い札の字を日本語に。地の色・かげの色は札の中の色の数から決める。字の行は元の字の真ん中に合わせる"""
+    def fn(px):
+        rows = [y for y in range(y0, y1 + 1) if any(px[y][x] == fg for x in range(x0, x1 + 1))]
+        if not rows:
+            return
+        from collections import Counter
+        cnt = Counter(px[y][x] for y in rows for x in range(x0, x1 + 1) if px[y][x] not in (fg, border))
+        mc = cnt.most_common(2)
+        fill = mc[0][0]
+        shadow = mc[1][0] if len(mc) > 1 else None
+        mid = (rows[0] + rows[-1] + 1) / 2
+        ytop = int(round(mid - 7))
+        bg_text(d, enc(word), px, x0, x1, rows[0] - 1, rows[-1] + 1, ytop, fg, shadow,
+                (fg, shadow) if shadow is not None else (fg,), lambda y: fill)
+    return fn
+
+
+def patch_search(r, enc, alloc_raw, tw):
+    import bg_relabel
+    d = r.d
+    regions = [
+        (0, 0, 18, 2, lambda px: [pill(d, enc, w, a, b, 2, 13)(px) for w, a, b in
+                                  (('けんさく', 5, 34), ('きりかえ', 53, 82), ('やめる', 101, 130))]),
+    ]
+    for k, w in enumerate(['なまえ', 'いろ', 'タイプ', 'ならび', 'モード', 'けってい']):
+        regions.append((0, 2 + 2 * k, 5, 2, pill(d, enc, w, 4, 35, 1, 14)))
+    spec = {m: regions for m in (0x11FA09C, 0x11FA228, 0xFF4DD4)}
+    return bg_relabel.relabel(r, alloc_raw, tw, 0x11FAD28, spec)
