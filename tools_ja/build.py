@@ -543,6 +543,7 @@ INPLACE = [
     (0x11F962C, 'Water {F9 0B}', 'すいちゅう{F9 0B}'),
     (0x11F96D8, '{F8 00}Toggle   {F8 0A}Moves', '{F8 00}きりかえ   {F8 0A}わざ'),
     (0xFED524, 'Area unknown', 'ぶんぷ ふめい'),
+    (0xFE924C, '----------', 'ーーーーーー'),          # ずかんの一覧のまだ見ていない所
     (0xFED378, 'Size compared to ', 'おおきさくらべ: '),
     (0xFED4DC, 'Cry of', 'なきごえ'),
     (0xFED428, 'Search for Pokémon based on\\nselected parameters.', 'じょうけんを えらんで\\nポケモンを さがします'),
@@ -644,6 +645,8 @@ def main():
     import summary_labels
     import type_icons
     print('タイプの絵 （指している所 %d）' % type_icons.patch(r, enc, alloc_raw, tw))
+    import dex_gfx
+    print('ずかんの絵 （指している所 %d）' % dex_gfx.patch(r, enc, alloc_raw, tw))
     print('能力の画面の見出し 字の絵 %d 枚（飛び先 %X、呼び出し %d か所）' % summary_labels.patch(r, tw, enc, alloc_raw))
     print('文のつなげ（1文字目が命令）%d か所' % patch_inline_strcat(r))
     print('文のつなげ（空白のあと adds）%d か所' % patch_inline_strcat_adds(r))
