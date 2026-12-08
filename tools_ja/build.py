@@ -48,7 +48,7 @@ class Rom:
 
 DEBUG_TP = """
         ldrb r1, [r0, #4]
-        cmp r1, #1
+        cmp r1, #DEBUG_TYPE
         bne 9f
         ldr r3, =0x0203F000
         ldr r1, [r3]
@@ -93,7 +93,7 @@ def patch_japanese_font(r):
         movs r1, #0x20
         orrs r2, r1
         strb r2, [r0, r3]
-''' + (DEBUG_TP if os.environ.get('DEBUG_TP') else '') + '''
+''' + (DEBUG_TP.replace('DEBUG_TYPE', os.environ.get('DEBUG_TP', '1')) if os.environ.get('DEBUG_TP') else '') + '''
         ldr r3, =RET
         bx r3
         .ltorg
