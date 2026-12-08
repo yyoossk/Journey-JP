@@ -69,4 +69,4 @@ for it in range(400):
             g.save_state('/tmp/s/battle.ss') if not fails.get('saved') else None; fails['saved']=1
             flee()
     steps+=1
-g.shot('/tmp/s/nav_end.png'); g.save_state(sys.argv[2]); print('end',pos(),'steps',steps)
+g.shot('/tmp/s/nav_end.png'); g.save_state(sys.argv[2]); print('end',pos(),'steps',steps,'mapsec',hex(g.read(0x2000070,0x1c)[0x14]),'size',layout()[:2])
