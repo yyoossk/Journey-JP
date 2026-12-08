@@ -227,6 +227,13 @@ INPLACE = [
     (0xF82148, 'Mystery gift', 'ふしぎなおくりもの'),
     (0xF82158, 'Mystery gift', 'ふしぎなおくりもの'),
     (0xF82168, 'Mystery events', 'ふしぎなできごと'),
+    (0xFBDB74, 'Rival’s name?', 'ライバルの なまえは？'),
+    # はい／いいえの選択肢（4 バイトずつの枠。「No」のあとの 00 はすき間なので使える）
+    (0xC48688, 'Yes', 'はい'),
+    (0xC4868C, 'No', 'いいえ', 3),
+    (0xC486A8, 'Yes', 'はい'),
+    (0xC486B0, 'No', 'いいえ', 3),
+    (0xF8567C, 'Yes\\nNo', 'はい\\nいいえ'),     # はい／いいえの窓（gText_YesNo）
 ]
 
 
@@ -240,11 +247,12 @@ def alloc_raw(tw, b):
 
 
 def patch_inplace(r):
-    for off, en, jp in INPLACE:
+    for off, en, jp, *room in INPLACE:
         e = enc(en)
         j = enc(jp)
-        assert len(j) <= len(e), jp
-        r.put(off, j + b'\xff' * (len(e) - len(j)), e)
+        size = room[0] if room else len(e)
+        assert len(j) <= size, jp
+        r.put(off, j + b'\xff' * (size - len(j)), e)
 
 
 def main():
