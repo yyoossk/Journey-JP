@@ -7,6 +7,7 @@ sys.path.insert(0, HERE)
 from charmap import enc, dec
 
 ROM_BASE = 0x08000000
+SCRIPT_LO, SCRIPT_HI = 0x340000, 0x500000   # マップのスクリプトがある範囲
 
 
 class TextWriter:
@@ -63,6 +64,10 @@ class TextWriter:
             return t
         o = self.alloc(jp_bytes)
         for p in self.refs[t]:
+            # 4 バイトそろえでないポインタは、スクリプトの範囲の中のものだけが本物。
+            # それ以外はたまたまポインタの形をした画像などのデータなので書きかえない
+            if p % 4 and not (SCRIPT_LO <= p < SCRIPT_HI):
+                continue
             struct.pack_into('<I', self.r.d, p, ROM_BASE + o)
         self.done[t] = o
         return o

@@ -496,9 +496,6 @@ Round 2 results!
 @@ 0CAB698
 {FD 02}’s {FD 03} won!
 
-@@ 0CAC1F0
-                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                Toughness contest
-
 @@ 0CAC9F0
 Toughness contest
 
@@ -513,9 +510,6 @@ Beauty contest
 
 @@ 0CACA3C
 Coolness contest
-
-@@ 0CB0DFC
-       Darryl
 
 @@ 0CB78DC
 Not defined!!!
@@ -858,4 +852,175 @@ Your Pokémon is looking around\nrestlessly for something.
 
 @@ 0E1B7A4
 {FD 02} is feeling an unusual\npresence…
+
+@@ 0E1B7C8
+{FD 02} is scared and snuggled\nup to you!
+
+@@ 0E1B7F0
+{FD 02} sensed something strange\nand was surprised!
+
+@@ 0E1B84C
+{FD 02} is walking along\ncautiously.
+
+@@ 0E1B86C
+{FD 02} is in danger of falling\nover.
+
+@@ 0E1B890
+{FD 02} is wobbling and seems\nabout to fall over.
+
+@@ 0E1B8C0
+{FD 02} feels refreshed.
+
+@@ 0E1B8D4
+Sniff sniff, something smells really\ngood!
+
+@@ 0E1B900
+Your Pokémon was surprised that you\nsuddenly spoke to it!
+
+@@ 0E1B93C
+{FD 02} suddenly turned around!
+
+@@ 0E1B958
+{FD 02} suddenly turned around\nand started barking!
+
+@@ 0E1B988
+{FD 02} seems refreshed!
+
+@@ 0E1B99C
+{FD 02} feels something and is\nhowling!
+
+@@ 0E1B9C0
+Your Pokémon stumbled and nearly\nfell!
+
+@@ 0E1B9E8
+{FD 02} is peering down.
+
+@@ 0E1B9FC
+{FD 02} doesn’t seem to be used\nto its own name yet.
+
+@@ 0E1BA2C
+{FD 02} bumped into you!
+
+@@ 0E1BA40
+{FD 02} is in danger of falling\nover!
+
+@@ 0E1BA64
+{FD 02} is keeping close to your\nfeet.
+
+@@ 0E1BA88
+{FD 02} got closer to you.
+
+@@ 0E1BAA0
+{FD 02} is regarding you with\nadoration!
+
+@@ 0E1BAC4
+Ah! {FD 02} cuddles you!
+
+@@ 0E1BAD8
+{FD 02} blushes.
+
+@@ 0E1BAE4
+{FD 02} is rubbing against your\nlegs!
+
+@@ 0E1BB08
+Woah! {FD 02} is suddenly\nplayful!
+
+@@ 0E1BB28
+Woah! {FD 02} suddenly hugged\nyou!
+
+@@ 0E1BB48
+{FD 02} cheeks are becoming\nrosy!
+
+@@ 0E1BB68
+{FD 02} suddenly started walking\ncloser!
+
+@@ 0E1BB8C
+{FD 02} is staring straight into\nyour eyes.
+
+@@ 0E1BBB4
+{FD 02} is looking at your\nfootprints.
+
+@@ 0E1BBD8
+{FD 02} seems a bit nervous…
+
+@@ 0E1BBF0
+{FD 02} faced this way and\nnodded.
+
+@@ 0E1BC10
+{FD 02} is concentrating.
+
+@@ 0E1BC28
+{FD 02} focused with a sharp\ngaze!
+
+@@ 0E1BC48
+Your Pokémon is staring intently at\nnothing.
+
+@@ 0E1BC78
+{FD 02} is sniffing at the\nground.
+
+@@ 0E1BC98
+{FD 02} is staring into the\ndepths.
+
+@@ 0E1BCB8
+{FD 02} is focusing its\nattention on you.
+
+@@ 0E1BCE0
+{FD 02} is staring intently at\nyour face.
+
+@@ 0E1BD08
+{FD 02} is staring steadfastly\nat your face.
+
+@@ 0E1BD30
+{FD 02} is relaxing comfortably.
+
+@@ 0E1BD4C
+{FD 02} yawned very loudly!
+
+@@ 0E1BD64
+{FD 02} is looking around\nabsentmindedly.
+
+@@ 0E1BD8C
+{FD 02} seems to be wandering\naround.
+
+@@ 0E1BDB0
+{FD 02} is somehow fighting off\nsleep…
+
+@@ 0E1BDE8
+{FD 02} is surveying the area.
+
+@@ 0E1BE04
+{FD 02} is looking down\nsteadily.
+
+@@ 0E1BE24
+{FD 02} cried out.
+
+@@ 0E1BE34
+Your Pokémon turned to face the\nother way, showing a defiant face.
+
+@@ 0E1BE78
+{FD 02} seems to be angry for\nsome reason.
+
+@@ 0E1BEA0
+{FD 02} is making a face like\nit’s angry!
+
+@@ 0E1BEC8
+{FD 02} let out a roar!
+
+@@ 0E1BEDC
+{FD 02} is taking shelter in the\ngrass from the rain.
+
+@@ 0E1BF10
+…Your Pokémon seems a little\ncold.
+
+@@ 0E1BF34
+{FD 02} is making an unhappy\nface.
+
+@@ 0E1BF54
+{FD 02} seems unhappy somehow…
+
+@@ 0E1BF70
+{FD 02} is nervous.
+
+@@ 0E1BF80
+{FD 02} is trying very hard to\nkeep up with you…
 

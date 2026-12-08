@@ -1,9 +1,3 @@
-@@ 0CDE380
-Programmers\n\n\n\n\n
-
-@@ 0CDE394
-\nTetsuya watanabe\n\nKoji nishino\n\nTakao unno\n
-
 @@ 0CDE3C4
 Program leader\n\nplanning leader\n\ngraphic design leader\n\n
 
@@ -145,9 +139,6 @@ Profile
 @@ 0D21B68
 Would you like to nickname the newly\nhatched {FD 02}?
 
-@@ 0D7C3B8
-         VÒF VgB UBS UBS UBCVhBB    R   QVÒ QCÒ hQ{FC 00}hQ{FC 00}hQ{FC 00}QQSÒV{FC BF}Q iAA SQQ VwE STA SiB VRk  
-
 @@ 0E340E8
 What?\n{FD 02} is evolving!
 
@@ -211,9 +202,6 @@ A Pokémon’s on the hook!{FC 09}
 @@ 0F01300
 Too bad!\nThe BAG is full…
 
-@@ 0F2F784
-                                Gold
-
 @@ 0F2F7B4
 {FD 02}’s HP was restored\nby {FD 03} point(s).{FC 09}
 
@@ -246,9 +234,6 @@ Played the Poké flute.
 
 @@ 0F60714
 Played the Poké flute.\pNow, that’s a catchy tune!{FC 09}
-
-@@ 0F60828
-                    Cancel
 
 @@ 0F608AC
 You can’t dismount your bike here.{FC 09}
@@ -517,9 +502,6 @@ What would you like to do with\n{FD 02}’s mail?
 @@ 0FDA44C
 There is no more\nroom in the bag.
 
-@@ 0FED21C
-                                Ht
-
 @@ 0FED50C
 {F8 0A} Day
 
@@ -543,9 +525,6 @@ Jumps in a row:
 
 @@ 104E698
 No. {F7} 
-
-@@ 104E9A0
-            Unknown
 
 @@ 1050002
   Strategy
@@ -867,4 +846,43 @@ Oak: It’s important to get to know\nyour Pokémon thoroughly.\p
 
 @@ 107C974
 This is a list of your Pokémon,\n{FD 01}.\pOpen this to check the skills\nand moves of your Pokémon.\pYou also choose Pokémon here if\nyou want to use an item on one.{FC 09}
+
+@@ 10F4938
+Is this trade okay?
+
+@@ 1138F44
+{FD 03} will be\nsent to {FD 02}.
+
+@@ 1138F5C
+Bye-bye, {FD 03}!
+
+@@ 1138FE8
+{FD 02} sent over {FD 04}.
+
+@@ 1138FFC
+Take good care of {FD 04}!
+
+@@ 1139134
+{FD 02}’s trainer card
+
+@@ 11392F8
+Name: 
+
+@@ 113931C
+NAME
+
+@@ 1139350
+Waiting for the other trainer to\nfinish reading your trainer card.
+
+@@ 1139418
+Pokémon trades
+
+@@ 1139448
+Union trades & battles
+
+@@ 1139540
+Link battles
+
+@@ 119B9B0
+{FD 03} contacted you for\n{FD 02}. Accept?
 

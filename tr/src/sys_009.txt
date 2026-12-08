@@ -1,234 +1,3 @@
-@@ 1051144
-Pokémon event
-
-@@ 1051154
-Participation ribbon
-
-@@ 105116C
-Pokémon tournament
-
-@@ 1051180
-Advance cup
-
-@@ 10511B4
-Pokémon battle cup
-
-@@ 10511C8
-2005 Global cup
-
-@@ 10511D8
-2005 National tourney
-
-@@ 10511F0
-2005 Regional tourney
-
-@@ 1051208
-2004 Global cup
-
-@@ 1051218
-2004 National tourney
-
-@@ 105122E
-  2004 Regional tourney
-
-@@ 1051230
-2004 Regional tourney
-
-@@ 1051248
-Semifinalist ribbon
-
-@@ 105125C
-Runner-up ribbon
-
-@@ 1051270
-2003 Global cup
-
-@@ 1051280
-2003 National tourney
-
-@@ 1051298
-Champion ribbon
-
-@@ 10512A8
-2003 Regional tourney
-
-@@ 10512C0
-being a hard worker.
-
-@@ 10512EB
- as a super sketch model.
-
-@@ 10512EC
-as a super sketch model.
-
-@@ 1051308
-Ribbon for being chosen
-
-@@ 1051320
-at the battle tower.
-
-@@ 1051338
-For clearing open level
-
-@@ 1051368
-For clearing Lv50
-
-@@ 105137C
-Tough contest
-
-@@ 105138C
-Smart contest
-
-@@ 105139C
-Cute contest
-
-@@ 10513BC
-Master rank winner!
-
-@@ 10513D0
-Hyper rank winner!
-
-@@ 10513E4
-Super rank winner!
-
-@@ 10513F8
-Normal rank winner!
-
-@@ 105140C
-Cool contest
-
-@@ 105141C
-Of fame member ribbon
-
-@@ 1051434
-Champion-beating, hall
-
-@@ 105E3B0
-Mixing records…
-
-@@ 105E4A4
-Record mixing completed.\nThank you for waiting.
-
-@@ 105E5F0
-There is no save file, so the time\ncan’t be set.
-
-@@ 105E624
-Please reset the time.
-
-@@ 105E63C
-The clock has been reset.\nData will be saved. Please wait.
-
-@@ 105E678
-Save completed.
-
-@@ 105E688
-Save failed…
-
-@@ 1067EF8
-Save completed.\n{FC 01 04}“Game play cannot be continued.\nReturning to the title screen.”
-
-@@ 1067F7C
-{FC 01 04}“Game play cannot be continued.\nReturning to the title screen…”
-
-@@ 1068224
-Battle Pokémon
-
-@@ 106823C
-Swap: Notes
-
-@@ 1068248
-Swap: Number
-
-@@ 1068258
-Swap: Partner
-
-@@ 1068268
-Basic rules
-
-@@ 1068274
-Judge: Body
-
-@@ 1068280
-Judge: Skill
-
-@@ 1068290
-Judge: Mind
-
-@@ 106829C
-Battle rules
-
-@@ 10682EC
-Record corner
-
-@@ 1068330
-Ready to start
-
-@@ 10683B8
-Registry
-
-@@ 10683C4
-Pack up
-
-@@ 10699E0
-{FC 01 04}Error! {FC 01 02}Flash memory not detected!\n\nIf playing on an emulator, set your\nsave type setting to\nflash 1mb/128k and reload the rom.\n\nIf playing on hardware, your cart\ndoes not have a working flash chip.
-
-@@ 106BDA4
-The registered data was deleted.{FC 09}
-
-@@ 106BDC8
-Can I help you with anything else?
-
-@@ 106BDEC
-Is there anything else I can help\nyou with?
-
-@@ 106BEB4
-’s base
-
-@@ 106C030
-There is no registry.{FC 09}
-
-@@ 106C0E8
-Del regist.
-
-@@ 106C0F4
-Is it okay to delete {FD 02}\nfrom the registry?
-
-@@ 106C120
-Sold out
-
-@@ 106EBC4
-I’m sorry, but that item is sold out.{FC 09}
-
-@@ 106EC0C
-You wanted {FD 02}?\nThat’ll be ¥{FD 03}. Will that be okay?
-
-@@ 106EC90
-{FD 02}, is it?\nThat’ll be ¥{FD 03}. Do you want it?
-
-@@ 106ECC8
-I’ll throw in {FD 02} premier balls, too.{FC 09}
-
-@@ 106ECF0
-I’ll throw in a premier ball, too.{FC 09}
-
-@@ 106ED18
-{FD 02}? And you wanted {FD 03}?\nThat will be ¥{FD 04}.
-
-@@ 106ED44
-Thank you!\nI’ll send it to your home PC.
-
-@@ 106ED70
-Thanks!\nI’ll send it to your PC at home.
-
-@@ 106ED9C
-The space for {FD 02} is full.{FC 09}
-
-@@ 1074CF0
-Battle Pyramid\n{FD 02}
-
-@@ 1076A28
-Prof. Birch is in trouble!\nRelease a Pokémon and rescue him!
-
 @@ 107893C
 Turned over the {FD 03}\nand received ¥{FD 02}.
 
@@ -351,9 +120,6 @@ Your party is full!
 
 @@ 107C754
 There is just one Pokémon with you.
-
-@@ 1081640
-        Rename
 
 @@ 1081648
 Rename
@@ -984,4 +750,289 @@ catch a huge Pokémon!
 
 @@ 11EB590
 I’m the world’s only guy to
+
+@@ 11EB5AC
+Water Pokémon to battle!
+
+@@ 11EB5C8
+I battle patiently.
+
+@@ 11EB5DC
+until I beat a Gym Leader.
+
+@@ 11EB5F8
+I’m going to keep working
+
+@@ 11EB62C
+I do what I can.
+
+@@ 11EB640
+style of battling.
+
+@@ 11EB654
+Being old, I have my own
+
+@@ 11EB670
+The fighting type.
+
+@@ 11EB684
+Attack while defending.
+
+@@ 11EB69C
+to the young yet!
+
+@@ 11EB6B0
+I’m not ready to give way
+
+@@ 11EB6CC
+The essence of fighting.
+
+@@ 11EB6E8
+I see through your moves!
+
+@@ 11EB704
+trust with your Pokémon.
+
+@@ 11EB720
+It’s important to build
+
+@@ 11EB738
+A Pokémon raised with love!
+
+@@ 11EB754
+I battle with love!
+
+@@ 11EB768
+supper, I battle too.
+
+@@ 11EB780
+While out shopping for
+
+@@ 11EB798
+I have no likes or dislikes.
+
+@@ 11EB7B8
+Go for it, my dears!
+
+@@ 11EB7D0
+students into Pokémon!
+
+@@ 11EB7E8
+We’re senior and junior
+
+@@ 11EB800
+Pokémon that we both like.
+
+@@ 11EB81C
+We talk it over first.
+
+@@ 11EB834
+researcher in the future.
+
+@@ 11EB850
+I want to be a Pokémon
+
+@@ 11EB868
+Any smart Pokémon!
+
+@@ 11EB87C
+My knowledge rules!
+
+@@ 11EB890
+money if I ace a test.
+
+@@ 11EB8A8
+My daddy gives me spending
+
+@@ 11EB8C4
+I love any kind of Pokémon!
+
+@@ 11EB8E0
+I use my head to battle.
+
+@@ 11EB8FC
+every day. It’s imported.
+
+@@ 11EB918
+We enjoy a spot of tea
+
+@@ 11EB930
+Pokémon of distinction.
+
+@@ 11EB948
+Calm and collected.
+
+@@ 11EB95C
+using telepathy.
+
+@@ 11EB970
+When we spoke, I was really
+
+@@ 11EB98C
+Pokémon of many mysteries.
+
+@@ 11EB9A8
+Battle at full power.
+
+@@ 11EB9C0
+what you’re thinking!
+
+@@ 11EB9D8
+I can see through exactly
+
+@@ 11EB9F4
+Ones with weird powers.
+
+@@ 11EBA0C
+Daze and confuse!
+
+@@ 11EBA20
+day to catch bug Pokémon.
+
+@@ 11EBA3C
+I go into the forest every
+
+@@ 11EBA58
+Bug Pokémon are cool.
+
+@@ 11EBA84
+devotedly raised Pokémon.
+
+@@ 11EBAA0
+Married 50 years, we’ve
+
+@@ 11EBAB8
+We’ve had them for years.
+
+@@ 11EBAD4
+Our love lets us prevail.
+
+@@ 11EBAF0
+grow strong!
+
+@@ 11EBB00
+Pokémon raised in the wild
+
+@@ 11EBB1C
+I’ll raise any Pokémon.
+
+@@ 11EBB34
+Hang in and be tenacious!
+
+@@ 11EBB50
+be sure there’s some water.
+
+@@ 11EBB6C
+When you light a campfire,
+
+@@ 11EBB88
+Burn-inducing Pokémon.
+
+@@ 11EBBA0
+Burn it all down!
+
+@@ 11EBBB4
+with songs from my heart.
+
+@@ 11EBBD0
+I want to make people cry
+
+@@ 11EBBEC
+They’re electric!
+
+@@ 11EBC00
+I’ll electrify you!
+
+@@ 11EBC14
+you and stun you!
+
+@@ 11EBC28
+My compositions will shock
+
+@@ 11EBC44
+Electric-and-sound combo!
+
+@@ 11EBC60
+Rock to stunning sounds!
+
+@@ 11EBC7C
+the world with bare fists!
+
+@@ 11EBC98
+Let us discuss matters of
+
+@@ 11EBCB4
+My partners in training!
+
+@@ 11EBCD0
+Witness karate power!
+
+@@ 11EBCE8
+ten roof tiles!
+
+@@ 11EBCF8
+Not to brag, but I can bust
+
+@@ 11EBD14
+Fighting type.
+
+@@ 11EBD24
+Grand slam pummeling!
+
+@@ 11EBD3C
+I’ll be pumping weights.
+
+@@ 11EBD58
+If I can’t be out swimming,
+
+@@ 11EBD74
+Funky water type!
+
+@@ 11EBD88
+Ram at full speed!
+
+@@ 11EBD9C
+Pokémon are the best...
+
+@@ 11EBDB4
+Big, burly, and buff
+
+@@ 11EBDCC
+Took all night to catch.
+
+@@ 11EBDE8
+Wrestle down with power.
+
+@@ 11EBE04
+custom Pokémon bed.
+
+@@ 11EBE18
+I, being rich, sleep in a
+
+@@ 11EBE34
+I spent big money on it!
+
+@@ 11EBE50
+Strategy? Who needs it?
+
+@@ 11EBE68
+I seem to end up there.
+
+@@ 11EBE80
+I love the Safari Zone.
+
+@@ 11EBE98
+Cute, of course.
+
+@@ 11EBEAC
+I’ll lead you astray.
+
+@@ 11EBEC4
+the world on a luxury liner.
+
+@@ 11EBEE4
+I dream of cruising around
+
+@@ 11EBF00
+Mature water type.
 

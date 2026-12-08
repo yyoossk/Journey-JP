@@ -62,6 +62,8 @@ def rom_strings(path):
 
 def looks_text(s):
     """ゴミ（たまたま FF で終わるデータ）を外す"""
+    if s.startswith(' ' * 7):
+        return False        # 0 で埋まったデータ（画像など）の続き。空白（00）が文字に見えるだけ
     t = re.sub(r'\{[^}]*\}|\\[nlp]', ' ', s)
     if not t.strip():
         return False

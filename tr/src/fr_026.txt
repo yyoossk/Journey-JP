@@ -1,42 +1,3 @@
-@@ 10F4938
-Is this trade okay?
-
-@@ 1138F44
-{FD 03} will be\nsent to {FD 02}.
-
-@@ 1138F5C
-Bye-bye, {FD 03}!
-
-@@ 1138FE8
-{FD 02} sent over {FD 04}.
-
-@@ 1138FFC
-Take good care of {FD 04}!
-
-@@ 1139134
-{FD 02}’s trainer card
-
-@@ 11392F8
-Name: 
-
-@@ 113931C
-NAME
-
-@@ 1139350
-Waiting for the other trainer to\nfinish reading your trainer card.
-
-@@ 1139418
-Pokémon trades
-
-@@ 1139448
-Union trades & battles
-
-@@ 1139540
-Link battles
-
-@@ 119B9B0
-{FD 03} contacted you for\n{FD 02}. Accept?
-
 @@ 119B9D4
 {FD 03} contacted you.\nWill you share {FD 02}?
 
@@ -147,9 +108,6 @@ Wonder cards
 
 @@ 119C494
 2-Player\nmode
-
-@@ 119FB24
-                        {F7}  joined the chat!
 
 @@ 119FB3C
 {F7}  joined the chat!

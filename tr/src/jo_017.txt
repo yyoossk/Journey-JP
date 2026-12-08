@@ -1204,9 +1204,6 @@ No… I lost out!
 @@ 07DC0D0
     Fll:    ÀÂÂÊ::l     ÊÊÂ                                                                                                                                                                                    
 
-@@ 0806114
-                                 ETR:ADT EAD ▶AA :wD  
-
 @@ 087ECF4
      Fll     ÂÂÊllFF    ÊÊÊÂ                                                                                                                                                                             : 
 
@@ -1216,26 +1213,11 @@ No… I lost out!
 @@ 08AFE74
      Fll     ÂÊÊllF     ÊÊÂ                                                                                                                                                                                                :  
 
-@@ 0908310
-                                                                                                                                      ::  Uk :Uh kC{FC 00}:i\p UhE :RU       
-
 @@ 09BB704
      Fll     ÀÂÂlllF    ÂÂÀ                                                                                                                                                                               
 
 @@ 09C110C
      l::     ÊÔÔ::llF   ÔÔÊÊÂ                                                                                                                                                                                          
-
-@@ 0A38074
-                                                                                          :   UÔ                                                                           :   :   :              UÔ :R\pÔ:R\p\pUBAATBAETRA▶IRA:‘RR        
-
-@@ 0A38094
-                                                          :   UÔ                                                                           :   :   :              UÔ :R\pÔ:R\p\pUBAATBAETRA▶IRA:‘RR        
-
-@@ 0A38D10
-                                                                                                                                                                                                              AÎ ARB…R{FC}
-
-@@ 0A38D30
-                                                                                                                                                                              AÎ ARB…R{FC}
 
 @@ 0B5CBE8
 Debugger
@@ -1249,9 +1231,6 @@ Debugger
 @@ 0CA01C4
 9999/!/!9999RRRRRRRRiiii
 
-@@ 0CB0000
-                                                                                            ÈÀPoochy
-
 @@ 0CB19A0
 Close recipe book
 
@@ -1263,4 +1242,61 @@ Needs Silph data
 
 @@ 0CB19D4
 Study the Master Ball prototype\nfrom Silph Co. to unlock this.
+
+@@ 0CB1A14
+Earn {FD 02} Gym badges and study\nSilph’s Master Ball prototype.
+
+@@ 0CB1A50
+Earn {FD 02} Gym badges to\nunlock this recipe.
+
+@@ 0CB1A7C
+Needs {FD 02} badge
+
+@@ 0CB1A8C
+Needs {FD 02} badges
+
+@@ 0CB1B1C
+    Would you like to craft\n{FD 02} {FD 03}?
+
+@@ 0CB1BA0
+There is not enough room in the Bag.\nYour materials were kept.
+
+@@ 0CB1BE0
+Craft how many\n{FD 02}?
+
+@@ 0CE5948
+Mus-
+
+@@ 0CEF6A0
+Land
+
+@@ 0D1463C
+    FISK
+
+@@ 0D14A60
+    SCORCHER
+
+@@ 0D14E84
+    REUBEN
+
+@@ 0D152A8
+    AIR BISCUIT
+
+@@ 0D159F0
+to scan
+
+@@ 0D159F8
+its loot.
+
+@@ 0D73530
+  lz :ji kii:jii:zii:zzz        Ó   yÔ  i{FD 00} iyÔ izÔ zzÔ                                                                 :zzz?yzz?kii
+
+@@ 0D9A024
+    i   Ri  RBÒ BAg  SQAiRRBVSRRihRRViiR kii :ii  
+
+@@ 0DC11DC
+   :  :U  kR :iS kii kix    Ô   {FD 00}  hÔ  R{FD 00} hiÔ ii{FD 00}Ti{FD 00}:iCzUijtkCjtkEgy:kAA kCC :ki  
+
+@@ 0DDA694
+  Vi VSA SAAVBAAVAAASBAASAAQSRQAiÒ  BhÒ QQi ARhÒQQSÒARh{FD CB}Rh{FD BC}RS{FD CD}BBRSSRQiRhRiSSS:iih:kii 
 

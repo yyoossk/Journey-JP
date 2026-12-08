@@ -1,174 +1,3 @@
-@@ 0E1B7C8
-{FD 02} is scared and snuggled\nup to you!
-
-@@ 0E1B7F0
-{FD 02} sensed something strange\nand was surprised!
-
-@@ 0E1B84C
-{FD 02} is walking along\ncautiously.
-
-@@ 0E1B86C
-{FD 02} is in danger of falling\nover.
-
-@@ 0E1B890
-{FD 02} is wobbling and seems\nabout to fall over.
-
-@@ 0E1B8C0
-{FD 02} feels refreshed.
-
-@@ 0E1B8D4
-Sniff sniff, something smells really\ngood!
-
-@@ 0E1B900
-Your Pokémon was surprised that you\nsuddenly spoke to it!
-
-@@ 0E1B93C
-{FD 02} suddenly turned around!
-
-@@ 0E1B958
-{FD 02} suddenly turned around\nand started barking!
-
-@@ 0E1B988
-{FD 02} seems refreshed!
-
-@@ 0E1B99C
-{FD 02} feels something and is\nhowling!
-
-@@ 0E1B9C0
-Your Pokémon stumbled and nearly\nfell!
-
-@@ 0E1B9E8
-{FD 02} is peering down.
-
-@@ 0E1B9FC
-{FD 02} doesn’t seem to be used\nto its own name yet.
-
-@@ 0E1BA2C
-{FD 02} bumped into you!
-
-@@ 0E1BA40
-{FD 02} is in danger of falling\nover!
-
-@@ 0E1BA64
-{FD 02} is keeping close to your\nfeet.
-
-@@ 0E1BA88
-{FD 02} got closer to you.
-
-@@ 0E1BAA0
-{FD 02} is regarding you with\nadoration!
-
-@@ 0E1BAC4
-Ah! {FD 02} cuddles you!
-
-@@ 0E1BAD8
-{FD 02} blushes.
-
-@@ 0E1BAE4
-{FD 02} is rubbing against your\nlegs!
-
-@@ 0E1BB08
-Woah! {FD 02} is suddenly\nplayful!
-
-@@ 0E1BB28
-Woah! {FD 02} suddenly hugged\nyou!
-
-@@ 0E1BB48
-{FD 02} cheeks are becoming\nrosy!
-
-@@ 0E1BB68
-{FD 02} suddenly started walking\ncloser!
-
-@@ 0E1BB8C
-{FD 02} is staring straight into\nyour eyes.
-
-@@ 0E1BBB4
-{FD 02} is looking at your\nfootprints.
-
-@@ 0E1BBD8
-{FD 02} seems a bit nervous…
-
-@@ 0E1BBF0
-{FD 02} faced this way and\nnodded.
-
-@@ 0E1BC10
-{FD 02} is concentrating.
-
-@@ 0E1BC28
-{FD 02} focused with a sharp\ngaze!
-
-@@ 0E1BC48
-Your Pokémon is staring intently at\nnothing.
-
-@@ 0E1BC78
-{FD 02} is sniffing at the\nground.
-
-@@ 0E1BC98
-{FD 02} is staring into the\ndepths.
-
-@@ 0E1BCB8
-{FD 02} is focusing its\nattention on you.
-
-@@ 0E1BCE0
-{FD 02} is staring intently at\nyour face.
-
-@@ 0E1BD08
-{FD 02} is staring steadfastly\nat your face.
-
-@@ 0E1BD30
-{FD 02} is relaxing comfortably.
-
-@@ 0E1BD4C
-{FD 02} yawned very loudly!
-
-@@ 0E1BD64
-{FD 02} is looking around\nabsentmindedly.
-
-@@ 0E1BD8C
-{FD 02} seems to be wandering\naround.
-
-@@ 0E1BDB0
-{FD 02} is somehow fighting off\nsleep…
-
-@@ 0E1BDE8
-{FD 02} is surveying the area.
-
-@@ 0E1BE04
-{FD 02} is looking down\nsteadily.
-
-@@ 0E1BE24
-{FD 02} cried out.
-
-@@ 0E1BE34
-Your Pokémon turned to face the\nother way, showing a defiant face.
-
-@@ 0E1BE78
-{FD 02} seems to be angry for\nsome reason.
-
-@@ 0E1BEA0
-{FD 02} is making a face like\nit’s angry!
-
-@@ 0E1BEC8
-{FD 02} let out a roar!
-
-@@ 0E1BEDC
-{FD 02} is taking shelter in the\ngrass from the rain.
-
-@@ 0E1BF10
-…Your Pokémon seems a little\ncold.
-
-@@ 0E1BF34
-{FD 02} is making an unhappy\nface.
-
-@@ 0E1BF54
-{FD 02} seems unhappy somehow…
-
-@@ 0E1BF70
-{FD 02} is nervous.
-
-@@ 0E1BF80
-{FD 02} is trying very hard to\nkeep up with you…
-
 @@ 0E1BFAC
 {FD 02} seems to be about to\nfall over!
 
@@ -438,9 +267,6 @@ Battle Palace
 
 @@ 0EF0550
 Battle Dome
-
-@@ 0F00E24
-        Oh! A bite!
 
 @@ 0F00E2C
 Oh! A bite!
@@ -837,4 +663,235 @@ Difficulty-clearing
 
 @@ 1051130
 Pokémon festival
+
+@@ 1051144
+Pokémon event
+
+@@ 1051154
+Participation ribbon
+
+@@ 105116C
+Pokémon tournament
+
+@@ 1051180
+Advance cup
+
+@@ 10511B4
+Pokémon battle cup
+
+@@ 10511C8
+2005 Global cup
+
+@@ 10511D8
+2005 National tourney
+
+@@ 10511F0
+2005 Regional tourney
+
+@@ 1051208
+2004 Global cup
+
+@@ 1051218
+2004 National tourney
+
+@@ 105122E
+  2004 Regional tourney
+
+@@ 1051230
+2004 Regional tourney
+
+@@ 1051248
+Semifinalist ribbon
+
+@@ 105125C
+Runner-up ribbon
+
+@@ 1051270
+2003 Global cup
+
+@@ 1051280
+2003 National tourney
+
+@@ 1051298
+Champion ribbon
+
+@@ 10512A8
+2003 Regional tourney
+
+@@ 10512C0
+being a hard worker.
+
+@@ 10512EB
+ as a super sketch model.
+
+@@ 10512EC
+as a super sketch model.
+
+@@ 1051308
+Ribbon for being chosen
+
+@@ 1051320
+at the battle tower.
+
+@@ 1051338
+For clearing open level
+
+@@ 1051368
+For clearing Lv50
+
+@@ 105137C
+Tough contest
+
+@@ 105138C
+Smart contest
+
+@@ 105139C
+Cute contest
+
+@@ 10513BC
+Master rank winner!
+
+@@ 10513D0
+Hyper rank winner!
+
+@@ 10513E4
+Super rank winner!
+
+@@ 10513F8
+Normal rank winner!
+
+@@ 105140C
+Cool contest
+
+@@ 105141C
+Of fame member ribbon
+
+@@ 1051434
+Champion-beating, hall
+
+@@ 105E3B0
+Mixing records…
+
+@@ 105E4A4
+Record mixing completed.\nThank you for waiting.
+
+@@ 105E5F0
+There is no save file, so the time\ncan’t be set.
+
+@@ 105E624
+Please reset the time.
+
+@@ 105E63C
+The clock has been reset.\nData will be saved. Please wait.
+
+@@ 105E678
+Save completed.
+
+@@ 105E688
+Save failed…
+
+@@ 1067EF8
+Save completed.\n{FC 01 04}“Game play cannot be continued.\nReturning to the title screen.”
+
+@@ 1067F7C
+{FC 01 04}“Game play cannot be continued.\nReturning to the title screen…”
+
+@@ 1068224
+Battle Pokémon
+
+@@ 106823C
+Swap: Notes
+
+@@ 1068248
+Swap: Number
+
+@@ 1068258
+Swap: Partner
+
+@@ 1068268
+Basic rules
+
+@@ 1068274
+Judge: Body
+
+@@ 1068280
+Judge: Skill
+
+@@ 1068290
+Judge: Mind
+
+@@ 106829C
+Battle rules
+
+@@ 10682EC
+Record corner
+
+@@ 1068330
+Ready to start
+
+@@ 10683B8
+Registry
+
+@@ 10683C4
+Pack up
+
+@@ 10699E0
+{FC 01 04}Error! {FC 01 02}Flash memory not detected!\n\nIf playing on an emulator, set your\nsave type setting to\nflash 1mb/128k and reload the rom.\n\nIf playing on hardware, your cart\ndoes not have a working flash chip.
+
+@@ 106BDA4
+The registered data was deleted.{FC 09}
+
+@@ 106BDC8
+Can I help you with anything else?
+
+@@ 106BDEC
+Is there anything else I can help\nyou with?
+
+@@ 106BEB4
+’s base
+
+@@ 106C030
+There is no registry.{FC 09}
+
+@@ 106C0E8
+Del regist.
+
+@@ 106C0F4
+Is it okay to delete {FD 02}\nfrom the registry?
+
+@@ 106C120
+Sold out
+
+@@ 106EBC4
+I’m sorry, but that item is sold out.{FC 09}
+
+@@ 106EC0C
+You wanted {FD 02}?\nThat’ll be ¥{FD 03}. Will that be okay?
+
+@@ 106EC90
+{FD 02}, is it?\nThat’ll be ¥{FD 03}. Do you want it?
+
+@@ 106ECC8
+I’ll throw in {FD 02} premier balls, too.{FC 09}
+
+@@ 106ECF0
+I’ll throw in a premier ball, too.{FC 09}
+
+@@ 106ED18
+{FD 02}? And you wanted {FD 03}?\nThat will be ¥{FD 04}.
+
+@@ 106ED44
+Thank you!\nI’ll send it to your home PC.
+
+@@ 106ED70
+Thanks!\nI’ll send it to your PC at home.
+
+@@ 106ED9C
+The space for {FD 02} is full.{FC 09}
+
+@@ 1074CF0
+Battle Pyramid\n{FD 02}
+
+@@ 1076A28
+Prof. Birch is in trouble!\nRelease a Pokémon and rescue him!
 

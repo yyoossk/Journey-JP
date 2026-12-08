@@ -889,15 +889,6 @@ This is a newly discovered Pokémon.\nIt is currently under investigation.\nNo d
 @@ 0A880AC
  Small desk
 
-@@ 0ABA62C
-                               Unknown
-
-@@ 0ABA638
-                   Unknown
-
-@@ 0ABA63C
-               Unknown
-
 @@ 0BE189C
 What will\n{FD 00} do?
 
@@ -1353,4 +1344,10 @@ System programmers\n\n\n\n\n\n
 
 @@ 0CDE334
 \nHiroyuki nakamura\nmasao taya\nsatoshi nohara\nmiyuki iwasawa\nDaisuke goto\n
+
+@@ 0CDE380
+Programmers\n\n\n\n\n
+
+@@ 0CDE394
+\nTetsuya watanabe\n\nKoji nishino\n\nTakao unno\n
 
