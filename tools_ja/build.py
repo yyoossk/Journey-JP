@@ -63,6 +63,12 @@ def patch_japanese_font(r):
         bx r3
         .ltorg
     ''')
+    # 文字の幅の関数（GetGlyphWidth_Small など）が isJapanese に関係なく日本語の幅を返すように
+    # （cmp r1,#1 ; beq → b）。自動の折り返し（BreakStringAutomatic）が英語の幅で計っていたため
+    funcs = {struct.unpack_from('<I', r.d, 0xF81C2C + 8 * i + 4)[0] - 0x08000001 for i in range(13)}
+    for f in sorted(funcs):
+        if 0x2B0D00 <= f < 0x2B0F00:
+            r.put(f + 6, b'\x02\xe0', b'\x02\xd0')
     # GetStringWidth の isJapanese を 1 に（movs r3,#0 → movs r3,#1）
     r.put(0x2B255C, b'\x01\x23', b'\x00\x23')
 
@@ -96,6 +102,7 @@ SPECIES_0 = 0xABA760 - 0x2C - 0x108   # 種族の表（0x108 バイトおき）
 NUM_SPECIES = 1575
 ABILITY_0 = 0xB39320 - 0x1C            # 特性の表（0x1C バイトおき、名前 17 バイト）
 NUM_ABILITIES = 320
+STARTERS = 0xF67E88                     # スターター選びの名前の表
 
 
 def put_inline(r, off, size, jp, missing, en):
@@ -125,6 +132,13 @@ def patch_names(r, tw, kinds, names, missing):
             put_inline(r, o, 17, kinds['abilities'][nk(en)], missing, en)
         elif not en.startswith('-'):
             missing.append(('特性', '%07X' % o, en))
+    # スターター選びの表（種族 2 バイト＋名前 16 バイト＋2 バイト、0x14 おき、34 件）
+    for i in range(34):
+        o = STARTERS + 0x14 * i
+        sp = struct.unpack_from('<H', r.d, o)[0]
+        jp = r.d[SPECIES_0 + 0x108 * sp + 0x2C:SPECIES_0 + 0x108 * sp + 0x2C + 13]
+        jp = jp[:jp.index(0xFF)]
+        r.put(o + 2, jp + b'\xff' * (16 - len(jp)))
     n = 0
     for t, en in list(tw.strings(3)):
         j = names.get(nk(en))
@@ -246,6 +260,24 @@ def alloc_raw(tw, b):
     return o
 
 
+ITEMS_0 = 0xAAE980      # gItemsInfo（0x30 バイトおき、名前 +0、複数形の名前 +4）
+
+
+def patch_item_plural(r):
+    """複数形の名前がない道具は英語の「s」を足す処理になるので、複数形の欄に名前を入れる"""
+    n = 0
+    for i in range(1006):
+        o = ITEMS_0 + 0x30 * i
+        name, plural = struct.unpack_from('<II', r.d, o)
+        if plural == 0 and 0x08000000 <= name < 0x0A000000:
+            t = name - 0x08000000
+            e = r.d.find(b'\xff', t, t + 40)
+            if 0 < e - t < 20:
+                struct.pack_into('<I', r.d, o + 4, name)
+                n += 1
+    return n
+
+
 def patch_inplace(r):
     for off, en, jp, *room in INPLACE:
         e = enc(en)
@@ -265,6 +297,7 @@ def main():
     n = patch_names(r, tw, *load_names(), missing)
     n2 = patch_text(tw, load_tr())
     patch_inplace(r)
+    patch_item_plural(r)
     import naming_kb, naming_labels
     naming_labels.patch(r)
     naming_kb.patch(r, lambda b: tw.alloc(b[:-1]) if b.endswith(b'\xff') else alloc_raw(tw, b))
