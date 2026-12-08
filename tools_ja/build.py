@@ -364,6 +364,28 @@ def load_tr():
     return out
 
 
+def strip_speaker(tr):
+    """Journey は話し手の名前を名前の窓（0xEEB4B0 からの表：番号・文・名前）に出し、
+    文の頭の「Name: 」を消して表示する。日本語では「ママ『」の形なので、表にある文は頭の名前を外す"""
+    import struct
+    d = open(SRC, 'rb').read()
+    out = dict(tr)
+    n = 0
+    for o in range(0xEEB4B0, 0xEEFA4C, 12):
+        _, t, nm = struct.unpack_from('<III', d, o)
+        if not nm:
+            continue
+        t -= 0x08000000
+        en = dec(d[t:d.find(b'\xff', t)])
+        j = out.get(en)
+        pre = r'^([^『』{\\]{1,10}|\{FD 0[0-9]\})『'
+        if j and re.match(pre, j) and re.match(r'^([^:{]{1,12}|\{FD 0[0-9]\}): ', en):
+            out[en] = re.sub(pre, '', j)
+            n += 1
+    print('名前の窓の文から話し手を外した', n, '件')
+    return out
+
+
 def patch_text(tw, tr):
     n = 0
     for t, en in list(tw.strings(2)):
@@ -628,7 +650,7 @@ def main():
     tw = TextWriter(r, DATA_BASE, DATA_END)
     missing = []
     n = patch_names(r, tw, *load_names(), missing)
-    n2 = patch_text(tw, load_tr())
+    n2 = patch_text(tw, strip_speaker(load_tr()))
     # 「Lv」の字（0x34）は日本語の字では「ゃ」。文の頭の 0x34 は F9 05（日本語フォントの Lv）にする
     nlv = 0
     for t in list(tw.starts):
