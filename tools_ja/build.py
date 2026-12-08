@@ -642,6 +642,8 @@ def main():
     naming_kb.patch(r, lambda b: tw.alloc(b[:-1]) if b.endswith(b'\xff') else alloc_raw(tw, b))
     nf, left = patch_inline_first_char(r, tw)
     import summary_labels
+    import type_icons
+    print('タイプの絵 （指している所 %d）' % type_icons.patch(r, enc, alloc_raw, tw))
     print('能力の画面の見出し 字の絵 %d 枚（飛び先 %X、呼び出し %d か所）' % summary_labels.patch(r, tw, enc, alloc_raw))
     print('文のつなげ（1文字目が命令）%d か所' % patch_inline_strcat(r))
     print('文のつなげ（空白のあと adds）%d か所' % patch_inline_strcat_adds(r))

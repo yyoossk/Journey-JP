@@ -13,6 +13,8 @@
 //   ss <ファイル> / ls <ファイル>       ステートの保存・読みこみ
 //   reg <番号>            CPU レジスタ（15 = PC）
 //   frame                 今のフレーム数
+//   call <関数> [r0 r1 r2 r3]  関数を呼んで、戻ったら r0 を出す（レジスタは元にもどす）
+//   bp <場所> <命令の数> <ファイル>  命令を1つずつ進め、その場所に来たら r0-r3・lr をファイルへ
 //   watch <先頭> <終わり>   その範囲への書きこみを記録（watch 0 0 でやめる）
 //   wlog <ファイル>       記録（PC 書いた場所 値）をファイルへ出して消す
 //   quit
@@ -30,6 +32,7 @@
 #include <stdarg.h>
 #include <mgba/core/log.h>
 #include <mgba/internal/arm/arm.h>
+#include <mgba/internal/arm/isa-inlines.h>
 
 static uint32_t wlo, whi;
 static FILE* wtmp;
@@ -48,7 +51,11 @@ static void w8(struct ARMCore* c, uint32_t a, int8_t v, int* cc) { wrec(c, a, (u
 static void w16(struct ARMCore* c, uint32_t a, int16_t v, int* cc) { wrec(c, a, (uint16_t) v); o16(c, a, v, cc); }
 static void w32(struct ARMCore* c, uint32_t a, int32_t v, int* cc) { wrec(c, a, (uint32_t) v); o32(c, a, v, cc); }
 static uint32_t wMul(struct ARMCore* c, uint32_t a, int mask, enum LSMDirection d, int* cc) {
-	if (a + 64 >= wlo && a < whi + 64 && wtmp) fprintf(wtmp, "%08X %08X stm\n", c->gprs[ARM_PC] - (c->executionMode == MODE_THUMB ? 4 : 8), a);
+	if (a + 64 >= wlo && a < whi + 64 && wtmp) {
+		fprintf(wtmp, "%08X %08X stm", c->gprs[ARM_PC] - (c->executionMode == MODE_THUMB ? 4 : 8), a);
+		for (int i = 0; i < 15; ++i) fprintf(wtmp, " %08X", c->gprs[i]);
+		fputc('\n', wtmp);
+	}
 	return oMul(c, a, mask, d, cc);
 }
 
@@ -189,6 +196,46 @@ int main(void) {
 			if (atoi(a1) == 15) strcpy(name, "pc");
 			if (core->readRegister && core->readRegister(core, name, &v)) printf("OK %X\n", (uint32_t) v);
 			else puts("ERR");
+		}
+		else if (!strcmp(cmd, "call")) {
+			struct ARMCore* c = core->cpu;
+			int32_t save[16]; memcpy(save, c->gprs, sizeof(save));
+			union PSR cpsr = c->cpsr;
+			const uint32_t SENT = 0x03007FE0;   /* ここに戻ってきたら終わり */
+			char* rest = line + strlen(cmd) + 1;
+			uint32_t fn = strtoul(a1, 0, 16);
+			uint32_t args[4] = {0};
+			char* p = rest; strtoul(p, &p, 16);
+			for (int i = 0; i < 4; ++i) { char* q = p; uint32_t v = strtoul(p, &p, 16); if (p == q) break; args[i] = v; }
+			for (int i = 0; i < 4; ++i) c->gprs[i] = args[i];
+			c->gprs[ARM_LR] = SENT | 1;
+			c->cpsr.i = 1;
+			_ARMSetMode(c, MODE_THUMB);
+			c->gprs[ARM_PC] = fn & ~1;
+			ThumbWritePC(c);
+			long n = 0;
+			while (_ARMPCAddress(c) != SENT && n < 200000000) { core->step(core); ++n; }
+			uint32_t r0 = c->gprs[0];
+			memcpy(c->gprs, save, sizeof(save));
+			c->cpsr = cpsr;
+			_ARMSetMode(c, cpsr.t ? MODE_THUMB : MODE_ARM);
+			if (cpsr.t) ThumbWritePC(c); else ARMWritePC(c);
+			printf("OK %X %ld\n", r0, n);
+		}
+		else if (!strcmp(cmd, "bp")) {
+			struct ARMCore* c = core->cpu;
+			uint32_t at = strtoul(a1, 0, 16) & ~1;
+			long n = strtol(a2, 0, 0), hits = 0;
+			FILE* f = fopen(a3, "w");
+			for (long i = 0; i < n; ++i) {
+				if (_ARMPCAddress(c) == at) {
+					fprintf(f, "%08X %08X %08X %08X LR %08X\n", c->gprs[0], c->gprs[1], c->gprs[2], c->gprs[3], c->gprs[ARM_LR]);
+					++hits;
+				}
+				core->step(core);
+			}
+			fclose(f);
+			printf("OK %ld\n", hits);
 		}
 		else if (!strcmp(cmd, "watch")) {
 			struct ARMCore* c = core->cpu;

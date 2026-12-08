@@ -34,6 +34,10 @@ class GBA:
     def w32(self, a, v): self.cmd('w32', '%X' % a, '%X' % v)
     def save_state(self, path): self.cmd('ss', path)
     def load_state(self, path): self.cmd('ls', path)
+    def call(self, fn, *args):
+        r = self.cmd('call', '%X' % fn, *['%X' % a for a in args])
+        return r
+    def bp(self, at, n, path): return int(self.cmd('bp', '%X' % at, n, path))
     def watch(self, lo, hi): self.cmd('watch', '%X' % lo, '%X' % hi)
     def wlog(self, path): self.cmd('wlog', path)
     def pc(self): return int(self.cmd('reg', 15), 16)
