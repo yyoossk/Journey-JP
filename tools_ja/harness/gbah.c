@@ -38,7 +38,11 @@ static void (*o16)(struct ARMCore*, uint32_t, int16_t, int*);
 static void (*o32)(struct ARMCore*, uint32_t, int32_t, int*);
 static uint32_t (*oMul)(struct ARMCore*, uint32_t, int, enum LSMDirection, int*);
 static void wrec(struct ARMCore* c, uint32_t a, uint32_t v) {
-	if (a >= wlo && a < whi && wtmp) fprintf(wtmp, "%08X %08X %X\n", c->gprs[ARM_PC] - (c->executionMode == MODE_THUMB ? 4 : 8), a, v);
+	if (a >= wlo && a < whi && wtmp) {
+		fprintf(wtmp, "%08X %08X %X", c->gprs[ARM_PC] - (c->executionMode == MODE_THUMB ? 4 : 8), a, v);
+		for (int i = 0; i < 15; ++i) fprintf(wtmp, " %08X", c->gprs[i]);
+		fputc('\n', wtmp);
+	}
 }
 static void w8(struct ARMCore* c, uint32_t a, int8_t v, int* cc) { wrec(c, a, (uint8_t) v); o8(c, a, v, cc); }
 static void w16(struct ARMCore* c, uint32_t a, int16_t v, int* cc) { wrec(c, a, (uint16_t) v); o16(c, a, v, cc); }
