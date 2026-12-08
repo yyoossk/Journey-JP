@@ -362,6 +362,44 @@ def patch_text(tw, tr):
     return n
 
 
+def patch_inline_strcat_adds(r):
+    """movs rA,#0 ; ldr rB,=文 ; strb rA,[x] ; … ; adds rA,#c ; strb rA,[x] ; ldrb rA,[rB,#1]
+    （空白を書いてから文をつなげる。分類＋「ポケモン」など）。adds を ldrb rA,[rB] にする"""
+    d0 = open(SRC, 'rb').read()
+    d = r.d
+    n = 0
+    for j in range(8, 0x340000 - 8, 2):
+        if d0[j + 1] & 0xF8 != 0x30:
+            continue
+        ra, c = d0[j + 1] & 7, d0[j]
+        if bytes(d[j:j + 2]) != bytes(d0[j:j + 2]):
+            continue
+        h1, l1 = d0[j + 3], d0[j + 2]
+        if not (h1 == 0x70 and l1 & 7 == ra and l1 & 0xC0 == 0):
+            continue
+        h2, l2 = d0[j + 5], d0[j + 4]
+        if not (h2 == 0x78 and l2 & 0xC7 == 0x40 | ra):
+            continue
+        rb = (l2 >> 3) & 7
+        # 前の 6 命令に movs rA,#0 と ldr rB,=文
+        okz = any(d0[j - 2 * k] == 0 and d0[j - 2 * k + 1] == 0x20 | ra for k in range(1, 7))
+        lit = None
+        for k in range(1, 7):
+            q = j - 2 * k
+            if d0[q + 1] == 0x48 | rb:
+                lit = ((q + 4) & ~3) + d0[q] * 4
+                break
+        if not okz or lit is None:
+            continue
+        p0 = struct.unpack_from('<I', d0, lit)[0] - 0x08000000
+        p1 = struct.unpack_from('<I', d, lit)[0] - 0x08000000
+        if not (0x340000 <= p0 < len(d0)) or d0[p0] != c or not (0 <= p1 < len(d)) or d[p1] == c:
+            continue
+        r.put(j, bytes([(rb << 3) | ra, 0x78]))
+        n += 1
+    return n
+
+
 def patch_inline_strcat(r):
     """文のコピーを展開した所で、1文字目だけを movs rA,#c で作り、2文字目からを文から読んでいる形
     （「The wild 」などを文の後ろにつなげる）。近く（前後 3 命令）に文を指す ldr があり、
@@ -595,6 +633,9 @@ def main():
     import summary_labels
     print('能力の画面の見出し 字の絵 %d 枚（飛び先 %X、呼び出し %d か所）' % summary_labels.patch(r, tw, enc, alloc_raw))
     print('文のつなげ（1文字目が命令）%d か所' % patch_inline_strcat(r))
+    print('文のつなげ（空白のあと adds）%d か所' % patch_inline_strcat_adds(r))
+    # ずかんの分類「たね ポケモン」→「たねポケモン」（CopyMonCategoryText の空白の後の adds r1,#1 を消す）
+    r.put(0x1ADD7E, b'\xc0\x46', b'\x01\x31')
     print('最初の1文字を命令に書きこんでいる所 %d か所（直せない %s）' % (nf, left[:10]))
     import json
     json.dump(missing, open(os.path.join(ROOT, 'work', 'missing.json'), 'w'), ensure_ascii=False, indent=0)
