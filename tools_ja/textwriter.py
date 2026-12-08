@@ -23,6 +23,17 @@ class TextWriter:
     def _index(self):
         from romscan import find_refs
         self.refs = find_refs(self.r.d)
+        # マップのスクリプトからたどれる文章（前のバイトが FF などでなくても文章の始まり）も加える
+        from reach import reachable
+        d = bytes(self.r.d)
+        for t in reachable(d):
+            if t in self.refs:
+                continue
+            ptr = struct.pack('<I', ROM_BASE + t)
+            i = d.find(ptr, SCRIPT_LO, SCRIPT_HI)
+            while i >= 0:
+                self.refs[t].append(i)
+                i = d.find(ptr, i + 1, SCRIPT_HI)
         self.starts = sorted(self.refs)
 
     def strings(self, minlen=1):

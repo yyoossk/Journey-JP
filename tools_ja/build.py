@@ -355,8 +355,9 @@ def load_tr():
                     j = j[:-1]
                 out[src[k]] = j
     # 短くて取り出しから外れる文（tr/manual.txt）
-    lines = [l for l in open(os.path.join(ROOT, 'tr', 'manual.txt'), encoding='utf-8').read().split('\n')
-             if not l.startswith('#')]
+    lines = []
+    for mf in sorted(glob.glob(os.path.join(ROOT, 'tr', 'manual*.txt'))):
+        lines += [l for l in open(mf, encoding='utf-8').read().split('\n') if not l.startswith('#')]
     for i, l in enumerate(lines):
         if l.startswith('@@ '):
             out.setdefault(l[3:], lines[i + 1])

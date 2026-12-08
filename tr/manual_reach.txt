@@ -1,0 +1,711 @@
+# マップのスクリプトから使われているのに、エメラルドの文と同じで取り出しから外れていた文（tools_ja/reach.py で見つけた）。
+# 「@@ 英語」の次の行が日本語。
+@@ Mechadoll 4 quiz.\pIn seashore house, were there more men\nor women?
+メカにんぎょう 4ごうの クイズ！\pうみのいえに いたのは\nおとこと おんな どっちが おおかった？
+@@ Please do visit us again!
+また どうぞ おこしください！
+@@ That was too bad.\pI think you put in a tremendous\neffort in your battling.\pPlease come back and try again!
+ざんねんでしたね。\pでも すばらしい たたかいぶり でしたよ。\pまた ちょうせんしに きてください！
+@@ When the trainers switch places,\nthe movement can be hectic.\pTo avoid the stampede, we moved\nthe reception counter here.\pI’m sorry for the inconvenience.
+トレーナーが いれかわる ときは\nとても こみあいます。\pそれで うけつけを\nこちらに うつしました。\pごめいわくを おかけします。
+@@ Pikachu: Pika pika!
+ピカチュウ『ピカ ピカ！
+@@ Gasp…\nGasp…
+ハァ…\nハァ…
+@@ The door is open.
+ドアが あいている。
+@@ Please enjoy yourself.
+ごゆっくり どうぞ。
+@@ Red Shard
+あかいかけら
+@@ Blue Shard
+あおいかけら
+@@ Green Shard
+みどりのかけら
+@@ Okay, you wanted some coins for\nthe games?\pBut you don’t have a coin case for\nstowing the coins.
+ゲームの コインが ほしいの？\pでも コインを いれる\nコインケースを もってないわね。
+@@ Were you looking for coins?\pIt’s ¥1000 for 50 coins.\nWould you like some?
+コインを おもとめですか？\p50まいで 1000えんです。\nかいますか？
+@@ Thank you very much!\nHere are your coins!
+ありがとう ございます！\nコインを どうぞ！
+@@ Um… You don’t appear to have\nenough money…
+あの… おかねが\nたりない みたいですけど…
+@@ Oh?\nYour coin case is full.
+あら？\nコインケースが いっぱいですね。
+@@ Oh… You don’t need coins, then?\nGood luck on your adventure!
+あら… コインは いらないのね？\nぼうけん がんばってね！
+@@ Welcome.\pYou can exchange your coins for\nprizes here.
+いらっしゃいませ。\pこちらでは コインを\nけいひんと こうかん できます。
+@@ Which prize would you like?
+どの けいひんに しますか？
+@@ So your choice is\nthe {FD 02} {FD 03}?
+{FD 02} {FD 03}で\nよろしいですか？
+@@ It’s a pinball machine!\nIt costs 25 coins to play.
+ピンボールの きかいだ！\nあそぶには コインが 25まい いる。
+@@ Thank you!\nWe’ll send it to your PC at home.
+ありがとう ございます！\nおうちの パソコンに おくりますね。
+@@ So your choice is {FD 02}?
+{FD 02}で よろしいですか？
+@@ I made a mistake and got two of\nthe same dolls.\pWould you like one of them?
+まちがえて おなじ にんぎょうを\n2つ もらっちゃったの。\pひとつ いる？
+@@ Here you go!
+はい どうぞ！
+@@ Huh?\nYou want it, but not right now?
+えっ？\nほしいけど いまは いらないの？
+@@ Oh, don’t be so negative!\nYou can have this!
+そんな こと いわないで！\nこれ あげるから！
+@@ There’s a prize I want, but I can’t win\nthe jackpot.
+ほしい けいひんが あるのに\nおおあたりが でないんだ。
+@@ Hey, kid, if you want to play here,\nyou need a coin case.\pI think the young lady next door\nhad one. Go see her!
+おい ボウズ ここで あそぶなら\nコインケースが いるぞ。\pとなりの おねえさんが\nもってたはずだ。いってみな！
+@@ My luck can only last so long.\nThis is too much for me.\lHere, take some coins!
+ツキが いつまでも つづくとは\nかぎらないからな。もう じゅうぶんだ。\lほら コインを やるよ！
+@@ It’s easy to lose track of time in here. \nI should get back to work.
+ここに いると じかんを わすれちゃう。\nしごとに もどらなきゃ。
+@@ Coins are needed to play here\nin the Game Corner.
+ゲームコーナーで あそぶには\nコインが ひつようです。
+@@ This roulette thing…\nIt’s rather demanding.\pWin or lose, it’s only by luck.
+この ルーレットって…\nなかなか きびしいのよね。\pかつも まけるも うん しだい。
+@@ Up to three coins can be used to play\nthe slots.
+スロットは コインを 3まいまで\nかけられるよ。
+@@ It’s very difficult to make it stop\nright on “7.”\pIf it stops on “7” during the Reel Time\nbonus game, you’ll receive extra coins.
+『7』に ぴったり とめるのは\nとても むずかしい。\pリールタイムの ボーナスゲームで\n『7』が そろえば コインが ふえるぞ。
+@@ Here’s some information for you\nabout the slots.\pThe more lightning bolts you stock,\nthe more Reel Time chances you get.\pIn a game with the maximum five\nReel Time chances…\pIt is possible to receive four regular\nbonuses, then a big bonus.\pThat would total 660 coins, but it’s\nvery difficult to get.
+スロットの じょうほうを おしえよう。\pイナズマを たくさん ためるほど\nリールタイムの チャンスが ふえる。\pリールタイムが さいだい 5かいの\nゲームでは…\pふつうの ボーナス 4かいの あと\nビッグボーナスも ありうる。\pぜんぶで 660まいだ！\nでも めったに でないけどな。
+@@ You can’t play if you don’t have\na coin case.
+コインケースが ないと\nあそべないよ。
+@@ Make room for this!
+にもつを へらして おいで！
+@@ Grand! I like your style.\nI think we can be friends.\pTake this and fish, young friend!
+すばらしい！ きにいった！\nわしらは なかよく なれそうじゃ。\pこれで つりを するが よい！
+@@ Oh…\nThat’s so disappointing…
+そうか…\nざんねんじゃのう…
+@@ Hello there, {FD 01}!\pHow are the fish biting?
+やあ {FD 01}！\pつりの ちょうしは どうかね？
+@@ Which Pokémon needs tutoring?
+どの ポケモンに おしえる？
+@@ Which move should I teach?
+どの わざを おしえる？
+@@ Make space for this, child!
+にもつを へらして おいで！
+@@ Survival Dojo
+サバイバルどうじょう
+@@ Exit
+でる
+@@ Cancel
+やめる
+@@ You don’t have room for this.
+にもつが いっぱいで もてない。
+@@ Eevee
+イーブイ
+@@ Flareon
+ブースター
+@@ Jolteon
+サンダース
+@@ Vaporeon
+シャワーズ
+@@ Espeon
+エーフィ
+@@ Umbreon
+ブラッキー
+@@ Leafeon
+リーフィア
+@@ Glaceon
+グレイシア
+@@ The match ended up a draw.
+しょうぶは ひきわけに なった。
+@@ {FD 01} handed over two\ntinymushrooms in exchange.
+{FD 01}は かわりに\nちいさなキノコを 2こ わたした。
+@@ {FD 01} handed over one\nbig mushroom in exchange.
+{FD 01}は かわりに\nおおきなキノコを 1こ わたした。
+@@ It’s a blank chart of some sort.\pIt has spaces for writing in\nrecords of some kind.
+なにかの ひょうの ようだ。\pなにかの きろくを\nかきこむ らんが ある。
+@@ You don’t have enough money.
+おかねが たりない。
+@@ The sea cleanses my body and soul!
+うみは からだも こころも\nきれいに してくれるのよ！
+@@ Dad took me to a great party on\nthe S.S. Anne at Vermilion City.
+パパが クチバシティの\nサント・アンヌごうの パーティーに\lつれていって くれたの！
+@@ You know, everything tastes great\nwhen you’re out in the wild.
+そとで たべると なんでも\nおいしく かんじるよね。
+@@ Yay, yay!\nPokémon!
+わーい わーい！\nポケモンだ！
+@@ {FD 01} booted up the PC.
+{FD 01}は パソコンの\nスイッチを いれた！
+@@ Which of our services do you wish\nto use?
+どの サービスを\nごりよう ですか？
+@@ The link will be terminated if you\nleave the room. Is that okay?
+へやを でると つうしんが\nおわります。よろしいですか？
+@@ The trainer card data will\nbe overwritten.
+トレーナーカードの データを\nうわがき します。
+@@ I hope to see you again!
+また おこしくださいね！
+@@ I can explain game rules to you,\nif you’d like.\pWhich game should I describe?
+よろしければ ゲームの\nルールを ごせつめい します。\pどの ゲームに しますか？
+@@ “Dodrio berry-picking”\pCommand Dodrio’s three heads to\ncatch falling berries.\pPress right, up, or left on the\n{F9 04} control pad to move the heads.\pTo play this game, you must have\na Dodrio.
+『ドードリオの きのみどり』\pドードリオの 3つの あたまで\nおちてくる きのみを うけとります。\p{F9 04}ボタンの みぎ うえ ひだりで\nあたまを うごかします。\pあそぶには ドードリオが\nひつようです。
+@@ All right, which game did you want\nto play?
+では どの ゲームで\nあそびますか？
+@@ Which Pokémon would you like to\nenter?
+どの ポケモンで\nさんか しますか？
+@@ Which battle mode would you like\nto play?
+どの バトルモードで\nあそびますか？
+@@ So, how about it?\nMay I see your profile?
+それで どうでしょう？\nあなたの プロフィールを みせて もらえます？
+@@ You make your own profile by putting\ntogether four words or phrases.\pHere, I’ll show you an example of a\nprofile using four pieces of text.\pYou can switch those four pieces with\nother text pieces any which way you\llike to make your own profile.\pThere are a lot of text pieces that\nyou can use.\pThey are arranged in groups like\nPokémon, lifestyles, and hobbies so\lit is easier to look them up.\pSo, first, choose the group of text\npieces to display a list of choices.\pThen, pick the choice you want.\pRepeat for the remaining text choices,\nand you’ll have your very own profile.
+プロフィールは 4つの ことばを\nくみあわせて つくります。\pでは 4つの ことばを つかった\nプロフィールの れいを みせますね。\pこの 4つの ことばを ほかの ことばに\nすきなように かえて\lじぶんの プロフィールを つくります。\pつかえる ことばは\nたくさん あります。\pポケモン せいかつ しゅみ などの\nグループに わかれているので\lさがしやすいですよ。\pまず グループを えらんで\nことばの いちらんを だします。\pつぎに つかいたい ことばを えらびます。\pのこりの ことばも おなじように えらべば\nあなただけの プロフィールの できあがり！
+@@ Yes! Thank you!\nSo, let’s see it, then.
+やった！ ありがとう！\nでは みせて ください。
+@@ Oh, no, really?\pI imagine someone like you would have\na wonderful profile…
+ええっ ほんとうに？\pあなたなら すてきな プロフィールに\nなると おもうのに…
+@@ Oh? You’re not into it right now?\pWell, anytime is good by me!
+あら？ いまは きぶんじゃない？\pでは いつでも どうぞ！
+@@ Hello there, trainer!\nYou’ve got a wonderful smile.
+こんにちは トレーナーさん！\nすてきな えがお ですね。
+@@ May I see your new profile?
+あたらしい プロフィールを\nみせて もらえます？
+@@ Yes! Thank you!\pI hope it’s even better than the profile\nyou showed me before.
+やった！ ありがとう！\pまえの プロフィールより\nもっと すてきだと いいな。
+@@ F-fantastic!\pYour profile, it’s wonderful!\nIt really says what you’re about.\pWhy, anyone hearing this profile would\nbe captivated by you!\pThank you!
+す すばらしい！\pすてきな プロフィール！\nあなたらしさが よく でています。\pこれを きいたら だれでも\nあなたに むちゅうに なりますよ！\pありがとう！
+@@ The ferry to Slateport is…\pI beg your pardon?\nCan we sail to this place on the map?\pI know someone who will help you better.\nPlease wait.
+カイナゆきの ふねは…\pえっ？ この ちずの ばしょへ\nふねを だせるか ですって？\pくわしい ひとが いるので\nしょうしょう おまちください。
+@@ The ferry to Slateport is…\pOh?\nThat pass…
+カイナゆきの ふねは…\pおや？\nその パスは…
+@@ Aye, right, then!\nSail home we will!
+よーし わかった！\nかえるとしよう！
+@@ Aye, right, as you like, then.
+よーし すきに するがいい。
+@@ What’s up, youngster?\pWhat, it’s you who’s supposed to have\na tattered old map?\pLet’s have a look.\n… … … … … …\pBoy, this is quite a ways away.\nI’m afraid I can’t help you…
+どうした わかいの？\pなに？ ふるい ちずを もっているのは\nおまえさん なのか？\pどれ みせてみろ。\n… … … … … …\pこれは ずいぶん とおいのう。\nわるいが ちからには なれん…
+@@ Briney: Hold on a second!\pWhat’s the idea of turning down\nsomeone that I owe so much to?
+ハギ『ちょっと まて！\pおんじんの たのみを ことわるとは\nどういう ことじゃ！
+@@ {FD 01}{FD 05}, I’m terribly sorry.\pYou came to me seeking my help,\nand we almost turned you away.\pWell, let me make things right.\pWe’ll sail right away, of course!\pLet’s find this island on\nthis old sea map!
+{FD 01}{FD 05} すまなかった。\pせっかく たよって きてくれたのに\nことわる ところじゃった。\pでは つぐないを させてくれ。\pもちろん すぐに しゅっこう じゃ！\pこの ふるい かいずの しまを\nさがしに いこう！
+@@ Is it you who brought that odd\nticket?\pWhere you’re trying to go is an island\nthat’s far, far away.\pNo one knows what awaits there…\pThe very thought excites my blood\nas a sailing man!\pGet on board, youngster!
+その かわった チケットを\nもってきたのは おまえさんか？\pいきたいのは ずっと ずっと\nとおくの しまじゃ。\pそこに なにが あるのか\nだれも しらん…\pふなのりの ちが さわぐわい！\pさあ のれ わかいの！
+@@ Is it you who brought those\nodd tickets?\p… … …HM.\pThese tickets will get you to islands\nthat are far, far away.\pNo one knows what awaits there,\nor what may happen there.\pThe very thought excites my blood\nas a sailing man!\pGet on board, youngster!\nWhere shall we sail first?
+その かわった チケットを\nもってきたのは おまえさんか？\p… … …ふむ。\pこの チケットで ずっと ずっと\nとおくの しまへ いけるぞ。\pそこに なにが あるのか\nなにが おこるのか だれも しらん。\pふなのりの ちが さわぐわい！\pさあ のれ わかいの！\nまず どこへ いく？
+@@ Did… Did you hear that?\nThat low growling from deep in there.\pAre you sure it’s safe?\nDo you think we should leave?
+き… きこえたか？\nおくから ひくい うなりごえが…\pほんとうに だいじょうぶか？\nひきかえした ほうが よくないか？
+@@ Too bad!\nThe bag is full…
+ざんねん！\nバッグが いっぱいだ…
+# ここから下は日本版ファイアレッドの公式の文（work/fr_us_jp.json から）
+@@ You got me!
+やられた！
+@@ I am one of the four Rocket\nbrothers!
+おれこそは\nロケット ４きょうだいの ひとりだ！
+@@ Oh!\nI lost!
+わたしの まけか
+@@ Would you like to challenge the\nwaiting trainers?
+トレーナーさんたちと\nしょうぶ しますか？
+@@ I hope you give it your best.
+がんばってくださいね！
+@@ I don’t believe it!
+いけると おもったのに
+@@ Whisper…\nWhisper…
+… … ひそ ひそ…
+@@ Well, better get back to work.
+さてと…\nでんきこうじに いかなくちゃ
+@@ Diglett’s Cave
+ここは ディグダの あな
+@@ Blown away!
+なっとく いかねえ
+@@ Whoo!
+ぼよよーん！
+@@ Shoot!
+くそう！
+@@ Ayah!
+どろどろ ぼーん！
+@@ I did my best. I have no regrets!
+ベストを つくしたんだ\nくいは ない！
+@@ Which topic do you want to read?
+どの こうもくを みますか？
+@@ Which heading do you want to read?
+どの こうもくを よみますか？
+@@ I surrender!
+まいった！
+@@ I give up!
+ま まいった！
+@@ Not good enough!
+およばなかったか！
+@@ I knew it!
+わかった！
+@@ Fork over all your cash when you\nlose to me, kid!
+おうッ！\nまけたら ありがね ぜんぶ！\lおいて いって もらおうか！
+@@ Lea: Sometimes, the intensity of\nour love scares me.
+カホ『すき すぎて\nこわい ことって あるの
+@@ I’m mighty proud of my bod, kiddo.\nCome on!
+たいりょく には\nじしん あるぜえ… こいよ！
+@@ We’re bikers!\nWe rule the roads, man!
+おれたち ぼうそう ぞく！\nなく こも だまらせるぜ！
+@@ Be a rebel!
+つっぱる ことが\nおとこの くんしょうだぜえ！
+@@ Get lost, kid!\nI’m bushed!
+… だりいよ… ねみいよ\nめんどくせえ…！
+@@ Swimming’s great!\nSunburns aren’t!
+およぐの すき だけど\nひやけ するのは いやだわ！
+@@ I love floating with the fishes\nhere among the waves.
+なみまに ぷかぷか うかぶ\n… あたしは おさかな
+@@ I rode my bird Pokémon here.
+とり ポケモンに つかまって\nここまで きたよ
+@@ Cinnabar, in the west, has a lab\nfor Pokémon.\pMy daddy works there.
+にしに ある グレン じまは\nポケモン けんきゅうの しま！\lあそこで パパも はたらいてるわ
+@@ Ahh!\nFeel the sun and the wind!
+あーッ！\nひざしが きもちいーぜ！
+@@ Keep me company till I get a hit.
+アタリが くるまで\nおまえの あいてでも してよう
+@@ My friend has many cute Pokémon.\nI’m so jealous!
+ともだちが かわいい ポケモン\nいっぱい もってるの\l… くやしいわ！
+@@ I saw your feat from the grass!
+ふふ…ッ！ くさむらから\nきみの かつやくを みてたよ
+@@ There appear to be many secrets\nstill unsolved in this world.
+この せかい には\nひみつが いっぱい ありそうだ！
+@@ I’m pretty familiar with the land\naround these parts.
+このへんなら オレが\nくわしいぜ！
+@@ Somewhere on this island, peculiar\nPokémon are sleeping.
+この しまの どこかに\nふしぎな ポケモンたちが\lねむっている…
+@@ It doesn’t matter if you happen to\nhave the strongest Pokémon…\pIt doesn’t mean a thing if you don’t\nknow how to use them properly!
+どんなに つよい ポケモンを\nてに いれても\lうまく あつかえなきゃ\lぜんぜん いみ ないぜ！
+@@ I work to protect the environment.\nIn turn, nature protects me!
+ぼくは しぜんを まもるけど\nしぜんに まもられても いるんだ！
+@@ A mystic Pokémon is said to sleep\ninside here.
+この なかに\nふしぎな ポケモンが\lねむっている らしいんだが…
+@@ Hello!\nMy name is teala.\pThis must be your first time\nup here.\pI’ll show you how the wireless\ncommunication system works.\pFirst, I need to show you this\nfloor of our Pokémon Center.\pRight this way, please.
+こんにちは！\pワイヤレス つうしんが\nはじめての かたですね？\pわたくし あんないやくの\nアオナと もうします\pポケモンセンター ２かいの\nごあんないを いたしますので\lこちらへ どうぞ！
+@@ On the top floor, there are two\nrooms.\pFirst, the room on the left.\nIt’s the union room.\pYou may link up with trainers\naround you who have also entered\lthe union room.\pWith them, you may do things like\nchat, battle, and trade.\pSecond, the room on the right is\nthe direct corner.\pYou may trade or battle Pokémon\nwith your friends in this room.\pIf the wireless adapter isn’t\nconnected, you may still link up\lusing a GBA Game link cable.\pIf that is the case, you must go\nto the direct corner.\pI hope you enjoy the wireless \ncommunication system.
+こちら ２かいには\nふたつの おへやが ございます\pひとつめは ひだりがわの おへや\nユニオン ルーム！\pあなたの ちかくで\nユニオン ルームに はいっている\lみしらぬ おともだちと\lいろいろな コミュニケーションが\lたのしめます！\pふたつめは みぎがわの おへや\nダイレクト コーナー！\pあなたの しっている おともだちと\nポケモンの こうかんや\lたいせん などを\lたのしむ ことが できます！\pもし ワイヤレスアダプタが\nつながって いない ばあいでも\pみぎがわの おへやで\nケーブル つうしんが たのしめます\pそれでは\pワイヤレス つうしんを\nたのしんで くださいね！
+@@ I came here with some friends to\ncatch us some bug Pokémon!\pThey’re all itching to get into\nsome Pokémon battles!
+ともだちと むし ポケモン\nとりに きてるんだ！\pポケモン しょうぶ したくて\nみんな ウズウズ してるよ！
+@@ Whoa!\nYou shocked me!\l…Oh, you’re just a kid!
+うわーッ！\nびっくり した！\l… なんだ こどもか
+@@ I lost?
+ぼくの まけだ
+@@ Bonjour!\nI am le waiter on this ship!\pI will be happy to serve you\nanything you please!\p… … …\nAh! Le strong silent type!
+ボン ジュール！\nわたしは このふねの ボーイです\pごようを なんなりと\nおもうしつけ ください！\p… … …\n… むくちな かた ですね
+@@ This ship, she is a luxury liner for\ntrainers of the world!\pAt every port, we hold parties with\ninvited trainers.
+この ふねは せかい かくちの\nポケモン トレーナーが のってる\lあこがれの ごうか きゃくせん！\pみなとに つくたびに\nしょうたい された トレーナーと\lこうりゅう パーティを してます
+@@ Our captain is a sword master.\nHe’s awesome at using cut.\pThey say he even teaches cut\nto Pokémon!
+せんちょうは けんの たつじん\nいあいぎりが とくい！\pポケモンにも その わざを\nおしえるって いうぜ！
+@@ The party’s over.\nThe ship will be departing soon.
+パーティも そろそろ おわるし\nふねの しゅっぱつの じかん だな
+@@ You, mon petit!\nWe’re busy here!\lOut of the way!
+ほら！\nそこの きみ じゃまだよ！\lどいた どいた！
+@@ Ssh…!\nI’m a global police agent.\pI’m on the trail of Team Rocket.\nThey’re up to nothing good!
+しー…！\nわたしは こくさい けいさつ！\pロケットだんの わるだくみを\nおって いる ところだ！
+@@ I love Pokémon!\nDo you?
+ぼくは ポケモン だいすきだ！\nきみも ポケモン やるの！
+@@ A world cruise is so elegant yet\ncozy!
+ふねで かいがい りょこう なんて\nゆうがで いいよー！
+@@ You insolent pup!\nHow dare you barge in!
+む きみは？ だまって はいって\nしつれいな こどもだ！
+@@ I am but a solitary traveler…\pMy sole companions and friends are\nPokémon I caught on my journeys…
+わたしは たびびと…！\pたびさきで とった ポケモン だけが\nわたしの ともだち
+@@ I’ve journeyed far and wide, but in\nall my travels I’ve never seen\lany Pokémon sleep like this one!\pIt was something like this!
+せかい じゅうを たび してきたが\nねむって ばかりの あいつを\lみつけたときは ほんとに あきれた\pたしか…！\nこんな ポケモン だった
+@@ Competing against the young keeps\nme youthful.
+わかもの との しょうぶ こそ\nじんせいの たのしみ！
+@@ Ah, yes, I have seen some Pokémon\nferry people across the water!
+にんげんを のせて\nみずの うえ はしる ポケモン\lみたこと ある アルよ！
+@@ Which do you find more worthy,\na strong or a rare Pokémon?
+きみは… つよい ポケモンと\nめずらしい ポケモン\lどっちに かちを かんじるかね？
+@@ Have you gone to the Safari Zone\nin Fuchsia City?\pThere are many kinds of rare\nPokémon.
+セキチク シティ サファリ ゾーン\nいった こと あるかね？\pあそこは めずらしい ポケモンが\nたくさん いた！
+@@ The captain said he’s awfully sick.\nHe was all pale.
+せんちょうさん みたんだけど\nぐあい わるいって\lまっさおな かお してたよ！
+@@ Matey, you’re walking the plank if\nyou lose!
+うっしゃー！\nまけたら うみ に おとすぞー！
+@@ Even us sailors have Pokémon, too!
+ふなのり だって\nポケモン ぐらい もってるぜ！
+@@ I like feisty kids like you!
+こういう げんきな こども\nおれは すきだぜ！\n
+@@ You know what they say about\nsailors and battling!
+ふなのりに\nケンカは つきものだ やるか！
+@@ Your spirit sank me!
+ふなのり だましいも\nおまえには まけた！
+@@ My buddy Machoke is super strong!\pHe has enough strength to move\nbig rocks!
+おれの あいぼう ゴーリキーは\nごっつい ちから もち！\pすごく おもい いわ だって\nかいりきで うごかせるぜ！
+@@ You look tired. Would you like to\ntake a short rest?
+おつかれの ようですわね\nここで すこし\lおやすみに なりません？
+@@ People often lose things in the\ndarkness of the Underground Path.
+ちかつうろは うすぐらいから\nおとしもの おおいんですって
+@@ I heard a sleepy Pokémon appeared\nout near Celadon City, too.
+この ところ\nタマムシ シティの ほう でも\lいねむり ポケモンが\lあらわれる そうだよ
+@@ The department store in Celadon\nhas a great selection.\pDo you go there very often?
+あなたは よく いくの？\nタマムシ シティの デパート\lいろいろ うってて べんりよね
+@@ Well, isn’t this a surprise!\nDiglett dug this long tunnel!\pIt goes right to Viridian City,\nthey tell me.
+たまげた もんだ！\nこの ながーい どうくつ！\lディグダが ほったんだと！\pトキワ シティまで\nつながっとる そうだ！
+@@ I wonder if you are good enough\nfor me?
+ふふ あたし じしん あるわよ\nあなたの てに おえるかな？
+@@ If you can get through here,\nyou can go meet the Elite Four.
+ここを ぶじに ぬければ\nしてんのうに あえるぞ！
+@@ Welcome.\pThe president is in the boardroom\non 11f.
+いらっしゃいませ！\pしゃちょう でしたら ただいま\n１１かい やくいんしつで ございます
+@@ Help!\nI’m a Silph employee.
+た たすけて！\nわたしは シルフ しゃいん です
+@@ I work for both Silph and team\nRocket.
+わたしは シルフの しゃいん\nであると どうじに\lロケットだんいん でも あるのさ
+@@ I work for Silph Co.\nWhat am I to do?
+ぼく シルフ カンパニーの\nしゃいんです… おろおろ
+@@ Sssh!\nCan’t you see I’m hiding?
+びくびく… こわくて\nここに かくれてるんだ…
+@@ Team Rocket is in an uproar over\nsome intruder.\pThat’s you, right?
+だれか ビルに しのび こんだと\nロケットだんが さわいでる\l… きみの こと らしいね
+@@ The rockets came and took over\nthe building!
+やつらが いきなり やってきて\nビルを のっとったんです
+@@ I’m done!
+もう ポケモン ない
+@@ I wonder if Silph is finished…
+シルフは のっとられて\n… おわりかな
+@@ You look tired.\nYou should take a quick nap.
+つかれてる みたいよ！\nかみんしつで やすんで いったら？
+@@ You hammered me!
+じゃくてんを…\nつくまえに やられたあ
+@@ Welcome to 10f!\nSo good of you to join me!
+１０かいに ようこそ！\nよく ここまで たどり ついたな！
+@@ Who are you?\nThere shouldn’t be anyone here.
+だれも いない はずの\nいえを あるき まわる\lきみは だれだね？
+@@ This place is, like, huge!
+それに しても\nでっけー やしき だねえ！
+@@ So, you’re stuck?\nTry jumping off over there!
+いきたい ばしょに いけなくて\nこまってるのか… そこから\lおもいきって とびおりて みろ！
+@@ Uh-oh…\nWhere am I now?
+… ありゃ こまった\nみちに まよったぞ
+@@ Awooh!
+ひゅー どろどろ
+@@ Rest house
+きゅうけい ハウス … いこい
+@@ Center area
+ここは ちゅうおう ひろば
+@@ Area 1\nwest: Center area
+ここは だい１ エリア\nにし … ちゅうおう ひろば
+@@ Area 3\neast: Center area
+ここは だい３ エリア\nひがし … ちゅうおう ひろば
+@@ Sara: Where did my boyfriend,\nErik, go?
+アツコ『ポケモンとりに いこうって\nいった のに…コージ どこなのよ！
+@@ How many did you catch?\nI’m bushed from the effort!
+おたく なんびき つかまえた？\nぼくは つかまえに つかまえて\lつかれて しまったよ
+@@ You can keep any item you find in\nthe Safari Zone.\pBut, you’ll run out of time if you\ntry for all of them at once.
+サファリ ゾーン ないに\nおちてる どうぐは\lもって いって いいんだよ！\pでも ぜんぶ ひろって たら\nじかん なくなっちゃう！
+@@ The Safari Zone’s huge, wouldn’t\nyou say?\pFuchsia’s Gym Leader, Koga, \npatrols the grounds every so often.\pThanks to him, we can play here\nknowing that we’re safe.
+サファリゾーン ひろいだろ！\pセキチクジムの リーダーである\nキョウさんが ときどき\lみまわり して くれるから\lあんしんして あそべるん だぞ！
+@@ This tunnel goes a long way, kid!
+この ながーい\nトンネルを ぬける つもりか！
+@@ It was too dark…
+… くらくて\nよく みえないんだもん
+@@ I saw a Machop in this tunnel.
+トンネルにも ポケモン いるのね\nさっき ワンリキーが いたわ
+@@ Do you know how you can avoid\ngetting lost in the mountains?\pYou can bend twigs as trail\nmarkers.
+やまで まよわない ためには\nめじるしの こえだを\lおって あるくと いいのよ！
+@@ I want to go home!
+まけちゃったし\nきょうは おうちに かえろう
+@@ Oops!\nOutmuscled!
+おっとっと！\nパワー まけ したか！
+@@ Fired away!
+どーんと！\nこっちが やられた！
+@@ Pokémon Tower was erected in the\nmemory of Pokémon that died.
+ポケモン タワーは\nしんだ ポケモンを なぐさめるため\lたてられた とう です
+@@ Even we could not identify the\nwayward ghosts.\pA Silph scope might be able to\nunmask them.
+おぬし！ まよい さまよう\nゆうれいの しょうたいは…\lわれわれでも つかめない！\pもし とくべつな どうぐが…\nシルフスコープさえ あれば\lみやぶれるかも しれないが…
+@@ Sorry!\nI was possessed!
+すまぬ！ あくりょうが\nのりうつって あばれてるのじゃ！
+@@ Come, child!\nI have purified this space.\lYou can rest here.
+さあ こっちへ きなさい！\nここには けっかいを はってある\pやすんで いくが よい！
+@@ I was possessed.
+とり つかれるとは\nわしも まだまだ…
+@@ I feel anemic and weak…
+ああ…！ クラクラ する！\nひんけつ かも しれん…
+@@ Something fell out!
+…なにかが\nわしの からだから ぬけてく
+@@ What’s going on here?
+…ヒ ヒヒ ぃっーくしょん！\nあれ わしは どうしてたんじゃ？
+@@ Lostelle: Whimper… Sniff…\nOh! Please, help!\pA scary Pokémon appeared there\na little while ago.\pIt kept scaring.\nIt made lostelle scared.\pI’m too scared to move!\nBut I want to go home…
+マヨ『グスン グスン\n…あっ たすけて！\pさ さっき そこに\nこわい ポケモンが でたの！\pこ こっちを じっと みてて\nそれで マヨ こわくて\lかえれなく なっちゃって…
+@@ Trainers are awaiting your\nchallenge up to the eighth floor.
+こちらには いろんな ところから\nトレーナーさんたちが やってきます\pいまは……\pぜんぶ へやが うまってる\nみたいです！
+@@ Hm!\nHaaaaaaaaaaah!\pAaaah! This is heavenly!\nThe water warms me to my core!\pYou should jump in, too.\pGo to the middle, relax, and get\ngood and warm!
+むッ…\nはあーーーーーーーーッ！\pああああ… いい おゆじゃわい\nからだが いきかえる…\pほれ おまえさんも\nまんなか まで いって\lあったまるが ええ
+@@ Oak Pokémon research lab
+ここは オーキド はかせの\nポケモン けんきゅうじょ
+@@ Those Poké balls at your waist!\nYou have Pokémon, don’t you?\pIt’s great that you can carry and\nuse Pokémon anytime, anywhere.
+きみが こしに つけてる\nその モンスターボールは…！\lまさしく ポケモンだね！\pいつでも ポケモンの だしいれが\nじゆうに できる なんて\lべんりな よのなかだね
+@@ Do you believe in ghosts?
+あなた\nゆうれいは いると おもう？
+@@ Notice!\pRoute 12 may be blocked off by a\nsleeping Pokémon.\pDetour through Rock Tunnel to\nLavender Town.\pVermilion police
+… おしらせの チラシだ！\pさいきん… １２ばん どうろに\nいねむり ポケモンが しゅつぼつ\lとおれない ことが あります！\pそういう とき シオン タウンへ\nいく かたは イワヤマトンネルを\lとおって ください！\p… クチバ けいさつ より
+@@ I got my Koffing in Cinnabar.\pIt’s usually nice, but it breathes\npoison when it’s angry.
+わたしの ドガース！\nグレンじま で つかまえたの！\lおこると どくガス はくけど…\pふだんは いいこ なのよ
+@@ Did you try the safari Game?\pThere are some rare Pokémon that\ncan only be caught there.
+サファリ ゲーム もう やった？\nあそこでしか とれない\lめずらしい ポケモンも いるよ！
+@@ Erik: Where’s sara?\nI said I’d meet her here.
+コージ『おかしいな？ アツコと\nポケモンとりで まちあわせって…\lとりポケモンが みつからない！
+@@ Pokémon paradise\nSafari Zone
+いろんな ポケモン いっぱい！\n… サファリ ゾーンに ようこそ！
+@@ The door is locked…
+ドアには\nカギが かかって いた…！
+@@ Pokémon lab
+ここは ポケモン けんきゅうじょ
+@@ Bill: Here we are!\nThis is One Island.\pThere are several islands around\nhere, and this is one of them.\pMy friend Celio sent the boat to\nfetch me here.\pHe’s in charge of the island’s PC\nnetwork by his lonesome.\p…Why am I telling you this now?\nLet’s just go see Celio!
+マサキ『ここが １のしまや！\pこのへんには いくつか\nしまが あるんやけど\lまあ そのなかの ひとつや\pきょう ふねを よこしたのは\nしまの パソコンつうしんを\lひとりで かんりしとる\lニシキ っちゅう やつや！\p…ここで いってても しゃーない\nまずは ニシキに あいに いこか！
+@@ Two Island\nboon island for two
+ここは ２のしま\nひとりより ふたりの ゆうぎじま
+@@ Three Island\nkin island of family bonding
+ここは ３のしま\nだいしょう そろって おやこしま
+@@ Four Island\nthe warm, blue, floe island
+ここは ４のしま\nあたたかく あおい こおりしま
+@@ Five Island\nchrono island: Where time goes
+ここは ５のしま\nかんきゅうの ながれ ときのしま
+@@ Six Island\nfortune island of aged wisdom
+ここは ６のしま\nいにしえの ことづて たこうじま
+@@ Route 2\nViridian City - Pewter City
+ここは ２ばん どうろ\nトキワ シティ … ニビ シティ
+@@ Whew… I better take a rest…\nGroan…\pThat tunnel from Cerulean takes a\nlot out of you!
+ふう…\nこの へんで…\l… ひとやすみ して いこう\pハナダ シティから\nどうくつを ぬけて きたら\l… つかれた
+@@ Be nice!
+もっと やさしく\nしょうぶ できない？
+@@ Route 3\nMt. Moon ahead
+ここは ３ばん どうろ\n… このさき オツキミやま
+@@ Ouch! I tripped over a rocky\nPokémon, Geodude!
+いたッ！\nつまずいて ころんじゃった\lポケモンの イシツブテだわ！
+@@ Who’s there?\nQuit listening in on us!
+だれだ！\nぼくらの ひそひそ ばなしを\lぬすみ ぎき してる やつは！
+@@ You look good at Pokémon, but how\nis your chemistry grade?
+きみ ポケモン つよそう だけど\nりかは とくい なのかい？
+@@ Go with Grimer first…And…\n…And…Then…
+はじめに ベトベター だして…\nいいや ほかので いっきに…\l… うーん ブツ ブツ…
+@@ You have Pokémon with you!\nYou’re mine!
+あら ポケモン もってるわね\n… カモ だわ！
+@@ Hahahaha!\nUs hearty guys always laugh!
+はっはっはーッ！\nやまおとこは こころが ひろいから\lまけても わらってるのだ！
+@@ Wow, you came all the way here?\nMaybe you’re a pokémaniac, too?\lWant to see my collection?
+こんな とこ まで くる とは\nきみも マニア？ … じゃ\lぼくの コレクション みる？
+@@ Oh, no!\nMy Pokémon!
+ああー！\nだいじな ポケモン ちゃんが！
+@@ Power Plant
+ここは むじん はつでんしょ
+@@ I had a chance!
+くそッ！\nかてると ふんだ が だめか！
+@@ Let’s go, but don’t cheat!
+ポケモンに ずるは なし だよ！\nせいせい どうどう やろう！
+@@ That was electric!
+おじさんを\nまかす なんて すごいな！
+@@ Fwahaha!\nI have never lost!
+ははーは！ わたしは\nいままで まけた ことが ないぞ！
+@@ I was unlucky, as always.
+しょうぶは ときの うん だ…\nそう おもわないと おちこむよ
+@@ Yeah!\nI got a bite here!
+おっ おーッ！\nひいてる ひいてる！
+@@ Oww!
+ありゃりゃ…！
+@@ It’s not easy…
+なかなか…\nうまく いかん もの じゃ
+@@ My bird Pokémon want to battle\nwith you!
+ぼくの とりポケが きみたちと\nたたかい たがってる！
+@@ The wind turned!
+… かざむきが\nかわった みたい だな
+@@ Get lost!
+っせーな！\nあっち いけよ！
+@@ Trainer tips\pUse select to switch items in the\nitems window.
+… おとくな けいじばん！\pどうぐ ウィンドウで\nセレクト ボタンを おすと\lどうぐの ばしょを\lいれかえる ことが できる！
+@@ My bird Pokémon should be ready\nfor battle.
+ぼくの とり ポケモン\nそろそろ…\lたたかわせて みようか！
+@@ Not ready yet!
+まだ はやかった
+@@ Wipeout!
+おっと こけちまった！
+@@ I just got some Pokémon in trades.\nCan I try them out on you?
+ともだちと こうかん した\nおきにいりで しょうぶ するわ！
+@@ Why not?
+なっとく いかねえ
+@@ I said trade!
+もうッ…！\nしょうぶ じゃ なくて こうかんよ
+@@ I hate losing!\nGet out of my face!
+よくも やって くれたな！\nおれは まけるのが\lだい きらい なんだ！
+@@ There’s no getting rich quick in\nbattling kids.
+こども あいてに たたかっても\nしょうきんは たまらねえ！
+@@ I love racing downhill!
+くだりざか いっきに おりると\nきもち いいぜ！
+@@ Smoked!
+がまん ならねえ
+@@ It’s a notice.\pWatch out for discarded items.
+チラシが はってある！\p… どうぐ なげすて ちゅうい！
+@@ I always check every grassy area\nfor new Pokémon.
+こういう くさむらを みつけては\nあたらしい ポケモン いないか\lさがしてるのさ！
+@@ I wish I had a bike!
+じてんしゃ もって いたら\nぼくも サイクリング したい
+@@ I had to bug you!
+きじも なかずば\nうたれまいに って ことか
+@@ I have to exercise and warm up\nbefore going out for a swim.
+みずに はいる まえに\nじゅんび たいそう しなきゃ！
+@@ Glub!
+ありゃりゃ…
+@@ Help!
+ごぼ ごぼッ
+@@ Quit it!
+ちょっと やめてよ
+@@ Yowch!
+うー まんぼう！
+@@ Wimpy!
+ふにゃふにゃだ
+@@ Dang!
+あー やられた
+@@ Oh wait!\nI got a bite! Yeah!
+… まて！ いま あたりがッ！\nあ…！ ひいてる ひいてる！
+@@ I’m No. 4!\nGetting tired?
+４にんめは わたしよ！\nそろそろ ばてて\lきたんじゃない？
+@@ Local trainers come here to\npractice.
+この はやしは きんじょの\nトレーナーが\lれんしゅうに くる ばしょさ！
+@@ I can’t figure out how I’m supposed\nto get inside.
+いったい どうやって\nはいるんだ ここは…？
+@@ I sensed your approach.
+きみの けはいが\nちかづくのを かんじて いたよ！
+@@ {FD 01} played with the nes.\p…Okay!\nIt’s time to go!
+{FD 01}は\nファミコンを してる！\l… … よし！\lそろそろ でかけよう！
+@@ Coming up with nicknames is fun,\nbut it’s not so easy to do.\pClever names are nice, but simple\nnames are easier to remember.
+ニックネームを かんがえることは\nたのしい…が むずかしい！\pこった ニックネームも いいが\nおぼえやすいのが いちばん やな！
+@@ Whew! I’m trying to memorize all my\nnotes.
+ふー\nノートの なかの こと\lわたし ぜんぶ おぼえるの
+@@ Turn the page?
+つぎのページ あけちゃおうか？
+@@ Hey!\nYou came from Pallet Town?
+お！ きみは\nマサラ タウンから きたんだね？
+@@ Please feel free to use that PC in\nthe corner.\pThe receptionist told me so.\nIt’s so kind of her!
+すみに ある パソコンは どうぞ\nごじゆうに おつかいください！\p…と うけつけの ねーちゃんが\nいっとった しんせつやのう
+@@ A shady old guy sucked me into\nbuying this weird fish Pokémon!\pIt’s totally weak and it cost ¥500!
+インチキ くさい おじさんから\nなんだか ヘンな ポケモンを\lかっちゃったよ！\pすっげー よわいの！\n５００円も したのに…
+@@ What!?\pTeam Rocket is at Mt. Moon?\nHuh?\pI’m on the phone!\nScram!
+なに！？\pロケットだんが オツキミやまで…\n…ん？ でんわ してるんだ！\pじゃま しないで くれ！
+@@ Pokémon learn new techniques as\nthey grow.\pBut some moves must be taught to\nthem by people.
+ポケモンを そだてて いくと\nわざを おぼえる！\pしかし ひとから おそわらなければ\nおぼえない わざも あるぞ
+@@ My husband likes trading Pokémon.\pYou’re collecting Pokémon for your\nPokédex, aren’t you?\pWould you please trade with him?
+うちの じいさま\nポケモンの こうかんに こってるの\pあなた\nポケモン ずかん あつめてるなら\pこうかんの あいて\nして あげて くれるかしら
+@@ That Bill!\pI heard that he’ll do whatever it\ntakes to get rare Pokémon.\pHe’s not above doing all sorts\nof things, I’ve heard.
+マサキの ヤツ！\pめずらしい ポケモンを\nてに いれる ためには…\pあんな ことも こんな ことも\nへいきで するって きいたよ！
+@@ Repel not only keeps bugs away,\nit also works on weak Pokémon.\pPut your strongest Pokémon at the\nleft of the Pokémon list.\pIf your first Pokémon is strong,\nrepel’s effect is boosted.
+むしよけスプレーは\nむし どころか\lポケモンも よって こないよ\pつよい ポケモンを いちばん まえ…\nつまり ポケモン リストの\lひだりがわに おいて おけば\lこうかは ばいぞう だ！
+@@ Team Rocket will do anything for\nthe sake of money!\pThere is no job too dirty, no deed\ntoo heinous, no crime too wicked!
+ロケットだんの れんちゅう…\nおかね もうけの ためなら\lどんな わるい ことでも やるのさ
+@@ I’m searching for items that raise\nthe stats of Pokémon.\pThey’re effective over the course\nof a single battle.\pX attack, X defend, X speed, \nand X special are what I’m after.\pDo you know where I can get them?
+おじさんが さがしてる のは…\pポケモンが たたかってる とき\nのうりょくを いちじ てきに\lあげる どうぐ なんだが…\pプラスパワー ディフェンダー\nスピーダー スペシャルアップ…\p…という\nなまえ なんだが しらんかな？
+@@ Even if they are the same level,\nPokémon can have very different\lstats and abilities.\pA Pokémon raised by a trainer is\nstronger than one in the wild.
+おなじ レベルの ポケモンでも\nつよさは まちまち らしい\pそれに ひとが そだてた\nポケモンの ほうが\lやせい より つよい らしい
+@@ There are wicked people who will\nuse Pokémon for criminal acts.\pTeam Rocket traffics in rare\nPokémon, for example.\pThey also abandon Pokémon that\nthey consider unpopular or useless.\pThat’s the sort of horrid people\nthey are, Team Rocket.
+よのなか には ポケモンで\nわるだくみを する やつらも いる\pポケモンを たかく うりさばいたり\nときには にんきがない とか\pやくに たたない という りゆうで\nころして しまったり\pそういう わるい こと ばかりする\nあつまりが ロケットだんさ
+@@ Fried!
+ひゅー！ しびれた！
+@@ I’m getting my Pidgey to fly a\nletter to Saffron in the north.
+きたの ヤマブキシティまで\nポッポに てがみを\lとどけて もらうのさ！
+@@ Hello!\nWelcome to Celadon dept. Store.\pThe board on the right describes\nthe store layout.
+いらっしゃいませ！\nタマムシ デパートに ようこそ！\pかく フロアの あんないは\nみぎの ボードを ごらん ください
+@@ Captured Pokémon are registered\nwith an ID No. and the OT.\pOT stands for “original trainer” -\nthe trainer that caught it first.
+とった ひとの なまえと\nアイディが ポケモン ごとに\lきろく されてるよ
+@@ A fighting game!\nLooks tough!
+たいせん アクションゲームだ！\n… ちょっと むずかしそう！
+@@ I’m getting a present for my\ngirlfriend.\pI guess a Poké doll will be it.\nIt’s the popular thing.
+かのじょに プレゼントを かうんだ\pやっぱり ピッピにんぎょう だな！\nにんき あるんだよね！
+@@ Rooftop square:\nVending machines
+おくじょう … いこいの ひろば\n      … じどう はんばいき
+@@ I know everything!
+わしは なんでも おみとおし！
+@@ There is nothing that I don’t know,\nlike I wrote on the blackboard.\pI know about the world of Pokémon\nin your Game Boy Advance!\pGet together with your friends and\nenjoy trading Pokémon!
+こくばんにも かいたが…\nわしに わからぬ ことは ない\lゲームボーイの なかに\lせかいが あることも！\pぜひ！ ともだちを さそって\nポケモンの こうかんを\lたのしんで くれたまえ！
+@@ A Poké flute awakens sleeping\nPokémon. You know that.\pIt does so with a sound that only\nthey can hear.
+ポケモンのふえで ねてる ポケモンが\nとび おきるのは\pひとには きこえない\nとくべつな おとも でてる からだよ
+@@ Welcome!\pYou can exchange your coins for\nfabulous prizes next door.
+いらっしゃいませ！\pゲームで ためた コインは\nそとの こうかんじょで\lすきな けいひんと かえてね！
+@@ I sure do fancy that Porygon!\nBut, it’s hard to win at slots!
+うーん…！ どうにか して\nあの ポリゴンが ほしいなあ！\pしかし スロット ゲームで\nかつ のは たいへんだ！
+@@ Pokémon?\nNo, this is a hotel for people.\pWe’re full up, unfortunately.
+はあ ポケモン…？\nああ…！ ここは\lひとが とまる りょかん ですじゃ\pあいにく へや いっぱい でな
+@@ We nicknamed the warden\n“Slowpoke.”\pYou know, he has that vacant look\nlike a Slowpoke.
+ウチの えんちょう\nあだな ヤドンって いうんです\pほら！ ポケモンの ヤドンって\nとぼけた かんじ でしょ！
+@@ You had me fooled!
+… そうか！\nおまえも わざ つかいか？
+@@ The Safari Zone’s warden is old, \nbut he’s still very much active.\pAll his teeth are false, though.
+サファリ ゾーンの えんちょう\nおとし なのに すごく げんきよ\pでも…「は」は\nぜんぶ いれば らしい けど
+@@ You can’t become a good trainer\nwith just one strong Pokémon.\pBut raising many Pokémon evenly\nis no easy task, either.
+１ぴきだけ そだてても\nつよい トレーナーに なれない\pおおくの ポケモンを\nバランス よく そだてるのも\lたいへん だけどな
+@@ It’s a photo of Blaine and\nMr. Fuji.\pThey’re standing shoulder to\nshoulder with big grins.
+カツラと フジろうじんの\nしゃしんが ある！\pかたを くんで\nたのしそうに わらってる！
+@@ I found this most remarkable fossil\ninside Mt. Moon.\pI think it’s of a rare, prehistoric\nPokémon.
+ぼく オツキミやまで\nカセキを みつけましてねー！\pどうやら めずらしい\nポケモンの カセキ らしいんですよ
+@@ Eevee can evolve into one of three\nkinds of Pokémon.
+そう！ イーブイは\n３しゅるいの ポケモンに\lしんか する かのうせいが ある！
+@@ Don’t they have X attack?\pI like it because it raises the\nattack stat in battle.
+プラスパワーは ないのかしら\nポケモンの こうげきりょくを\lたかめるから すきなのに
+@@ Yo!\nChamp in the making!\pAt the Pokémon League, you will\nface the Elite Four all in a row.\pIf you lose, you have to start all\nover again!\pThis is it!\nGo for it!
+おーす！\nみらいの チャンピオン！\pポケモン リーグ してんのうは\n４にん つづけて\lしょうぶ する ルールだ！\pまけたら ひとりめ から\nやりなおしに なるぞ！\lこれが さいごだ！ がんばれよ！
+@@ My daughter is so self-centered.\nShe has but a few friends.
+たくの むすめは\nほんと わがままに そだって…\lおともだちも あまり おりませんの
+@@ I hear you’re good!\nShow me!
+オスッ！ うでが たつ らしいな！\nえんりょ なく いくぜ！
+@@ I lost after all!
+くっ…！\nやはり わたしが やぶれたか
+@@ …Thank you for writing.\nI hope to see you soon!\p…Hey!\nDon’t look at my letter!
+… おてがみ ありがとう！\nはやく あなたに あいたいな…\pいやーん！\nてがみ かいてんだから みないで！
+@@ Max repel keeps weaker Pokémon\nfrom appearing.\pMax repel stays effective longer\nthan super repel.
+ゴールドスプレーは\nよわい ポケモンを よせ つけない\lシルバースプレー より\lながもち するって
+@@ Pokémon growth rates differ from\nspecies to species.
+ポケモンは しゅるいに よって\nせいちょうする テンポが\lちがう らしいわ
+@@ Huh?\nYou…
+あれ？\nあなたは！
+@@ Are you going to Viridian Forest?\nIt’s a natural maze in there.\lBe careful you don’t get lost.
+トキワの もりへ いくの？\nもりは てんねんの めいろよ\lまよわないよう きを つけて
+@@ A fainted Pokémon just has no\nenergy left to battle.\pIt can still use moves like cut\noutside of battle.
+ポケモンの ひんし じょうたいは\nたたかう げんきが ない だけで\pいあいぎり などの わざは\nいつもの ように つかえる！
+@@ Many Pokémon live only in forests \nand caves.\pYou need to be persistent and look\neverywhere to get different kinds.
+もりや どうくつ しか\nいない ポケモンも おおいよ\pいろんな ポケモン とるなら\nしつこく さがしまわる ことだね
+@@ Hi, how’s it going?
+あ どーも どーも！
+@@ The types of Pokémon match up\ndifferently with each other.\pEvery type is stronger than some\ntypes and weaker than others.
+ポケモンは タイプに よって\nゆうりに たたかえる あいてと\lにがてな あいてが いるのだ
+@@ There’s a lookout spot upstairs.\nThe view is magnificent.
+２かいは みはらしの よい\nてんぼうだいに なってます
+@@ Let’s see what the binoculars have\nto show…\pA large, shining bird is flying\ntoward the sea.
+ぼうえんきょうを のぞいた…\pおおきな とりが\nキラキラ ひかりながら\lうみの ほうへ とんでいく…
+@@ I’m on a relaxing ride on my new\nbike with my girlfriend.
+しんぴん じてんしゃで\nかのじょと サイクリングさ！
+@@ Let’s see what the binoculars have\nto show…\pPallet Town is in the west.
+ぼうえんきょうを のぞいた！\pにしに マサラ タウンが みえる
+@@ I may not look like much now,\nbut when I was younger…\pI flew everywhere, challenging\ntrainers wherever I found them.\pNow, my only source of enjoyment\nis reminiscing about the past while\lwatching battles.
+わしは こうみえても\nむかしは いろんな ばしょを\lとびまわって\lとびまわって！\pいろんな トレーナーに\nしょうぶを いどんだ ものじゃ\pいまでは しょうぶを みながら\nむかしを おもいだすの だけが\lたのしみ なのじゃ
+@@ Pokémon have personalities of their\nown, just like people.\pMy Pikachu has a hasty nature,\nso it grew to be a speedy Pokémon.
+ポケモンって\nいろんな せいかくが あるのよね\pわたしの ピカチュウは\nせっかちな せいかく だから\lすばやい ポケモンに そだったわ！
+@@ On this island, different events\noccur depending on connections.\pWhat are those connections?\pThey are for you to discover on\nyour own.
+この しまでは\nつながりに よって\lさまざまなことが おきる…！\pその つながり とは なにか？\pぜひ ごじぶんで さがされよ
+@@ On sunny days, I step out and gaze\nupon the volcano.\pThat’s my daily routine.
+はれた ひは そとにでて\nかざんを ながめるのが にっかじゃ
+@@ Young people all want to go off to\nbig cities.\pBut I want to stay here forever!
+わかいひとは みんな\nとかいに いきたがる けど\lあたしは ずっと ここにいたいな！
+@@ Now, where’s lostelle gotten to\ntoday?\pShe always brings me lunch every\nday right about now…
+なんだ マヨのやつ きょうは\nどうした ってんだ？\pまいにち この じかんには\nべんとうを もって くるのに…
+@@ Have you visited the Game Corner\nalready?\pIt’s no good to go alone.\nYou have to take a friend along.
+ゲームコーナー いって みた？\pひとりで いっても ダメだぞ\nだれか ともだちを つれてけよ
+@@ Hey, did you hear the news?\pThe PC network here can now link\nwith pcs in Kanto.\pI don’t know how that came about,\nbut it’s fantastic!
+きみきみ しってるかい？\pこの しまの パソコンと\nカントーの パソコンが\lつうしん できるように なったぜ！\pなんでか しらない けど\nすげーなー！
+@@ Is it true?\pCeladon dept. Store is several\ntimes bigger than this shop?
+タマムシデパートって\nこのおみせの なんばいも\lおおきい って ホント？
+@@ Urrrrrrrrgggghhhh…\nKwaaaaah!\p…It’s useless! I can’t make this\nspoon bend with my mind.\pMaybe I really don’t have any\npsychic powers.
+うううう… えーいっ！\p…ダメだ！ この スプーン\nぜんぜん まがらん\pぼくには ちょうのうりょく\nないの かしらん
+@@ I bought this house because I\nwanted to live somewhere quiet.\pToday, I think I’ll go out fishing.
+しずかな ところで くらしたくて\nこの いえを かったの\pきょうは つりに でかけるわ！
+@@ You must never, ever go out to\nthe Berry Forest alone.\pWhy?\nThere are ghosts there.
+ひとりで きのみのもりに\nいったらあかん\lオバケが でるぞー！
+@@ There! Boing!\nYou’re awfully heavy!
+それ ぼよーん！\nおまえ おもいなあー！
+@@ I’m on my way to prepare a meal\nfor a certain high-society person.
+このしまの とあるかたの ため\nおしょくじを つくりに いくんだ
+@@ Don’t worry about buying anything\nfor dinner tonight!\p…That’s what my husband said when\nhe went off fishing today.\pI’m not sure if I can count on him\nto live up to that promise.
+こんばんの おかずは\nようい しなくて いいぞ！\pって だんなが\nつりに いったん だけど…\lしんじて いいのかねえ
+@@ That meadow has belonged to our\nfamily for generations.\pI should have had a giant mansion\nbuilt on it.\pIt would be preferable to having\nthose thugs run wild on it!
+あの あきちは せんぞだいだい\nわしの いえの\lとち じゃった のに！\pへんな やからに\nあらされる くらい なら\lでっかい やしきでも\lたてて おけば よかったわい
+@@ For ten years, I’ve searched for\nruins.\pNo, make that twenty years.\pI get this feeling that there’s\nsomething hidden on this island.
+いせきを さがして １０ねん\nいや いせきを さがして ２０ねん\pこの しまには なにかが\nあるという よかんが するぞ！
+@@ There’s nothing that young people’d\nfind exciting here on this island.\pBut, this is a good place in terms\nof nature and history.\pRelax and enjoy your stay.
+おわかいのが よろこぶ ような\nおもしろい もんは\lこの しまには ありゃせん\pだが しぜんや れきしが\nいっぱいの いい しまだよ\pゆっくり して いきなせえ
+@@ Play with Pokémon lots and live\na long life!\pTake Agatha, for example.\pShe set a record for being the\noldest-ever Elite Four member.\pShe spurs me to do bigger things.
+いっぱい ポケモン やって\nながいきしましょ！\pあの キクコちゃん だって\nしてんのう さいねんちょうの\lきろくを つくったのよ\pあたしも がんばりましょ
+@@ My height is 67.0 Inches on the\nbutton.\pI know it is this precisely because\nmy neighbor measured me.
+ぼくの しんちょうは\n１６９・９センチ\pなんで そんなに\nこまかいかと いうと\lとなりの ねーちゃんが\lはかってくれたのだ
+@@ Hi, glad to meet you!\p…That’s unfriendly of you.\nHow about saying hi back?\pSo, come on, tell me about\nyourself.\pI’d love to hear your profile!
+ハーイ はじめまして！\p……って\nこっちが あいさつ したんだから\lあなただって あいさつ かえしてよ！\pそうよ せっかく だから\nじこしょうかい してほしいな\lなにか プロフィールを きかせて！
