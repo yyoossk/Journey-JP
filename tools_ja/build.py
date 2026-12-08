@@ -225,6 +225,52 @@ def patch_text(tw, tr):
     return n
 
 
+def patch_inline_strcat(r):
+    """文のコピーを展開した所で、1文字目だけを movs rA,#c で作り、2文字目からを文から読んでいる形
+    （「The wild 」などを文の後ろにつなげる）。近く（前後 3 命令）に文を指す ldr があり、
+    すぐ後に strb rA がある movs だけを、新しい文の1文字目にする"""
+    d0 = open(SRC, 'rb').read()
+    d = r.d
+    n = 0
+    for j in range(0, 0x340000 - 16, 2):
+        if d0[j + 1] & 0xF8 != 0x20:
+            continue
+        ra, c = d0[j + 1] & 7, d0[j]
+        if d[j] != c:
+            continue
+        # すぐ後（4 命令以内）に strb rA
+        ok = False
+        for k in range(1, 5):
+            h, l = d0[j + 2 * k + 1], d0[j + 2 * k]
+            if (h & 0xF8 == 0x70 and l & 7 == ra) or (h & 0xFE == 0x54 and l & 7 == ra):
+                ok = True
+                break
+        if not ok:
+            continue
+        for k in (-3, -2, -1, 1, 2, 3):
+            q = j + 2 * k
+            if d0[q + 1] & 0xF8 != 0x48:
+                continue
+            lit = ((q + 4) & ~3) + d0[q] * 4
+            if lit + 4 > len(d0):
+                continue
+            p0 = struct.unpack_from('<I', d0, lit)[0] - 0x08000000
+            p1 = struct.unpack_from('<I', d, lit)[0] - 0x08000000
+            if not (0x340000 <= p0 < len(d0)) or not (0 <= p1 < len(d)) or d0[p0] != c:
+                continue
+            if d[p1] != c and d0[p0 + 1] != 0xFF:
+                rb = d0[q + 1] & 7
+                if k == -1 and rb != ra:
+                    # すぐ前の ldr rB,=文 → 1文字目も文から読む（ldrb rA,[rB]）。ほかの所から
+                    # rB に別の文を入れてここへ飛んでくる（「The wild」と「The opposing」で共有）こともあるため
+                    r.put(j, bytes([(rb << 3) | ra, 0x78]), bytes([c, 0x20 | ra]))
+                else:
+                    r.put(j, bytes([d[p1]]), bytes([c]))
+                n += 1
+                break
+    return n
+
+
 def patch_inline_first_char(r, tw):
     """コンパイラが文のコピーを展開して、最初の1文字を命令（movs rX,#文字）に書きこんでいる所を直す。
     形：ldr r1,=文 ; adds r1,#1 で2文字目からコピーし、1文字目は movs か subs（0xFF から引く）で作る"""
@@ -368,6 +414,7 @@ def main():
     naming_labels.patch(r)
     naming_kb.patch(r, lambda b: tw.alloc(b[:-1]) if b.endswith(b'\xff') else alloc_raw(tw, b))
     nf, left = patch_inline_first_char(r, tw)
+    print('文のつなげ（1文字目が命令）%d か所' % patch_inline_strcat(r))
     print('最初の1文字を命令に書きこんでいる所 %d か所（直せない %s）' % (nf, left[:10]))
     import json
     json.dump(missing, open(os.path.join(ROOT, 'work', 'missing.json'), 'w'), ensure_ascii=False, indent=0)
