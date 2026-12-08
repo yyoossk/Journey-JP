@@ -88,11 +88,27 @@ def patch_japanese_font(r):
         mov r5, r8
         mov lr, r11
         mov r7, r10
-        movs r3, #0x23
-        ldrb r2, [r0, r3]
-        movs r1, #0x20
-        orrs r2, r1
-        strb r2, [r0, r3]
+        movs r2, #0x23
+        ldrb r1, [r0, r2]
+        movs r2, #0x20
+        orrs r1, r2
+        ldr r3, [r0]
+        ldrb r3, [r3]
+        cmp r3, #0xF0
+        beq 1f
+        cmp r3, #0xA1
+        blo 2f
+        cmp r3, #0xAA
+        bls 1f
+        cmp r3, #0xBA
+        blo 2f
+        cmp r3, #0xEE
+        bhi 2f
+1:
+        bics r1, r2
+2:
+        movs r2, #0x23
+        strb r1, [r0, r2]
 ''' + (DEBUG_TP.replace('DEBUG_TYPE', os.environ.get('DEBUG_TP', '1')) if os.environ.get('DEBUG_TP') else '') + '''
         ldr r3, =RET
         bx r3
@@ -100,10 +116,46 @@ def patch_japanese_font(r):
     ''')
     # 文字の幅の関数（GetGlyphWidth_Small など）が isJapanese に関係なく日本語の幅を返すように
     # （cmp r1,#1 ; beq → b）。自動の折り返し（BreakStringAutomatic）が英語の幅で計っていたため
-    funcs = {struct.unpack_from('<I', r.d, 0xF81C2C + 8 * i + 4)[0] - 0x08000001 for i in range(13)}
-    for f in sorted(funcs):
-        if 0x2B0D00 <= f < 0x2B0F00:
-            r.put(f + 6, b'\x02\xe0', b'\x02\xd0')
+    # → 数字・英字・「/」「:」（0xA1-0xAA・0xBA-0xEE・0xF0）だけは英語の字（幅がせまい）で描き、幅も英語で計る。
+    #   Journey の画面は英語の字の幅で作られているので、数字（HP・PP・時計・ずかん番号）が日本語の幅 8 だと入りきらない。
+    #   RenderText の入口で、次の字によって japanese の bit を立てる・下ろす（上のフック）。
+    #   文字の幅の表（0xF81C2C、字体の番号と関数）の関数を、同じ決まりで isJapanese を決める関数に置きかえる
+    def width_wrapper(f):
+        return r.add_code('''
+            cmp r0, #0xF0
+            beq 1f
+            cmp r0, #0xA1
+            blo 2f
+            cmp r0, #0xAA
+            bls 1f
+            cmp r0, #0xBA
+            blo 2f
+            cmp r0, #0xEE
+            bhi 2f
+        1:
+            movs r1, #0
+            b 3f
+        2:
+            movs r1, #1
+        3:
+            ldr r2, =0x%X
+            bx r2
+            .ltorg
+        ''' % (0x08000001 + f))
+    table = {}
+    for i in range(16):
+        fid, fn = struct.unpack_from('<II', r.d, 0xF81C2C + 8 * i)
+        table[fid] = fn - 0x08000001
+    wrap = {}
+    for i in range(16):
+        fid, fn = struct.unpack_from('<II', r.d, 0xF81C2C + 8 * i)
+        # 14・15・16 は描くときに FONT_SMALL・FONT_NORMAL にするので、幅もそれに合わせる
+        f = table[{14: 0, 15: 0, 16: 1}.get(fid, fid)]
+        if not (0x2B0D00 <= f < 0x2B0F00):
+            continue
+        if f not in wrap:
+            wrap[f] = width_wrapper(f)
+        r.put(0xF81C2C + 8 * i + 4, struct.pack('<I', 0x08000001 + wrap[f]))
     # GetStringWidth の isJapanese を 1 に（movs r3,#0 → movs r3,#1）
     r.put(0x2B255C, b'\x01\x23', b'\x00\x23')
     # Journey が足した大きい英語フォント 14・15（体力ゲージの名前など）は日本語の字がないので、
