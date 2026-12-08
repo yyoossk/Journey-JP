@@ -96,6 +96,17 @@ def patch_japanese_font(r):
         ldrb r3, [r3]
         cmp r3, #0xF0
         beq 1f
+        cmp r3, #0xAD
+        bne 3f
+        @ 「.」（日本語では「。」）は、すぐ後が数字のときだけ英語の字（0.7 m など）
+        ldr r3, [r0]
+        ldrb r3, [r3, #1]
+        cmp r3, #0xA1
+        blo 2f
+        cmp r3, #0xAA
+        bls 1f
+        b 2f
+3:
         cmp r3, #0xA1
         blo 2f
         cmp r3, #0xAA
@@ -634,6 +645,15 @@ def main():
     print('能力の画面の見出し 字の絵 %d 枚（飛び先 %X、呼び出し %d か所）' % summary_labels.patch(r, tw, enc, alloc_raw))
     print('文のつなげ（1文字目が命令）%d か所' % patch_inline_strcat(r))
     print('文のつなげ（空白のあと adds）%d か所' % patch_inline_strcat_adds(r))
+    # ずかんの高さ・重さ：Journey は設定（セーブの +0x1586 が 0x4F31、+0x158A の 0x30 が 0）のときだけメートル法。
+    # 日本版はメートル法なので、設定にかかわらずメートル法にする（比べる所を消し、文字の位置 0 から書く）
+    for a in (0x20BCEA, 0x20BCF8):                         # 高さ：bne → nop
+        r.put(a, b'\xc0\x46')
+    r.put(0x20BCF4, b'\x00\x21', b'\x19\x40')          # ands r1,r3 → movs r1,#0
+    r.put(0x20C9EC, b'\x00\xe0', b'\x00\xd0')          # 重さ：beq → b
+    r.put(0x20C9FC, b'\x00\xe0', b'\x00\xd0')
+    r.put(0x20C9F8, b'\x00\x21', b'\x19\x40')
+    r.put(0x20CA16, b'\xff\x22', b'\x2e\x3a')          # 「kg.」の「.」をやめる（subs r2,#0x2E → movs r2,#0xFF）
     # ずかんの分類「たね ポケモン」→「たねポケモン」（CopyMonCategoryText の空白の後の adds r1,#1 を消す）
     r.put(0x1ADD7E, b'\xc0\x46', b'\x01\x31')
     print('最初の1文字を命令に書きこんでいる所 %d か所（直せない %s）' % (nf, left[:10]))
