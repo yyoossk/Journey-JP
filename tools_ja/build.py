@@ -174,6 +174,9 @@ def patch_japanese_font(r):
     r.put(0x2B01A0, b'\xc0\x46', b'\xf8\xd0')
     for a in (0x1C831E, 0x1C8380, 0x1C83EE):
         r.put(a, b'\x00', b'\x3a')
+    # 道具の説明を拾ったときの窓（StripLineBreaks がその場に入っている）：「ー」のあとの改行を
+    # CHAR_ZWS（＝げ）にするので、空白にする（adds r6,#0x3a → adds r6,#0）
+    r.put(0x1F8D30, b'\x00\x36', b'\x3a\x36')
     # Journey が足した大きい英語フォント 14・15（体力ゲージの名前など）は日本語の字がないので、
     # 描くときは FONT_SMALL（0）の日本語の字で描く（FontFunc の「movs r2,#14/15」→「movs r2,#0」）
     r.put(0x2B0D14 + 12, b'\x00\x22', b'\x0e\x22')
