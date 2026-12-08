@@ -297,6 +297,8 @@ def patch_inplace(r):
         j = enc(jp)
         size = room[0] if room else len(e)
         assert len(j) <= size, jp
+        if bytes(r.d[off:off + len(e)]) != e:
+            continue        # 文章の差しかえですでに日本語になっている
         r.put(off, j + b'\xff' * (size - len(j)), e)
 
 
