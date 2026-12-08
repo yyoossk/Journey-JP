@@ -114,6 +114,64 @@ def patch_japanese_font(r):
     r.put(0x2B0D5C + 12, b'\x01\x22', b'\x10\x22')
     # 右寄せの空白 CHAR_SPACER（0x77）は日本語の字では「ラ」になるので 0x00（空白）にする
     # （HeartSoul-JP の characters.h と同じ。数字の右寄せ・お金・StringFill などで文字として書くところだけ）
+    # 手持ちの画面の「Lv5」：0x34（日本語では「ゃ」）を書いている所を F9 05（日本語フォントの Lv）にする
+    r.hook(0x7D19C, bytes.fromhex('34232370434600225989'.replace(' ', ''))[:8], '''
+        movs r3, #0xF9
+        strb r3, [r4]
+        movs r3, #5
+        strb r3, [r4, #1]
+        mov r3, r8
+        movs r2, #0
+        ldrh r1, [r3, #0xa]
+        adds r0, r4, #2
+        ldr r3, =0x0807D1A9
+        bx r3
+        .ltorg
+    ''')
+    # 手持ちの画面の「Lv5」（「{LV}」を strh 0xFF34 で書いて数字をつなげる所）も F9 05 に
+    r.hook(0x28704C, bytes.fromhex('cc2310495b420b80'), '''
+        ldr r1, =0x02003DB8
+        movs r3, #0xF9
+        strb r3, [r1]
+        movs r3, #5
+        strb r3, [r1, #1]
+        adds r2, r1, #2
+        ldrb r3, [r4]
+        ldr r0, =0x08287059
+        bx r0
+        .ltorg
+    ''')
+    # ほかの「{LV}」を strh 0xFF34 で書く所
+    r.hook(0x13EE08, bytes.fromhex('cc2342465b421380'), '''
+        mov r2, r8
+        movs r3, #0xF9
+        strb r3, [r2]
+        movs r3, #5
+        strb r3, [r2, #1]
+        movs r3, #0xFF
+        strb r3, [r2, #2]
+        ldr r3, =RET
+        bx r3
+        .ltorg
+    ''')
+    r.hook(0x2AD070, bytes.fromhex('cc23554c5b422380'), '''
+        ldr r4, =LVBUF
+        movs r3, #0xF9
+        strb r3, [r4]
+        movs r3, #5
+        strb r3, [r4, #1]
+        adds r6, #0x74
+        movs r2, #0
+        ldrb r1, [r6, #5]
+        movs r3, #3
+        adds r0, r4, #2
+        push {r0}
+        ldr r0, =0x082AD083
+        mov r12, r0
+        pop {r0}
+        bx r12
+        .ltorg
+    '''.replace('LVBUF', '0x%X' % struct.unpack_from('<I', r.d, 0x2AD1C8)[0]))
     for a in (0x26E0C4, 0x2F754E, 0x2E6C46, 0x1CDFF6, 0x20CBE0, 0x20CBEE, 0x222C8A, 0xCC776, 0x2EB2A4, 0x2EB310):
         r.put(a, b'\x00', b'\x77')
 
@@ -408,6 +466,14 @@ def main():
     missing = []
     n = patch_names(r, tw, *load_names(), missing)
     n2 = patch_text(tw, load_tr())
+    # 「Lv」の字（0x34）は日本語の字では「ゃ」。文の頭の 0x34 は F9 05（日本語フォントの Lv）にする
+    nlv = 0
+    for t in list(tw.starts):
+        e = r.d.find(b'\xff', t, t + 200)
+        if e > t and r.d[t] == 0x34 and (e == t + 1 or r.d[t + 1] in (0xFD, 0xFC, 0xF9, 0xB0) or 0xA1 <= r.d[t + 1] <= 0xAA):
+            tw.replace(t, b'\xf9\x05' + bytes(r.d[t + 1:e]))
+            nlv += 1
+    print('Lv の字 %d か所' % nlv)
     patch_inplace(r)
     patch_item_plural(r)
     import naming_kb, naming_labels

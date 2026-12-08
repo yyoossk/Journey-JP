@@ -34,6 +34,8 @@ class GBA:
     def w32(self, a, v): self.cmd('w32', '%X' % a, '%X' % v)
     def save_state(self, path): self.cmd('ss', path)
     def load_state(self, path): self.cmd('ls', path)
+    def watch(self, lo, hi): self.cmd('watch', '%X' % lo, '%X' % hi)
+    def wlog(self, path): self.cmd('wlog', path)
     def pc(self): return int(self.cmd('reg', 15), 16)
 
     def read(self, a, n, tmp='/tmp/_gbadump.bin'):

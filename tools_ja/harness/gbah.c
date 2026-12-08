@@ -13,6 +13,8 @@
 //   ss <ファイル> / ls <ファイル>       ステートの保存・読みこみ
 //   reg <番号>            CPU レジスタ（15 = PC）
 //   frame                 今のフレーム数
+//   watch <先頭> <終わり>   その範囲への書きこみを記録（watch 0 0 でやめる）
+//   wlog <ファイル>       記録（PC 書いた場所 値）をファイルへ出して消す
 //   quit
 // キー：A B SELECT START RIGHT LEFT UP DOWN R L
 #include <mgba/core/core.h>
@@ -27,6 +29,24 @@
 #include <fcntl.h>
 #include <stdarg.h>
 #include <mgba/core/log.h>
+#include <mgba/internal/arm/arm.h>
+
+static uint32_t wlo, whi;
+static FILE* wtmp;
+static void (*o8)(struct ARMCore*, uint32_t, int8_t, int*);
+static void (*o16)(struct ARMCore*, uint32_t, int16_t, int*);
+static void (*o32)(struct ARMCore*, uint32_t, int32_t, int*);
+static uint32_t (*oMul)(struct ARMCore*, uint32_t, int, enum LSMDirection, int*);
+static void wrec(struct ARMCore* c, uint32_t a, uint32_t v) {
+	if (a >= wlo && a < whi && wtmp) fprintf(wtmp, "%08X %08X %X\n", c->gprs[ARM_PC] - (c->executionMode == MODE_THUMB ? 4 : 8), a, v);
+}
+static void w8(struct ARMCore* c, uint32_t a, int8_t v, int* cc) { wrec(c, a, (uint8_t) v); o8(c, a, v, cc); }
+static void w16(struct ARMCore* c, uint32_t a, int16_t v, int* cc) { wrec(c, a, (uint16_t) v); o16(c, a, v, cc); }
+static void w32(struct ARMCore* c, uint32_t a, int32_t v, int* cc) { wrec(c, a, (uint32_t) v); o32(c, a, v, cc); }
+static uint32_t wMul(struct ARMCore* c, uint32_t a, int mask, enum LSMDirection d, int* cc) {
+	if (a + 64 >= wlo && a < whi + 64 && wtmp) fprintf(wtmp, "%08X %08X stm\n", c->gprs[ARM_PC] - (c->executionMode == MODE_THUMB ? 4 : 8), a);
+	return oMul(c, a, mask, d, cc);
+}
 
 static void quietLog(struct mLogger* l, int c, enum mLogLevel lv, const char* f, va_list a) {
 	(void) l; (void) c; (void) lv; (void) f; (void) a;
@@ -165,6 +185,19 @@ int main(void) {
 			if (atoi(a1) == 15) strcpy(name, "pc");
 			if (core->readRegister && core->readRegister(core, name, &v)) printf("OK %X\n", (uint32_t) v);
 			else puts("ERR");
+		}
+		else if (!strcmp(cmd, "watch")) {
+			struct ARMCore* c = core->cpu;
+			wlo = strtoul(a1, 0, 16); whi = strtoul(a2, 0, 16);
+			if (!o8) { o8 = c->memory.store8; o16 = c->memory.store16; o32 = c->memory.store32; oMul = c->memory.storeMultiple;
+				c->memory.store8 = w8; c->memory.store16 = w16; c->memory.store32 = w32; c->memory.storeMultiple = wMul; }
+			if (!wtmp) wtmp = tmpfile();
+			puts("OK");
+		}
+		else if (!strcmp(cmd, "wlog")) {
+			FILE* f = fopen(a1, "w"); int ch;
+			if (wtmp) { rewind(wtmp); while ((ch = fgetc(wtmp)) != EOF) fputc(ch, f); fclose(wtmp); wtmp = tmpfile(); }
+			fclose(f); puts("OK");
 		}
 		else if (!strcmp(cmd, "frame")) printf("OK %lu\n", frames);
 		else puts("ERR cmd");
