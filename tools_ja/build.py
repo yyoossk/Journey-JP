@@ -546,6 +546,8 @@ INPLACE = [
     (0x106A590, 'Bill’s PC', 'マサキの パソコン', 10),
     (0x106A5AC, '{FD 01}’s PC', '{FD 01}のパソコン', 8),
     (0xFDA36C, 'Mailbox', 'メールボックス', 8),
+    # お金の表示（ショップ・バッグなど、プログラム 5 か所から）。日本語は数字のあとに 円
+    (0x106C12C, '¥{FD 02}', '{FD 02}円'),
     (0x10819A8, 'Relearn', 'おもいだす'),      # 能力の画面の下の帯（構造体の中にあり、ポインタで指されていない）
     (0x10819B0, 'Info', 'せつめい'),
     # ずかん（HGSS ふう）のステータスの所。.rodata の中にあり、ポインタで指されていない
@@ -639,6 +641,23 @@ def patch_item_plural(r):
     return n
 
 
+# 表の中のポインタ（文の前が FF でないので取り出しから外れる）を、日本語の文へ付けかえる
+PTR_TEXT = [
+    (0x11A9580, 'Buy', 'かう'),          # ショップのメニュー
+    (0x11A959C, 'Buy', 'かう'),
+    (0x11A9588, 'Sell', 'うる'),
+]
+
+
+def patch_ptr_text(r, tw):
+    for slot, en, jp in PTR_TEXT:
+        v = struct.unpack_from('<I', r.d, slot)[0] - 0x08000000
+        if bytes(r.d[v:v + len(enc(en)) + 1]) != enc(en) + b'\xff':
+            print('PTR_TEXT ちがう', hex(slot), en)
+            continue
+        r.put(slot, struct.pack('<I', 0x08000000 + tw.alloc(enc(jp))))
+
+
 def patch_inplace(r):
     for off, en, jp, *room in INPLACE:
         e = enc(en)
@@ -668,6 +687,7 @@ def main():
             nlv += 1
     print('Lv の字 %d か所' % nlv)
     patch_inplace(r)
+    patch_ptr_text(r, tw)
     patch_item_plural(r)
     import naming_kb, naming_labels
     naming_labels.patch(r)
