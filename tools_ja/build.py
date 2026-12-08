@@ -647,6 +647,7 @@ def main():
     print('タイプの絵 （指している所 %d）' % type_icons.patch(r, enc, alloc_raw, tw))
     import dex_gfx, dex_tabs
     print('ずかんの見出し （指している所 %d、足した字の絵 %d）' % dex_tabs.patch(r, enc, alloc_raw, tw))
+    print('ずかんの一覧の下 （指している所 %d、足した字の絵 %d）' % dex_gfx.patch_bg(r, enc, alloc_raw, tw))
     print('ずかんの絵 （指している所 %d）' % dex_gfx.patch(r, enc, alloc_raw, tw))
     print('能力の画面の見出し 字の絵 %d 枚（飛び先 %X、呼び出し %d か所）' % summary_labels.patch(r, tw, enc, alloc_raw))
     print('文のつなげ（1文字目が命令）%d か所' % patch_inline_strcat(r))
