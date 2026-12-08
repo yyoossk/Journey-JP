@@ -1,3 +1,6 @@
+@@ 105E4A4
+Record mixing completed.\nThank you for waiting.
+
 @@ 105E5F0
 There is no save file, so the time\ncan’t be set.
 
@@ -984,10 +987,4 @@ devotedly raised Pokémon.
 
 @@ 11EBAA0
 Married 50 years, we’ve
-
-@@ 11EBAB8
-We’ve had them for years.
-
-@@ 11EBAD4
-Our love lets us prevail.
 

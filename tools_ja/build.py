@@ -165,6 +165,7 @@ def patch_inline_first_char(r, tw):
     形：ldr r1,=文 ; adds r1,#1 で2文字目からコピーし、1文字目は movs か subs（0xFF から引く）で作る"""
     d = r.d
     fixed, left = 0, []
+    ok_t = set()
     for t, (eb, jb) in tw.first.items():
         for p in tw.refs[t]:
             if p % 4 or p >= 0x1000000:
@@ -188,11 +189,31 @@ def patch_inline_first_char(r, tw):
                         d[b] = 0xFF - jb
                         done = True
                         break
+                if not done:
+                    # movs rX,#k … adds rX,#n（k+n が1文字目）の形
+                    for k in range(-8, 9):
+                        b = a + 2 * k
+                        x = d[b] | d[b + 1] << 8
+                        if x & 0xF800 != 0x3000:
+                            continue
+                        rx, n = (x >> 8) & 7, x & 0xFF
+                        for m in range(1, 18):
+                            c = b - 2 * m
+                            y = d[c] | d[c + 1] << 8
+                            if y & 0xFF00 == 0x2000 | rx << 8:
+                                kk = y & 0xFF
+                                if kk + n == eb and 0 <= jb - kk < 256:
+                                    d[b] = jb - kk
+                                    done = True
+                                break
+                        if done:
+                            break
                 if done:
                     fixed += 1
+                    ok_t.add(t)
                 else:
                     left.append('%07X' % t)
-    return fixed, left
+    return fixed, sorted(set(x for x in left if int(x, 16) not in ok_t))
 
 
 # ポインタで直接指されていない文（メインメニューの項目など）。同じ場所に、英語より短い日本語を書く

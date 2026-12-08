@@ -238,6 +238,9 @@ Communication standby…
 @@ 0C943E0
 A member dropped out.\nThe game will be canceled.
 
+@@ 0C94558
+Time:
+
 @@ 0C94694
 {FD 02} berry
 

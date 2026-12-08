@@ -25,6 +25,9 @@ No!\nThat can’t be!\lYou beat me at my best!\pAfter all that work to become\nt
 @@ 03EF695
 Why?\nWhy did I lose?\pI never made any mistakes raising\nmy Pokémon…\pDarn it! You’re the new Pokémon\nleague champion!\pAlthough I don’t like to admit it…
 
+@@ 03EF72C
+Oak: {FD 01}!
+
 @@ 03EF735
 Oak: So, you’ve won!\nSincerely, congratulations!\pYou’re the new Pokémon League\nchampion!\pYou’ve grown up so much since you\nfirst left with {FD 02} to work\lon the Pokédex.\p{FD 01}, you have come of age!
 

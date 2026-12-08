@@ -466,6 +466,9 @@ Check Battle Frontier map.
 @@ 0F4ECE4
 Kos in a row: {FD 02}
 
+@@ 0F4ECF8
+Times: {FD 02}
+
 @@ 0F4ED04
 Floors cleared: {FD 02}
 
@@ -876,7 +879,4 @@ Champion-beating, hall
 
 @@ 105E3B0
 Mixing records…
-
-@@ 105E4A4
-Record mixing completed.\nThank you for waiting.
 

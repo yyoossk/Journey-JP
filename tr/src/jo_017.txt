@@ -574,6 +574,9 @@ Charged
 @@ 05111FB
 Evasion
 
+@@ 051125B
+Style: 
+
 @@ 051126B
 Hilbert
 
@@ -636,6 +639,9 @@ Autorun
 
 @@ 0511793
 Options
+
+@@ 0511803
+Coins: 
 
 @@ 051180B
 Natsumi

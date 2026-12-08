@@ -250,6 +250,9 @@ You don’t have enough money.{FC 09}
 @@ 106EC40
 {FD 02}? Certainly.\nHow many would you like?
 
+@@ 106ECBC
+In bag: {FD 02}
+
 @@ 10766F0
 Aqua
 
@@ -486,6 +489,9 @@ Take good care of {FD 04}!
 
 @@ 1139134
 {FD 02}’s trainer card
+
+@@ 11392F8
+Name: 
 
 @@ 1139418
 Pokémon trades
@@ -762,7 +768,4 @@ Way to go!\nThat was an eye-opener!\p
 
 @@ 11A0D7C
 You used that move?\nThat’s good strategy!\p
-
-@@ 11A0DD0
-Communicating with {FD 02}{FC 08 0F}.{FC 08 0F}.{FC 08 0F}.\n{FC 08 0F}.{FC 08 0F}.{FC 08 0F}.{FC 08 0F}.{FC 08 0F}.{FC 08 0F}.{FC 08 0F}.{FC 08 0F}.{FC 08 0F}.{FC 08 0F}.{FC 08 0F}.{FC 08 0F}.{FC 08 0F}.{FC 08 0F}.{FC 08 0F}.{FC 08 0F}.{FC 08 0F}.{FC 08 0F}.
 

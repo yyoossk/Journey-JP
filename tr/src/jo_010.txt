@@ -193,6 +193,9 @@ MEGASTONES
 @@ 04FC47A
 Tutor & Cap Items
 
+@@ 04FC48C
+Tone: 
+
 @@ 04FC493
 Oh, that’s okay…\nCome talk to me anytime!
 
