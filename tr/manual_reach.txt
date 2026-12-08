@@ -1098,3 +1098,83 @@ E-M-バブル
 ひが きえて はいに なっている\pもう いちど もやすには\n{FC 01 04}{FC 03 05}まき{FC 01 02}{FC 03 03}が いるが もっていない
 @@ The spirit smiled and faded into\nthe dark.
 たましいは ほほえんで\nやみの なかへ きえていった
+@@ You should be proud of yourself,\nhaving battled your way through\lVictory Road so courageously.\pIn recognition of your feat,\nI’ll teach you double-edge.\pWould you like me to teach that\ntechnique?
+チャンピオンロードを よくぞ\nいさましく とおりぬけてきた！\pその ちからを みとめて\nすてみタックルを おしえて あげよう\pこの わざを おしえて ほしいかね？
+@@ A secret switch!\pPress it?
+かくし スイッチだ！\pおしますか？
+@@ Can you imagine?\nIf this volcano were to erupt?\pThe explosion would be the end of\nus. How terrifying is that?\pWhile we’re terrified, would you\nlike me to teach explosion?
+もし この かざんが\nふんかしたら どうなると おもう？\pばくはつで みんな おしまいだ\nこわいだろう？\pこわがりついでに だいばくはつを\nおしえて あげようか？
+@@ Yawn!\nI must have dozed off in the sun.\pI had this weird dream about\na Drowzee eating my dream.\pAnd…\nI learned how to eat dreams…\pOogh, this is too spooky!\pLet me teach it to a Pokémon so\nI can forget about it!
+ふわあ！\nひなたで いねむり してたよ\pスリープに ゆめを たべられる\nへんな ゆめを みてさ\pそれで…\nゆめくいを おぼえちゃった…\pうう こわすぎる！\pポケモンに おしえて\nわすれちゃいたい！
+@@ Um… {FD 01}…\nYou have five Badges now!\pYour Pokémon trust you so much.\nPlease, take this with you.
+あの… {FD 01}…\nもう バッジ 5こ なのね！\pポケモンたちも あなたを\nとても しんらい してるわ\pどうぞ これを もっていって
+@@ Oh! {FD 01}!\nMy Pokémon are so happy to see you!\pUm… would you like to battle again?
+あっ！ {FD 01}！\nわたしの ポケモンたちも うれしそう！\pあの… もう いちど\nしょうぶ しませんか？
+@@ Wait a moment, {FD 01}!\pFive Badges already… Your bond\nwith your Pokémon is rock-solid.\pA trainer like you deserves this.\nTake it with you.
+まて {FD 01}！\pもう バッジ 5こ とは…\nポケモンとの きずなは いわの ように かたい\pきみの ような トレーナーに\nふさわしい ものだ もっていけ
+@@ So, you’re back in Pewter.\pFuhaha! Care to test your resolve\nagainst my rock-hard team again?
+ニビに もどって きたか\pふははは！ わたしの いわポケモンと\nもう いちど ちからを ためすか？
+@@ Hey, {FD 01}!\nFive Badges already?!\pYou’re making waves all over Kanto!\nHere, you’ve earned this!
+ねえ {FD 01}！\nもう バッジ 5こ なの！？\pカントー じゅうで\nうわさに なってるわよ！\pはい これは あなたの ものよ！
+@@ Oh, it’s you!\nMy water Pokémon are raring to go!\pHow about an all-out rematch?
+あら あなたね！\nわたしの みずポケモンが\lうずうず してるわ！\pもう いちど ほんきで しょうぶよ！
+@@ That Gyarados is lurking by the\npier right now!\pMy special bait will lure it out.\nAre you ready to face it?
+あの ギャラドスが いま\nさんばしの ちかくに いるんだ！\pおれの とくせい エサで\nおびきだす じゅんびは いいか？
+@@ Hey, kid! Hold it right there!\pFive Badges? Now that’s what I\ncall high voltage!\pTake this, soldier!
+おい ぼうず！ まちな！\pバッジ 5こ だと？\nそいつは しびれるぜ！\pこれを もっていけ！
+@@ Hey, kid!\nYou’ve got guts coming back here!\pReady to get zapped again?
+おい ぼうず！\nまた きたとは いい どきょうだ！\pもう いちど しびれる じゅんびは\nできてるか？
+@@ So your choice is\nthe {FD 02}?
+{FD 02}で\nいいですか？
+@@ You don’t have enough coins.
+コインが たりません
+@@ Oh, is that so? \nYou need to save some coins before\lcoming back here.
+あら そうですか\nコインを ためてから\lまた きてください
+@@ The roulette tables have different\nrates.\pCheck your coins if you’re going to\npick a table.
+ルーレットの だいは\nそれぞれ ばいりつが ちがいます\pだいを えらぶ まえに\nコインを たしかめてね
+@@ Our staff found this Silph scope.\pIt can identify ghosts in\nPokémon Tower. Please take it!
+スタッフが この シルフスコープを\nみつけました\pポケモンタワーの ゆうれいの\nしょうたいが わかります どうぞ！
+@@ Oh, {FD 01}…\nFive Badges already.\pYour bond with your Pokémon has\nbloomed so beautifully.\pPlease, accept this gift from me.
+あら {FD 01}…\nもう バッジ 5こ なのね\pポケモンとの きずなが\nとても きれいに さいたわ\pどうぞ わたしからの\nおくりものを うけとって
+@@ Oh, hello.\nHow lovely to see you again.\pShall we have another match?
+あら こんにちは\nまた あえて うれしいわ\pもう いちど しょうぶ しましょうか？
+@@ Hey! I just got back from camping.\pOut in the wild, my Pokémon cut\ntrees, crossed seas, smashed rocks…\pI can teach any HM move.\nWant me to teach your Pokémon?
+やあ！ キャンプから かえったところさ\pやせいで ぼくの ポケモンは\nきを きったり うみを わたったり\lいわを くだいたり したんだ\pひでんわざなら なんでも おしえるよ\nきみの ポケモンに おしえようか？
+@@ Fwahaha! {FD 01}!\nFive Badges in your possession!\pYou are no mere amateur.\nAccept this secret of our craft!
+ファファファ！ {FD 01}！\nバッジ 5こ とは！\pもはや しろうと では ない\nわが にんじゅつの ひでんを さずけよう！
+@@ Fwahaha!\nYou dare return to my Gym?\pWill you test yourself against my\nninja techniques once more?
+ファファファ！\nまた わが ジムに きたか！\pもう いちど わが にんぽうに\nいどむ きは あるか？
+@@ Hah! {FD 01}!\nFive Badges already!\pYour spirit burns hotter than my\nvolcano! Here, take this!
+ウオーッス！ {FD 01}！\nもう バッジ 5こ か！\pきみの こころは わしの かざんより\nあつく もえて おる！ これを うけとれ！
+@@ Hah! Back for more heat?\nYou’d better have Burn Heal!\pCare to face my flames again?
+ウオーッス！ また あつさを\nあじわいに きたか？\lやけどなおしは もってきたかね？\pもう いちど わしの ほのおと\nたたかうかね？
+@@ I foresaw this day, {FD 01}.\nFive Badges…\pYour Pokémon answer your heart.\nThis will awaken their power.
+この ひが くるのは わかってたわ\n{FD 01} バッジ 5こ…\pポケモンは あなたの こころに\nこたえてる これで ちからを ひきだして
+@@ I had a vision of your return.\pDo you wish to test your power\nagainst mine again?
+あなたが もどってくる\nすがたが みえて いたわ\pもう いちど わたしと\nちからを くらべる？
+@@ All right!\nAll aboard seagallop hi-speed {FD 02}!
+よし！\nシーギャロップ {FD 02} しゅっぱつ！
+@@ Let’s see…\nUh-oh! You have caught only\l{FD 04} kinds of Pokémon!\pYou need {FD 02} kinds\nif you want the {FD 03}.
+ええと…\nあれ？ まだ {FD 04}しゅるいしか\lつかまえて いないね！\p{FD 03}が ほしいなら\n{FD 02}しゅるい ひつようだよ
+@@ It’s crammed full of Pokémon\nbooks.
+ポケモンの ほんが\nぎっしり つまっている
+@@ Hey, it’s you again!\nHow about a rematch?
+やあ また きみか！\nもう いちど しょうぶ しないか？
+@@ Would you like to mix records with\nother trainers?
+ほかの トレーナーと\nレコードを まぜますか？
+@@ Sorry…\pIt doesn’t appear as if I have any move\nI can teach that Pokémon.
+ごめんね…\pその ポケモンに おしえられる\nわざは ないみたい
+@@ A wall of water is crashing down with\na mighty roar.
+みずの かべが ごうおんを たてて\nながれおちている
+@@ The sea is deep here. A Pokémon\nmay be able to go underwater.
+ここは うみが ふかい\nポケモンなら もぐれる かもしれない
+@@ Looks like there’s nothing here…
+なにも ないみたいだ…
+@@ The cliff is steep.\nWould you like to use rock climb?
+けわしい がけだ\nロッククライムを つかいますか？
+@@ Nothing fell from the tree…
+きから なにも おちてこなかった…
+@@ Oh, you like your profile the way it is.\pI don’t blame you--it’s a wonderful\nprofile the way it is now.
+いまの じこしょうかいが\nきにいってるのね\pわかるわ いまの ままでも\nすてきな じこしょうかい だもの
+@@ I’m the day-care man.\pI help take care of the precious\nPokémon of trainers.\pIf you’d like me to raise your Pokémon,\nhave a word with my wife.
+わしは そだてやの じいさんじゃ\pトレーナーの だいじな\nポケモンを あずかっておる\pポケモンを そだてて ほしいなら\nばあさんに はなしかけて くれ

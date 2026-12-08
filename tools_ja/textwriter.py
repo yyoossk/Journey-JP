@@ -34,6 +34,12 @@ class TextWriter:
                 if d[k - 1] in (2, 3) and d[k] not in (0xff, 0xfe) \
                         and d.find(struct.pack('<I', ROM_BASE + k)) >= 0:
                     reach.add(k)
+        # スクリプトの loadword 0（0F 00 ＋ポインタ）で読む文（木・がけ・ジムの再戦など、マップから直接たどれない所）
+        import re as _re
+        for m in _re.finditer(rb'\x0f\x00(...)\x08', d[SCRIPT_LO:SCRIPT_HI], _re.S):
+            t = int.from_bytes(m.group(1), 'little')
+            if SCRIPT_LO <= t < 0x1000000 and d[t - 1] in (0xff, 2, 3):
+                reach.add(t)
         # たどれる文章は、ROM のどこにあるポインタも（そろっていないものも）書きかえる
         for t in sorted(reach):
             ptr = struct.pack('<I', ROM_BASE + t)
