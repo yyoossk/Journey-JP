@@ -24,7 +24,7 @@ def patch(r, enc, alloc_raw, tw):
     return n
 
 
-def bg_text(d, codes, px, x0, x1, y0, y1, ytop, fg, shadow, erase, bgrow, adv=None):
+def bg_text(d, codes, px, x0, x1, y0, y1, ytop, fg, shadow, erase, bgrow, adv=None, align='center'):
     """px の x0..x1・y0..y1 で erase の色を bgrow(y) の色にし、codes を真ん中に描く"""
     from summary_labels import glyph
     for y in range(y0, y1 + 1):
@@ -35,7 +35,7 @@ def bg_text(d, codes, px, x0, x1, y0, y1, ytop, fg, shadow, erase, bgrow, adv=No
     n = len(codes)
     if adv is None:
         adv = 8 if 8 * (n - 1) + 7 <= w else (7 if 7 * (n - 1) + 7 <= w else 6)
-    left = x0 + (w - (adv * (n - 1) + 7)) // 2
+    left = x0 + (w - (adv * (n - 1) + 7)) // 2 if align == 'center' else x0
     for i, c in enumerate(codes):
         g = glyph(d, c)
         for gy in range(16):
@@ -59,4 +59,10 @@ def patch_bg(r, enc, alloc_raw, tw):
         bgrow = lambda y: 4 if y == 16 else 1
         bg_text(d, enc('メニュー'), px, 4, 27, 14, 23, 12, 0xF, 4, (0xF, 4), bgrow, adv=6)
         bg_text(d, enc('けんさく'), px, 37, 76, 14, 23, 12, 0xF, 4, (0xF, 4), bgrow, adv=7)
-    return bg_relabel.relabel(r, alloc_raw, tw, 0x11FC930, {0x11FAAC8: [(14, 17, 10, 3, menu_search)]})
+    # START のメニュー（配置図 0x11FAC88 の 1〜8 行・18〜28 列、1 つ 2 行）
+    def item(word):
+        return lambda px: bg_text(d, enc(word), px, 0, 87, 2, 13, 1, 0xF, 3, set(range(16)) - {1}, lambda y: 1, adv=8, align='left')
+    menu = [(18, 1 + 2 * k, 11, 2, item(w)) for k, w in
+            enumerate(['いちらんに もどる', 'いちばん うえ', 'いちばん した', 'ずかんを とじる'])]
+    return bg_relabel.relabel(r, alloc_raw, tw, 0x11FC930,
+                              {0x11FAAC8: [(14, 17, 10, 3, menu_search)], 0x11FAC88: menu})
