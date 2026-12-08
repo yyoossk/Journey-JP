@@ -1,3 +1,57 @@
+@@ 0430A7B
+Butler: The smile of lady Selphy\nhas the brilliance of the sun.\pPlease, I beg you to bring joy\nto lady Selphy.
+
+@@ 0430AEA
+ I perfected the ultimate move of\nits type…\pBut will no one take it for\nfuture use?\p…Hm? Hmmm!\pY-you…\nTh-that {FD 02}…
+
+@@ 0430B5C
+…No…\nI was just mistaken.
+
+@@ 0430B76
+Oh! This is the one!\nThis is the Pokémon!\pThis {FD 02} is worthy of\nlearning my ultimate move!\pWill you allow it?\pWill you allow your {FD 02} to\nlearn my {FD 03}?
+
+@@ 0430C0A
+Gaah! You reject it?\nNo, I won’t be dissuaded!
+
+@@ 0430C39
+You will allow it?\pThen, let me confer my ultimate\n{FD 03} on your {FD 02}.\pGgggrah-awooo!
+
+@@ 0430C8A
+Gasp, gasp, gasp…\pI didn’t think I could teach that\nmove while I still lived…
+
+@@ 0430CD8
+I implore you to make the best\nuse of that move and gain power!
+
+@@ 0430D18
+Gasp, gasp, gasp…\pI have no regrets now.\nI’ve passed on everything I know.\pNow I can live out my life knowing\nmy work is done.
+
+@@ 0430D97
+After I passed on my knowledge to\nyou, I felt so much relief.\pIn fact, I feel rejuvenated,\nas if I were younger again!
+
+@@ 0430F5F
+Eeeeek!\nThat’s a Heracross!\pPlease, please, may I measure how\nbig it is?
+
+@@ 0430FF2
+I want to see a much, much bigger\nHeracross than that one.\pOh, how I adore them, big\nHeracross!
+
+@@ 04310F5
+Oh, no! This won’t do!\pHeracross looks much more macho\nand cool, and has a lovely horn!
+
+@@ 043114D
+Your bag is full.\nMy reward won’t fit.
+
+@@ 0431383
+Would you like to dance?
+
+@@ 043139C
+Come on, dance!
+
+@@ 04313AC
+{FD 01} danced the Chansey dance!
+
+@@ 04313C9
+Ahahahaha!\pThere, you’re all chipper now!\nLucky!
+
 @@ 04341A9
 {FC 01 08}{FC 03 09}What does this person do?\p{FC 06 01}{FC 01 02}{FC 03 03}I lead the Elite Four.\pYou can call me Lance the dragon\ntrainer.
 
@@ -51,6 +105,9 @@ No!\nIt needs a card key!
 
 @@ 0437D4A
 The door is open…
+
+@@ 04384E9
+This move can be learned only\nonce. Is that okay?
 
 @@ 04395ED
 Which of our services do you wish\nto use?
@@ -228,22 +285,4 @@ I hope you enjoy your time in\nthe union room.
 
 @@ 043AB1B
 Hello!\nMy name is teala.\pThis must be your first time\nup here.\pI’ll show you how the wireless\ncommunication system works.\pFirst, I need to show you this\nfloor of our Pokémon Center.\pRight this way, please.
-
-@@ 043ABE9
-On the top floor, there are two\nrooms.\pFirst, the room on the left.\nIt’s the union room.\pYou may link up with trainers\naround you who have also entered\lthe union room.\pWith them, you may do things like\nchat, battle, and trade.\pSecond, the room on the right is\nthe direct corner.\pYou may trade or battle Pokémon\nwith your friends in this room.\pIf the wireless adapter isn’t\nconnected, you may still link up\lusing a GBA Game link cable.\pIf that is the case, you must go\nto the direct corner.\pI hope you enjoy the wireless \ncommunication system.
-
-@@ 043AE08
-Hello, {FD 01}!\pIt’s me, teala, the Pokémon\ncenter 2f attendant.\pIs there something you needed to\nask me about linking?
-
-@@ 043AE7B
-Let me explain how the Pokémon\nwireless club works.\pOn this, the top floor, there are\ntwo rooms.\pFirst, the room on the left.\nIt’s the union room.\pYou may link up with trainers\naround you who have also entered\lthe union room.\pWith them, you may do things like\nchat, battle, and trade.\pSecond, the room on the right is\nthe direct corner.\pYou may trade or battle Pokémon\nwith your friends in this room.\pSometimes, you may not be able to\nfind your friends in the union room\lor the direct corner.\pIn that case, please move closer\nto your friends.\pIf the wireless adapter isn’t\nconnected, you may still link up\lusing a GBA Game link cable.\pIf that is the case, you must go\nto the direct corner.\pI hope you enjoy the wireless \ncommunication system.
-
-@@ 043B162
-I hope you enjoy the wireless\ncommunication system.
-
-@@ 043B196
-I’m terribly sorry.\nThe Pokémon wireless club is\lundergoing adjustments now.
-
-@@ 043B1E3
-It appears to be undergoing\nadjustments…
 

@@ -10,6 +10,10 @@ ja = {}
 for f in sorted(glob.glob(os.path.join(ROOT, 'tr', 'ja', '*.txt'))):
     ja.update(read_tr(f))
 used = set()
+srcs = {os.path.basename(p) for p in glob.glob(os.path.join(ROOT, 'tr', 'src', '*.txt'))}
+for p in glob.glob(os.path.join(ROOT, 'tr', 'ja', '*.txt')):
+    if os.path.basename(p) not in srcs:
+        os.remove(p)          # 原文のファイルがなくなったもの（中身は ja に読みこみ済み）
 for sp in sorted(glob.glob(os.path.join(ROOT, 'tr', 'src', '*.txt'))):
     src = read_tr(sp)
     with open(os.path.join(ROOT, 'tr', 'ja', os.path.basename(sp)), 'w', encoding='utf-8') as f:

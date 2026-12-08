@@ -211,6 +211,9 @@ Come back if you find a fossil.\nI’ll see what I can do!
 @@ 04228A6
 Where’s that fossil you showed me?\nBring it back so I can finish.
 
+@@ 04229F9
+I came to visit the Cinnabar gym,\nand the door was wide open!\pPeople say there’s still a strange\ndevice left in that burned-out\lmansion, though.\pThe Gym Leader’s friend used to\nlive there, they say.
+
 @@ 042396B
 Indeed, I have lost!\pBut, I beseech you, do not take\nour emblem as your trophy!\pIn return, I will give you a prized\nfighting Pokémon!\pTake this Kubfu with you!
 

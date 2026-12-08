@@ -12,6 +12,10 @@ def starts_text(d, t):
         return False
     if d[t - 1] == 0xFF:
         return True
+    if d[t - 1] == 0xFE and 0 < d[t - 2] < 0xA0 and (0xA1 <= d[t] <= 0xEE or d[t] in (0xFC, 0xFD)):
+        # 動きのデータ（命令＋終わりの FE）のすぐあとに置かれた文章。
+        # 文の途中（\n のあと）はその前が文字なので外れる
+        return True
     if d[t - 1] == 0x00 and t % 4 == 0:
         i = t - 1
         while i > t - 4 and d[i] == 0x00:
@@ -31,7 +35,7 @@ def find_refs(d, only_text_starts=True):
     tg = (v[pos] - ROM_BASE).astype(np.int64)
     if only_text_starts:
         prev = a[tg - 1]
-        keep = (prev == 0xFF) | ((prev == 0x00) & (tg % 4 == 0))
+        keep = (prev == 0xFF) | (prev == 0xFE) | ((prev == 0x00) & (tg % 4 == 0))
         pos, tg = pos[keep], tg[keep]
     refs = collections.defaultdict(list)
     for p, t in zip(pos.tolist(), tg.tolist()):

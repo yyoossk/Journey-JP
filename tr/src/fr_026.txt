@@ -1,3 +1,123 @@
+@@ 11A00A4
+Please choose the type of Pokémon\nthat you would like in the trade.\n
+
+@@ 11A00EC
+The trade has been canceled.\p
+
+@@ 11A0290
+You declined the offer.\p
+
+@@ 11A03C8
+The registration has been canceled.\p
+
+@@ 11A03F0
+{FD 02} checked the\ntrading board.\p
+
+@@ 11A0480
+You don’t have a {FD 03}-type\nPokémon that {FD 02} wants.\p
+
+@@ 11A04B4
+You don’t have an egg that\n{FD 02} wants.\p
+
+@@ 11A04DC
+Please wait a while{FC 08 0F}.{FC 08 0F}.{FC 08 0F}.{FC 08 0F}.{FC 08 0F}.{FC 08 0F}.\n{FC 08 0F}.{FC 08 0F}.{FC 08 0F}.{FC 08 0F}.{FC 08 0F}.{FC 08 0F}.{FC 08 0F}.{FC 08 0F}.{FC 08 0F}.{FC 08 0F}.{FC 08 0F}.{FC 08 0F}.{FC 08 0F}.{FC 08 0F}.{FC 08 0F}.{FC 08 0F}.{FC 08 0F}.{FC 08 0F}.
+
+@@ 11A0570
+Communication standby…\nAwaiting another player to choose.
+
+@@ 11A05AC
+Refused the battle.{FC 08 3C}
+
+@@ 11A05C4
+The battle was refused.{FC 08 3C}
+
+@@ 11A06E4
+uvwxy
+
+@@ 11A06EC
+pqrst
+
+@@ 11A06F4
+klmno
+
+@@ 11A06FC
+fghij
+
+@@ 11A0704
+abcde
+
+@@ 11A0734
+UVWXY
+
+@@ 11A073C
+PQRST
+
+@@ 11A0744
+KLMNO
+
+@@ 11A074C
+FGHIJ
+
+@@ 11A0754
+ABCDE
+
+@@ 11A09C8
+We’re showing each other our\ntrainer cards to get acquainted.\p
+
+@@ 11A0A08
+I hope I get to know you better!\p
+
+@@ 11A0A68
+In other words…\nYes! That’s right!\p
+
+@@ 11A0A8C
+Yes, that’s exactly it!\nThat’s what I meant.\p
+
+@@ 11A0ABC
+Ahaha!\nWhat is that about?\p
+
+@@ 11A0AD8
+Is that right?\nI didn’t know that.\p
+
+@@ 11A0AFC
+Hmhm… What?\nSo is this what you’re saying?\p
+
+@@ 11A0B28
+Oh?\nSomething like that happened.\p
+
+@@ 11A0B4C
+Don’t say anything funny anymore!\nI’m sore from laughing!\p
+
+@@ 11A0BAC
+I finally got that Pokémon I\nwanted in a trade!\p
+
+@@ 11A0BE0
+I’m trading Pokémon right now.\p
+
+@@ 11A0C00
+Finally, a trade got me that\nPokémon I’d wanted a long time.\p
+
+@@ 11A0C68
+You have exquisite timing for\nswitching Pokémon!\p
+
+@@ 11A0C9C
+That’s awesome!\nYou can battle that way?\p
+
+@@ 11A0CC8
+That’s it!\nThis is the right move now!\p
+
+@@ 11A0CF0
+That Pokémon…\nIt’s been raised really well!\p
+
+@@ 11A0D20
+Oh! How could you use that\nPokémon in that situation?\p
+
+@@ 11A0D58
+Way to go!\nThat was an eye-opener!\p
+
+@@ 11A0D7C
+You used that move?\nThat’s good strategy!\p
+
 @@ 11A0DD0
 Communicating with {FD 02}{FC 08 0F}.{FC 08 0F}.{FC 08 0F}.\n{FC 08 0F}.{FC 08 0F}.{FC 08 0F}.{FC 08 0F}.{FC 08 0F}.{FC 08 0F}.{FC 08 0F}.{FC 08 0F}.{FC 08 0F}.{FC 08 0F}.{FC 08 0F}.{FC 08 0F}.{FC 08 0F}.{FC 08 0F}.{FC 08 0F}.{FC 08 0F}.{FC 08 0F}.{FC 08 0F}.
 

@@ -1,3 +1,42 @@
+@@ 04286DB
+Your {FD 02} has grown a lot.\nYes, quite a lot, I’d say.\pLet me see…\nBy level, it’s grown by {FD 03}.\pAren’t I great?
+
+@@ 0428747
+You can’t take this Pokémon back\nif you’ve got no room for it.
+
+@@ 0428C86
+A nugget is totally useless.\nSo I sold it for ¥5000.
+
+@@ 0428CBB
+I heard that ghosts haunt\nLavender Town.
+
+@@ 0428D34
+Don’t you think it’s hard to think\nup good names for Pokémon?\pEspecially if you’ve caught a\nwhole bunch?\pIn Lavender Town, there’s a man\nwho rates Pokémon nicknames.\pHe can even help you rename your\nPokémon, too.
+
+@@ 0428E09
+If you’re aiming to reach Lavender\ntown, take Rock Tunnel.\pYou can get to Rock Tunnel from\nCerulean City.
+
+@@ 0428EF8
+Let’s see what the binoculars have\nto show…\pTo get to Lavender Town from\nCerulean City…\pRock Tunnel appears to be a good\nroute to take.
+
+@@ 04290C6
+My Pokémon’s ashes are stored in\nPokémon Tower.\pYou can have this TM.\nI don’t need it anymore…
+
+@@ 0429125
+{FD 01} received TM27\nfrom the little girl.
+
+@@ 042914C
+TM27 is a move called return…\pIf you treat your Pokémon good,\nit will return your love by working\lits hardest in battle.
+
+@@ 04291E3
+Let’s see what the binoculars have\nto show…\pThere’s a man fishing!
+
+@@ 0429226
+Let’s see what the binoculars have\nto show…\pIt’s Pokémon Tower!
+
+@@ 0429579
+{FD 01} received a super rod from\nthe fishing guru’s brother.
+
 @@ 04295B2
 Fishing is a way of life!\nIt is like the finest poetry.\pFrom the seas to rivers, go out\nand land the big one, my friend.\pNow, I have a request.\pIf you catch a big Magikarp \nwith that rod, I want to see it.\pAs much as I love to fish, I also\nlove seeing gigantic Magikarp.
 
@@ -49,6 +88,9 @@ Let’s see what the binoculars have\nto show…\pIt’s the Celadon dept. Store
 @@ 042A01C
 Let’s see what the binoculars have\nto show…\pThere’s a long path over water far\naway.
 
+@@ 042A1B9
+You need a {FC 01 04}{FC 03 05}bicycle{FC 1D} to go out on\ncycling road!
+
 @@ 042A1EF
 Cycling road is all uphill from\nhere.
 
@@ -57,6 +99,9 @@ Excuse me!
 
 @@ 042A3ED
 Let’s see what the binoculars have\nto show…\pThere are people swimming.
+
+@@ 042AA8F
+Hiya! I’m a Pokémon…\n…No I’m not!\pCall me Bill!\nI’m a true-blue pokémaniac!\pHey!\nWhat’s with that skeptical look?\pI’m not joshing you, pal.\pI screwed up an experiment and got\ncombined with a Pokémon!\pSo, how about it?\nHelp me out here!
 
 @@ 042AB7B
 Hiya! I’m a Pokémon…\n…No I’m not!\pCall me Bill!\nI’m a true-blue pokémaniac!\pHey!\nWhat’s with that skeptical look?\pI’m not joshing you, lady.\pI screwed up an experiment and got\ncombined with a Pokémon!\pSo, how about it?\nHelp me out here!
@@ -142,6 +187,9 @@ Did you ride a seagallop ferry\nto get here?\pThere are at least ten of those\nh
 @@ 042BCC8
 If you’re confident, you should\ncheck out Trainer Tower.
 
+@@ 042C49B
+Bill: Hey, there!\nCelio!
+
 @@ 042C4B4
 Celio: Bill!\nI can’t believe you came out here.
 
@@ -225,40 +273,4 @@ Celio: Hello!\nYou look awfully busy as always.\pHow am I doing?\pWell, I’m mo
 
 @@ 042CE58
 Celio: {FD 01}, how have things\nbeen for you?\pOh, is that right?\nYou’ve caught more Pokémon.\pDo you know what?\nMaybe I can be useful to you.
-
-@@ 042CEE0
-I’m modifying the network machine\nright now.\pI’m changing it so it can handle\ntrades over long distances.\pWhen I get finished, you’ll be\ntrading for exotic Pokémon from\ltrainers far away.
-
-@@ 042CF9C
-But, there is a slight catch.\pFor the link to work, the machine\nneeds a special gemstone.\pIt’s supposed to be on One Island,\nbut I haven’t found one yet.\pWho knows where it could be.
-
-@@ 042D053
-I was trying to find the gem\neven while I was studying.\pAs a result, I’ve made no headway\nin both my search and studies…\pIf I relied on Bill, I’m sure my\nresearch would progress.\pBut this time, I want to try to do\nthings by myself.
-
-@@ 042D13B
-Oh!\nTh-that’s…
-
-@@ 042D14A
-{FD 01} handed the ruby\nto Celio.
-
-@@ 042D167
-Thank you!\n{FD 01}, you’re simply amazing.\p… … …  … … …\pUm… May I ask one more giant favor\nof you?
-
-@@ 042D1C5
-It… It’s not anything weird.\nPlease, I need your help.
-
-@@ 042D1FC
-While I was studying gemstones,\nI discovered something important.\pThere is another gem that forms\na pair with this ruby.\pThat other gemstone is supposed to\nbe in the Sevii Islands.\p{FD 01}, please, I need you to go\nfind the other gem.\p{FD 01}, may I have your ferry\npass and the town map?
-
-@@ 042D313
-{FD 01} returned the tri-pass and\nreceived the rainbow pass.
-
-@@ 042D34B
-Obtained an extra page for the\ntown map!
-
-@@ 042D374
-This is my own ferry pass.\pIt will let you get to all the\nSevii Islands.\p{FD 01}, please, I can’t do\nit without your help.
-
-@@ 042D3EA
-{FD 01} handed the sapphire\nto Celio.
 

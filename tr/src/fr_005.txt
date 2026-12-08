@@ -1,3 +1,48 @@
+@@ 03F723B
+There aren’t many serious Pokémon\ntrainers here.\pThey’re all like bug catchers,\nyou know, just hobbyists.\pBut Pewter gym’s Brock isn’t like\nthat, not one bit.
+
+@@ 03F72DA
+Did you check out the museum?
+
+@@ 03F72F8
+Weren’t those fossils from Mt. Moon\namazing?
+
+@@ 03F7325
+Really?\nYou absolutely have to go!
+
+@@ 03F7348
+This is it, the museum.\pYou have to pay to get in, but it’s\nworth it. See you around!
+
+@@ 03F739E
+Psssst!\nDo you know what I’m doing?
+
+@@ 03F73C2
+That’s right!\nIt’s hard work!
+
+@@ 03F73E0
+I’m spraying repel to keep wild\nPokémon out of my garden!
+
+@@ 03F7492
+Trainer tips\pAll Pokémon that appear in battle,\nhowever briefly, earn EXP points.
+
+@@ 03F74E4
+Notice!\pThieves have been stealing Pokémon\nfossils from Mt. Moon.\pPlease call the Pewter police if\nyou have any information.
+
+@@ 03F7561
+Pewter museum of science
+
+@@ 03F757A
+Pewter City Pokémon Gym\nleader: Brock\lthe rock-solid Pokémon trainer!
+
+@@ 03F75C0
+Pewter City\na stone gray city
+
+@@ 03F7A63
+You’re a trainer, too?\pCollecting, battling…\nIt’s a tough life, isn’t it?
+
+@@ 03F7AAD
+Did you know that you can cut down\nsmall trees?\pEven that small tree in front of\nthe shop can be cut down.\pI think there’s a way around it,\nthough.
+
 @@ 03F7B41
 If that Slowbro wasn’t there, you\ncould cut down the small tree.\pThat way, you could get to the\nother side.\pI think there’s a way around it,\nthough.
 
@@ -318,28 +363,4 @@ Mr. Psychic’s house
 
 @@ 03FA9A8
 Silph’s latest product!\nRelease to be determined…
-
-@@ 03FA9DA
-Pokémon trainer fan club\pMany trainers have scribbled their\nnames on this sign.
-
-@@ 03FAA2A
-This fan club…\nNo one here has a clue!\pHow could they not recognize\nthe brilliance that is Lance?\pHe stands for justice!\nHe’s cool, and yet passionate!\lHe’s the greatest, Lance!
-
-@@ 03FADBB
-Ahoy, there!\nWhere do you want to sail?
-
-@@ 03FADE3
-Here we are on an island smack in\nthe middle of nowhere.\pWe’re lucky to have an upstanding\nyoung man like Celio here.\pMy granddaughter was in a tizzy\nover Celio’s friend.\pSomething about a famous\npokémaniac?\pI’m not sure what that means, but\nCelio is quite the man!
-
-@@ 03FAEED
-My granddaughter was in a tizzy\nover a new breakthrough.\pShe said we now have PC linkage\nwith people in Kanto.\pI’m not sure what that means, but\nCelio is quite the man!
-
-@@ 03FAF96
-My granddaughter was in a tizzy\nover a new breakthrough.\pShe said we finally have PC linkage\nwith people in Hoenn.\pI’m not sure what that means, but\nCelio is quite the man.\pHe would make a fine husband for\nmy granddaughter!
-
-@@ 03FB076
-One Island\nfriends gather at knot island
-
-@@ 03FB09F
-Expanding the Pokémon world!\nPokémon net center
 

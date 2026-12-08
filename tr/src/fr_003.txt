@@ -7,6 +7,9 @@ Oh, my!\nYou’re something special, child!
 @@ 03EE965
 You win!\pI see what the old duff sees in\nyou now.\pI have nothing else to say.\nRun along now, child!
 
+@@ 03EEBBC
+Ah! I’ve heard about you,\n{FD 01}!\pI lead the Elite Four.\pYou can call me Lance the dragon\ntrainer.\pYou know that dragons are\nmythical Pokémon.\pThey’re hard to catch and raise,\nbut their powers are superior.\pThey’re virtually indestructible.\nThere’s no being clever with them.\pWell, are you ready to lose?\pYour league challenge ends with\nme, {FD 01}!
+
 @@ 03EED11
 Ah!\nSo, you’ve returned, {FD 01}!\pI lead the Elite Four.\pYou can call me Lance the dragon\ntrainer.\pYou know that dragons are\nmythical Pokémon.\pThey’re hard to catch and raise,\nbut their powers are superior.\pThey’re virtually indestructible.\nThere’s no being clever with them.\pWell, are you ready to lose?\pYour league challenge ends with\nme, {FD 01}!
 
@@ -15,6 +18,9 @@ That’s it!\pI hate to admit it, but you are a\nPokémon master!
 
 @@ 03EEEA2
 I still can’t believe my dragons\nlost to you, {FD 01}.\pYou are now the Pokémon League\nchampion!\p…Or, you would have been, but\nyou have one more challenge left.\pThere is one more trainer to face!\nHis name is…\p{FD 06}!\pHe beat the Elite Four before\nyou.\pHe is the real Pokémon League\nchampion.
+
+@@ 03EF2D2
+{FD 06}: Hey, {FD 01}!\pI was looking forward to seeing\nyou, {FD 01}.\pMy rival should be strong to keep\nme sharp.\pWhile working on my Pokédex, I\nlooked all over for Pokémon.\pNot only that, I assembled teams\nthat would beat any Pokémon type.\pAnd now…\pI’m the Pokémon League champion!\p{FD 01}!\nDo you know what that means?\pI’ll tell you.\pI am the most powerful trainer in\nthe world!
 
 @@ 03EF43A
 {FD 06}: Hey, {FD 01}!\pYou came back, {FD 01}!\nHahah, that is so great!\pMy rival should be strong to keep\nme sharp.\pWhile working on my Pokédex, I\nlooked all over for Pokémon.\pNot only that, I assembled teams\nthat would beat any Pokémon type.\pAnd now…\pI’m the Pokémon League champion!\p{FD 01}!\nDo you know what that means?\pI’ll tell you.\pI am the most powerful trainer in\nthe world!
@@ -36,6 +42,9 @@ Oak: {FD 06}…\nI’m disappointed in you.\pI came when I heard you’d beaten\
 
 @@ 03EF909
 Oak: {FD 01}.\pYou understand that your victory\nwas not just your own doing.\pThe bond you share with your\nPokémon is marvelous.\p{FD 01}!\nCome with me!
+
+@@ 03EFA1F
+Oak: Er-hem!\nCongratulations, {FD 01}!\pThis floor is the Pokémon hall of\nfame.\pPokémon League champions are\nhonored for their exploits here.\pTheir Pokémon are also recorded in\nthe Hall of Fame.\p{FD 01}!\pYou have worked hard to become\nthe new league champion.\pCongratulations, {FD 01}, you and\nyour Pokémon are hall of famers!
 
 @@ 03EFCE9
 Doh!\nYou win!
@@ -367,6 +376,9 @@ Welcome to the Berry Forest\pBe friendly and share berries with\nothers and Pok�
 @@ 03F2496
 Beware of wild, berry-loving\nPokémon!
 
+@@ 03F2A27
+There are many Pokémon locked\naway in the pen…
+
 @@ 03F2A56
 The pen door is unlocked.\nThe Pokémon appear to have fled.
 
@@ -408,28 +420,4 @@ You’re doing things according to\nyour beliefs and morals.\pI understand now�
 
 @@ 03F2D3E
 I’ve made it so you can come back\nin through there.\pWhy don’t you go get rested and\nrefreshed for what lies ahead?\pThe Admin after me outranks me\nthoroughly as a trainer.\pYou’d better steel yourself for one\nharsh challenge.
-
-@@ 03F2E1E
-That’s quite enough of you \nplaying the hero, kid.\pSpreading lies about how team\nRocket has disbanded…\pIt’s such an obvious attempt to\ncause confusion in our ranks.\pFortunately, we’re not so ignorant\nto fall for the lies of a child!\pAnd now, I’ll show you how scary\nan angry adult can be!
-
-@@ 03F2F3F
-Urgh…\nYou were too strong…\p…\nTh-that’s Giovanni’s badge!\pSo it’s true?\nTeam Rocket really has disbanded?
-
-@@ 03F2FA8
-We will abandon this warehouse…\pBut don’t think this is over.\nI won’t let this be the end.\pI will find Giovanni.\nAnd I will resurrect Team Rocket!\lI will…\pUntil then, farewell!
-
-@@ 03F3059
-A report with graphs and text is on\nthe PC monitor.\p“The influence of magnetic waves\non Pokémon evolution”…\p… … … … … …\pIt’s too difficult to understand…
-
-@@ 03F30F3
-I almost managed to sell the\nsapphire for huge money…\pThen, you just had to come along\nand blow the whole deal apart!\pFufu… Fufufufu…\nThere’s no forgiveness for you!
-
-@@ 03F3199
-Gah! Darn!\nDarn! Darn!
-
-@@ 03F31B0
-If I can’t sell it, it’s worthless!\nGo ahead, take it!
-
-@@ 03F31E7
-What do you want now?\nGo on, get lost, leave me be.
 

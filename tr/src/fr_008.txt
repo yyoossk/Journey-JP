@@ -1,3 +1,75 @@
+@@ 040056B
+You know who’d win, you and me\none-on-one!
+
+@@ 0400596
+Route 14\nwest to Fuchsia City
+
+@@ 04005B4
+Kiri: Jan, let’s try really,\nreally hard together.
+
+@@ 04005E7
+Kiri: Whimper…\nWe lost, didn’t we?
+
+@@ 040060A
+Kiri: Did we lose because of me?
+
+@@ 040062B
+Kiri: We can battle if you have\ntwo Pokémon.
+
+@@ 0400658
+Jan: Kiri, here we go!\nWe have to try hard!
+
+@@ 0400684
+Jan: Eeeeh!\nNo fair!
+
+@@ 0400699
+Jan: Kiri, don’t cry!\nWe’ll just try harder next time.
+
+@@ 04006D0
+Jan: You want to battle?\nYou don’t have enough Pokémon.
+
+@@ 0400750
+Not good enough!
+
+@@ 0400761
+You can’t change the nickname of\nany Pokémon you get in a trade.\pOnly the original trainer can get\nthe nickname changed.
+
+@@ 04007DA
+You look gentle, so I think I can\nbeat you.\pI’ll give it a go!
+
+@@ 0400819
+No, wrong!
+
+@@ 0400824
+I’m afraid of bikers. They look so\nugly and mean!
+
+@@ 0400856
+When I whistle, I can summon bird\nPokémon.
+
+@@ 0400881
+Ow!\nThat’s tragic!
+
+@@ 0400894
+Maybe I’m not cut out for battles.\nI’m not the right type, I guess.
+
+@@ 04008D8
+Hmm? My birds are shivering!\nYou’re good, aren’t you?
+
+@@ 040090E
+Just as I thought!
+
+@@ 0400921
+This is so obvious, you should know\nthis, but…\pMoves like earthquake and fissure\nhave no effect on bird Pokémon.
+
+@@ 0400992
+Oh, you’re a little cutie!\nSo like a darling Pokémon!
+
+@@ 04009C8
+You looked so cute, too!
+
+@@ 04009E1
+I forgive you.\nI can take it.\lI’m a big girl now.
+
 @@ 0400A13
 I raise Pokémon for protection\nbecause I live alone.
 
@@ -576,91 +648,4 @@ Ian: My sis doesn’t get enough\nexercise, so I made her come.
 
 @@ 0402BA9
 Ian: Awww, sis!\nGet it together!
-
-@@ 0402BCA
-Ian: Come on, sis!\pYou’re not going to lose weight\nlike this!
-
-@@ 0402C08
-Ian: We want a two-on-two battle.\nSo can you bring two Pokémon?
-
-@@ 0404BE4
-Congratulations! You beat our\nfive contest trainers!\pYou just earned a fabulous prize!
-
-@@ 0404C82
-I saw your feat from the grass!
-
-@@ 0404CA2
-I thought not!
-
-@@ 0404CB1
-I hid because the people on the\nbridge frightened me.
-
-@@ 0404CE7
-Okay! I’m No. 5!\nI’ll stomp you!
-
-@@ 0404D08
-Whoa!\nToo much!
-
-@@ 0404D18
-I did my best. I have no regrets!
-
-@@ 0404D3A
-I’m No. 4!\nGetting tired?
-
-@@ 0404D54
-I lost, too!
-
-@@ 0404D61
-I did my best, so I’ve no regrets!
-
-@@ 0404D84
-Here’s No. 3!\nI won’t be easy!
-
-@@ 0404DA3
-Ow!\nStomped flat!
-
-@@ 0404DD7
-I’m second!\nNow it’s serious!
-
-@@ 0404DF5
-How could I lose?
-
-@@ 0404E29
-People call this the nugget\nbridge!\pBeat us five trainers and win\na fabulous prize!\pThink you got what it takes?
-
-@@ 0404E9A
-Whoo!\nGood stuff!
-
-@@ 0404F07
-You’re decent.
-
-@@ 0404F16
-All Pokémon have weaknesses.\nEven the strongest ones.\pThat’s why it’s best to raise\nPokémon of different types.
-
-@@ 0404F86
-Dad took me to a great party on\nthe S.S. Anne at Vermilion City.
-
-@@ 0404FC7
-I’m not mad!
-
-@@ 0404FD4
-On the S.S. Anne, I saw trainers\nfrom around the world.
-
-@@ 040500C
-I’m a cool guy.\nI’ve got a girlfriend!
-
-@@ 0405033
-Aww, darn…
-
-@@ 040503E
-Oh, well.\nMy girlfriend will cheer me up.
-
-@@ 0405068
-Hi!\nMy boyfriend is cool!
-
-@@ 0405082
-My conditioning isn’t the best…
-
-@@ 04050A2
-I wish my boyfriend was as good\nas you.
 

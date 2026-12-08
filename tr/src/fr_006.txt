@@ -1,3 +1,27 @@
+@@ 03FA9DA
+Pokémon trainer fan club\pMany trainers have scribbled their\nnames on this sign.
+
+@@ 03FAA2A
+This fan club…\nNo one here has a clue!\pHow could they not recognize\nthe brilliance that is Lance?\pHe stands for justice!\nHe’s cool, and yet passionate!\lHe’s the greatest, Lance!
+
+@@ 03FADBB
+Ahoy, there!\nWhere do you want to sail?
+
+@@ 03FADE3
+Here we are on an island smack in\nthe middle of nowhere.\pWe’re lucky to have an upstanding\nyoung man like Celio here.\pMy granddaughter was in a tizzy\nover Celio’s friend.\pSomething about a famous\npokémaniac?\pI’m not sure what that means, but\nCelio is quite the man!
+
+@@ 03FAEED
+My granddaughter was in a tizzy\nover a new breakthrough.\pShe said we now have PC linkage\nwith people in Kanto.\pI’m not sure what that means, but\nCelio is quite the man!
+
+@@ 03FAF96
+My granddaughter was in a tizzy\nover a new breakthrough.\pShe said we finally have PC linkage\nwith people in Hoenn.\pI’m not sure what that means, but\nCelio is quite the man.\pHe would make a fine husband for\nmy granddaughter!
+
+@@ 03FB076
+One Island\nfriends gather at knot island
+
+@@ 03FB09F
+Expanding the Pokémon world!\nPokémon net center
+
 @@ 03FB0DF
 Hi, sight-seeing, are you?\nIsn’t the warm climate here great?
 
@@ -288,64 +312,4 @@ Fine!\nWhich Pokémon will learn it?
 
 @@ 03FDD19
 Now, we are comrades in the way of\npunching!\pYou should go before you’re seen\nby the misguided fool who trains\lonly his silly kicking over there.
-
-@@ 03FDDAB
-A kick of brutal ferocity!\pPacked with destructive power!\pWhen you get right down to it,\nmega kick is the ultimate attack!\lDon’t you agree?\pOkay!\nI’ll teach it to your Pokémon!
-
-@@ 03FDE5C
-You’ll come crawling back when you\nrealize the value of mega kick.
-
-@@ 03FDE9F
-All right!\nWhich Pokémon wants to learn it?
-
-@@ 03FDECB
-Now, we are soul mates in the way\nof kicking!\pYou should run before you’re seen\nby the deluded nitwit who trains\lonly simple punching over there.
-
-@@ 03FDF5D
-Oh, wow, that’s the boulderbadge!\nYou got it from Brock, didn’t you?\pBrock is cool. He’s not just tough.\nPeople like and respect him.\pI want to become a Gym Leader\nlike him.
-
-@@ 03FE075
-I just can’t win!
-
-@@ 03FE087
-Whisper…\nWhisper…
-
-@@ 03FE099
-Excuse me!\nThis is a private conversation!
-
-@@ 03FE0C4
-Ugh!\nI hate losing.
-
-@@ 03FE0EA
-There aren’t many bugs out here.
-
-@@ 03FE10B
-No!\nYou’re kidding!
-
-@@ 03FE11F
-I like bugs, so I’m going back to\nViridian Forest.
-
-@@ 03FE152
-Huh?\nYou want to talk to me?
-
-@@ 03FE16F
-This stinks…\nI couldn’t beat your challenge…
-
-@@ 03FE19C
-I should bring more Pokémon with\nme. I’ll feel safer that way.
-
-@@ 03FE1DB
-Me?\nWell, okay. I’ll play!
-
-@@ 03FE1F6
-Things just didn’t work…
-
-@@ 03FE20F
-I want to get stronger.\nWhat’s your secret?
-
-@@ 03FE23B
-I’ve never seen you around.\nAre you good?
-
-@@ 03FE265
-You’re too good!
 

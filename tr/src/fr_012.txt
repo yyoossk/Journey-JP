@@ -1,3 +1,48 @@
+@@ 040F7A4
+You don’t have room for this.
+
+@@ 040F7C2
+Stop right there, kid!\pYou’re ten thousand light-years \nfrom facing Brock!
+
+@@ 040F80D
+Darn!\pLight-years isn’t time…\nIt measures distance!
+
+@@ 040F841
+You’re pretty hot.\n…But not as hot as Brock!
+
+@@ 040F86E
+Hiya!\nDo you want to dream big?\pDo you dare to dream of becoming\nthe Pokémon champ?\pI’m no trainer, but I can advise\nyou on how to win.\pLet me take you to the top!
+
+@@ 040F912
+All right!\nLet’s get happening!
+
+@@ 040F932
+The first Pokémon out in a match is\nat the left of the Pokémon list.\pBy changing the order of Pokémon,\nyou may gain an advantage.\pTry different orders to suit your\nopponent’s party.
+
+@@ 040F9E8
+It’s a free service!\nLet’s get happening!
+
+@@ 040FA12
+Just as I thought!\nYou’re Pokémon champ material!
+
+@@ 040FA44
+Pewter Pokémon Gym\nleader: Brock\pWinning trainers:\n{FD 06}
+
+@@ 040FA7A
+Pewter Pokémon Gym\nleader: Brock\pWinning trainers:\n{FD 06}, {FD 01}
+
+@@ 040FF2B
+Good things can happen if you raise\nPokémon diligently.\pEven the weak ones can surprise\nyou if you don’t give up on them.
+
+@@ 040FFF3
+Nidoran, sit!
+
+@@ 0410001
+Our Pokémon’s an outsider, so it’s\nfinicky and hard to handle.\pAn outsider is a Pokémon that you\nget in a trade.\pIt grows fast, but it may ignore an\nunskilled trainer in battle.\pIf only we had some badges…
+
+@@ 0410165
+Jigglypuff: Puu pupuu!
+
 @@ 041017C
 Yawn!\pWhen Jigglypuff sings, Pokémon get\ndrowsy…\p…Me, too…\nSnore…
 
@@ -276,46 +321,4 @@ Wow!\nSurprised me!
 
 @@ 04152ED
 Lt. Surge installed the traps in\nthe gym himself.\pHe set up double locks everywhere.\nLet me give you a hint.\pWhen you open the first lock, the\nsecond lock is right next to it.
-
-@@ 041539D
-Yo!\nChamp in the making!\pLt. Surge has a nickname.\pPeople refer to him as the\nlightning american!\pHe’s an expert on electric\nPokémon.\pBird/water-type Pokémon match\npoorly against the electric type.\pBeware of paralysis, too.\pLt. Surge is very cautious.\pHe’s locked himself in, so it won’t\nbe easy getting to him.
-
-@@ 04154D5
-Whew!\nThat match was electric!
-
-@@ 04154F4
-Vermilion Pokémon Gym\nleader: Lt. Surge\pWinning trainers:\n{FD 06}
-
-@@ 0415531
-Vermilion Pokémon Gym\nleader: Lt. Surge\pWinning trainers:\n{FD 06}, {FD 01}
-
-@@ 0415572
-Nope!\nThere’s only trash here.
-
-@@ 0415591
-Hey! There’s a switch under the\ntrash! Turn it on!\pThe first electric lock opened!
-
-@@ 04155E4
-The second electric lock opened!\nThe motorized door opened!
-
-@@ 0415620
-Nope!\nThere’s only trash here.\pHey!\nThe electric locks were reset!
-
-@@ 04159CF
-Dear pippi,\nI hope to see you soon.\pI heard Saffron has problems with\nTeam Rocket.\pVermilion appears to be safe.
-
-@@ 0415A40
-I want to exchange mail with all\nsorts of people.\pI send my Pidgey to a union room\nto exchange mail for me.
-
-@@ 0415CB8
-For long outings, you should buy\nrevive.
-
-@@ 0415D64
-We have a customer, Lance, who\noccasionally comes.\pHe always buys capes.\pI wonder… Does he have many\nidentical capes at home?
-
-@@ 0415F71
-All right!\pMy buddy’s going to trade me his\nKangaskhan for my Haunter!
-
-@@ 0415FB8
-Come on, Haunter!\pI love Haunter!\nI collect them!\pHuh?\pHaunter turned into a different\nPokémon while being traded!
 

@@ -1,3 +1,33 @@
+@@ 040B5B3
+{FD 01}, I hate to say it, but you\nwon’t be necessary for this.\pI know! I’ll borrow a town map\nfrom my sis!\pI’ll tell her not to lend you one,\n{FD 01}! Hahaha!\pDon’t bother coming around to\nmy place after this!
+
+@@ 040B67C
+Oak: {FD 06}?\nLet me think…\pOh, that’s right, I told you to\ncome! Just wait!\pHere, {FD 01}.\pThere are three Pokémon here.\pHaha!\pThe Pokémon are held inside\nthese Poké balls.\pWhen I was young, I was a serious\nPokémon trainer.\pBut now, in my old age, I have\nonly these three left.\pYou can have one.\nGo on, choose!
+
+@@ 040B7AA
+Oak: Be patient, {FD 06}.\nYou can have one, too!
+
+@@ 040B7D6
+Oak: Now, {FD 01}.\pInside those three Poké balls are\nPokémon.\pWhich one will you choose for\nyourself?
+
+@@ 040B837
+Oak: Hey!\nDon’t go away yet!
+
+@@ 040B854
+Ah! Charmander is your choice.\nYou should raise it patiently.\pSo, {FD 01}, you’re claiming the\nfire Pokémon Charmander?
+
+@@ 040B8C7
+Hm! Squirtle is your choice.\nIt’s one worth raising.\pSo, {FD 01}, you’ve decided on the\nwater Pokémon Squirtle?
+
+@@ 040B932
+I see! Bulbasaur is your choice.\nIt’s very easy to raise.\pSo, {FD 01}, you want to go with\nthe grass Pokémon Bulbasaur?
+
+@@ 040B9A5
+This Pokémon is really quite\nenergetic!
+
+@@ 040B9CD
+{FD 01} received the {FD 02}\nfrom Prof. Oak!
+
 @@ 040B9F0
 Oak: If a wild Pokémon appears,\nyour Pokémon can battle it.\pWith it at your side, you should be\nable to reach the next town.
 
@@ -258,49 +288,4 @@ A meteorite that fell on Mt. Moon.\nIt is thought to be a moon stone.
 
 @@ 040F678
 Wait!\nTake this with you.
-
-@@ 040F7A4
-You don’t have room for this.
-
-@@ 040F7C2
-Stop right there, kid!\pYou’re ten thousand light-years \nfrom facing Brock!
-
-@@ 040F80D
-Darn!\pLight-years isn’t time…\nIt measures distance!
-
-@@ 040F841
-You’re pretty hot.\n…But not as hot as Brock!
-
-@@ 040F86E
-Hiya!\nDo you want to dream big?\pDo you dare to dream of becoming\nthe Pokémon champ?\pI’m no trainer, but I can advise\nyou on how to win.\pLet me take you to the top!
-
-@@ 040F912
-All right!\nLet’s get happening!
-
-@@ 040F932
-The first Pokémon out in a match is\nat the left of the Pokémon list.\pBy changing the order of Pokémon,\nyou may gain an advantage.\pTry different orders to suit your\nopponent’s party.
-
-@@ 040F9E8
-It’s a free service!\nLet’s get happening!
-
-@@ 040FA12
-Just as I thought!\nYou’re Pokémon champ material!
-
-@@ 040FA44
-Pewter Pokémon Gym\nleader: Brock\pWinning trainers:\n{FD 06}
-
-@@ 040FA7A
-Pewter Pokémon Gym\nleader: Brock\pWinning trainers:\n{FD 06}, {FD 01}
-
-@@ 040FF2B
-Good things can happen if you raise\nPokémon diligently.\pEven the weak ones can surprise\nyou if you don’t give up on them.
-
-@@ 040FFF3
-Nidoran, sit!
-
-@@ 0410001
-Our Pokémon’s an outsider, so it’s\nfinicky and hard to handle.\pAn outsider is a Pokémon that you\nget in a trade.\pIt grows fast, but it may ignore an\nunskilled trainer in battle.\pIf only we had some badges…
-
-@@ 0410165
-Jigglypuff: Puu pupuu!
 

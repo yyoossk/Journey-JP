@@ -1,3 +1,63 @@
+@@ 0407604
+So listen, you haven’t seen any\nrare Pokémon, have you?
+
+@@ 040763C
+I’m having no luck at all.\nA battle’d be a change of pace!
+
+@@ 0407677
+Nope, no luck at all…
+
+@@ 040768D
+I can’t very well go home without\ncatching something, though.
+
+@@ 04076CB
+Gasp… Gasp…\pI swam here from six isle port\nin one go.
+
+@@ 040770D
+I’m only at the halfway point…\nI’m beat…
+
+@@ 0407736
+It’s not so easy sending Pokémon\nout while swimming, you know?
+
+@@ 0407775
+I didn’t lose to you at swimming.\nThis doesn’t bother me.
+
+@@ 04077AF
+Are you headed for the island up\npast here?\pI didn’t see anything interesting\nthere.
+
+@@ 0407804
+Ava: Let’s have a two-on-two\nmarine battle!
+
+@@ 0407830
+Ava: Oh, you’re amazing!\nEven better, you’re on your own!
+
+@@ 040786A
+Ava: You know, I do prefer the\nsea over any pool.
+
+@@ 040789C
+Ava: You’re challenging us to\na battle?\pYou’ll need at least two Pokémon\nif you want to do that.
+
+@@ 04078FD
+Geb: Big sister, help!\nPlease battle with me!
+
+@@ 040792B
+Geb: Wow, big sister, this person’s\nreally good!
+
+@@ 040795C
+Geb: I’m hanging onto my sister\nbecause I can’t touch the bottom.
+
+@@ 040799E
+Geb: Please battle against me and\nmy sister!\p…Oh, you don’t have two Pokémon?
+
+@@ 0407A3F
+Big boo-boo!
+
+@@ 0407A4C
+I am so scatterbrained!\pI need to focus so I can teleport\nproperly to my house!
+
+@@ 0407A9C
+Green Path\nPattern Bush ahead
+
 @@ 0407ABA
 Green Path\nthink green, keep nature clean!
 
@@ -378,34 +438,4 @@ The shelves are crammed full of\nbooks on Pokémon.
 
 @@ 040B588
 {FD 06}: All right, gramps!\nLeave it all to me!
-
-@@ 040B5B3
-{FD 01}, I hate to say it, but you\nwon’t be necessary for this.\pI know! I’ll borrow a town map\nfrom my sis!\pI’ll tell her not to lend you one,\n{FD 01}! Hahaha!\pDon’t bother coming around to\nmy place after this!
-
-@@ 040B67C
-Oak: {FD 06}?\nLet me think…\pOh, that’s right, I told you to\ncome! Just wait!\pHere, {FD 01}.\pThere are three Pokémon here.\pHaha!\pThe Pokémon are held inside\nthese Poké balls.\pWhen I was young, I was a serious\nPokémon trainer.\pBut now, in my old age, I have\nonly these three left.\pYou can have one.\nGo on, choose!
-
-@@ 040B7AA
-Oak: Be patient, {FD 06}.\nYou can have one, too!
-
-@@ 040B7D6
-Oak: Now, {FD 01}.\pInside those three Poké balls are\nPokémon.\pWhich one will you choose for\nyourself?
-
-@@ 040B837
-Oak: Hey!\nDon’t go away yet!
-
-@@ 040B854
-Ah! Charmander is your choice.\nYou should raise it patiently.\pSo, {FD 01}, you’re claiming the\nfire Pokémon Charmander?
-
-@@ 040B8C7
-Hm! Squirtle is your choice.\nIt’s one worth raising.\pSo, {FD 01}, you’ve decided on the\nwater Pokémon Squirtle?
-
-@@ 040B932
-I see! Bulbasaur is your choice.\nIt’s very easy to raise.\pSo, {FD 01}, you want to go with\nthe grass Pokémon Bulbasaur?
-
-@@ 040B9A5
-This Pokémon is really quite\nenergetic!
-
-@@ 040B9CD
-{FD 01} received the {FD 02}\nfrom Prof. Oak!
 

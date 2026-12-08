@@ -1,3 +1,63 @@
+@@ 03FDDAB
+A kick of brutal ferocity!\pPacked with destructive power!\pWhen you get right down to it,\nmega kick is the ultimate attack!\lDon’t you agree?\pOkay!\nI’ll teach it to your Pokémon!
+
+@@ 03FDE5C
+You’ll come crawling back when you\nrealize the value of mega kick.
+
+@@ 03FDE9F
+All right!\nWhich Pokémon wants to learn it?
+
+@@ 03FDECB
+Now, we are soul mates in the way\nof kicking!\pYou should run before you’re seen\nby the deluded nitwit who trains\lonly simple punching over there.
+
+@@ 03FDF5D
+Oh, wow, that’s the boulderbadge!\nYou got it from Brock, didn’t you?\pBrock is cool. He’s not just tough.\nPeople like and respect him.\pI want to become a Gym Leader\nlike him.
+
+@@ 03FE075
+I just can’t win!
+
+@@ 03FE087
+Whisper…\nWhisper…
+
+@@ 03FE099
+Excuse me!\nThis is a private conversation!
+
+@@ 03FE0C4
+Ugh!\nI hate losing.
+
+@@ 03FE0EA
+There aren’t many bugs out here.
+
+@@ 03FE10B
+No!\nYou’re kidding!
+
+@@ 03FE11F
+I like bugs, so I’m going back to\nViridian Forest.
+
+@@ 03FE152
+Huh?\nYou want to talk to me?
+
+@@ 03FE16F
+This stinks…\nI couldn’t beat your challenge…
+
+@@ 03FE19C
+I should bring more Pokémon with\nme. I’ll feel safer that way.
+
+@@ 03FE1DB
+Me?\nWell, okay. I’ll play!
+
+@@ 03FE1F6
+Things just didn’t work…
+
+@@ 03FE20F
+I want to get stronger.\nWhat’s your secret?
+
+@@ 03FE23B
+I’ve never seen you around.\nAre you good?
+
+@@ 03FE265
+You’re too good!
+
 @@ 03FE276
 Are my Pokémon weak?\nOr, am I just bad?\lWhich do you think?
 
@@ -594,76 +654,4 @@ It’s cool you made your Pokémon so\nstrong.\pMight is right!\nAnd you know it
 
 @@ 0400541
 Pokémon battle?\nCool! Rumble!
-
-@@ 040056B
-You know who’d win, you and me\none-on-one!
-
-@@ 0400596
-Route 14\nwest to Fuchsia City
-
-@@ 04005B4
-Kiri: Jan, let’s try really,\nreally hard together.
-
-@@ 04005E7
-Kiri: Whimper…\nWe lost, didn’t we?
-
-@@ 040060A
-Kiri: Did we lose because of me?
-
-@@ 040062B
-Kiri: We can battle if you have\ntwo Pokémon.
-
-@@ 0400658
-Jan: Kiri, here we go!\nWe have to try hard!
-
-@@ 0400684
-Jan: Eeeeh!\nNo fair!
-
-@@ 0400699
-Jan: Kiri, don’t cry!\nWe’ll just try harder next time.
-
-@@ 04006D0
-Jan: You want to battle?\nYou don’t have enough Pokémon.
-
-@@ 0400750
-Not good enough!
-
-@@ 0400761
-You can’t change the nickname of\nany Pokémon you get in a trade.\pOnly the original trainer can get\nthe nickname changed.
-
-@@ 04007DA
-You look gentle, so I think I can\nbeat you.\pI’ll give it a go!
-
-@@ 0400819
-No, wrong!
-
-@@ 0400824
-I’m afraid of bikers. They look so\nugly and mean!
-
-@@ 0400856
-When I whistle, I can summon bird\nPokémon.
-
-@@ 0400881
-Ow!\nThat’s tragic!
-
-@@ 0400894
-Maybe I’m not cut out for battles.\nI’m not the right type, I guess.
-
-@@ 04008D8
-Hmm? My birds are shivering!\nYou’re good, aren’t you?
-
-@@ 040090E
-Just as I thought!
-
-@@ 0400921
-This is so obvious, you should know\nthis, but…\pMoves like earthquake and fissure\nhave no effect on bird Pokémon.
-
-@@ 0400992
-Oh, you’re a little cutie!\nSo like a darling Pokémon!
-
-@@ 04009C8
-You looked so cute, too!
-
-@@ 04009E1
-I forgive you.\nI can take it.\lI’m a big girl now.
 

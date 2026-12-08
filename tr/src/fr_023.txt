@@ -1,3 +1,192 @@
+@@ 04F8D47
+{FD 00} grew to Lv. {FD 01}!{FC 0A}\p
+
+@@ 04F8E0F
+It’s not very effective…
+
+@@ 04F8E7A
+{FD 10} fell for the taunt!
+
+@@ 04F8F34
+Aargh! Almost had it!
+
+@@ 04F8FBD
+{FD 13}’s {FD 1A} cured its {FD 00} problem!
+
+@@ 04F90E0
+Ghost: Get out…… Get out……
+
+@@ 04F9190
+{FD 10}’s HP is full!
+
+@@ 04F91BB
+{FD 23} played the {FD 16}.
+
+@@ 04F91F8
+{FD 0F} began to nap!
+
+@@ 04F9227
+{FD 00} learned {FD 01}!{FC 0A}\p
+
+@@ 04F9239
+{FD 23} threw a rock\nat the {FD 06}!
+
+@@ 04F935B
+was too sour!
+
+@@ 04F94FE
+Gotcha! {FD 39} was caught!{FC 0A}{FC 0B 60 01}\p
+
+@@ 04F9661
+{FD 0F} absorbed nutrients with its roots!
+
+@@ 04F9687
+It doesn’t affect {FD 41}…
+
+@@ 04F969D
+{FD 10} became the center of attention!
+
+@@ 04F96C0
+{FD 13} is already paralyzed!
+
+@@ 04F96D9
+{FD 13} had its energy drained!
+
+@@ 04F975A
+{FD 0F} is afflicted by the curse!
+
+@@ 04F9BF0
+{FD 0F} can’t use {FD 14} after the taunt!\p
+
+@@ 04F9C12
+{FD 13} fainted!\p
+
+@@ 04F9C8D
+{FD 0F} protected itself!
+
+@@ 04F9CD7
+{FD 0F} foresaw an attack!
+
+@@ 04F9CED
+It doesn’t affect {FD 3F}…
+
+@@ 04F9ECD
+{FC 10 11 00}{FD 0F} fled using its {FD 16}!\p
+
+@@ 04F9F1A
+{FD 0F} is too scared to move!
+
+@@ 04F9F34
+{FD 0F} fled from battle!
+
+@@ 04F9FF1
+{FD 0F} flew up high!
+
+@@ 04FA1EE
+{FD 11} was frozen solid!
+
+@@ 04FA203
+{FD 0F} took aim at {FD 3F}!
+
+@@ 04FA240
+{FD 13}’s {FD 00} burned {FD 40}!
+
+@@ 04FA2DE
+{FD 0F} is loafing around!
+
+@@ 04FA51A
+{FD 0F} is in love with {FD 41}!
+
+@@ 04FA593
+{FD 13} is already asleep!
+
+@@ 04FA5A9
+{FD 0F} is immobilized by love!
+
+@@ 04FA5C4
+Don’t be a thief!
+
+@@ 04FA5FE
+{FD 0F} already has a substitute!
+
+@@ 04FA683
+All stat changes were eliminated!
+
+@@ 04FA6A5
+Magnitude {FD 00}!
+
+@@ 04FA6C9
+It’s super effective!
+
+@@ 04FA75C
+{FD 0F} sprang up!
+
+@@ 04FA844
+{FD 13} protected itself!
+
+@@ 04FA876
+{FD 13}’s {FD 1A} made it rain!
+
+@@ 04FA906
+{FD 13} was poisoned!
+
+@@ 04FAA74
+{FD 10} avoided the attack!
+
+@@ 04FAAEA
+{FD 0F} went to sleep!
+
+@@ 04FAB57
+{FD 0F} found one {FD 16}!
+
+@@ 04FAB68
+{FD 0F} braced itself!
+
+@@ 04FAB97
+{FD 10} was seeded!
+
+@@ 04FABA6
+{FD 10}’s {FD 00} was disabled!
+
+@@ 04FAC44
+{FD 13}’s {FD 16} normalized its status!
+
+@@ 04FAC63
+It’s a one-hit KO!
+
+@@ 04FAC76
+Aww! It appeared to be caught!
+
+@@ 04FACFD
+{FD 00} did not learn {FD 01}.\p
+
+@@ 04FAD13
+{FD 0F} planted its roots!
+
+@@ 04FAE15
+{FD 13} prevents escape with {FD 1A}!\p
+
+@@ 04FAE50
+{FD 0F} began charging power!
+
+@@ 04FAE69
+{FD 0F} blew away spikes!
+
+@@ 04FAEB3
+It hurt itself in its confusion!
+
+@@ 04FAEF3
+{FD 11} caused an uproar!
+
+@@ 04FAF3A
+{FD 0F} is buffeted by the sandstorm!
+
+@@ 04FAF5B
+A bell chimed!
+
+@@ 04FAFCB
+{FC 10 11 00}{FD 0F} fled using {FD 18}!\p
+
 @@ 04FB052
 But there was no PP left for the move!
 
@@ -2589,796 +2778,4 @@ Put this item in the bag?
 
 @@ 0510AD4
 Was it worried about you?
-
-@@ 0510AF5
-You can’t release an egg.
-
-@@ 0510B16
-Mail can’t be stored!
-
-@@ 0510B2C
-Mark
-
-@@ 0510B31
-Wallpaper
-
-@@ 0510B3B
-Bye-bye, {F7} !
-
-@@ 0510B4F
-You’re holding a Pokémon!
-
-@@ 0510B73
-{F7}  came back!
-
-@@ 0510B86
-The bag is full.
-
-@@ 0510BA4
-Release this Pokémon?
-
-@@ 0510BD2
-{F7}  was released.
-
-@@ 0510DEF
-Retire
-
-@@ 0510EDB
-Morning
-
-@@ 0510EE3
- nature
-
-@@ 0510F03
-Unknown
-
-@@ 0511113
-{F8 01} Exit
-
-@@ 0511203
-Ability
-
-@@ 051120B
-Nothing
-
-@@ 0511233
-Trainer
-
-@@ 051123B
-Sabrina
-
-@@ 0511263
-Choose 
-
-@@ 051128B
-Berries
-
-@@ 05112B3
-Tuesday
-
-@@ 0511353
-Lacking
-
-@@ 051135B
-Decided
-
-@@ 0511363
-Bye-bye
-
-@@ 051136B
-Pretend
-
-@@ 0511373
-Daytime
-
-@@ 051137B
-Hoo-hah
-
-@@ 0511383
-Without
-
-@@ 051138B
-Collect
-
-@@ 0511393
-Destiny
-
-@@ 051139B
-Hurried
-
-@@ 05113AB
-To whom
-
-@@ 05113B3
-Doesn’t
-
-@@ 05113BB
-Forgets
-
-@@ 05113C3
-Someone
-
-@@ 05113CB
-Go home
-
-@@ 05113D3
-Somehow
-
-@@ 05113DB
-Digital
-
-@@ 05113E3
-Scatter
-
-@@ 05113EB
-Current
-
-@@ 05113F3
-Haven’t
-
-@@ 05113FB
-Viewing
-
-@@ 0511403
-Mystery
-
-@@ 051140B
-She was
-
-@@ 0511413
-Yeehaw!
-
-@@ 051141B
-Kidding
-
-@@ 0511423
-Heroine
-
-@@ 0511433
-Forever
-
-@@ 051143B
-Happily
-
-@@ 0511443
-Contest
-
-@@ 051144B
-Brother
-
-@@ 0511453
-Fishing
-
-@@ 051145B
-Earlier
-
-@@ 0511463
-To them
-
-@@ 0511473
-They’re
-
-@@ 051147B
-Forgive
-
-@@ 0511483
-Gourmet
-
-@@ 0511493
-Wannabe
-
-@@ 051149B
-Welcome
-
-@@ 05114A3
-Shallow
-
-@@ 05114AB
-Who was
-
-@@ 05114B3
-Teaches
-
-@@ 05114BB
-Teacher
-
-@@ 05114C3
-Release
-
-@@ 05114CB
-Lessons
-
-@@ 05114D3
-Endings
-
-@@ 05114DB
-Amusing
-
-@@ 05114E3
-Thirsty
-
-@@ 05114EB
-Mistake
-
-@@ 05114F3
-Believe
-
-@@ 05114FB
-Natural
-
-@@ 0511503
-Appears
-
-@@ 051150B
-They’ve
-
-@@ 0511513
-Dislike
-
-@@ 051151B
-Working
-
-@@ 0511523
-Can win
-
-@@ 051152B
-Concede
-
-@@ 051153B
-Shocked
-
-@@ 0511543
-Lolling
-
-@@ 051154B
-Healthy
-
-@@ 0511553
-Flatten
-
-@@ 051155B
-Rickety
-
-@@ 0511563
-Service
-
-@@ 0511573
-Fashion
-
-@@ 051157B
-Capable
-
-@@ 0511583
-Promise
-
-@@ 051158B
-Another
-
-@@ 0511593
-Weren’t
-
-@@ 051159B
-Flowers
-
-@@ 05115A3
-Becomes
-
-@@ 05115B3
-Give me
-
-@@ 05115BB
-Partner
-
-@@ 05115C3
-However
-
-@@ 05115CB
-Come on
-
-@@ 05115D3
-Hobbies
-
-@@ 05115DB
-Holiday
-
-@@ 05115E3
-Wake up
-
-@@ 05115EB
-Perfect
-
-@@ 05115F3
-Instead
-
-@@ 05115FB
-Outside
-
-@@ 0511603
-Listens
-
-@@ 051160B
-Hip and
-
-@@ 0511613
-Message
-
-@@ 051161B
-Actions
-
-@@ 0511623
-Go easy
-
-@@ 051162B
-Awfully
-
-@@ 0511633
-Leaders
-
-@@ 051163B
-Walking
-
-@@ 0511643
-Correct
-
-@@ 051164B
-Totally
-
-@@ 0511653
-Channel
-
-@@ 051165B
-Pattern
-
-@@ 0511663
-Useless
-
-@@ 051166B
-Skilled
-
-@@ 051167B
-Machine
-
-@@ 0511683
-Awesome
-
-@@ 051168B
-Fainted
-
-@@ 0511693
-Finally
-
-@@ 051169B
-Talking
-
-@@ 05116A3
-Popular
-
-@@ 05116AB
-Must be
-
-@@ 05116B3
-Give up
-
-@@ 05116BB
-Version
-
-@@ 0511713
-Lorelei
-
-@@ 0511763
-Wild {PKMN}
-
-@@ 05117BB
-Symbols
-
-@@ 051184B
-Summary
-
-@@ 05118AC
-{F9 00}cuteness
-
-@@ 05118C3
-{F9 00}toughness
-
-@@ 05118F3
-{F9 00}smartness
-
-@@ 05129BB
-{FD 11} woke up!
-
-@@ 05129C7
-{FD 45} used {FD 16}!
-
-@@ 05129D3
-{FD 13} woke up!
-
-@@ 05129DF
-{FD 0F} woke up!
-
-@@ 05129EB
-{FD 00} woke up!
-
-@@ 0512C8B
-Lovey-dovey
-
-@@ 0512C97
-Battle room
-
-@@ 0512CA3
-Dept. Store
-
-@@ 0512CBB
-Disappoints
-
-@@ 0512CD3
-Avant garde
-
-@@ 0512CDF
-Resuscitate
-
-@@ 0512D1B
-Upside down
-
-@@ 0512D33
-Understands
-
-@@ 0512D57
-Sp. ability
-
-@@ 0512D63
-Information
-
-@@ 0512D7B
-Grandfather
-
-@@ 0512D93
-Secret Base
-
-@@ 0512D9F
-Unavoidable
-
-@@ 0512DAB
-Grandmother
-
-@@ 0512DB7
-Here I come
-
-@@ 0512DC3
-This is it!
-
-@@ 0512DDB
-Commemorate
-
-@@ 0512E0B
-Five Island
-
-@@ 0512E23
-Ruin Valley
-
-@@ 0512E5F
-Bond Bridge
-
-@@ 0512E6B
-Pallet Town
-
-@@ 0512E77
-Dotted Hole
-
-@@ 0512E83
-Pewter City
-
-@@ 0512E8F
-Kindle Road
-
-@@ 0512E9B
-Safari Zone
-
-@@ 0512EA7
-Four Island
-
-@@ 0512F67
-Move to bag
-
-@@ 0512FBB
-Button mode
-
-@@ 0512FD3
-A to Z mode
-
-@@ 0513118
- move
-
-@@ 051311E
-{F9 00}coolness
-
-@@ 0513148
-after 
-
-@@ 0513174
-Day
-
-@@ 0513194
-You
-
-@@ 05131AC
-Foe
-
-@@ 05131B8
-BRN
-
-@@ 05131BC
-PAR
-
-@@ 05131C4
-FRZ
-
-@@ 05131C8
-FOE
-
-@@ 05131CC
-PSN
-
-@@ 05131D0
-YOU
-
-@@ 05131D8
-SLP
-
-@@ 05131DC
-RUN
-
-@@ 05131E0
-BAG
-
-@@ 05131E8
-Boy
-
-@@ 05131EC
-Yes
-
-@@ 0513200
-Hit
-
-@@ 0513204
-Him
-
-@@ 0513208
-His
-
-@@ 051320C
-Mmm
-
-@@ 0513210
-Can
-
-@@ 0513214
-Off
-
-@@ 051321C
-The
-
-@@ 0513220
-Are
-
-@@ 0513224
-Far
-
-@@ 051322C
-End
-
-@@ 0513230
-Yay
-
-@@ 0513234
-Did
-
-@@ 0513238
-Get
-
-@@ 051323C
-Lie
-
-@@ 0513240
-Heh
-
-@@ 0513244
-Her
-
-@@ 0513248
-Hey
-
-@@ 051324C
-Use
-
-@@ 0513254
-Age
-
-@@ 0513258
-Old
-
-@@ 051325C
-Yet
-
-@@ 0513260
-Sad
-
-@@ 0513264
-Top
-
-@@ 0513268
-Too
-
-@@ 051326C
-Rpg
-
-@@ 0513270
-Man
-
-@@ 0513274
-Eh?
-
-@@ 0513278
-Nap
-
-@@ 051327C
-Hmm
-
-@@ 0513280
-Lay
-
-@@ 0513284
-Aim
-
-@@ 0513288
-Try
-
-@@ 0513290
-How
-
-@@ 0513298
-Who
-
-@@ 051329C
-Our
-
-@@ 05132A0
-Why
-
-@@ 05132A4
-Out
-
-@@ 05132A8
-Eek
-
-@@ 05132AC
-Big
-
-@@ 05132B0
-Win
-
-@@ 05132B4
-Cry
-
-@@ 05132B8
-Own
-
-@@ 05132BC
-Wow
-
-@@ 05132C0
-Won
-
-@@ 05132C4
-Son
-
-@@ 05132C8
-Aww
-
-@@ 05132CC
-Eat
-
-@@ 05132D0
-Has
-
-@@ 05132D4
-Hah
-
-@@ 05132D8
-For
-
-@@ 05132DC
-Mr.
-
-@@ 05132E0
-Yup
-
-@@ 05132E4
-New
-
-@@ 05132E8
-Low
-
-@@ 05132EC
-Lol
-
-@@ 05132F0
-Tch
-
-@@ 05132F4
-Got
-
-@@ 05132F8
-Oh?
-
-@@ 05132FC
-Way
-
-@@ 0513300
-Was
-
-@@ 0513304
-Bag
-
-@@ 0513308
-Bad
-
-@@ 051330C
-See
-
-@@ 0513310
-Run
-
-@@ 0513314
-Bug
-
-@@ 0513318
-But
-
-@@ 051331C
-Not
-
-@@ 0513320
-Now
-
-@@ 0513324
-And
-
-@@ 0513328
-Any
-
-@@ 051332C
-Joy
-
-@@ 0513330
-Ice
-
-@@ 0513334
-Kid
-
-@@ 0513338
-She
-
-@@ 051333C
-All
-
-@@ 0513350
-Oak
-
-@@ 0513398
-Sky
-
-@@ 05133A0
-Mid
-
-@@ 05133A4
-Set
-
-@@ 05133FC
-Buy
-
-@@ 0513987
-{FD 0F} sketched {FD 00}!
-
-@@ 0513997
-{FD 11} fell asleep!
 

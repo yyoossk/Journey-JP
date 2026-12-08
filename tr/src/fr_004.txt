@@ -1,3 +1,27 @@
+@@ 03F2E1E
+That’s quite enough of you \nplaying the hero, kid.\pSpreading lies about how team\nRocket has disbanded…\pIt’s such an obvious attempt to\ncause confusion in our ranks.\pFortunately, we’re not so ignorant\nto fall for the lies of a child!\pAnd now, I’ll show you how scary\nan angry adult can be!
+
+@@ 03F2F3F
+Urgh…\nYou were too strong…\p…\nTh-that’s Giovanni’s badge!\pSo it’s true?\nTeam Rocket really has disbanded?
+
+@@ 03F2FA8
+We will abandon this warehouse…\pBut don’t think this is over.\nI won’t let this be the end.\pI will find Giovanni.\nAnd I will resurrect Team Rocket!\lI will…\pUntil then, farewell!
+
+@@ 03F3059
+A report with graphs and text is on\nthe PC monitor.\p“The influence of magnetic waves\non Pokémon evolution”…\p… … … … … …\pIt’s too difficult to understand…
+
+@@ 03F30F3
+I almost managed to sell the\nsapphire for huge money…\pThen, you just had to come along\nand blow the whole deal apart!\pFufu… Fufufufu…\nThere’s no forgiveness for you!
+
+@@ 03F3199
+Gah! Darn!\nDarn! Darn!
+
+@@ 03F31B0
+If I can’t sell it, it’s worthless!\nGo ahead, take it!
+
+@@ 03F31E7
+What do you want now?\nGo on, get lost, leave me be.
+
 @@ 03F321B
 What, you again?\pYou… You’re not Giovanni’s kid,\nare you?\pNo, that can’t be right!\nGiovanni’s kid has red hair.\pYou don’t have any reasons for\nbugging me. Leave me alone!
 
@@ -163,6 +187,9 @@ If you don’t go into the right\ntunnel, you won’t get ahead.
 @@ 03F51A7
 Earlier, a lady went into the caves\nahead.
 
+@@ 03F5286
+W-what do you intend to do with\nme?
+
 @@ 03F52AA
 Oh… I was afraid that you meant to\nharm me.
 
@@ -288,49 +315,4 @@ Which Pokémon wants to learn\ndream eater?
 
 @@ 03F71D2
 Clefairy came from the moon.\nThat’s what the rumor is.\pThey appeared after moon stones\nfell on Mt. Moon.
-
-@@ 03F723B
-There aren’t many serious Pokémon\ntrainers here.\pThey’re all like bug catchers,\nyou know, just hobbyists.\pBut Pewter gym’s Brock isn’t like\nthat, not one bit.
-
-@@ 03F72DA
-Did you check out the museum?
-
-@@ 03F72F8
-Weren’t those fossils from Mt. Moon\namazing?
-
-@@ 03F7325
-Really?\nYou absolutely have to go!
-
-@@ 03F7348
-This is it, the museum.\pYou have to pay to get in, but it’s\nworth it. See you around!
-
-@@ 03F739E
-Psssst!\nDo you know what I’m doing?
-
-@@ 03F73C2
-That’s right!\nIt’s hard work!
-
-@@ 03F73E0
-I’m spraying repel to keep wild\nPokémon out of my garden!
-
-@@ 03F7492
-Trainer tips\pAll Pokémon that appear in battle,\nhowever briefly, earn EXP points.
-
-@@ 03F74E4
-Notice!\pThieves have been stealing Pokémon\nfossils from Mt. Moon.\pPlease call the Pewter police if\nyou have any information.
-
-@@ 03F7561
-Pewter museum of science
-
-@@ 03F757A
-Pewter City Pokémon Gym\nleader: Brock\lthe rock-solid Pokémon trainer!
-
-@@ 03F75C0
-Pewter City\na stone gray city
-
-@@ 03F7A63
-You’re a trainer, too?\pCollecting, battling…\nIt’s a tough life, isn’t it?
-
-@@ 03F7AAD
-Did you know that you can cut down\nsmall trees?\pEven that small tree in front of\nthe shop can be cut down.\pI think there’s a way around it,\nthough.
 

@@ -1,3 +1,99 @@
+@@ 047F75B
+Your Pokédex is entirely complete!\nCongratulations!!
+
+@@ 047F790
+And your national Pokédex is:\p{FD 02} Pokémon seen and\n{FD 03} Pokémon owned.
+
+@@ 047F7D4
+I’ll be looking forward to seeing\nyou fill the national Pokédex!
+
+@@ 047F815
+Finally…\pYou’ve finally completed the\nPokédex!\pIt’s magnificent!\nTruly, this is a fantastic feat!
+
+@@ 047F877
+Wroooooooaaaaaarrrr!
+
+@@ 047F88C
+Thank you, {FD 01}!\nSincerely, thank you!\lYou’ve made my dream a reality!
+
+@@ 047F8D1
+Oak: Ah, welcome!\pTell me, how is your Pokédex\ncoming along?\pWahaha!\pActually, I know how it is, but I\nlove seeing it anyway!\pLet’s see…
+
+@@ 04A1419
+There is already a saved file.\nIs it okay to overwrite it?
+
+@@ 04A1454
+Saving…\nDon’t turn off the power.
+
+@@ 04A1476
+{FD 01} saved the game.
+
+@@ 04A1489
+Warning!\pThere is a different game file that\nis already saved.\pIf you save now, the other file’s\nadventure, including items and\lPokémon, will be entirely lost.\pAre you sure you want to save now\nand overwrite the other save file?
+
+@@ 04A156E
+Save error.\pPlease exchange the\nbackup memory.
+
+@@ 04A4E80
+A mat designed with\na surf image.\nPut items on top.
+
+@@ 04A5ECE
+A large, impressive\nplant in a big pot.
+
+@@ 04A5F96
+A small poster\nprinted with Poké\nballs.
+
+@@ 04A605E
+A large pot with\nmany colorful\nflowers.
+
+@@ 04A6086
+An odd mat that\nglitters if stepped\non.
+
+@@ 04A6AFE
+A pot of cute\nflowers.
+
+@@ 04A6BCF
+A small fence that\nblocks passage.
+
+@@ 04A8E91
+A Togepi doll.\nPlace it on a mat\nor a desk.
+
+@@ 04A9049
+A Meowth doll.\nPlace it on a mat\nor a desk.
+
+@@ 04A90F9
+A mat that plays\nan e note when\nstepped on.
+
+@@ 04A91D5
+A mat that plays\nan a note when\nstepped on.
+
+@@ 04A95F5
+A Skitty doll.\nPlace it on a mat\nor a desk.
+
+@@ 04A9679
+A Gulpin doll.\nPlace it on a mat\nor a desk.
+
+@@ 04A97D9
+A Mudkip doll.\nPlace it on a mat\nor a desk.
+
+@@ 04A9A15
+A Seedot doll.\nPlace it on a mat\nor a desk.
+
+@@ 04A9AC5
+A Baltoy doll.\nPlace it on a mat\nor a desk.
+
+@@ 04A9B75
+A Swablu doll.\nPlace it on a mat\nor a desk.
+
+@@ 04A9C51
+A mat that plays\nan f note when\nstepped on.
+
+@@ 04A9CA9
+A Marill doll.\nPlace it on a mat\nor a desk.
+
+@@ 04A9D2D
+A Wynaut doll.\nPlace it on a mat\nor a desk.
+
 @@ 04A9EE5
 The box is full! You can’t catch any more!\p
 
@@ -600,193 +696,4 @@ was too sweet!
 
 @@ 04F8CAF
 There’s no PP left for this move!\p
-
-@@ 04F8D47
-{FD 00} grew to Lv. {FD 01}!{FC 0A}\p
-
-@@ 04F8E0F
-It’s not very effective…
-
-@@ 04F8E7A
-{FD 10} fell for the taunt!
-
-@@ 04F8F34
-Aargh! Almost had it!
-
-@@ 04F8FBD
-{FD 13}’s {FD 1A} cured its {FD 00} problem!
-
-@@ 04F90E0
-Ghost: Get out…… Get out……
-
-@@ 04F9190
-{FD 10}’s HP is full!
-
-@@ 04F91BB
-{FD 23} played the {FD 16}.
-
-@@ 04F91F8
-{FD 0F} began to nap!
-
-@@ 04F9227
-{FD 00} learned {FD 01}!{FC 0A}\p
-
-@@ 04F9239
-{FD 23} threw a rock\nat the {FD 06}!
-
-@@ 04F935B
-was too sour!
-
-@@ 04F94FE
-Gotcha! {FD 39} was caught!{FC 0A}{FC 0B 60 01}\p
-
-@@ 04F9661
-{FD 0F} absorbed nutrients with its roots!
-
-@@ 04F9687
-It doesn’t affect {FD 41}…
-
-@@ 04F969D
-{FD 10} became the center of attention!
-
-@@ 04F96C0
-{FD 13} is already paralyzed!
-
-@@ 04F96D9
-{FD 13} had its energy drained!
-
-@@ 04F975A
-{FD 0F} is afflicted by the curse!
-
-@@ 04F9BF0
-{FD 0F} can’t use {FD 14} after the taunt!\p
-
-@@ 04F9C12
-{FD 13} fainted!\p
-
-@@ 04F9C8D
-{FD 0F} protected itself!
-
-@@ 04F9CD7
-{FD 0F} foresaw an attack!
-
-@@ 04F9CED
-It doesn’t affect {FD 3F}…
-
-@@ 04F9ECD
-{FC 10 11 00}{FD 0F} fled using its {FD 16}!\p
-
-@@ 04F9F1A
-{FD 0F} is too scared to move!
-
-@@ 04F9F34
-{FD 0F} fled from battle!
-
-@@ 04F9FF1
-{FD 0F} flew up high!
-
-@@ 04FA1EE
-{FD 11} was frozen solid!
-
-@@ 04FA203
-{FD 0F} took aim at {FD 3F}!
-
-@@ 04FA240
-{FD 13}’s {FD 00} burned {FD 40}!
-
-@@ 04FA2DE
-{FD 0F} is loafing around!
-
-@@ 04FA51A
-{FD 0F} is in love with {FD 41}!
-
-@@ 04FA593
-{FD 13} is already asleep!
-
-@@ 04FA5A9
-{FD 0F} is immobilized by love!
-
-@@ 04FA5C4
-Don’t be a thief!
-
-@@ 04FA5FE
-{FD 0F} already has a substitute!
-
-@@ 04FA683
-All stat changes were eliminated!
-
-@@ 04FA6A5
-Magnitude {FD 00}!
-
-@@ 04FA6C9
-It’s super effective!
-
-@@ 04FA75C
-{FD 0F} sprang up!
-
-@@ 04FA844
-{FD 13} protected itself!
-
-@@ 04FA876
-{FD 13}’s {FD 1A} made it rain!
-
-@@ 04FA906
-{FD 13} was poisoned!
-
-@@ 04FAA74
-{FD 10} avoided the attack!
-
-@@ 04FAAEA
-{FD 0F} went to sleep!
-
-@@ 04FAB57
-{FD 0F} found one {FD 16}!
-
-@@ 04FAB68
-{FD 0F} braced itself!
-
-@@ 04FAB97
-{FD 10} was seeded!
-
-@@ 04FABA6
-{FD 10}’s {FD 00} was disabled!
-
-@@ 04FAC44
-{FD 13}’s {FD 16} normalized its status!
-
-@@ 04FAC63
-It’s a one-hit KO!
-
-@@ 04FAC76
-Aww! It appeared to be caught!
-
-@@ 04FACFD
-{FD 00} did not learn {FD 01}.\p
-
-@@ 04FAD13
-{FD 0F} planted its roots!
-
-@@ 04FAE15
-{FD 13} prevents escape with {FD 1A}!\p
-
-@@ 04FAE50
-{FD 0F} began charging power!
-
-@@ 04FAE69
-{FD 0F} blew away spikes!
-
-@@ 04FAEB3
-It hurt itself in its confusion!
-
-@@ 04FAEF3
-{FD 11} caused an uproar!
-
-@@ 04FAF3A
-{FD 0F} is buffeted by the sandstorm!
-
-@@ 04FAF5B
-A bell chimed!
-
-@@ 04FAFCB
-{FC 10 11 00}{FD 0F} fled using {FD 18}!\p
 

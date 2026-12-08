@@ -1,3 +1,63 @@
+@@ 041EE55
+When afflicted by Toxic, a Pokémon\nsuffers more and more.\pIt suffers worsening damage as the\nbattle wears on!\pIt will surely terrorize foes!
+
+@@ 041EFBB
+Make space for this, child!
+
+@@ 041EFD7
+Strength isn’t the key for Pokémon.\nDo you understand this?\pPokémon is about strategy!\pI’ll show you how strategy can\nbeat brute strength.
+
+@@ 041F062
+What?\nExtraordinary!
+
+@@ 041F077
+So, you mix brawn with brains?\nGood strategy!\pThat’s remarkable for a child\ntrainer.
+
+@@ 041F0CC
+I was a magician once upon a time.\pBut I dreamt of becoming a ninja,\nso I joined this gym.
+
+@@ 041F127
+I’m done for!
+
+@@ 041F135
+Even though I’ve lost, I will keep\ntraining according to the teachings\lof Koga, my ninja master.
+
+@@ 041F196
+Let’s see you beat my special\ntechniques!
+
+@@ 041F1C0
+You had me fooled!
+
+@@ 041F1D3
+I like poison and sleep techniques,\nas they linger after battle!
+
+@@ 041F214
+Stop right there!\pThe famed invisible walls of\nFuchsia gym have you frustrated?
+
+@@ 041F264
+Whoa!\nYou’ve got it!
+
+@@ 041F279
+You impressed me!\nHere’s a hint!\pLook very closely for gaps in the\ninvisible walls!
+
+@@ 041F2CD
+I also study the way of the ninja\nwith master Koga!\pNinja have a long history of using\nanimals!
+
+@@ 041F32D
+Awoo!
+
+@@ 041F333
+I still have much to learn.
+
+@@ 041F34F
+Master Koga comes from a long line\nof ninjas.\pWhat did you descend from?
+
+@@ 041F398
+You’re more skilled than I’d\nthought!
+
+@@ 041F3BE
+Where there is light, there is\nshadow!\pLight and shadow!\nWhich do you choose?
+
 @@ 041F40C
 Yo!\nChamp in the making!\pFuchsia gym is a tricked-up place.\nIt’s riddled with invisible walls!\pKoga might appear close, but he’s\nblocked off.\pYou have to find gaps in the walls\nto reach him.
 
@@ -330,61 +390,4 @@ Your bag is full of other items.
 
 @@ 04252F7
 Sabrina is far younger than I,\nbut she has earned my respect.
-
-@@ 0425346
-In a battle of equals, the one\nwith the stronger will wins.\pIf you wish to beat Sabrina, focus\nand will yourself to victory.
-
-@@ 04253C3
-Does our unseen power scare you?
-
-@@ 04253E4
-I never foresaw this!
-
-@@ 04253FA
-Psychic Pokémon fear only ghosts\nand bugs!
-
-@@ 0425425
-Pokémon take on the appearance of\ntheir trainers.\pYour Pokémon must be tough, then!
-
-@@ 0425484
-I have much to learn still…\pI must master psychic and teach it\nto my Pokémon…
-
-@@ 04254D2
-You understand, don’t you?\pThat power alone isn’t enough to\nwin in the world of Pokémon?
-
-@@ 042552B
-I don’t believe this!
-
-@@ 0425541
-Sabrina just wiped out the karate\nmaster next door.
-
-@@ 0425575
-You and I, our Pokémon shall\nbattle!
-
-@@ 042559A
-I lost after all!
-
-@@ 04255AC
-I knew that this was going to take\nplace.
-
-@@ 04255D6
-Sabrina is young, but she’s also\nour highly skilled leader.\pYou won’t reach her easily!
-
-@@ 042562E
-Ow!\nDown and out!
-
-@@ 0425640
-There used to be two Pokémon gyms\nin Saffron.\pThe fighting dojo next door lost\nits gym status, though.\pWe simply creamed them when we\ndecided to have just one gym.
-
-@@ 04256E4
-Saffron Pokémon Gym is famous for\ntraining psychics.\pYou want to see Sabrina, don’t\nyou? I can tell!
-
-@@ 0425749
-Arrrgh!
-
-@@ 0425751
-That’s right! I used telepathy to\nread your mind!
-
-@@ 0425783
-Yo!\nChamp in the making!\pSabrina’s Pokémon use psychic\npower instead of force.\pFighting Pokémon are especially\nweak against psychic Pokémon.\pThey’ll get destroyed before they\ncan even aim a punch!
 

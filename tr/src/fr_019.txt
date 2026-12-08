@@ -1,3 +1,21 @@
+@@ 043ABE9
+On the top floor, there are two\nrooms.\pFirst, the room on the left.\nIt’s the union room.\pYou may link up with trainers\naround you who have also entered\lthe union room.\pWith them, you may do things like\nchat, battle, and trade.\pSecond, the room on the right is\nthe direct corner.\pYou may trade or battle Pokémon\nwith your friends in this room.\pIf the wireless adapter isn’t\nconnected, you may still link up\lusing a GBA Game link cable.\pIf that is the case, you must go\nto the direct corner.\pI hope you enjoy the wireless \ncommunication system.
+
+@@ 043AE08
+Hello, {FD 01}!\pIt’s me, teala, the Pokémon\ncenter 2f attendant.\pIs there something you needed to\nask me about linking?
+
+@@ 043AE7B
+Let me explain how the Pokémon\nwireless club works.\pOn this, the top floor, there are\ntwo rooms.\pFirst, the room on the left.\nIt’s the union room.\pYou may link up with trainers\naround you who have also entered\lthe union room.\pWith them, you may do things like\nchat, battle, and trade.\pSecond, the room on the right is\nthe direct corner.\pYou may trade or battle Pokémon\nwith your friends in this room.\pSometimes, you may not be able to\nfind your friends in the union room\lor the direct corner.\pIn that case, please move closer\nto your friends.\pIf the wireless adapter isn’t\nconnected, you may still link up\lusing a GBA Game link cable.\pIf that is the case, you must go\nto the direct corner.\pI hope you enjoy the wireless \ncommunication system.
+
+@@ 043B162
+I hope you enjoy the wireless\ncommunication system.
+
+@@ 043B196
+I’m terribly sorry.\nThe Pokémon wireless club is\lundergoing adjustments now.
+
+@@ 043B1E3
+It appears to be undergoing\nadjustments…
+
 @@ 043B827
 Please choose the print type.
 
@@ -189,6 +207,9 @@ If you leave me that Pokémon,\nwhat will you battle with?\pCome back another ti
 
 @@ 043D3ED
 Oh! I see you don’t have any\nroom for the {FD 03}.
+
+@@ 043DE26
+Only truly skilled trainers are\nallowed through.\pYou don’t have the {FD 02}\nyet!
 
 @@ 043DE72
 Rules are rules.\nI can’t let you pass.
@@ -420,100 +441,4 @@ School is fun, but I still think\nPokémon are fun, too.
 
 @@ 0445CD3
 Meowth and Persian are so cute,\nmeow, meow, meow!
-
-@@ 0445D05
-We may look silly standing here\nlike this, but I can still battle.
-
-@@ 0445D48
-I’m a rambling, gaming dude!\nI’m on a winning streak!
-
-@@ 0445D7E
-What’s a cute, round, and fluffy\nPokémon?\pYou already know, don’t you?
-
-@@ 0445DC5
-My bike’s still acting up, man.
-
-@@ 0445DE5
-Okay, kid!\nDon’t expect mercy this time!
-
-@@ 0445E0E
-Eli: Our twin power became even\nbetter!
-
-@@ 0445E36
-Anne: Our twin power powered up!
-
-@@ 0445E57
-We’re to battle again?\nThis time, you’re mine!
-
-@@ 0445E86
-I haven’t forgotten you were with\nthose good-looking Pokémon.
-
-@@ 0445EC4
-I’m taking Rock Tunnel to go to\nLavender…\pBut I keep getting stopped by\neveryone along the way…
-
-@@ 0445F24
-Don’t you dare patronize me today!\nWe’re playing for keeps!
-
-@@ 0445F60
-Bwahaha!\nGreat! I was bored again, eh!
-
-@@ 0445F87
-Hahaha!\nA little toughie, as always!
-
-@@ 0445FAC
-I got up early every day to train\nmy Pokémon from cocoons!
-
-@@ 0445FE7
-Hahahaha!\nI’ll win this time!
-
-@@ 0446005
-Go win, my super bug Pokémon!
-
-@@ 0446023
-Wow, you came here again?\nMaybe you’re a pokémaniac, too?\lWant to see my collection?
-
-@@ 0446078
-Ha-hahah-ah-ha!\nI can’t stop sneezing!
-
-@@ 044609F
-Hi, kid!\nDid I show you my Pokémon?
-
-@@ 04460C3
-I went out to a Pokémon Gym again.\p…But I lost as usual.
-
-@@ 04460FC
-Ah!\nThis mountain air is delicious!\lIt’s so good, I can’t leave!
-
-@@ 044613D
-My head is starting to spin.\nI’ve been hiking for too long…
-
-@@ 0446179
-Win, lose, or draw!\nNow for our rematch!
-
-@@ 04461A2
-Competing is the ultimate thrill.\nI still can’t get enough!
-
-@@ 04461DE
-You know, right?\nLet’s go, but don’t cheat!
-
-@@ 044620A
-Hi, there!\pBut be careful!\nI’m still laying down some cables!
-
-@@ 0446248
-I became a trainer a while ago.\nBut, I think I can win.
-
-@@ 0446280
-Fwahaha!\nI have never lost!\p…And if I did, I’ve forgotten all\nabout it!
-
-@@ 04462C8
-I have never won before…\pPerhaps I am destined to remain\nthat way…
-
-@@ 044630B
-I’m the best in my class.\nI train every morning and night!
-
-@@ 0446346
-Keep your eyes out for live wires!
-
-@@ 0446369
-I raised my Pokémon carefully.\nThey should be ready by now.\lThis time, they should win, too.
 

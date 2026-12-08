@@ -1,3 +1,96 @@
+@@ 04484EE
+Come on, tell me, where are the\nmountains around these parts?
+
+@@ 044852C
+Miu: Hello, Pokémon!\nIt’s time to play again!
+
+@@ 044855A
+Mia: Hello, Pokémon!\nIt’s time to battle again!
+
+@@ 04485C8
+Hi, didn’t we meet before?\nWhat compelled you to come back?
+
+@@ 0448604
+It’s been said that there are\nmysterious stones on this island.\pHave you discovered anything since\nwe last met?
+
+@@ 0448674
+A rematch with you, so high up!
+
+@@ 04486CA
+I sensed your approach.
+
+@@ 044871B
+Kyahaha!\pComing back won’t change a thing.\nI’ll flick you away effortlessly!
+
+@@ 0448768
+Howdy! You’re a member of my\nfan club, isn’t that right?
+
+@@ 04487A1
+This island is too spread out…\nPatrolling the place is a drag…
+
+@@ 04487E0
+I don’t forgive people who abuse\nPokémon!
+
+@@ 044880A
+Eve: I’ll team up with Jon and\nbattle together again.
+
+@@ 0448840
+Jon: When I’m with Eve, it feels\nlike we could never lose, not ever.
+
+@@ 0448885
+Let’s have another battle.\nMy conditioning’s in top form!
+
+@@ 0448982
+Every time we meet, you have those\nsnazzy shoes on.
+
+@@ 04489B6
+You must have gotten tougher.\nLet me battle you, please!
+
+@@ 04489EF
+I was given the best possible\neducation to become this strong.\pI won’t lose this time.\nAbsolutely not!
+
+@@ 0448A56
+Lex: My darling Nya, together\nwe will win for certain!
+
+@@ 0448A8D
+Nya: I won’t drag down my mentor\nLex! We’re going to win!
+
+@@ 0448AC7
+Have you discovered anything about\nthis stone chamber?
+
+@@ 0448B2D
+My teacher is showing me how to\npaint some more.
+
+@@ 0448B5E
+Today, in addition to our lesson,\nwe came to see the chamber again.
+
+@@ 0448EB5
+I’m looking for the Pokémon\n{FC 01 04}{FC 03 05}{FD 02}{FC 1D}!\pWanna trade one for my\n{FD 03}?
+
+@@ 0448EF8
+Awww!\nOh, well…
+
+@@ 0448F08
+What?\nThat’s no {FC 01 04}{FC 03 05}{FD 02}{FC 1D}!
+
+@@ 0448F24
+Hey, thanks!
+
+@@ 0448F31
+Isn’t my old\n{FD 03} great?
+
+@@ 0448F48
+Hello, there! Do you happen to\nhave a {FC 01 04}{FC 03 05}{FD 02}{FC 1D}?\pWould you agree to a trade for\nmy {FD 03}?
+
+@@ 0448FA0
+Well, if you don’t want to…
+
+@@ 0448FBC
+Hmmm?\nThis isn’t a {FC 01 04}{FC 03 05}{FD 02}{FC 1D}.\pThink of me if you get one.
+
+@@ 0448FF7
+Thanks!
+
 @@ 0449030
 Hi!\nDo you have a {FC 01 04}{FC 03 05}{FD 02}{FC 1D}?\pWant to trade it for my\n{FD 03}?
 
@@ -93,6 +186,9 @@ There are obvious signs of burglary\nhere…
 
 @@ 04498A0
 There’s a Pokémon on TV!\nIt looks like it’s having fun.
+
+@@ 0449A40
+Welcome to our Pokémon Center!\pWould you like me to heal your\nPokémon back to perfect health?
 
 @@ 0449A9E
 Okay, I’ll take your Pokémon for a\nfew seconds.
@@ -456,103 +552,4 @@ Outstanding!\nYou’ve become a real pro at this!
 
 @@ 047F71D
 I have nothing left to say!\nYou’re the Pokémon professor now!
-
-@@ 047F75B
-Your Pokédex is entirely complete!\nCongratulations!!
-
-@@ 047F790
-And your national Pokédex is:\p{FD 02} Pokémon seen and\n{FD 03} Pokémon owned.
-
-@@ 047F7D4
-I’ll be looking forward to seeing\nyou fill the national Pokédex!
-
-@@ 047F815
-Finally…\pYou’ve finally completed the\nPokédex!\pIt’s magnificent!\nTruly, this is a fantastic feat!
-
-@@ 047F877
-Wroooooooaaaaaarrrr!
-
-@@ 047F88C
-Thank you, {FD 01}!\nSincerely, thank you!\lYou’ve made my dream a reality!
-
-@@ 047F8D1
-Oak: Ah, welcome!\pTell me, how is your Pokédex\ncoming along?\pWahaha!\pActually, I know how it is, but I\nlove seeing it anyway!\pLet’s see…
-
-@@ 049F96D
-This move can be learned only\nonce. Is that okay?
-
-@@ 04A1419
-There is already a saved file.\nIs it okay to overwrite it?
-
-@@ 04A1454
-Saving…\nDon’t turn off the power.
-
-@@ 04A1476
-{FD 01} saved the game.
-
-@@ 04A1489
-Warning!\pThere is a different game file that\nis already saved.\pIf you save now, the other file’s\nadventure, including items and\lPokémon, will be entirely lost.\pAre you sure you want to save now\nand overwrite the other save file?
-
-@@ 04A156E
-Save error.\pPlease exchange the\nbackup memory.
-
-@@ 04A4E80
-A mat designed with\na surf image.\nPut items on top.
-
-@@ 04A5ECE
-A large, impressive\nplant in a big pot.
-
-@@ 04A5F96
-A small poster\nprinted with Poké\nballs.
-
-@@ 04A605E
-A large pot with\nmany colorful\nflowers.
-
-@@ 04A6086
-An odd mat that\nglitters if stepped\non.
-
-@@ 04A6AFE
-A pot of cute\nflowers.
-
-@@ 04A6BCF
-A small fence that\nblocks passage.
-
-@@ 04A8E91
-A Togepi doll.\nPlace it on a mat\nor a desk.
-
-@@ 04A9049
-A Meowth doll.\nPlace it on a mat\nor a desk.
-
-@@ 04A90F9
-A mat that plays\nan e note when\nstepped on.
-
-@@ 04A91D5
-A mat that plays\nan a note when\nstepped on.
-
-@@ 04A95F5
-A Skitty doll.\nPlace it on a mat\nor a desk.
-
-@@ 04A9679
-A Gulpin doll.\nPlace it on a mat\nor a desk.
-
-@@ 04A97D9
-A Mudkip doll.\nPlace it on a mat\nor a desk.
-
-@@ 04A9A15
-A Seedot doll.\nPlace it on a mat\nor a desk.
-
-@@ 04A9AC5
-A Baltoy doll.\nPlace it on a mat\nor a desk.
-
-@@ 04A9B75
-A Swablu doll.\nPlace it on a mat\nor a desk.
-
-@@ 04A9C51
-A mat that plays\nan f note when\nstepped on.
-
-@@ 04A9CA9
-A Marill doll.\nPlace it on a mat\nor a desk.
-
-@@ 04A9D2D
-A Wynaut doll.\nPlace it on a mat\nor a desk.
 

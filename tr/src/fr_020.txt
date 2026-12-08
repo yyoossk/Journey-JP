@@ -1,3 +1,99 @@
+@@ 0445D05
+We may look silly standing here\nlike this, but I can still battle.
+
+@@ 0445D48
+I’m a rambling, gaming dude!\nI’m on a winning streak!
+
+@@ 0445D7E
+What’s a cute, round, and fluffy\nPokémon?\pYou already know, don’t you?
+
+@@ 0445DC5
+My bike’s still acting up, man.
+
+@@ 0445DE5
+Okay, kid!\nDon’t expect mercy this time!
+
+@@ 0445E0E
+Eli: Our twin power became even\nbetter!
+
+@@ 0445E36
+Anne: Our twin power powered up!
+
+@@ 0445E57
+We’re to battle again?\nThis time, you’re mine!
+
+@@ 0445E86
+I haven’t forgotten you were with\nthose good-looking Pokémon.
+
+@@ 0445EC4
+I’m taking Rock Tunnel to go to\nLavender…\pBut I keep getting stopped by\neveryone along the way…
+
+@@ 0445F24
+Don’t you dare patronize me today!\nWe’re playing for keeps!
+
+@@ 0445F60
+Bwahaha!\nGreat! I was bored again, eh!
+
+@@ 0445F87
+Hahaha!\nA little toughie, as always!
+
+@@ 0445FAC
+I got up early every day to train\nmy Pokémon from cocoons!
+
+@@ 0445FE7
+Hahahaha!\nI’ll win this time!
+
+@@ 0446005
+Go win, my super bug Pokémon!
+
+@@ 0446023
+Wow, you came here again?\nMaybe you’re a pokémaniac, too?\lWant to see my collection?
+
+@@ 0446078
+Ha-hahah-ah-ha!\nI can’t stop sneezing!
+
+@@ 044609F
+Hi, kid!\nDid I show you my Pokémon?
+
+@@ 04460C3
+I went out to a Pokémon Gym again.\p…But I lost as usual.
+
+@@ 04460FC
+Ah!\nThis mountain air is delicious!\lIt’s so good, I can’t leave!
+
+@@ 044613D
+My head is starting to spin.\nI’ve been hiking for too long…
+
+@@ 0446179
+Win, lose, or draw!\nNow for our rematch!
+
+@@ 04461A2
+Competing is the ultimate thrill.\nI still can’t get enough!
+
+@@ 04461DE
+You know, right?\nLet’s go, but don’t cheat!
+
+@@ 044620A
+Hi, there!\pBut be careful!\nI’m still laying down some cables!
+
+@@ 0446248
+I became a trainer a while ago.\nBut, I think I can win.
+
+@@ 0446280
+Fwahaha!\nI have never lost!\p…And if I did, I’ve forgotten all\nabout it!
+
+@@ 04462C8
+I have never won before…\pPerhaps I am destined to remain\nthat way…
+
+@@ 044630B
+I’m the best in my class.\nI train every morning and night!
+
+@@ 0446346
+Keep your eyes out for live wires!
+
+@@ 0446369
+I raised my Pokémon carefully.\nThey should be ready by now.\lThis time, they should win, too.
+
 @@ 04463C6
 Yeah!\nI got a bite, here!\lTh-this might be the real thing!
 
@@ -378,97 +474,4 @@ What, you’re sick of seeing\nswimmers like me?\pAww, don’t be hatin’!\nBat
 
 @@ 04484CD
 Sigh…\nMy boyfriend’s busy again…
-
-@@ 04484EE
-Come on, tell me, where are the\nmountains around these parts?
-
-@@ 044852C
-Miu: Hello, Pokémon!\nIt’s time to play again!
-
-@@ 044855A
-Mia: Hello, Pokémon!\nIt’s time to battle again!
-
-@@ 04485C8
-Hi, didn’t we meet before?\nWhat compelled you to come back?
-
-@@ 0448604
-It’s been said that there are\nmysterious stones on this island.\pHave you discovered anything since\nwe last met?
-
-@@ 0448674
-A rematch with you, so high up!
-
-@@ 04486CA
-I sensed your approach.
-
-@@ 044871B
-Kyahaha!\pComing back won’t change a thing.\nI’ll flick you away effortlessly!
-
-@@ 0448768
-Howdy! You’re a member of my\nfan club, isn’t that right?
-
-@@ 04487A1
-This island is too spread out…\nPatrolling the place is a drag…
-
-@@ 04487E0
-I don’t forgive people who abuse\nPokémon!
-
-@@ 044880A
-Eve: I’ll team up with Jon and\nbattle together again.
-
-@@ 0448840
-Jon: When I’m with Eve, it feels\nlike we could never lose, not ever.
-
-@@ 0448885
-Let’s have another battle.\nMy conditioning’s in top form!
-
-@@ 0448982
-Every time we meet, you have those\nsnazzy shoes on.
-
-@@ 04489B6
-You must have gotten tougher.\nLet me battle you, please!
-
-@@ 04489EF
-I was given the best possible\neducation to become this strong.\pI won’t lose this time.\nAbsolutely not!
-
-@@ 0448A56
-Lex: My darling Nya, together\nwe will win for certain!
-
-@@ 0448A8D
-Nya: I won’t drag down my mentor\nLex! We’re going to win!
-
-@@ 0448AC7
-Have you discovered anything about\nthis stone chamber?
-
-@@ 0448B2D
-My teacher is showing me how to\npaint some more.
-
-@@ 0448B5E
-Today, in addition to our lesson,\nwe came to see the chamber again.
-
-@@ 0448EB5
-I’m looking for the Pokémon\n{FC 01 04}{FC 03 05}{FD 02}{FC 1D}!\pWanna trade one for my\n{FD 03}?
-
-@@ 0448EF8
-Awww!\nOh, well…
-
-@@ 0448F08
-What?\nThat’s no {FC 01 04}{FC 03 05}{FD 02}{FC 1D}!
-
-@@ 0448F24
-Hey, thanks!
-
-@@ 0448F31
-Isn’t my old\n{FD 03} great?
-
-@@ 0448F48
-Hello, there! Do you happen to\nhave a {FC 01 04}{FC 03 05}{FD 02}{FC 1D}?\pWould you agree to a trade for\nmy {FD 03}?
-
-@@ 0448FA0
-Well, if you don’t want to…
-
-@@ 0448FBC
-Hmmm?\nThis isn’t a {FC 01 04}{FC 03 05}{FD 02}{FC 1D}.\pThink of me if you get one.
-
-@@ 0448FF7
-Thanks!
 
