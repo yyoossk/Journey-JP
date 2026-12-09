@@ -17,5 +17,5 @@ for k in range(rom[ev]):
         objs.append(((x + 7, y + 7), k))
 print(objs)
 (x, y), _ = min(objs, key=lambda t: t[0][1])
-r = subprocess.run(['python3', P + 'nav.py', out + '.w.ss', out, '%d,%d' % (x, y + 1)], capture_output=True, text=True)
+r = subprocess.run(['python3', P + 'nav.py', out + '.w.ss', out, '%d,%d' % (x, y + 1), 'noclip'], capture_output=True, text=True)
 print(r.stdout.strip())

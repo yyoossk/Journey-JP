@@ -13,6 +13,15 @@ def layout():
     w,h,p=struct.unpack('<iiI',g.read(0x3003dd0,12))
     m=g.read(p,w*h*2); return w,h,[struct.unpack_from('<H',m,i*2)[0] for i in range(w*h)]
 goal=sys.argv[3]
+NOCLIP = len(sys.argv) > 4 and sys.argv[4] == 'noclip'
+if NOCLIP:
+    # テスト用：読みこんだマップの当たり判定（RAM の上）を消して、壁やしかけを通りぬける
+    w_,h_,p_=struct.unpack('<iiI',g.read(0x3003dd0,12))
+    blk=g.read(p_,w_*h_*2)
+    for i in range(w_*h_):
+        v=struct.unpack_from('<H',blk,2*i)[0]
+        if v&0xC00:
+            g.w8(p_+2*i+1,(v>>8)&~0x0C)
 blocked=set(); fails={}; log=[]; steps=0; mapid0=None
 D={(0,-1):'up',(0,1):'down',(-1,0):'left',(1,0):'right'}
 def isgoal(x,y,w,h):
