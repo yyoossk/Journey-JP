@@ -1,7 +1,8 @@
 """能力の画面（つよさをみる）・ボックスの つよさ・トレーナーカード・でんどういり の表示の直し。
 
-  build.py から  summary_fixes.patch(r, enc, alloc_raw, tw)  で呼ぶ（more_gfx・type_icons などの あと、
-  ROM を書き出す前。dex_fixes と同じころ）。
+  build.py から  summary_fixes.patch(r, enc, alloc_raw, tw)  で呼ぶ（かならず type_icons・more_gfx の あと。
+  dex_fixes のすぐ後、ROM を書き出す前）。タイプの絵・ボックスの小さいまどは、その 2 つが作った絵
+  （LZ77）を展開して、その上に直す。
 英語版と同じ中身か（r.src）を確かめてから書く。ちがうときは書かずに知らせる（skipped）。
 """
 import struct
@@ -205,6 +206,20 @@ def _bg_edit(r, alloc_raw, tw, tsrc, msrc, regions, fn, skipped):
                 newpos[pos] = (_tile_bytes(_orient(P, e)), e)
     nt = len(ts) // 32
     tile = lambda t: bytes(ts[t * 32:t * 32 + 32])
+    # 同じ中身の字の絵が 2 つあれば 1 つにまとめて、あける
+    first = {}
+    for t in range(nt):
+        if tile(t) in first and any(tile(t)):
+            k = first[tile(t)]
+            for i in range(len(mp) // 2):
+                e = struct.unpack_from('<H', mp, 2 * i)[0]
+                if e & 0x3FF == t:
+                    struct.pack_into('<H', mp, 2 * i, (e & 0xFC00) | k)
+                    if i in newpos:
+                        newpos[i] = (newpos[i][0], (e & 0xFC00) | k)
+            ts[t * 32:t * 32 + 32] = bytes(32)
+        else:
+            first.setdefault(tile(t), t)
     changed = {pos for pos, (bs, e) in newpos.items() if bs != tile(e & 0x3FF)}
     uses = {}
     for i in range(len(mp) // 2):
@@ -219,6 +234,16 @@ def _bg_edit(r, alloc_raw, tw, tsrc, msrc, regions, fn, skipped):
     newtiles = {}
     for pos in sorted(changed):
         bs, e = newpos[pos]
+        P = _orient([[(bs[y * 4 + x // 2] >> (4 * (x & 1))) & 15 for x in range(8)] for y in range(8)], e)
+        hit = None
+        for f in range(4):                      # 向き f（左右・上下の反転）で同じ絵が残っていれば それを使う
+            q = _tile_bytes(_orient(P, f << 10))
+            if q in keep:
+                hit = (keep[q], f)
+                break
+        if hit:
+            struct.pack_into('<H', mp, 2 * pos, (e & 0xF000) | (hit[1] << 10) | hit[0])
+            continue
         if bs in keep:
             k = keep[bs]
         elif bs in newtiles:
@@ -287,6 +312,56 @@ def patch_box_popup(r, enc, alloc_raw, tw, skipped):
     return _bg_edit(r, alloc_raw, tw, POP_TILES, POP_MAP, [(0, 27, 13, 12), (17, 47, 13, 12)], fn, skipped)
 
 
+# ---------------------------------------------------------------- トレーナーカードの じかん
+TC_HOOK = 0x2BD5C4
+TC_EN = bytes.fromhex('454b224000930121')   # ldr r3,[pc,#0x114] ; ands r2,r4 ; str r3,[sp] ; movs r1,#1
+
+
+def patch_trainer_card_time(r, skipped):
+    """トレーナーカードの「2:01」。時間は ConvertIntToDecimalStringN(gStringVar4, 時間, 右寄せ, 3) で
+    「  2」にしてから x に描き、「:」を x+18 に描く（英語の字は 1 字 6 ドット）。日本語では右寄せの空白が
+    8 ドットなので、数字が右へずれて「:」と重なっていた（「317」に見える）。
+    描く前（0x2BD5C4）に、頭の空白を消して、その数 × 6 ドット 右から描く（「:」と分の位置はそのまま）"""
+    if bytes(r.src[TC_HOOK:TC_HOOK + 8]) != TC_EN or bytes(r.d[TC_HOOK:TC_HOOK + 8]) != TC_EN:
+        skipped.append('%07X trainer card time' % TC_HOOK)
+        return 0
+    r.hook(TC_HOOK, TC_EN, '''
+        ldr r3, =0x082BD6DC         @ もとの ldr r3,[pc,#0x114] の値（文字の色の表）
+        ldr r3, [r3]
+        str r3, [sp]
+        movs r2, #0                 @ 頭の空白の数（r6 = gStringVar4）
+    1:
+        ldrb r3, [r6, r2]
+        cmp r3, #0
+        bne 2f
+        adds r2, #1
+        b 1b
+    2:
+        cmp r2, #0
+        beq 4f
+        movs r0, #0                 @ 空白のぶん 前へつめる（FF まで）
+    3:
+        adds r1, r0, r2
+        ldrb r3, [r6, r1]
+        strb r3, [r6, r0]
+        adds r0, #1
+        cmp r3, #0xFF
+        bne 3b
+    4:
+        lsls r3, r2, #1             @ x = (r4 + 6 × 空白の数) & 0xFF
+        adds r2, r2, r3
+        lsls r2, r2, #1
+        adds r2, r2, r4
+        lsls r2, r2, #24
+        lsrs r2, r2, #24
+        movs r1, #1
+        ldr r3, =RET
+        bx r3
+        .ltorg
+    ''')
+    return 1
+
+
 def patch(r, enc, alloc_raw, tw):
     src = r.src
     n = 0
@@ -307,14 +382,16 @@ def patch(r, enc, alloc_raw, tw):
     #   ファイアレッド 日本版の「がんばりや せいかく」「Lv.5のとき ○○で であった」に合わせる
     #   （r6＝0x10818C0 に +0x6C・+0x28・+0x38 を足して指すものは、同じ場所に書く）
     inplace(0x108192C, '{F7 00}{F7 02}{F7 01}{F7 05} by nature', '{F7 00}{F7 02}{F7 01}{F7 05} せいかく')
+    #   字は FONT 2（日本語は 1 字 10 ドット）、まどの はばは 143 ドットくらい。場所の名前は長いと 9 字
+    #   （「チャンピオンロードで であった」は 150 で入らない）ので、場所を 1 行目に、レベルと「であった」を 2 行目に
     inplace(0x1081890, 'Met when it was {F9 05}. {F7 01}{F7 03}{F7 01}\\nLocation: {F7 00}{F7 04}{F7 01}',
-            '{F9 05}{F7 01}{F7 03}{F7 01}のとき\\n{F7 00}{F7 04}{F7 01}で であった')
+            '{F7 00}{F7 04}{F7 01}で\\n{F9 05}{F7 01}{F7 03}{F7 01}のとき であった')
     inplace(0x1081874, 'Met somewhere at {F9 05}. {F7 01}{F7 03}{F7 01}',
-            '{F9 05}{F7 01}{F7 03}{F7 01}のとき どこかで であった')
+            'どこかで\\n{F9 05}{F7 01}{F7 03}{F7 01}のとき であった')
     inplace(0x10818BC, 'Met in a fateful encounter\\nat {F9 05}. {F7 01}{F7 03}{F7 01}',
-            '{F9 05}{F7 01}{F7 03}{F7 01}のとき\\nうんめいてきな であいを した')
+            '{F9 05}{F7 01}{F7 03}{F7 01}のとき\\nうんめいてきに であった')
     inplace(0x10818F8, 'Seems to have met at {F9 05}. {F7 01}{F7 03}{F7 01}\\nLocation: {F7 00}{F7 04}{F7 01}',
-            '{F9 05}{F7 01}{F7 03}{F7 01}のとき\\n{F7 00}{F7 04}{F7 01}で であったようだ')
+            '{F7 00}{F7 04}{F7 01}で\\n{F9 05}{F7 01}{F7 03}{F7 01}のとき であったようだ')
     inplace(0x108184C, 'Hatched from an egg\\nLocation: {F7 00}{F7 04}{F7 01}',
             '{F7 00}{F7 04}{F7 01}で\\nタマゴから かえった')
 
@@ -323,6 +400,21 @@ def patch(r, enc, alloc_raw, tw):
 
     # --- 3. ボックスの START の小さいまどの SpA・SpD
     n += patch_box_popup(r, enc, alloc_raw, tw, skipped)
+
+    # --- 4. トレーナーカードの じかん の「:」
+    n += patch_trainer_card_time(r, skipped)
+
+    # --- 5. でんどういり の さいごの まど（0x81B08E2 などで r9＝0x8F5A3E4 に +0x54・+0x28・+0x60 を足して指す）
+    #   ファイアレッド 日本版の「なまえ」「IDNo．」（．は 0xB8。0xAD だと 後が数字でないので「。」になる）・「プレイじかん」
+    #   IDNo. は上の ポケモンごとの「IDNo.00772」（同じ文を写してから数字をつなげる）にも使われる
+    inplace(0xF5A438, 'Name', 'なまえ')
+    inplace(0xF5A40C, 'IDNo.', 'IDNo{B8}')
+    #   「Time」のあと（0xF5A449〜0xF5A44B）は次の文（4 バイトそろえ）までの すきま（00）なので、そこまで使う
+    if bytes(src[0xF5A444:0xF5A44C]) == enc('Time') + b'\xff\x00\x00\x00':
+        r.put(0xF5A444, enc('プレイじかん') + b'\xff')
+        n += 1
+    else:
+        skipped.append('F5A444 Time')
 
     if skipped:
         print('summary_fixes: 英語版とちがうので書かなかった:', skipped)

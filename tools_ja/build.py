@@ -1183,6 +1183,8 @@ def main():
     print('たたかいの直し %s' % (battle_fixes.patch(r, enc, alloc_raw, tw),))
     import dex_fixes
     print('ずかん・トロフィー・M-INFO などの表示の直し %d' % dex_fixes.patch(r, enc, alloc_raw, tw))
+    import summary_fixes
+    print('能力の画面・ボックス・トレーナーカード・でんどういり の直し %d' % summary_fixes.patch(r, enc, alloc_raw, tw))
     open(OUT, 'wb').write(r.d)
     print('できた: work/journey_jp.gba  CRC32 %08X  プログラム %X まで' % (zlib.crc32(r.d), r.code))
 

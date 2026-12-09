@@ -208,7 +208,7 @@
 @@ Well, better get back to work.
 さてと…\nでんきこうじに いかなくちゃ
 @@ Diglett’s Cave
-ここは ディグダの あな
+ディグダのあな
 @@ Blown away!
 なっとく いかねえ
 @@ Whoo!
@@ -482,7 +482,7 @@
 @@ Oh, no!\nMy Pokémon!
 ああー！\nだいじな ポケモン ちゃんが！
 @@ Power Plant
-ここは むじん はつでんしょ
+むじんはつでんしょ
 @@ I had a chance!
 くそッ！\nかてると ふんだ が だめか！
 @@ Let’s go, but don’t cheat!
