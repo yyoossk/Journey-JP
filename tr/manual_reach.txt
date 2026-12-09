@@ -1153,7 +1153,7 @@ E-M-バブル
 @@ I had a vision of your return.\pDo you wish to test your power\nagainst mine again?
 あなたが もどってくる\nすがたが みえて いたわ\pもう いちど わたしと\nちからを くらべる？
 @@ All right!\nAll aboard seagallop hi-speed {FD 02}!
-よし！\nシーギャロップ {FD 02} しゅっぱつ！
+よし！\nシーギャロップ {FD 02}ごう しゅっぱつ！
 @@ Let’s see…\nUh-oh! You have caught only\l{FD 04} kinds of Pokémon!\pYou need {FD 02} kinds\nif you want the {FD 03}.
 ええと…\nあれ？ まだ {FD 04}しゅるいしか\lつかまえて いないね！\p{FD 03}が ほしいなら\n{FD 02}しゅるい ひつようだよ
 @@ It’s crammed full of Pokémon\nbooks.

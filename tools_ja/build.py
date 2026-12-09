@@ -695,6 +695,8 @@ INPLACE = [
     (0xC38A4C, 'Painter', 'えかき', 12),
     # ずかんの まだ つかまえていない ポケモンの たかさ・おもさ（ヤード・ポンドの「??’??”」「????.? Lbs.」）。
     # 「.」は あとが「?」だと「。」になるので点なしで
+    # 本だなの文（スクリプトからそろっていないポインタで指されている）
+    (0x481A02, 'It’s filled with all sorts of books.', 'いろいろな ほんが ぎっしり つまっている'),
     # クラフト（材料から道具を作る）。0xCB1B1C の文から +0x54 で読まれていてポインタがない
     (0xCB1B70, 'You crafted {FD 02} {FD 03}!\\nPut away in the {FD 04} pocket.', '{FD 03}を {FD 02}こ つくった！\\n{FD 04}ポケットに しまった！'),
     (0xCB1B9E, '  There is not enough room in the Bag.\\nYour materials were kept.', '  バッグが いっぱいなので\\nざいりょうは そのまま のこした'),
@@ -858,22 +860,23 @@ def patch_trainer_names(r):
     """トレーナーの名前（11 バイト）をカタカナに。
     Journey の表 0xC41940（300 件）は tr/trainer_names.txt、FR の表 0xB6556C（674 件）は tr/trainer_names_fr.txt"""
     n = 0
-    for fn, base, cnt in (('trainer_names.txt', 0xC41940, 300), ('trainer_names_fr.txt', 0xB6556C, 674)):
+    for fn, base, cnt, stride, room in (('trainer_names.txt', 0xC41940, 300, 52, 11), ('trainer_names_fr.txt', 0xB6556C, 674, 52, 11),
+                                        ('decor_names.txt', 0xA880AD, 121, 0x28, 16)):
         M = {}
         for l in open(os.path.join(ROOT, 'tr', fn), encoding='utf-8').read().split('\n'):
             if '=' in l and not l.startswith('#'):
                 k, v = l.split('=', 1)
                 M[k] = v
         for i in range(cnt):
-            p = base + 52 * i
-            e = r.d.find(b'\xff', p, p + 11)
+            p = base + stride * i
+            e = r.d.find(b'\xff', p, p + room)
             if e < 0:
                 continue
             en = dec(bytes(r.d[p:e]))
             if en in M:
                 j = enc(M[en])
-                assert len(j) <= 10, en
-                r.put(p, j + b'\xff' * (11 - len(j)))
+                assert len(j) <= room - 1, en
+                r.put(p, j + b'\xff' * (room - len(j)))
                 n += 1
     return n
 
