@@ -22,6 +22,7 @@ DATA_END = 0x2000000
 class Rom:
     def __init__(self, data):
         self.d = bytearray(data)
+        self.src = bytes(data)
         self.code = CODE_BASE
 
     def put(self, off, b, expect=None):
@@ -708,6 +709,8 @@ INPLACE = [
     (0x11393AB, 'Back', 'もどる'),
     # お金の表示（ショップ・バッグなど、プログラム 5 か所から）。日本語は数字のあとに 円
     (0x106C12C, '¥{FD 02}', '{FD 02}円'),
+    (0x10768A8, 'Ability', 'とくせい'),      # てもちの画面の見出し
+    (0x1076AA0, 'Ability', 'とくせい'),
     (0x10819A8, 'Relearn', 'おぼえる'),      # 能力の画面の下の帯（5 字だと A ボタンの絵に重なる）（構造体の中にあり、ポインタで指されていない）
     (0x10819B0, 'Info', 'せつめい'),
     # ずかん（HGSS ふう）のステータスの所。.rodata の中にあり、ポインタで指されていない
@@ -803,6 +806,13 @@ def patch_item_plural(r):
 
 # 表の中のポインタ（文の前が FF でないので取り出しから外れる）を、日本語の文へ付けかえる
 PTR_TEXT = [
+    (0x119BA74, 'Sun', 'にち'),   # メニューの とけいの曜日（名前の置きかえで「たいよう」になっていた）
+    (0x1069158, 'Fresh water{FC 13 48}¥200', 'おいしいみず{FC 13 48}200円'),   # じどうはんばいき
+    (0x1069160, 'Soda pop{FC 13 48}¥300', 'サイコソーダ{FC 13 48}300円'),
+    (0x1069168, 'Lemonade{FC 13 48}¥350', 'ミックスオレ{FC 13 48}350円'),
+    (0x10686B0, 'Fresh water{FC 13 57}{FC 06 00}¥200', 'おいしいみず{FC 13 57}{FC 06 00}200円'),
+    (0x10686B8, 'Soda pop{FC 13 57}{FC 06 00}¥300', 'サイコソーダ{FC 13 57}{FC 06 00}300円'),
+    (0x10686C0, 'Lemonade{FC 13 57}{FC 06 00}¥350', 'ミックスオレ{FC 13 57}{FC 06 00}350円'),
     (0xAAF610, 'Iron', 'ブロムヘキシン'),   # 道具の名前（前が FF でないので取り出しから外れていた）
     (0xEF0A6C, 'Forestbadge', 'フォレストバッジ'),   # バッジの名前（Journey で足されたもの）
     (0x106BC24, 'Forestbadge', 'フォレストバッジ'),
@@ -839,8 +849,12 @@ def patch_ptr_auto(r, tw, tr):
     idx = np.nonzero((a > 0x08340000) & (a < 0x0A000000))[0]
     done = {}
     n = 0
+    from textwriter import map_header_slots
+    bad = map_header_slots(d0)
     for i in idx.tolist():
         slot = i * 4
+        if slot in bad:
+            continue
         v = int(a[i])
         if struct.unpack_from('<I', r.d, slot)[0] != v:
             continue
@@ -887,7 +901,9 @@ def patch_trainer_names(r):
 def patch_ptr_text(r, tw):
     for slot, en, jp in PTR_TEXT:
         v = struct.unpack_from('<I', r.d, slot)[0] - 0x08000000
-        if bytes(r.d[v:v + len(enc(en)) + 1]) != enc(en) + b'\xff':
+        v0 = struct.unpack_from('<I', r.src, slot)[0] - 0x08000000 if hasattr(r, 'src') else v
+        if bytes(r.d[v:v + len(enc(en)) + 1]) != enc(en) + b'\xff' and \
+                (not hasattr(r, 'src') or bytes(r.src[v0:v0 + len(enc(en)) + 1]) != enc(en) + b'\xff'):
             print('PTR_TEXT ちがう', hex(slot), en)
             continue
         r.put(slot, struct.pack('<I', 0x08000000 + tw.alloc(enc(jp))))

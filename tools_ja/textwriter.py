@@ -10,6 +10,29 @@ ROM_BASE = 0x08000000
 SCRIPT_LO, SCRIPT_HI = 0x340000, 0x500000   # マップのスクリプトがある範囲
 
 
+def map_header_slots(d, table=0x12C6FC4):
+    """マップのヘッダーの +0〜+0F（4 つのポインタ）のバイトの場所の集まり"""
+    P = lambda o: struct.unpack_from('<I', d, o)[0]
+    ok = lambda v: 0x08000000 <= v < 0x0A000000
+    s = table
+    while ok(P(s - 4)):
+        s -= 4
+    e = table
+    while ok(P(e + 4)):
+        e += 4
+    lists = sorted(set(P(o) - ROM_BASE for o in range(s, e + 4, 4)))
+    out = set()
+    for i, l in enumerate(lists):
+        end = lists[i + 1] if i + 1 < len(lists) else s
+        o = l
+        while o < end and o < l + 1600 and ok(P(o)):
+            h = P(o) - ROM_BASE
+            if ok(P(h)) and ok(P(h + 4)):
+                out.update(range(h, h + 16))
+            o += 4
+    return out
+
+
 class TextWriter:
     def __init__(self, rom, data_base, data_end):
         self.r = rom
@@ -49,6 +72,20 @@ class TextWriter:
                 if i not in have:
                     self.refs[t].append(i)
                 i = d.find(ptr, i + 1)
+        # 文章らしくない始まり（1 文字だけ・ポインタの表）は、そこを指すポインタ（そらをとぶ の表など）まで
+        # 付けかえてこわすので外す
+        for t in list(self.refs):
+            e = d.find(b'\xff', t, t + 4000)
+            if 0 <= t < len(d) - 8 and (0 <= e - t < 2 or (d[t + 3] in (8, 9) and d[t + 7] in (8, 9))):
+                del self.refs[t]
+        # マップのヘッダー（レイアウト・イベント・マップのスクリプト表・つながり）のポインタは文章ではない。
+        # 空のスクリプト表（00 が 1 バイト）が「 I caught…」のような空白で始まる文と重なり、付けかえると固まる
+        bad = map_header_slots(d)
+        self.protect = {struct.unpack_from('<I', d, h)[0] - ROM_BASE for h in bad if h % 4 == 0}
+        for t in list(self.refs):
+            self.refs[t] = [p for p in self.refs[t] if p not in bad]
+            if not self.refs[t]:
+                del self.refs[t]
         self.starts = sorted(self.refs)
 
     def strings(self, minlen=1):
@@ -82,7 +119,7 @@ class TextWriter:
         e = self._end(t)
         if jp_bytes and self.r.d[t] != jp_bytes[0]:
             self.first[t] = (self.r.d[t], jp_bytes[0])
-        if len(jp_bytes) <= e - t and not self._inner_ref(t, e):
+        if len(jp_bytes) <= e - t and not self._inner_ref(t, e) and t not in self.protect:
             self.r.d[t:t + len(jp_bytes)] = jp_bytes
             self.r.d[t + len(jp_bytes)] = 0xFF
             for i in range(t + len(jp_bytes) + 1, e + 1):
