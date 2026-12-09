@@ -40,17 +40,21 @@ for it in range(400):
     # BFS（人や木などのオブジェクトの所は通れない）
     od=g.read(0x2003278,0x24*16); objs=set()
     for o in range(0,len(od),0x24):
-        if od[o]&1 and od[o+8]!=0xff: objs.add(struct.unpack_from('<hh',od,o+0x10))
+        if od[o]&1 and od[o+8] not in (0xff,0xfe): objs.add(struct.unpack_from('<hh',od,o+0x10))
     objs.discard((x,y))
-    prev={(x,y):None}; q=collections.deque([(x,y)]); end=None
-    while q:
-        c=q.popleft()
-        if isgoal(*c,w,h): end=c; break
-        for dx,dy in D:
-            n=(c[0]+dx,c[1]+dy)
-            if not(0<=n[0]<w and 0<=n[1]<h) or n in prev or (c,n) in blocked: continue
-            if M[n[1]*w+n[0]]&0x0C00 or (n in objs and not isgoal(*n,w,h)): continue
-            prev[n]=c; q.append(n)
+    def bfs(objs):
+        prev={(x,y):None}; q=collections.deque([(x,y)])
+        while q:
+            c=q.popleft()
+            if isgoal(*c,w,h): return c,prev
+            for dx,dy in D:
+                n=(c[0]+dx,c[1]+dy)
+                if not(0<=n[0]<w and 0<=n[1]<h) or n in prev or (c,n) in blocked: continue
+                if M[n[1]*w+n[0]]&0x0C00 or (n in objs and not isgoal(*n,w,h)): continue
+                prev[n]=c; q.append(n)
+        return None,prev
+    end,prev=bfs(objs)
+    if not end: end,prev=bfs(set())   # 人が道をふさいでいるときは、動くのを待ちながら進む
     if not end: print('no path from',x,y); break
     path=[end]
     while prev[path[-1]]!=(x,y): path.append(prev[path[-1]])
