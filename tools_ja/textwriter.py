@@ -86,6 +86,9 @@ class TextWriter:
         # マップのヘッダー（レイアウト・イベント・マップのスクリプト表・つながり）のポインタは文章ではない。
         # 空のスクリプト表（00 が 1 バイト）が「 I caught…」のような空白で始まる文と重なり、付けかえると固まる
         bad = map_header_slots(d)
+        import script_guard
+        sb, sp = script_guard.bad_slots(bytes(d)), script_guard.ptr_slots(bytes(d))
+        bad = bad | {p for t in self.refs for p in self.refs[t] if not script_guard.slot_ok(p, sb, sp)}
         self.protect = {struct.unpack_from('<I', d, h)[0] - ROM_BASE for h in bad if h % 4 == 0}
         for t in list(self.refs):
             self.refs[t] = [p for p in self.refs[t] if p not in bad]

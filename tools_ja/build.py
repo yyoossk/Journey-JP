@@ -372,7 +372,7 @@ def load_tr():
     for mf in sorted(glob.glob(os.path.join(ROOT, 'tr', 'manual*.txt'))):
         lines += [l for l in open(mf, encoding='utf-8').read().split('\n') if not l.startswith('#')]
     for i, l in enumerate(lines):
-        if l.startswith('@@ '):
+        if l.startswith('@@ ') and lines[i + 1] != '-':      # 「-」は英語のまま
             out.setdefault(l[3:], lines[i + 1])
     return out
 
@@ -710,6 +710,10 @@ INPLACE = [
     # お金の表示（ショップ・バッグなど、プログラム 5 か所から）。日本語は数字のあとに 円
     (0x106C12C, '¥{FD 02}', '{FD 02}円'),
     (0x105E7C0, 'Fly to where?', 'どこへ とぶ？'),   # そらをとぶ の地図（前のバイトが FF でなく、ポインタもない）
+    (0xEF0354, 'Now on:', 'いまは'),   # デパートの エレベーター（関数の中の文で、取り出しから外れていた）
+    (0xEF0F58, 'Now on:', 'いまは'),
+    (0xC2C6AC, 'What will\\n{FD 23} do?', '{FD 23}は\\nどうする？'),   # サファリの たたかい
+    (0xBE18AE, '  What will the\\nold man do?', 'おじいさんは\\nどうする？'),
     (0x10768A8, 'Ability', 'とくせい'),      # てもちの画面の見出し
     (0x1076AA0, 'Ability', 'とくせい'),
     (0x10819A8, 'Relearn', 'おぼえる'),      # 能力の画面の下の帯（5 字だと A ボタンの絵に重なる）（構造体の中にあり、ポインタで指されていない）
@@ -807,6 +811,23 @@ def patch_item_plural(r):
 
 # 表の中のポインタ（文の前が FF でないので取り出しから外れる）を、日本語の文へ付けかえる
 PTR_TEXT = [
+    # わざの名前で英語のまま残っていたもの（ほかの文と同じ英語なので辞書の置きかえから外れていた）
+    (0xB2085C, 'Bite', 'かみつく'),
+    (0xB2129C, 'Thunderbolt', '10まんボルト'),
+    (0xB2131C, 'Thunder', 'かみなり'),
+    (0xB2151C, 'Hypnosis', 'さいみんじゅつ'),
+    (0xB2155C, 'Meditate', 'ヨガのポーズ'),
+    (0xB2171C, 'Screech', 'いやなおと'),
+    (0xB21ADC, 'Metronome', 'ゆびをふる'),
+    (0xB21C5C, 'Sludge', 'ヘドロこうげき'),
+    (0xB22D1C, 'Spikes', 'まきびし'),
+    (0xB2319C, 'Spark', 'スパーク'),
+    (0xB2385C, 'Moonlight', 'つきのひかり'),
+    (0xB23D5C, 'Swallow', 'のみこむ'),
+    (0xB2425C, 'Superpower', 'ばかぢから'),
+    (0xB2455C, 'Grudge', 'おんねん'),
+    (0xB2525C, 'Bounce', 'とびはねる'),
+    (0xB2CE9C, 'Thunderclap', 'じんらい'),
     (0x107C55C, 'Store', 'あずける'),   # そだてやの メニュー（かんたん会話の「おみせ」がついていた）
     (0x107EA80, 'Store', 'あずける'),
     (0x119BA74, 'Sun', 'にち'),   # メニューの とけいの曜日（名前の置きかえで「たいよう」になっていた）
@@ -855,10 +876,12 @@ def patch_ptr_auto(r, tw, tr):
     done = {}
     n = 0
     from textwriter import map_header_slots
+    import script_guard
     bad = map_header_slots(d0)
+    sbad, sptr = script_guard.bad_slots(bytes(d0)), script_guard.ptr_slots(bytes(d0))
     for i in idx.tolist():
         slot = i * 4
-        if slot in bad:
+        if slot in bad or not script_guard.slot_ok(slot, sbad, sptr):
             continue
         v = int(a[i])
         if struct.unpack_from('<I', r.d, slot)[0] != v:
@@ -1101,6 +1124,9 @@ def main():
     print('道具の説明（2 行） %d' % patch_desc2(r, tw))
     print('わざの説明（2 行） %d' % patch_move_desc2(r, tw))
     patch_money_box(r)
+    # たたかいの とくせいの帯：「名前’s」をプログラムで付けている。’ を「の」にし、s を足さない
+    r.put(0x115408, b'\x19\x20', b'\xb4\x20')
+    r.put(0x11540E, b'\x02\xe0', b'\xcd\x29')
     import naming_kb, naming_labels
     naming_labels.patch(r)
     naming_kb.patch(r, lambda b: tw.alloc(b[:-1]) if b.endswith(b'\xff') else alloc_raw(tw, b))
@@ -1113,6 +1139,8 @@ def main():
     print('ずかんの一覧の下 （指している所 %d、足した字の絵 %d）' % dex_gfx.patch_bg(r, enc, alloc_raw, tw))
     print('ずかんのけんさく （指している所 %d、足した字の絵 %d）' % dex_gfx.patch_search(r, enc, alloc_raw, tw))
     print('ずかんの絵 （指している所 %d）' % dex_gfx.patch(r, enc, alloc_raw, tw))
+    import party_ability_gfx
+    print('たたかいの てもちの画面の Ability （指している所 %d）' % party_ability_gfx.patch(r, enc, alloc_raw, tw))
     print('ショップの MONEY （指している所 %d）' % patch_shop_money(r, alloc_raw, tw))
     print('能力の画面の見出し 字の絵 %d 枚（飛び先 %X、呼び出し %d か所）' % summary_labels.patch(r, tw, enc, alloc_raw))
     print('文のつなげ（1文字目が命令）%d か所' % patch_inline_strcat(r))
@@ -1135,6 +1163,10 @@ def main():
     json.dump(missing, open(os.path.join(ROOT, 'work', 'missing.json'), 'w'), ensure_ascii=False, indent=0)
     print('名前・説明 %d 件（見つからない %d 件 → work/missing.json）、文章 %d 件、あき領域 %X まで' % (n, len(missing), n2, tw.pos))
     os.makedirs(os.path.dirname(OUT), exist_ok=True)
+    # 最後の安全網：スクリプトの命令のバイト（本物のポインタの引数でない所）が変わっていたら英語版にもどす
+    import script_guard
+    for o, jp, en in script_guard.restore(r.d, r.src, script_guard.bad_slots(r.src)):
+        print('スクリプトを戻した %07X %02X→%02X' % (o, jp, en))
     open(OUT, 'wb').write(r.d)
     print('できた: work/journey_jp.gba  CRC32 %08X  プログラム %X まで' % (zlib.crc32(r.d), r.code))
 

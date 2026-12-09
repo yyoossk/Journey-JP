@@ -185,7 +185,7 @@
 @@ Is it you who brought that odd\nticket?\pWhere you’re trying to go is an island\nthat’s far, far away.\pNo one knows what awaits there…\pThe very thought excites my blood\nas a sailing man!\pGet on board, youngster!
 その かわった チケットを\nもってきたのは おまえさんか？\pいきたいのは ずっと ずっと\nとおくの しまじゃ\pそこに なにが あるのか\nだれも しらん…\pふなのりの ちが さわぐわい！\pさあ のれ わかいの！
 @@ Is it you who brought those\nodd tickets?\p… … …HM.\pThese tickets will get you to islands\nthat are far, far away.\pNo one knows what awaits there,\nor what may happen there.\pThe very thought excites my blood\nas a sailing man!\pGet on board, youngster!\nWhere shall we sail first?
-その かわった チケットを\nもってきたのは おまえさんか？\p… … …ふむ\pこの チケットで ずっと ずっと\nとおくの しまへ いけるぞ\pそこに なにが あるのか\nなにが おこるのか だれも しらん\pふなのりの ちが さわぐわい！\pさあ のれ わかいの！\nまず どこへ いく？
+その かわった チケットを\nもってきたのは おまえさんか？\p… … … ふむ ふむ\pこの チケットで ずっと ずっと\nとおくの しまへ いけるぞ\pそこに なにが あるのか\nなにが おこるのか だれも しらん\pふなのりの ちが さわぐわい！\pさあ のれ わかいの！\nまず どこへ いく？
 @@ Did… Did you hear that?\nThat low growling from deep in there.\pAre you sure it’s safe?\nDo you think we should leave?
 き… きこえたか？\nおくから ひくい うなりごえが…\pほんとうに だいじょうぶか？\nひきかえした ほうが よくないか？
 @@ Too bad!\nThe bag is full…
@@ -274,7 +274,7 @@
 @@ Hello!\nMy name is teala.\pThis must be your first time\nup here.\pI’ll show you how the wireless\ncommunication system works.\pFirst, I need to show you this\nfloor of our Pokémon Center.\pRight this way, please.
 こんにちは！\pワイヤレス つうしんが\nはじめての かたですね？\pわたくし あんないやくの\nアオナと もうします\pポケモンセンター ２かいの\nごあんないを いたしますので\lこちらへ どうぞ！
 @@ On the top floor, there are two\nrooms.\pFirst, the room on the left.\nIt’s the union room.\pYou may link up with trainers\naround you who have also entered\lthe union room.\pWith them, you may do things like\nchat, battle, and trade.\pSecond, the room on the right is\nthe direct corner.\pYou may trade or battle Pokémon\nwith your friends in this room.\pIf the wireless adapter isn’t\nconnected, you may still link up\lusing a GBA Game link cable.\pIf that is the case, you must go\nto the direct corner.\pI hope you enjoy the wireless \ncommunication system.
-こちら ２かいには\nふたつの おへやが ございます\pひとつめは ひだりがわの おへや\nユニオン ルーム！\pあなたの ちかくで\nユニオン ルームに はいっている\lみしらぬ おともだちと\lいろいろな コミュニケーションが\lたのしめます！\pふたつめは みぎがわの おへや\nダイレクト コーナー！\pあなたの しっている おともだちと\nポケモンの こうかんや\lたいせん などを\lたのしむ ことが できます！\pもし ワイヤレスアダプタが\nつながって いない ばあいでも\pみぎがわの おへやで\nケーブル つうしんが たのしめます\pそれでは\pワイヤレス つうしんを\nたのしんで くださいね！
+こちら ２かいには\nふたつの おへやが ございます\pひとつめは ひだりがわの おへや\nユニオン ルーム！\pあなたの ちかくで\nユニオン ルームに はいっている\lみしらぬ おともだちと\lいろいろな コミュニケーションが\lたのしめます！\pふたつめは みぎがわの おへや\nダイレクト コーナー！\pあなたの しっている おともだちと\nポケモンの こうかんや\lたいせん などを\lたのしむ ことが できます！\pもし ワイヤレスアダプタが\nつながって いない ばあいでも\pみぎがわの おへやで\nケーブル つうしんが たのしめます\pそれでは ワイヤレス つうしんを\nたのしんで くださいね！
 @@ I came here with some friends to\ncatch us some bug Pokémon!\pThey’re all itching to get into\nsome Pokémon battles!
 ともだちと むし ポケモン\nとりに きてるんだ！\pポケモン しょうぶ したくて\nみんな ウズウズ してるよ！
 @@ Whoa!\nYou shocked me!\l…Oh, you’re just a kid!
@@ -314,7 +314,7 @@
 @@ The captain said he’s awfully sick.\nHe was all pale.
 せんちょうさん みたんだけど\nぐあい わるいって\lまっさおな かお してたよ！
 @@ Matey, you’re walking the plank if\nyou lose!
-うっしゃー！\nまけたら うみ に おとすぞー！
+うっしゃー！\nまけたら うみに おとすぞー！
 @@ Even us sailors have Pokémon, too!
 ふなのり だって\nポケモン ぐらい もってるぜ！
 @@ I like feisty kids like you!
@@ -422,7 +422,7 @@
 @@ Lostelle: Whimper… Sniff…\nOh! Please, help!\pA scary Pokémon appeared there\na little while ago.\pIt kept scaring.\nIt made lostelle scared.\pI’m too scared to move!\nBut I want to go home…
 マヨ『グスン グスン\n…あっ たすけて！\pさ さっき そこに\nこわい ポケモンが でたの！\pこ こっちを じっと みてて\nそれで マヨ こわくて\lかえれなく なっちゃって…
 @@ Trainers are awaiting your\nchallenge up to the eighth floor.
-こちらには いろんな ところから\nトレーナーさんたちが やってきます\pいまは……\pぜんぶ へやが うまってる\nみたいです！
+こちらには いろんな ところから\nトレーナーさんたちが やってきます\pそうですね… いまは……\pぜんぶ へやが うまってる\nみたいです！
 @@ Hm!\nHaaaaaaaaaaah!\pAaaah! This is heavenly!\nThe water warms me to my core!\pYou should jump in, too.\pGo to the middle, relax, and get\ngood and warm!
 むッ…\nはあーーーーーーーーッ！\pああああ… いい おゆじゃわい\nからだが いきかえる…\pほれ おまえさんも\nまんなか まで いって\lあったまるが ええ
 @@ Oak Pokémon research lab
@@ -725,7 +725,7 @@
 @@ A mysterious rumble echoed\nsomewhere far away.
 どこか とおくで\nふしぎな じひびきが した
 @@ Silph Co.’s doors are locked…\nThere is a notice posted.\pNotice!\pDue to a recent break-in and theft,\nthis building is temporarily closed\lfor investigation.\pSilph Co. Head office
-シルフカンパニーの ドアは\nかぎが かかっている… はりがみが ある\pおしらせ！\pさいきんの しんにゅう・とうなん じけんの\nため この ビルは しばらく\lそうさの ために へいさ します\pシルフカンパニー ほんしゃ
+シルフカンパニーの ドアは\nかぎが かかっている… はりがみが ある\pおしらせ！\nさいきんの しんにゅう・とうなん じけんの\lため この ビルは しばらく\lそうさの ために へいさ します\pシルフカンパニー ほんしゃ
 @@ See that little tree?\nIt grows Apricorns.\pPeople use them to make\nall sorts of special Poké Balls.\pGo on, pick a few!\nThere’ll be more tomorrow.
 あの ちいさな きが みえるかい？\nぼんぐりが なるんだ\pぼんぐりで いろんな とくべつな\nモンスターボールが つくれるんだよ\pさあ いくつか とって いきな！\nあしたに なれば また なるから
 @@ Pokémon League\nfront gate
@@ -795,15 +795,13 @@
 @@ Me?\nI’m not lostelle.\pShe’s probably gone to the\nBerry Forest, I think.\pShe picks berries there for making\nlunch.
 わたし？\nわたしは マヨじゃ ないわよ\pたぶん きのみのもりに\nいってると おもうけど\pおべんとうを つくるのに\nあそこで きのみを とってるの
 @@ I perfected the ultimate move of\nits type…\pBut will no one take it for\nfuture use?\p…Hm? Hmmm!\pY-you…\nTh-that {FD 02}…
-わしは その タイプの\nきゅうきょくの わざを あみだした…\pだが それを うけついで\nくれる ものは おらんのか…\p…ん？ んんん！\pお おまえ…\nそ その {FD 02}…
+わしは その タイプの\nきゅうきょくの わざを あみだした…\pだが それを うけついで\nくれる ものは おらんのか…\p…ん？ んんっ！ んんん！\pお おまえ…\nそ その {FD 02}…
 @@ Welcome to the Pokémon cable\nclub.\pWhich of our services do you wish\nto use?
 ポケモン ケーブルクラブへ\nようこそ\pどの サービスを\nごりよう ですか？
 @@ Healing services are disabled\nfor this journey.
 この たびでは かいふくの\nサービスは つかえません
 @@ Prof. Birch: Ah, {FD 01}{FD 05}!\pAre you curious about how your\nPokédex is coming along?
 オダマキはかせ『おお {FD 01}{FD 05}！\pポケモンずかんの ようすが\nきに なるかい？
-@@ M-BUBBLE
--
 @@ I’m digging for fossils under\nMt. Moon. Sometimes, Brock of the\lPewter Gym lends me a hand.\pHear that? There’s something in\nthis wall!\pWant to take a swing at it? I’ll\nlend you my tools for ¥500.
 ぼくは おつきみやまの したで\nかせきを ほってるんだ\pときどき ニビジムの タケシも\nてつだって くれるよ\pきこえた？ この かべの なかに\nなにか あるみたいだ！\pきみも ほってみる？\n500円で どうぐを かしてあげるよ
 @@ I went inside Rock Tunnel, but it’s\na real maze in there.\pI wish I had brought more Potions\nfor the long way through…
@@ -982,8 +980,6 @@
 「にげるな！」と だれかの\nこえが ひびいた
 @@ Hello there, trainer!\nYou’ve got a wonderful smile, there.\pI have a hobby--collecting the profiles\nof Pokémon trainers.
 やあ トレーナー！\nすてきな えがおだね\pわたしの しゅみは トレーナーの\nじこしょうかいを あつめること なんだ
-@@ E-M-BUBBLE
-E-M-バブル
 @@ Waiter, I would like a cherry pie,\nplease!
 ウェイターさん！\nチェリーパイを ください！
 @@ President: Oh, dear boy!\nThank you for saving Silph.\pI will never forget you saved us in\nour moment of peril.\pI have to thank you in some way.\pBecause I am rich, I can give you\nanything.\pHere, maybe this will do.
@@ -1105,7 +1101,7 @@ E-M-バブル
 @@ Can you imagine?\nIf this volcano were to erupt?\pThe explosion would be the end of\nus. How terrifying is that?\pWhile we’re terrified, would you\nlike me to teach explosion?
 もし この かざんが\nふんかしたら どうなると おもう？\pばくはつで みんな おしまいだ\nこわいだろう？\pこわがりついでに だいばくはつを\nおしえて あげようか？
 @@ Yawn!\nI must have dozed off in the sun.\pI had this weird dream about\na Drowzee eating my dream.\pAnd…\nI learned how to eat dreams…\pOogh, this is too spooky!\pLet me teach it to a Pokémon so\nI can forget about it!
-ふわあ！\nひなたで いねむり してたよ\pスリープに ゆめを たべられる\nへんな ゆめを みてさ\pそれで…\nゆめくいを おぼえちゃった…\pうう こわすぎる！\pポケモンに おしえて\nわすれちゃいたい！
+ふわあ！\nひなたで いねむり してたよ\pスリープに ゆめを たべられる\nへんな ゆめを みてさ\pそれで…\nゆめくいを おぼえちゃった…\pうう こわい！ こわすぎる！\pポケモンに おしえて\nわすれちゃいたい！
 @@ Um… {FD 01}…\nYou have five Badges now!\pYour Pokémon trust you so much.\nPlease, take this with you.
 あの… {FD 01}…\nもう バッジ 5こ なのね！\pポケモンたちも あなたを\nとても しんらい してるわ\pどうぞ これを もっていって
 @@ Oh! {FD 01}!\nMy Pokémon are so happy to see you!\pUm… would you like to battle again?
