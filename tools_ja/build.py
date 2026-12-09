@@ -709,6 +709,7 @@ INPLACE = [
     (0x11393AB, 'Back', 'もどる'),
     # お金の表示（ショップ・バッグなど、プログラム 5 か所から）。日本語は数字のあとに 円
     (0x106C12C, '¥{FD 02}', '{FD 02}円'),
+    (0x105E7C0, 'Fly to where?', 'どこへ とぶ？'),   # そらをとぶ の地図（前のバイトが FF でなく、ポインタもない）
     (0x10768A8, 'Ability', 'とくせい'),      # てもちの画面の見出し
     (0x1076AA0, 'Ability', 'とくせい'),
     (0x10819A8, 'Relearn', 'おぼえる'),      # 能力の画面の下の帯（5 字だと A ボタンの絵に重なる）（構造体の中にあり、ポインタで指されていない）
@@ -806,6 +807,8 @@ def patch_item_plural(r):
 
 # 表の中のポインタ（文の前が FF でないので取り出しから外れる）を、日本語の文へ付けかえる
 PTR_TEXT = [
+    (0x107C55C, 'Store', 'あずける'),   # そだてやの メニュー（かんたん会話の「おみせ」がついていた）
+    (0x107EA80, 'Store', 'あずける'),
     (0x119BA74, 'Sun', 'にち'),   # メニューの とけいの曜日（名前の置きかえで「たいよう」になっていた）
     (0x1069158, 'Fresh water{FC 13 48}¥200', 'おいしいみず{FC 13 48}200円'),   # じどうはんばいき
     (0x1069160, 'Soda pop{FC 13 48}¥300', 'サイコソーダ{FC 13 48}300円'),
@@ -836,7 +839,9 @@ def patch_shop_money(r, alloc_raw, tw):
 
     def edit(buf):
         px = S.get(buf, 0, 4, 1)
-        S.text(px, r.d, list(enc('おかね')), 0, 31, 0, 7, -3, 5, 3)
+        for row in px:
+            row[:] = [0] * len(row)
+        S.text(px, r.d, list(enc('おかね')), 2, 31, 0, 7, -3, 5, None, adv=9)  # かげをつけると字がつぶれる
         S.put(buf, 0, 4, 1, px)
     return S.replace(r, alloc_raw, tw, 0x10790F8, 128, edit)
 
@@ -927,6 +932,67 @@ EC_WORDS = {0x42A: 'シンクロ', 0x44D: 'ひらいしん', 0x44E: 'ふくが�
             0xA31: 'それは', 0xA3F: 'わたしたちに', 0xA41: 'わたしたちは', 0xA43: 'わたしたちが',
             0xC09: 'あらら', 0xC1B: 'おいおいおい', 0xE0C: 'ケース', 0xE31: 'まるで', 0x1005: 'そうなの？',
             0x1020: 'ひとつの', 0x1A25: 'パソコン'}
+
+
+def patch_desc2(r, tw):
+    """道具の説明を 2 行に入るように（バッグ・ショップの説明の窓は 2 行・1 行 かな 14 字まで。tr/desc2.tsv）"""
+    path = os.path.join(ROOT, 'tr', 'desc2.tsv')
+    n = 0
+    for line in open(path, encoding='utf-8'):
+        if not line.strip() or line.startswith('#'):
+            continue
+        iid, en, jp = line.rstrip('\n').split('\t')[:3]
+        slot = 0xAAE978 + 0x30 * int(iid)
+        r.put(slot, struct.pack('<I', 0x08000000 + tw.alloc(enc(jp))))
+        n += 1
+    return n
+
+
+def patch_move_desc2(r, tw):
+    """わざの説明を 2 行に入るように（つよさの画面のわざの説明は 2 行・最大幅 136px。tr/move_desc2.tsv）"""
+    n = 0
+    for line in open(os.path.join(ROOT, 'tr', 'move_desc2.tsv'), encoding='utf-8'):
+        if not line.strip() or line.startswith('#'):
+            continue
+        mid, en, jp = line.rstrip('\n').split('\t')[:3]
+        r.put(0xB1FD60 + 0x40 * int(mid), struct.pack('<I', 0x08000000 + tw.alloc(enc(jp))))
+        n += 1
+    return n
+
+
+# お金のまど（Journey の PrintMoneyAmount 0x2EB240：自動はんばいき・ショップ・PC など共通）
+# 英語版は「(8-けた数) 個の空白(0x00) + ¥ + 数字」を x=26 から書いて右寄せにしている
+# （英語の小さい字は 空白も ¥ も数字も 幅 6 なので、右はしが 26+54=80 にそろう）。
+# 日本語では 空白（0x00）が日本語の字の幅 8、「円」も日本語の字なので、
+# 空白 4 個で 8 ドットずれて、最後の数字がまどの右はし（80）で切れ、「円」は外に出る。
+# → 空白でうめるのをやめ、x = (もとの x + 54) − GetStringWidth(1, 文字列, 0) で右寄せにする。
+#   （このまどの字体は 1（FONT_NORMAL の幅表：数字 6・円 8）。9 けた以上の道も 0x2F7C0C に字体 1・幅 54 を渡している）
+#   8 けた（空白 0 個）の場合も同じ道を通す（beq を消す）。9 けた以上の道（0x2F7C0C で切りつめ）はそのまま。
+def patch_money_box(r):
+    # cmp r3,#2 ; beq（8 けたは空白なしの別の道）→ nop
+    r.put(0x2EB30C, b'\xc0\x46', b'\x1f\xd0')
+    # 0x2EB310（movs r1,#0 ; movs r0,r7 ; adds r2,r4,#1 ; bl memset の前半）→ あき領域へ
+    # 0x2EB30E の ldr r7,=gStringVar4 は そのまま。終わったら 0x2EB2CA（AddTextPrinter の組み立て）へもどる
+    r.hook(0x2EB310, bytes.fromhex('00213800621c16f5'), '''
+        movs r0, r7
+        ldr r1, =0x0906C12C
+        ldr r3, =0x0826E129
+        bl 9f
+        movs r0, #1
+        movs r1, r7
+        movs r2, #0
+        ldr r3, =0x082B24E1
+        bl 9f
+        adds r5, #54
+        subs r5, r5, r0
+        lsls r5, r5, #24
+        lsrs r5, r5, #24
+        ldr r3, =0x082EB2CB
+        bx r3
+    9:
+        bx r3
+        .ltorg
+    ''')
 
 
 def patch_easychat(r, tw):
@@ -1032,6 +1098,9 @@ def main():
     print('表から指される文（自動）%d か所' % patch_ptr_auto(r, tw, tr_all))
     patch_item_plural(r)
     print('かんたん会話の文 %d' % patch_easychat(r, tw))
+    print('道具の説明（2 行） %d' % patch_desc2(r, tw))
+    print('わざの説明（2 行） %d' % patch_move_desc2(r, tw))
+    patch_money_box(r)
     import naming_kb, naming_labels
     naming_labels.patch(r)
     naming_kb.patch(r, lambda b: tw.alloc(b[:-1]) if b.endswith(b'\xff') else alloc_raw(tw, b))

@@ -12,7 +12,7 @@ def patch(r, enc, alloc_raw, tw):
         # SEEN（64x32、字の絵 64〜）・OWN（96〜）：字は 16〜55、6〜13 行目。右に数字のスプライト
         for start, word in ((64, 'みつけた'), (96, 'つかまえた')):
             px = S.get(buf, start, 8, 4)
-            S.text(px, d, enc(word), 14, 55, 4, 15, 4, 0xF, 4)
+            S.text(px, d, enc(word), 16, 55, 4, 15, 2, 0xF, 4, adv=7)  # 英語と同じ 6〜13 行目に（下にはみ出すと次の見出しに重なる）
             S.put(buf, start, 8, 4, px)
         # HOENN（32x16、160〜）・NATIONAL（168〜）：字は 4〜11 行目、12・13 行目は下線
         for start, word in ((160, 'カントー'), (168, 'ぜんこく')):

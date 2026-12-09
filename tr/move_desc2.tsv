@@ -1,0 +1,311 @@
+14	A fighting dance that\nsharply raises attack.	まいを おどり こうげきを\nぐーんと あげる
+23	Stomps the enemy with a big\nfoot. May cause flinching.	おおきな あしで ふみつけ\nひるませる ことが ある
+26	A strong jumping kick. May\nmiss and hurt the kicker.	とびげり はずすと\nじぶんが きずつく
+32	A one-hit KO attack that\nuses a horn like a drill.	ドリルの ツノで つく\nあたれば いちげきひっさつ
+36	A reckless charge attack\nthat also hurts the user.	もうれつに ぶつかる\nじぶんも きずつく
+38	A life-risking tackle that\nalso hurts the user.	いのちがけの たいあたり\nじぶんも きずつく
+45	Growls cutely to lower the\nfoes’ attack.	かわいく ないて あいての\nこうげきを さげる
+50	For 4 turns, prevents foe\nfrom using last used move.	４ターン あいての さいごの\nわざを ふうじる
+51	Sprays a hide-melting acid.\nMay lower Sp. Def.	とかす さんを ふきかける\nとくぼうを さげる ことも
+54	Creates a mist that stops\nlowering of allies’ stats.	しろい きりで みかたの\nのうりょくを さげさせない
+58	Blasts the foe with an icy\nbeam that may freeze it.	こおりの ビームを うつ\nこおらせる ことが ある
+59	Hits the foes with an icy\nstorm that may freeze.	こおりの あらしで うつ\nこおらせる ことが ある
+60	Fires a peculiar ray that\nmay confuse the foe.	ふしぎな こうせんで\nこんらん させる ことも
+65	A corkscrewing attack with\nthe beak acting as a drill.	くちばしを ドリルに して\nかいてん させて つく
+66	A reckless body slam that\nalso hurts the user.	からだを ぶつける\nじぶんも きずつく
+67	A kick that inflicts more\ndamage on heavier foes.	あいてが おもいほど\nいりょくが あがる キック
+74	Forces the body to grow and\nraises attack and Sp. Atk.	せいちょうして こうげきと\nとくこうを あげる
+81	Binds the foe with string\nto harshly lower its speed.	いとで しばり すばやさを\nがくっと さげる
+93	A psychic attack that may\ncause confusion.	ねんりきで こうげき\nこんらん させる ことも
+97	Relaxes the body to sharply\nraise speed.	だつりょくして すばやさを\nぐーんと あげる
+100	The user switches places\nwith another party Pokémon.	なかまの ポケモンと\nばしょを いれかわる
+102	Copies the last move used by\nthe foe during one battle.	あいての さいごの わざを\nバトルの あいだ まねる
+103	Emits a screech to harshly\nlower the foe’s defense.	いやな おとで ぼうぎょを\nがくっと さげる
+107	Minimizes the user’s size\nto sharply raise evasion.	ちぢんで かいひりつを\nぐーんと あげる
+112	Creates a barrier that\nsharply raises defense.	かべを はって ぼうぎょを\nぐーんと あげる
+114	Creates a black haze that\neliminates all stat changes.	くろい きりで すべての\nのうりょくへんかを けす
+120	Inflicts severe damage but\nmakes the user faint.	つよい こうげきだが\nじぶんは ひんしに なる
+130	Tucks in to raise defense,\nthen attacks the next turn.	１ターンめ ぼうぎょを あげ\n２ターンめに こうげき
+133	Forgets about something\nand sharply raises Sp. Def.	ものわすれで とくぼうを\nぐーんと あげる
+134	Distracts the foe.\nLowers accuracy.	あいての きを ちらす\nめいちゅうを さげる
+136	A jumping knee kick. If it\nmisses, the user is hurt.	ひざげり はずすと\nじぶんが きずつく
+138	Absorbs one half the damage\ninflicted on a sleeping foe.	ねむる あいてを こうげき\nはんぶんを すいとる
+146	A rhythmic punch that may\nconfuse the foe.	リズミカルな パンチ\nこんらん させる ことも
+149	Attacks with a psychic\nwave of varying intensity.	ねんの なみで こうげき\nいりょくは まちまち
+151	Liquifies the user’s body\nto sharply raise defense.	えきたいかして ぼうぎょを\nぐーんと あげる
+153	Inflicts severe damage but\nmakes the user faint.	つよい こうげきだが\nじぶんは ひんしに なる
+155	Throws a bone boomerang\nthat strikes twice.	ほねの ブーメランを\nなげて ２かい あてる
+157	Large boulders are hurled.\nMay cause flinching.	おおいわを なげつける\nひるませる ことが ある
+159	Reduces the polygon count\nand raises attack.	ポリゴンを へらして\nこうげきを あげる
+160	Changes the user’s type into\nthe first known move’s type.	タイプを さいしょの\nわざの タイプに かえる
+161	Fires three types of beams.\nMay burn/paralyze/freeze.	３しゅの ビームで やけどか\nまひか こおりの ことも
+168	While attacking, it\nsteals the foe’s held item.	こうげきして あいての\nもちものを うばう
+169	Ensnares the foe to stop it\nfrom fleeing or switching.	あいてを とらえて\nにげられなく する
+170	Senses the foe’s action to\nensure the next move’s hit.	あいての うごきを よんで\nつぎは かならず あたる
+171	Inflicts 1/4 damage on a\nsleeping foe every turn.	あくむで ねむる あいてに\nまいターン ダメージ
+172	A fiery charge attack that\nmay inflict a burn.	ほのおを まとい ぶつかる\nやけどさせる ことも
+175	Inflicts more damage when\nthe user’s HP is down.	HPが すくないほど\nいりょくが あがる
+177	Launches a vacuumed blast.\nHigh critical-hit ratio.	しんくうの たまを うつ\nきゅうしょに あたりやすい
+178	Spores cling to the foes,\nharshly lowering speed.	ほうしで すばやさを\nがくっと さげる
+179	Inflicts more damage when\nthe user’s HP is down.	HPが すくないほど\nいりょくが あがる
+180	Spitefully cuts the PP of\nthe foe’s last move by 4.	あいての さいごの わざの\nPPを ４ へらす
+181	Blasts the foes with a snowy\ngust. May cause freezing.	はげしい ふぶきで うつ\nこおらせる ことが ある
+182	Evades attack, but may fail\nif used in succession.	こうげきを ふせぐが\nつづけると しっぱいしがち
+186	Demands a kiss with a cute\nlook. Causes confusion.	かわいく キスを せまる\nこんらん させる ことも
+187	Maximizes attack while\nsacrificing half the max HP.	HPを はんぶん けずって\nこうげきを さいだいに
+193	Negates evasion and the\nghost type’s immunities.	かいひりつの アップを\nむこうに する
+197	Evades attack, but may fail\nif used in succession.	こうげきを ふせぐが\nつづけると しっぱいしがち
+204	Charms the foe and harshly\nlowers its attack.	あまえて こうげきを\nがくっと さげる
+207	Confuses the foe, but also\nsharply raises its attack.	こんらんさせるが\nこうげきを あげて しまう
+209	An electrified tackle that\nmay paralyze the foe.	でんきを まとい ぶつかる\nまひさせる ことが ある
+213	Makes the opposite gender\nless likely to attack.	いせいの あいてを\nこうげき しにくく する
+214	Uses an available move\nrandomly while asleep.	ねむっている とき わざを\nランダムに だす
+215	Chimes soothingly to heal\nthe party’s status problems.	すずの ねで みかたの\nどくや まひなどを なおす
+217	A gift in the form of a\nbomb. May restore HP.	ばくだんの プレゼント\nHPを かいふくする ことも
+219	Protects allies from status\nproblems for 5 turns.	５ターン みかたへの どくや\nまひなどを ふせぐ
+223	Powerful and sure to cause\nconfusion, but inaccurate.	めいちゅうは ひくいが\nかならず こんらん させる
+229	Spins to remove traps\nand raise speed.	かいてんして まきつきを\nはずし すばやさを あげる
+230	Allures the foes to harshly\nlower evasiveness.	ゆうわくして かいひりつを\nがくっと さげる
+234	Restores HP. the amount\nvaries with the weather.	HPを かいふくする\nてんきで りょうが かわる
+235	Restores HP. the amount\nvaries with the weather.	HPを かいふくする\nてんきで りょうが かわる
+236	Restores HP. the amount\nvaries with the weather.	HPを かいふくする\nてんきで りょうが かわる
+242	Crunches with sharp fangs.\nMay lower defense.	キバで かみくだく\nぼうぎょを さげる ことも
+244	Copies foe’s stat changes\nand gives to the user.	あいての のうりょくの\nへんかを じぶんに うつす
+254	Charges up power for up to\n3 turns. Raises defenses.	たくわえて ぼうぎょと\nとくぼうを あげる
+259	Torments the foe and stops\nsuccessive use of a move.	いちゃもんで あいてに\nおなじ わざを ださせない
+260	Confuses the foe, but\nsharply raises its Sp. Atk.	こんらんさせるが\nとくこうを あげて しまう
+262	The user faints and harshly\nlowers the foe’s offenses.	ひんしになり こうげきと\nとくこうを さげる
+276	Powerful, but it lowers the\nuser’s attack and defense.	つよいが こうげきと\nぼうぎょが さがる
+280	Destroys barriers such as\nreflect and causes damage.	リフレクター などを\nこわして こうげき
+282	Deals more damage to a foe\nwith an item and removes it.	どうぐを もつと つよく\nその どうぐを おとす
+294	Flashes a light that\ndrastically raises Sp. Atk.	ひかって とくこうを\nぐぐーんと あげる
+295	Attacks with a burst of\nlight. May lower Sp. Def.	ひかりを はなって うつ\nとくぼうを さげる ことも
+297	Envelops the foe with down\nto harshly lower attack.	はねで つつみ こうげきを\nがくっと さげる
+299	A kick with a high critical-\nhit ratio. May cause a burn.	きゅうしょに あたりやすい\nけり やけどさせる ことも
+312	Heals all status problems\nwith a soothing scent.	いい かおりで みかたの\nどくや まひなどを なおす
+315	Allows a full-power attack,\nbut harshly lowers Sp. Atk.	ぜんりょくだが とくこうが\nがくっと さがる
+316	Negates evasion and the\nghost type’s immunities.	かいひりつの アップを\nむこうに する
+318	A powdery attack that may\nraise all stats.	こなで うつ のうりょくが\nすべて あがる ことも
+321	Makes the foe laugh to\nlower attack and defense.	くすぐって こうげきと\nぼうぎょを さげる
+322	Raises defense and Sp. Def\nwith a mystic power.	ぼうぎょと とくぼうを\nふしぎな ちからで あげる
+324	A strange beam attack that\nmay confuse the foe.	ふしぎな こうせんで\nこんらん させる ことも
+326	Attacks with a peculiar\npower. May cause flinching.	ふしぎな ちからで うつ\nひるませる ことが ある
+330	Attacks with muddy water.\nMay lower accuracy.	どろみずで うつ\nめいちゅうを さげることも
+334	Hardens the body’s surface\nto sharply raise defense.	からだを かたく して\nぼうぎょを ぐーんと
+336	Howls to raise the spirit\nand raises allies’ attack.	ほえて みかたの\nこうげきを あげる
+339	Bulks up the body to raise\nboth attack and defense.	こうげきと ぼうぎょを\nきんにくで たかめる
+340	Bounces up, then down the\nnext turn. May paralyze.	とびはね つぎの ターンに\nおりる まひさせる ことも
+343	Cutely begs to obtain an\nitem held by the foe.	かわいく ねだって\nもちものを もらう
+346	Water weakens fire-\ntype moves for 5 turns.	５ターンの あいだ ほのおの\nわざの いりょくが さがる
+347	Raises Sp. Atk and Sp. Def\nby focusing the mind.	とくこうと とくぼうを\nこころを しずめ あげる
+348	Slashes with a sharp leaf.\nHigh critical-hit ratio.	するどい はっぱで きる\nきゅうしょに あたりやすい
+349	A mystical dance that\nraises attack and speed.	こうげきと すばやさを\nしんぴの まいで あげる
+352	Attacks with ultrasonic\nwaves. May confuse the foe.	ちょうおんぱで こうげき\nこんらん させる ことも
+353	Summons strong light to\nattack 2 turns later.	つよい ひかりを よんで\n２ターンあとに こうげき
+354	Allows a full-power attack,\nbut harshly lowers Sp. Atk.	ぜんりょくだが とくこうが\nがくっと さがる
+357	Negates evasion and the\ndark type’s immunities.	かいひりつを むしし\nあくにも あたるようにする
+358	Powerful against a sleeping\nfoe, but also wakes it.	ねむる あいてに つよいが\nめを さまして しまう
+359	Swings with a heavy fist.\nLowers the user’s speed.	おもい こぶしで なぐる\nすばやさが さがる
+366	Whips up a wind that boosts\nallies’ speed for 4 turns.	４ターン おいかぜで\nみかたを すばやく する
+370	Fights up close. This lowers\nthe user’s defensive stats.	つよいが ぼうぎょと\nとくぼうが さがる
+372	An attack that gains power\nif the foe has been hurt.	きずついた あいてには\nいりょくが ２ばい
+375	Transfers status problems\nto the foe.	じぶんの いじょうを\nあいてに うつす
+382	Executes the foe’s attack\nwith greater power.	あいての こうげきを\nつよく して さきに だす
+384	Swaps changes to attack\nand Sp. Atk with the foe.	こうげきと とくこうの\nへんかを いれかえる
+385	Swaps changes to defense\nand Sp. Def with the foe.	ぼうぎょと とくぼうの\nへんかを いれかえる
+387	Can only be used if every\nother move has been used.	ほかの わざを すべて\nだしたあとで つかえる
+389	Attacks first if the foe\nis readying an attack.	あいてが こうげき する\nときだけ さきに うつ
+394	A charge that may burn the\nfoe. Also hurts the user.	ほのおを まとい とっしん\nやけど じぶんも きずつく
+397	Polishes the body to\nsharply raise speed.	みがいて すばやさを\nぐーんと あげる
+407	Tackles the foe with menace.\nMay cause flinching.	すごみを きかせ ぶつかる\nひるませる ことが ある
+412	Draws power from nature to\nattack. May lower Sp. Def.	しぜんの ちからで うつ\nとくぼうを さげる ことも
+413	A low altitude charge that\nalso hurts the user.	ひくく とんで とっしん\nじぶんも きずつく
+414	Makes the ground erupt with\npower. May lower Sp. Def.	だいちの ちからで うつ\nとくぼうを さげる ことも
+426	Throws a blob of mud to\ndamage and cut accuracy.	どろを なげつける\nめいちゅうを さげる
+429	Emits a flash of energy to\ndamage and cut accuracy.	ひかりを はなって うつ\nめいちゅうを さげる
+432	Removes obstacles and\nlowers evasion.	しょうがいぶつを のぞき\nかいひりつを さげる
+433	Slower Pokémon get to move\nfirst for 5 turns.	５ターン おそい ポケモンが\nさきに うごける
+434	Summons comets from the sky,\nbut harshly lowers Sp. Atk.	ほしを ふらし とくこうが\nがくっと さがる
+435	Zaps all others with\nelectricity. May paralyze.	まわりに でんきを はなつ\nまひさせる ことが ある
+437	Whips up a storm of leaves,\nbut harshly lowers Sp. Atk.	このはが まい とくこうが\nがくっと さがる
+440	A slash that may poison a\nfoe and do critical damage.	どくの つめで きりさく\nきゅうしょ どくの ことも
+445	Makes the opposite gender\nharshly lower its Sp. Atk.	いせいの とくこうを\nがくっと さげる
+446	Sets floating stones that\nhurt a foe switching in.	いわを うかべ でてきた\nあいてに ダメージ
+452	Slams the body into a foe.\nThe user gets hurt too.	からだを ぶつける\nじぶんも きずつく
+455	Raises defense and Sp. Def\nwith a living shield.	ぼうぎょと とくぼうを\nてしたの たてで あげる
+457	A life-risking headbutt that\nseriously hurts the user.	いのちがけの ずつき\nじぶんも ひどく きずつく
+460	Tears the foe, and space.\nHigh critical-hit ratio.	くうかんごと きりさく\nきゅうしょに あたりやすい
+463	Traps the foe in a vortex\nof fire for 4 or 5 turns.	４か５ターン ほのおの\nうずに とじこめる
+466	A repulsive attack that may\nraise all stats.	いやな かぜ のうりょくが\nすべて あがる ことも
+470	Averages changes to defense\nand Sp. Def with the foe.	ぼうぎょと とくぼうを\nあいてと へいきんする
+471	Averages changes to attack\nand Sp. Atk with the foe.	こうげきと とくこうを\nあいてと へいきんする
+475	Sheds additional weight to\nsharply raise speed.	からだを かるく して\nすばやさを ぐーんと
+482	Swamps all others with a wave\nof sludge. May also poison.	ヘドロの なみで まわりを\nうつ どくに する ことも
+483	Dances to raise Sp. Atk\nSp. Def and speed.	まいで とくこう とくぼう\nすばやさを あげる
+488	Attacks in a cloak of\nflames. Raises speed.	ほのおを まとい うつ\nすばやさが あがる
+489	Coils up to raise attack,\ndefense and accuracy.	こうげきと ぼうぎょと\nめいちゅうを あげる
+491	Sprays a hide-melting acid.\nHarshly lowers Sp. Def.	さんを かけ とくぼうを\nがくっと さげる
+492	The higher the foe’s attack\nthe more damage caused.	あいての こうげきが\nたかいほど つよい
+498	The foe’s stat changes don’t\naffect this attack’s damage.	のうりょくへんかを\nむしして こうげき
+504	Sharply raises offenses and\nspeed, but lowers defenses.	こうげきなどを ぐーんと\nあげ まもりが さがる
+508	Rotates its gears to raise\nattack and speed.	ギアを まわし こうげきと\nすばやさを あげる
+519	Attacks with a column of\nfire. May burn the grass.	ほのおの はしらで うつ\nくさを もやす ことも
+523	Stomps down on the ground.\nHits all and lowers speed.	じめんを ゆらし まわりの\nすばやさを さげる
+528	An electrical tackle that\nalso hurts the user.	でんきの とっしん\nじぶんも きずつく
+533	The foe’s stat changes don’t\naffect this attack’s damage.	のうりょくへんかを\nむしして こうげき
+534	Tears at the foe with sharp\nshells. May lower defense.	するどい かいがらで きる\nぼうぎょを さげる ことも
+538	Wraps its body in cotton.\nDrastically raises defense.	わたで つつみ ぼうぎょを\nぐぐーんと あげる
+539	Looses a pitch-black shock\nwave. May lower accuracy.	まっくろな はどうで うつ\nめいちゅうを さげることも
+542	Traps the foe in a fierce\nwind. May cause confusion.	あらしに とじこめる\nこんらん させる ことも
+547	Attacks with an ancient\nsong. May induce sleep.	いにしえの うたで うつ\nねむらせる ことが ある
+550	Strikes with a great amount\nof lightning. May paralyze.	たくさんの かみなりで\nうつ まひさせる ことも
+557	Very powerful, but lowers\ndefense, Sp. Def and speed.	つよいが ぼうぎょと\nとくぼう すばやさ さがる
+558	Summons a fireball. Works\nwell with a thunderbolt.	ひの たまを よぶ\nらいげきと くむと つよい
+561	Evades damaging moves.\nOnly works on 1st turn.	ダメージわざを ふせぐ\nでた ターンだけ つかえる
+562	Lets out a loud belch.\nMust eat a berry to use it.	おおきな ゲップで うつ\nきのみを たべた あとだけ
+564	Weaves a sticky net that\nslows foes switching in.	ねばねばの あみを はり\nでてきた あいてを おそく
+565	If the foe is ko’d, attack\nis drastically raised.	たおすと こうげきが\nぐぐーんと あがる
+570	Damages all others and\nrestores by half of it.	まわりを こうげきして\nその はんぶんを かいふく
+576	Swaps all stat changes that\naffect the target.	あいての のうりょくの\nへんかを ぎゃくに する
+577	A kiss that steals over\nhalf the damage inflicted.	あたえた ダメージの\n４ぶんの３を すいとる
+581	Covers the ground with mist\nfor 5 turns. Blocks status.	５ターン ミストフィールドで\nどくや まひなどを ふせぐ
+588	Evades damage and\nlowers attack on contact.	ふれた てきの こうげきを\nさげる ガード
+591	Whips up a storm of\ndiamonds. May up defense.	ダイヤの あらしで うつ\nぼうぎょが あがる ことも
+592	Immerses the foe in heated\nsteam. May inflict a burn.	あつい じょうきで うつ\nやけどさせる ことが ある
+595	Breathes a special, hot\nfire. Lowers Sp. Atk.	とくべつな ほのおで うつ\nとくこうを さげる
+599	Lowers the attack, Sp. Atk\nand speed of poisoned foes.	どくの あいての こうげき\nとくこう すばやさ さげる
+601	Raises Sp. Atk, Sp. Def and\nspeed on the 2nd turn.	ためて とくこう とくぼう\nすばやさを あげる
+602	Raises the defenses of\nthose with plus or minus.	プラスか マイナスなら\nぼうぎょなどを あげる
+613	A wave that absorbs over\nhalf the damage inflicted.	あたえた ダメージの\n４ぶんの３を すいとる
+615	Those hit by the wave can\nno longer escape.	この なみを うけると\nにげられなく なる
+617	Fires a great beam of light\nthat also hurts the user.	ひかりの ビームを はなつ\nじぶんも きずつく
+620	Drops out of the sky. This\nlowers the user’s defenses.	つよいが ぼうぎょと\nとくぼうが さがる
+622	Restores the user’s HP.\nmore HP in a sandstorm.	HPを かいふくする\nすなあらしなら おおく
+625	After being hit, a foe can\nno longer escape.	こうげきで あいてを\nにげられなく する
+628	Swings with a heavy fist.\nLowers the user’s speed.	おもい こぶしで なぐる\nすばやさが さがる
+629	Restores the target’s HP.\nmore HP on grassy terrain.	みかたの HPを かいふく\nグラスフィールドで おおく
+631	Restores HP equal to the\nfoe’s attack and lowers it.	あいての こうげきを さげ\nその ぶん HPを かいふく
+637	Raises the offenses of\nthose with plus or minus.	プラスか マイナスなら\nこうげきなどを あげる
+638	Chops the throat to disable\nsound moves for 2 turns.	のどを ついて ２ターン\nおとの わざを ふうじる
+641	The ground turns weird for\n5 turns. Blocks priority.	５ターン サイコフィールドで\nせんせいわざを ふせぐ
+648	Cures the foe’s status\nto restore HP.	あいての いじょうを\nなおして HPを かいふく
+653	Heats beak to attack last.\nBurns foe on contact.	くちばしを あつくして\nうつ ふれると やけど
+654	Makes a huge noise to\nattack, but lowers defense.	ウロコを ならして うつ\nぼうぎょが さがる
+657	Weakens all attacks if\nused in hail or snow.	あられか ゆきの ときだけ\nこうげきを よわめる かべ
+659	Unleashes a strong beam,\nbut harshly lowers Sp. Atk.	ビームを うち とくこうが\nがくっと さがる
+661	Power is doubled if the\nuser’s previous move failed.	じだんだを ふむ\nしっぱいの あとだと ２ばい
+666	Steals the target’s stat\nboosts, then attacks.	のうりょくアップを\nうばって こうげき
+669	The user tears up, lowering\nattack and Sp. Atk.	なみだめで こうげきと\nとくこうを さげる
+670	An electrified impact that\ncan cause flinching.	でんきの しょうげきで\nひるませる ことが ある
+675	User’s highest attack stat\ndetermines its category.	こうげきと とくこうの\nたかい ほうで こうげき
+676	Electric bursts always go\nfirst and raise evasion.	せんせいの でんげき\nかいひりつを あげる
+678	Floats in air and dives at\nangle. May cause flinching.	ななめに とびこむ\nひるませる ことが ある
+679	Pikachu’s love increases its\npower. It never misses.	ピカチュウの あいで\nつよくなる ひっちゅう
+680	Shoots bubbles that absorb\nall the damage inflicted.	あわで うち ダメージを\nぜんぶ すいとる
+682	Cloaks in fire and charges.\nThis always inflicts a burn.	ほのおを まとい とっしん\nかならず やけどさせる
+686	Attacks with a crystal.\nEliminates all stat changes.	けっしょうで こうげき\nのうりょくへんかを けす
+687	Wraps foe with a whirlwind of\nscent. Heals party’s status.	かおりの かぜで みかたの\nいじょうを なおす
+688	Eevee’s love increases its\npower. It never misses.	イーブイの あいで\nつよくなる ひっちゅう
+690	Unleashes core energy.\n2X against a dynamaxed foe.	コアの エネルギーで うつ\nダイマックスに ２ばい
+693	Consumes the user’s berry,\nthen sharply raises defense.	きのみを たべ ぼうぎょを\nぐーんと あげる
+694	Raises all of the user’s\nstats but prevents escape.	ぜんのうりょくが あがるが\nにげられなく なる
+699	Prevents the foe’s escape.\nLowers defenses every turn.	にがさず まいターン\nぼうぎょなどを さげる
+705	The user sharply raises the\ntarget’s attack and Sp. Atk.	あいての こうげきと\nとくこうを ぐんと あげる
+706	Plays a drum to attack.\nThe foe’s speed is lowered.	ドラムを たたいて うつ\nすばやさを さげる
+708	Launches a fiery ball at the\ntarget. It may cause a burn.	ひの たまを けりこむ\nやけどさせる ことも
+711	Raises speed to attack. The\ntype is based on its form.	すばやさを あげて うつ\nすがたで タイプが かわる
+715	Attacks with tart apple acid\nto lower the foe’s Sp. Def.	すっぱい さんで こうげき\nとくぼうを さげる
+720	Protects itself, harshly\nlowering defense on contact.	ふれた てきの ぼうぎょを\nがくっと さげる ガード
+723	Eternatus’ strongest move.\nThe user rests next turn.	さいきょうの こうげき\nつぎの ターン うごけない
+724	Fires a beam of steel from\nits body. It hurts the user.	はがねの ビームを うつ\nじぶんも きずつく
+725	Power goes up and damages\nall foes on psychic terrain.	サイコフィールドで つよい\nぜんたいわざに なる
+726	Destroys terrain. Fails if\nground isn’t terrain.	フィールドを こわす\nなければ しっぱい
+727	Shoots scales 2 to 5 times.\nUps speed, lowers defense.	２ー５かい うち すばやさ\nアップ ぼうぎょ ダウン
+729	Deals better of physical and\nspecial damage. May poison.	つよい ほうの ぶんるいで\nうつ どくに する ことも
+730	Hit everything and faint.\nPowers up on Misty terrain.	まわりを うち ひんしに\nなる ミストで つよい
+731	Gliding on ground, hits. Goes\nfirst on grassy terrain.	グラスフィールドなら\nせんせいで すべって うつ
+734	User skitters behind foe to\nattack. Lowers foe’s Sp. Atk.	うしろに まわりこんで\nうつ とくこうを さげる
+735	Foes that have stats upped\nduring the turn get burned.	のうりょくが あがった\nあいてを やけどに する
+736	If user’s stats were lowered\nthis turn, power is doubled.	のうりょくが さがった\nターンは いりょく ２ばい
+737	Control foe’s item to attack.\nFails if foe has no item.	あいての もちもので うつ\nなければ しっぱい
+738	Highly acidic gas melts items\nheld by surrounding Pokémon.	さんの ガスで まわりの\nもちものを とかす
+739	Properly coaches allies to\nup their attack and defense.	みかたの こうげきと\nぼうぎょを きたえ あげる
+745	Mastering the dark style,\nstrikes with a critical hit.	あくの かたで かならず\nきゅうしょに あたる
+747	Traps the foe in a cage of\nelectricity for 4 or 5 turns.	４か５ターン でんきの\nおりに とじこめる
+749	Shoots psychic power from\nthe eyes. May freeze the foe.	めから ねんりきを はなつ\nこおらせる ことが ある
+754	Attacks with psychic power.\nFoe’s last move has 3 PP cut.	あいての さいごの わざの\nPPを ３ へらす
+755	High critical-hit ratio. May\nparalyze, poison or sleep.	きゅうしょに あたりやすい\nまひ どく ねむりも ある
+762	A slam shrouded in water.\nIt also hurts the user.	みずを まとって ぶつかる\nじぶんも きずつく
+763	A user-hurting blast of\namassed chlorophyll.	ようりょくそを あつめて\nうつ じぶんも きずつく
+765	Dances to raise attack,\ndefense and speed.	まいで こうげき ぼうぎょ\nすばやさを あげる
+766	A full-body tackle. Lowers\nthe user’s defensive stats.	ぶつかるが ぼうぎょと\nとくぼうが さがる
+770	The user hardens their skin,\nsharply raising its defense.	ひふを かため ぼうぎょを\nぐーんと あげる
+771	High critical-hit ratio.\nMay lower defense or flinch.	きゅうしょに あたりやすい\nぼうぎょダウンや ひるみも
+772	Hurts a foe harder if it has\nan ailment. May leave a burn.	いじょうの てきに つよい\nやけどさせる ことも
+780	Protects itself, lowering\nspeed on contact.	ふれた てきの すばやさを\nさげる ガード
+781	May miss and hurt the kicker.\nMay cause confusion.	はずれると きずつく\nこんらん させる ことも
+783	A mind-affecting light\nharshly lowers Sp. Def.	ひかりで とくぼうを\nがくっと さげる
+786	Sharply ups target’s attack,\nharshly lowers its defense.	こうげきを ぐーんと あげ\nぼうぎょ がくっと さげる
+787	Furiously strains its legs.\nHarshly lowers user’s speed.	ふんばって すばやさが\nがくっと さがる
+790	Foe attacks next turn can’t\nmiss and do double damage.	つぎの ターン うける\nわざが ひっちゅうで ２ばい
+795	Changes user’s and ally’s\nability into the target’s.	みかたと とくせいを\nあいての ものに かえる
+796	Sharply raises offenses and\nspeed by using its own HP.	HPで こうげき とくこう\nすばやさを ぐんと あげる
+797	User slashes the foe after\nkowtowing. It never misses.	どげざして きりつける\nかならず あたる
+798	Rigged bouquet. Always gets\na critical hit, never missing.	しかけの ある はなたば\nひっちゅうで きゅうしょ
+804	Prehistoric explosion that’s\nstronger if super effective.	こだいの ばくはつ\nばつぐんだと より つよい
+805	Futuristic electricity. It’s\nstronger if super effective.	みらいの でんき\nばつぐんだと より つよい
+807	Bad joke summons snowstorm.\nThe user also switches out.	さむい ギャグで ゆきを\nふらせて いれかわる
+808	User tidies up hazards and\nraises its attack and speed.	わなを けし こうげきと\nすばやさを あげる
+813	A spinning pointed part\nbypasses a foe’s protect.	とがった ぶぶんを まわし\nまもるを つらぬく
+816	Shoots armor. This lowers\nthe user’s defensive stats.	つよいが ぼうぎょと\nとくぼうが さがる
+829	Unleashes the blood moon.\nCan’t be used twice in a row.	あかい つきの ちから\n２かい つづけて だせない
+834	In Terapagos’s stellar\nform, it hits all foes.	ステラフォルムでは\nあいてぜんいんを うつ
+837	Attacks first if the foe\nis readying an attack.	あいてが こうげき する\nときだけ さきに うつ
+841	Raises allies’ critical-hit\nratio, sharply if dragons.	みかたの きゅうしょりつを\nあげる ドラゴンは さらに
+842	Confuses foe if its stats\nwere raised this turn.	のうりょくが あがった\nあいてを こんらんさせる
+843	Power is doubled if the\nuser’s previous move failed.	じだんだを ふむ\nしっぱいの あとだと ２ばい
+844	An electrified slam. If it\nmisses, the user is hurt.	でんきの たいあたり\nはずれると きずつく
+845	Sound waves that damage and\nprevent healing for 2 turns.	おとで うち ２ターン\nかいふくを ふうじる
+849	Stokes its inner flame.\nUps attack and Sp. Atk.	もえあがり こうげきと\nとくこうを あげる
+850	Rains embers on all foes.\nMay inflict a burn.	ひのこの あめを ふらす\nやけどさせる ことも
+851	A warm, gentle flame that\nrestores half its HP.	あたたかい ほのおで HPを\nはんぶん かいふく
+853	Fires rings of water that\nalways lower speed.	みずの わで かならず\nすばやさを さげる
+854	Wraps in a veil of mist.\nUps defense and Sp. Def.	きりで つつみ ぼうぎょと\nとくぼうを あげる
+855	A geyser erupts under the\nfoe. May lower accuracy.	したから ふんすいで うつ\nめいちゅうを さげることも
+856	Traps the foe in a raging\nvortex for 4 to 5 turns.	４か５ターン はげしい\nうずに とじこめる
+857	Falls on the foe as a huge\nball of water. May flinch.	おおきな みずの たまを\nおとす ひるませる ことも
+859	Blooms with calm petals.\nUps Sp. Atk and Sp. Def.	はなを さかせ とくこうと\nとくぼうを あげる
+860	A storm of petals and\npollen. May cause sleep.	はなびらと かふんの\nあらし ねむらせる ことも
+861	Plants seeds that drain\nhalf the damage dealt.	タネで うち ダメージの\nはんぶんを すいとる
+862	Thorny vines crush the foe.\nMay lower defense.	トゲの ツルで しめつける\nぼうぎょを さげることも
+863	Builds momentum and crashes\ninto the foe. Power varies.	いきおいを つけ ぶつかる\nいりょくは まちまち
+864	Rams an energy orb into\nthe target. Power varies.	エネルギーの たまで うつ\nいりょくは まちまち
+868	Drops a huge rock mountain\non the foe. Power varies.	いわやまを おとす\nいりょくは まちまち
+877	Drops the temperature with\nZ-power. Power varies.	れいきで こおらせる\nいりょくは まちまち
+880	Toys with the target in a\ncharming space. Power varies.	みりょくの せかいで うつ\nいりょくは まちまち
+882	Pikachu in a cap unleashes\njolt. High critical-hit rate.	ぼうしピカチュウが うつ\nきゅうしょに あたりやすい
+884	Eevee gets energy from its\nfriends. Raises all stats.	なかまの ちからで\nぜんのうりょくが あがる
+892	Kommo-o attacks with full\nforce. Raises all stats.	ジャラランガの ぜんりょく\nぜんのうりょくが あがる
+893	The land spirit Pokémon\ngreatly reduces the foe’s HP.	とちがみの ぜんりょくで\nHPを おおきく へらす
+897	Marshadow punches and\nkicks with full force.	マーシャドーが\nぜんりょくで なぐり ける
+898	Evades attack, but may fail\nif used in succession.	こうげきを ふせぐが\nつづけると しっぱいしがち
+899	Normal dynamax attack.\nLowers foes’ speed.	ダイマックスわざ あいての\nすばやさを さげる
+900	Fighting dynamax attack.\nRaises allies’ attack.	ダイマックスわざ みかたの\nこうげきを あげる
+901	Flying dynamax attack.\nRaises allies’ speed.	ダイマックスわざ みかたの\nすばやさを あげる
+902	Poison dynamax attack.\nRaises allies’ Sp. Atk.	ダイマックスわざ みかたの\nとくこうを あげる
+903	Ground dynamax attack.\nRaises allies’ Sp. Def.	ダイマックスわざ みかたの\nとくぼうを あげる
+905	Bug dynamax attack.\nLowers foes’ Sp. Atk.	ダイマックスわざ あいての\nとくこうを さげる
+906	Ghost dynamax attack.\nLowers foes’ defense.	ダイマックスわざ あいての\nぼうぎょを さげる
+907	Steel dynamax attack.\nRaises allies’ defense.	ダイマックスわざ みかたの\nぼうぎょを あげる
+912	Psychic dynamax attack.\nTurns the terrain weird.	ダイマックスわざ\nサイコフィールドに する
+914	Dragon dynamax attack.\nLowers foes’ attack.	ダイマックスわざ あいての\nこうげきを さげる
+915	Dark dynamax attack.\nLowers foes’ Sp. Def.	ダイマックスわざ あいての\nとくぼうを さげる
+916	Fairy dynamax attack.\nTurns the terrain misty.	ダイマックスわざ\nミストフィールドに する
+922	G-max Meowth attack.\nConfuses opponents.	キョダイニャースの わざ\nあいてを こんらんさせる
+925	G-max Kingler attack.\nHarshly lowers foes’ speed.	キョダイキングラーの わざ\nすばやさ がくっと さげる
+935	G-max Orbeetle attack.\nChanges gravity for 5 turns.	キョダイイオルブ ５ターン\nじゅうりょくを かえる
+939	G-max Appletun attack.\nHeals suffering allies.	キョダイタルップルの わざ\nくるしむ みかたを いやす
+946	G-max Copperajah attack.\nScatters sharp spikes.	キョダイダイオウドウ\nとがった まきびしを まく
+947	G-max Duraludon attack.\nReduces target’s PP.	キョダイジュラルドン\nあいての PPを へらす
+948	G-max Urshifu attack.\nCan ignore max guard.	キョダイウーラオスの わざ\nダイウォールを むしできる
+949	G-max Urshifu attack.\nCan ignore max guard.	キョダイウーラオスの わざ\nダイウォールを むしできる

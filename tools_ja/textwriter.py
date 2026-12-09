@@ -76,7 +76,12 @@ class TextWriter:
         # 付けかえてこわすので外す
         for t in list(self.refs):
             e = d.find(b'\xff', t, t + 4000)
-            if 0 <= t < len(d) - 8 and (0 <= e - t < 2 or (d[t + 3] in (8, 9) and d[t + 7] in (8, 9))):
+            head = d[t:t + 8]
+            body = d[t:e] if e > t else d[t:t + 16]
+            if 0 <= t < len(d) - 8 and (0 <= e - t < 2 or (d[t + 3] in (8, 9) and d[t + 7] in (8, 9))
+                                         or d[t + 3] in (8, 9) and head[:3].count(0) == 0 and d[t + 2] >= 0x40 and d[t + 2] < 0xA0
+                                         or sum(1 for c in head if 0 < c < 0x20) >= 2
+                                         or (len(body) > 4 and body.count(0) * 2 >= len(body))):
                 del self.refs[t]
         # マップのヘッダー（レイアウト・イベント・マップのスクリプト表・つながり）のポインタは文章ではない。
         # 空のスクリプト表（00 が 1 バイト）が「 I caught…」のような空白で始まる文と重なり、付けかえると固まる

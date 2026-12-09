@@ -1,0 +1,325 @@
+3	A better ball with\na higher catch rate\nthan a great ball.	スーパーボールより\nつかまえやすい ボール
+4	The best ball that\ncatches a Pokémon\nwithout fail.	やせいの ポケモンを\nかならず つかまえる ボール
+5	A rare ball made\nin commemoration\nof some event.	ある イベントを きねんして\nつくられた ボール
+17	A ball that works\nbetter on moon\nstone evolvers.	つきのいしで しんかする\nものや あく ゴースト どく
+18	A ball that makes\ncaught Pokémon\nmore friendly.	むし くさに よく\nつかまえると なつきやすい
+19	A ball that works\nbetter on the\nopposite gender.	エスパー フェアリーと\nちがう せいべつに よい
+27	A rare ball crafted\nto commemorate a\nspecial occasion.	ある イベントを きねんして\nつくられた ボール
+32	Fully restores the\nHP and status of a\nPokémon.	HPと じょうたいを すべて\nかいふく する
+41	A bitter powder\nthat heals all\nstatus problems.	とても にがい こな\nじょうたいいじょうを なおす
+42	A very bitter herb\nthat revives a\nfainted Pokémon.	にがい くさ ひんしの\nポケモンを げんきに する
+48	Heals all the\nstatus problems of\none Pokémon.	じょうたいいじょうを すべて\nなおす
+57	A local specialty\nthat heals all\nstatus problems.	じょうたいいじょうを すべて\nなおす
+58	A local specialty\nthat heals all\nstatus problems.	じょうたいいじょうを すべて\nなおす
+59	A local specialty\nthat heals all\nstatus problems.	じょうたいいじょうを すべて\nなおす
+60	A local specialty\nthat heals all\nstatus problems.	じょうたいいじょうを すべて\nなおす
+61	A local specialty\nthat heals all\nstatus problems.	じょうたいいじょうを すべて\nなおす
+62	A local specialty\nthat heals all\nstatus problems.	じょうたいいじょうを すべて\nなおす
+63	A local specialty\nthat heals all\nstatus problems.	じょうたいいじょうを すべて\nなおす
+64	A local specialty\nthat heals all\nstatus problems.	じょうたいいじょうを すべて\nなおす
+66	Raises the base\nattack stat of one\nPokémon.	１ぴきの こうげきの\nきそポイントを あげる
+67	Raises the base\ndefense stat of\none Pokémon.	１ぴきの ぼうぎょの\nきそポイントを あげる
+68	Raises the base\nSp. Atk stat of one\nPokémon.	１ぴきの とくこうの\nきそポイントを あげる
+69	Raises the base\nSp. Def stat of one\nPokémon.	１ぴきの とくぼうの\nきそポイントを あげる
+70	Raises the base\nspeed stat of one\nPokémon.	１ぴきの すばやさの\nきそポイントを あげる
+74	Raises the base\nattack stat of one\nPokémon.	１ぴきの こうげきの\nきそポイントを あげる
+75	Raises the base\ndefense stat of\none Pokémon.	１ぴきの ぼうぎょの\nきそポイントを あげる
+76	Raises the base\nSp. Atk stat of one\nPokémon.	１ぴきの とくこうの\nきそポイントを あげる
+77	Raises the base\nSp. Def stat of one\nPokémon.	１ぴきの とくぼうの\nきそポイントを あげる
+78	Raises the base\nspeed stat of one\nPokémon.	１ぴきの すばやさの\nきそポイントを あげる
+80	Changes a regular\nability to a\nrarer ability.	とくせいを めずらしい\nとくせいに かえる
+81	When smelled, it\nraises attack and\nlowers defense.	こうげきが あがりやすく\nぼうぎょが あがりにくく
+82	When smelled, it\nraises attack and\nlowers Sp. Atk.	こうげきが あがりやすく\nとくこうが あがりにくく
+83	When smelled, it\nraises attack and\nlowers Sp. Def.	こうげきが あがりやすく\nとくぼうが あがりにくく
+84	When smelled, it\nraises attack and\nlowers speed.	こうげきが あがりやすく\nすばやさが あがりにくく
+85	When smelled, it\nraises defense and\nlowers attack.	ぼうぎょが あがりやすく\nこうげきが あがりにくく
+86	When smelled, it\nraises defense and\nlowers Sp. Atk.	ぼうぎょが あがりやすく\nとくこうが あがりにくく
+87	When smelled, it\nraises defense and\nlowers Sp. Def.	ぼうぎょが あがりやすく\nとくぼうが あがりにくく
+88	When smelled, it\nraises defense and\nlowers speed.	ぼうぎょが あがりやすく\nすばやさが あがりにくく
+89	When smelled, it\nraises Sp. Atk and\nlowers attack.	とくこうが あがりやすく\nこうげきが あがりにくく
+90	When smelled, it\nraises Sp. Atk and\nlowers defense.	とくこうが あがりやすく\nぼうぎょが あがりにくく
+91	When smelled, it\nraises Sp. Atk and\nlowers Sp. Def.	とくこうが あがりやすく\nとくぼうが あがりにくく
+92	When smelled, it\nraises Sp. Atk and\nlowers speed.	とくこうが あがりやすく\nすばやさが あがりにくく
+93	When smelled, it\nraises Sp. Def and\nlowers attack.	とくぼうが あがりやすく\nこうげきが あがりにくく
+94	When smelled, it\nraises Sp. Def and\nlowers defense.	とくぼうが あがりやすく\nぼうぎょが あがりにくく
+95	When smelled, it\nraises Sp. Def and\nlowers Sp. Atk.	とくぼうが あがりやすく\nとくこうが あがりにくく
+96	When smelled, it\nraises Sp. Def and\nlowers speed.	とくぼうが あがりやすく\nすばやさが あがりにくく
+97	When smelled, it\nraises speed and\nlowers attack.	すばやさが あがりやすく\nこうげきが あがりにくく
+98	When smelled, it\nraises speed and\nlowers defense.	すばやさが あがりやすく\nぼうぎょが あがりにくく
+99	When smelled, it\nraises speed and\nlowers Sp. Atk.	すばやさが あがりやすく\nとくこうが あがりにくく
+100	When smelled, it\nraises speed and\nlowers Sp. Def.	すばやさが あがりやすく\nとくぼうが あがりにくく
+101	When smelled, it\nmakes a Pokémon’s\nstats grow equally.	すべての のうりょくが\nおなじように のびる
+103	Grants a very small\namount of EXP. to\na single Pokémon.	１ぴきに ほんの すこし\nけいけんちを あたえる
+105	Grants a moderate\namount of EXP. to\na single Pokémon.	１ぴきに そこそこの\nけいけんちを あたえる
+106	Grants a large\namount of EXP. to\na single Pokémon.	１ぴきに たくさんの\nけいけんちを あたえる
+107	Grants a very large\namount of EXP. to\na single Pokémon.	１ぴきに とても たくさんの\nけいけんちを あたえる
+108	Raises the dynamax\nlevel of a single\nPokémon by one.	ダイマックスレベルを ひとつ\nあげる
+112	A glass flute that\nkeeps away wild\nPokémon.	やせいの ポケモンが\nでにくく なる ガラスぶえ
+113	A glass flute that\nlures wild Pokémon.	やせいの ポケモンが\nでやすく なる ガラスぶえ
+114	Repels weak wild\nPokémon for 100\nsteps.	１００ほの あいだ よわい\nやせいの ポケモンが でない
+115	Repels weak wild\nPokémon for 200\nsteps.	２００ほの あいだ よわい\nやせいの ポケモンが でない
+116	Repels weak wild\nPokémon for 250\nsteps.	２５０ほの あいだ よわい\nやせいの ポケモンが でない
+117	Makes Pokémon more\nlikely to appear\nfor 100 steps.	１００ほの あいだ やせいの\nポケモンが でやすく なる
+118	Makes Pokémon more\nlikely to appear\nfor 200 steps.	２００ほの あいだ やせいの\nポケモンが でやすく なる
+119	Makes Pokémon more\nlikely to appear\nfor 250 steps.	２５０ほの あいだ やせいの\nポケモンが でやすく なる
+126	Sharply raises\naccuracy during\none battle.	バトルちゅう めいちゅうを\nぐーんと あげる
+127	Raises the\ncritical-hit ratio\nduring one battle.	バトルちゅう こうげきが\nきゅうしょに あたりやすい
+129	Use to flee from\nany battle with\na wild Pokémon.	やせいの ポケモンから\nかならず にげられる
+130	Use to flee from\nany battle with\na wild Pokémon.	やせいの ポケモンから\nかならず にげられる
+131	Use to flee from\nany battle with\na wild Pokémon.	やせいの ポケモンから\nかならず にげられる
+132	Mushrooms that\nraise all stats\nduring one battle.	すべての のうりょくを\n１だんかい あげる
+197	Rare ore that\ncan be obtained on\nthe isle of armor.	ヨロイじまで みつかる\nめずらしい こうせき
+198	Mysterious ore\nobtained in\nthe max lair.	ダイマックスアドベンチャーで\nみつかる ふしぎな こうせき
+233	A cloth imbued with\nenergy loved by\na certain Pokémon.	れいかいの ちからが やどる\nぬの ある ポケモンが すき
+236	A sachet with\nperfumes loved by\na certain Pokémon.	ある ポケモンが すきな\nかおりの においぶくろ
+267	Changes techno\nblast to a\nwater-type move.	テクノバスターが\nみずタイプに なる
+268	Changes techno\nblast to an\nelectric move.	テクノバスターが\nでんきタイプに なる
+269	Changes techno\nblast to a\nfire-type move.	テクノバスターが\nほのおタイプに なる
+270	Changes techno\nblast to an\nice-type move.	テクノバスターが\nこおりタイプに なる
+271	Contains fire-\ntype data. Changes\nSilvally’s type.	シルヴァディの タイプを\nほのおに かえる ディスク
+272	Contains water-\ntype data. Changes\nSilvally’s type.	シルヴァディの タイプを\nみずに かえる ディスク
+273	Contains electric-\ntype data. Changes\nSilvally’s type.	シルヴァディの タイプを\nでんきに かえる ディスク
+274	Contains grass-\ntype data. Changes\nSilvally’s type.	シルヴァディの タイプを\nくさに かえる ディスク
+275	Contains ice-\ntype data. Changes\nSilvally’s type.	シルヴァディの タイプを\nこおりに かえる ディスク
+276	Contains fighting-\ntype data. Changes\nSilvally’s type.	シルヴァディの タイプを\nかくとうに かえる ディスク
+277	Contains poison-\ntype data. Changes\nSilvally’s type.	シルヴァディの タイプを\nどくに かえる ディスク
+278	Contains ground-\ntype data. Changes\nSilvally’s type.	シルヴァディの タイプを\nじめんに かえる ディスク
+279	Contains flying-\ntype data. Changes\nSilvally’s type.	シルヴァディの タイプを\nひこうに かえる ディスク
+280	Contains psychic-\ntype data. Changes\nSilvally’s type.	シルヴァディの タイプを\nエスパーに かえる ディスク
+281	Contains bug-\ntype data. Changes\nSilvally’s type.	シルヴァディの タイプを\nむしに かえる ディスク
+282	Contains rock-\ntype data. Changes\nSilvally’s type.	シルヴァディの タイプを\nいわに かえる ディスク
+283	Contains ghost-\ntype data. Changes\nSilvally’s type.	シルヴァディの タイプを\nゴーストに かえる ディスク
+284	Contains dragon-\ntype data. Changes\nSilvally’s type.	シルヴァディの タイプを\nドラゴンに かえる ディスク
+285	Contains dark-\ntype data. Changes\nSilvally’s type.	シルヴァディの タイプを\nあくに かえる ディスク
+286	Contains steel-\ntype data. Changes\nSilvally’s type.	シルヴァディの タイプを\nはがねに かえる ディスク
+287	Contains fairy-\ntype data. Changes\nSilvally’s type.	シルヴァディの タイプを\nフェアリーに かえる
+288	A hero used this\nsword to halt a\nterrible disaster.	えいゆうが わざわいを\nしずめた さびた けん
+289	A hero used this\nshield to halt a\nterrible disaster.	えいゆうが わざわいを\nしずめた さびた たて
+292	This stone enables\nVenusaur to mega\nevolve in battle.	フシギバナを バトルちゅうに\nメガシンカ させる いし
+295	This stone enables\nBlastoise to mega\nevolve in battle.	カメックスを バトルちゅうに\nメガシンカ させる いし
+296	This stone enables\nBeedrill to mega\nevolve in battle.	スピアーを バトルちゅうに\nメガシンカ させる いし
+297	This stone enables\nPidgeot to mega\nevolve in battle.	ピジョットを バトルちゅうに\nメガシンカ させる いし
+298	This stone enables\nAlakazam to mega\nevolve in battle.	フーディンを バトルちゅうに\nメガシンカ させる いし
+299	This stone enables\nSlowbro to mega\nevolve in battle.	ヤドランを バトルちゅうに\nメガシンカ させる いし
+300	This stone enables\nGengar to mega\nevolve in battle.	ゲンガーを バトルちゅうに\nメガシンカ させる いし
+301	This stone enables\nKangaskhan to mega\nevolve in battle.	ガルーラを バトルちゅうに\nメガシンカ させる いし
+302	This stone enables\nPinsir to mega\nevolve in battle.	カイロスを バトルちゅうに\nメガシンカ させる いし
+303	This stone enables\nGyarados to mega\nevolve in battle.	ギャラドスを バトルちゅうに\nメガシンカ させる いし
+304	This stone enables\nAerodactyl to mega\nevolve in battle.	プテラを バトルちゅうに\nメガシンカ させる いし
+307	This stone enables\nAmpharos to mega\nevolve in battle.	デンリュウを バトルちゅうに\nメガシンカ させる いし
+308	This stone enables\nSteelix to mega\nevolve in battle.	ハガネールを バトルちゅうに\nメガシンカ させる いし
+309	This stone enables\nScizor to mega\nevolve in battle.	ハッサムを バトルちゅうに\nメガシンカ させる いし
+310	This stone enables\nHeracross to mega\nevolve in battle.	ヘラクロスを バトルちゅうに\nメガシンカ させる いし
+311	This stone enables\nHoundoom to mega\nevolve in battle.	ヘルガーを バトルちゅうに\nメガシンカ させる いし
+312	This stone enables\nTyranitar to mega\nevolve in battle.	バンギラスを バトルちゅうに\nメガシンカ させる いし
+313	This stone enables\nSceptile to mega\nevolve in battle.	ジュカインを バトルちゅうに\nメガシンカ させる いし
+314	This stone enables\nBlaziken to mega\nevolve in battle.	バシャーモを バトルちゅうに\nメガシンカ させる いし
+315	This stone enables\nSwampert to mega\nevolve in battle.	ラグラージを バトルちゅうに\nメガシンカ させる いし
+316	This stone enables\nGardevoir to mega\nevolve in battle.	サーナイトを バトルちゅうに\nメガシンカ させる いし
+317	This stone enables\nSableye to mega\nevolve in battle.	ヤミラミを バトルちゅうに\nメガシンカ させる いし
+318	This stone enables\nMawile to mega\nevolve in battle.	クチートを バトルちゅうに\nメガシンカ させる いし
+319	This stone enables\nAggron to mega\nevolve in battle.	ボスゴドラを バトルちゅうに\nメガシンカ させる いし
+320	This stone enables\nMedicham to mega\nevolve in battle.	チャーレムを バトルちゅうに\nメガシンカ させる いし
+321	This stone enables\nManectric to mega\nevolve in battle.	ライボルトを バトルちゅうに\nメガシンカ させる いし
+322	This stone enables\nSharpedo to mega\nevolve in battle.	サメハダーを バトルちゅうに\nメガシンカ させる いし
+323	This stone enables\nCamerupt to mega\nevolve in battle.	バクーダを バトルちゅうに\nメガシンカ させる いし
+324	This stone enables\nAltaria to mega\nevolve in battle.	チルタリスを バトルちゅうに\nメガシンカ させる いし
+325	This stone enables\nBanette to mega\nevolve in battle.	ジュペッタを バトルちゅうに\nメガシンカ させる いし
+327	This stone enables\nGlalie to mega\nevolve in battle.	オニゴーリを バトルちゅうに\nメガシンカ させる いし
+328	This stone enables\nSalamence to mega\nevolve in battle.	ボーマンダを バトルちゅうに\nメガシンカ させる いし
+329	This stone enables\nMetagross to mega\nevolve in battle.	メタグロスを バトルちゅうに\nメガシンカ させる いし
+330	This stone enables\nLatias to mega\nevolve in battle.	ラティアスを バトルちゅうに\nメガシンカ させる いし
+331	This stone enables\nLatios to mega\nevolve in battle.	ラティオスを バトルちゅうに\nメガシンカ させる いし
+332	This stone enables\nLopunny to mega\nevolve in battle.	ミミロップを バトルちゅうに\nメガシンカ させる いし
+335	This stone enables\nAbomasnow to mega\nevolve in battle.	ユキノオーを バトルちゅうに\nメガシンカ させる いし
+336	This stone enables\nGallade to mega\nevolve in battle.	エルレイドを バトルちゅうに\nメガシンカ させる いし
+337	This stone enables\nAudino to mega\nevolve in battle.	タブンネを バトルちゅうに\nメガシンカ させる いし
+338	This stone enables\nDiancie to mega\nevolve in battle.	ディアンシーを バトルで\nメガシンカ させる いし
+381	Upgrade Primarina’s\nsparkling aria\nto a Z-move.	うたかたのアリアを\nアシレーヌの Zワザに する
+382	Upgrade Lycanroc’s\nstone edge\nto a Z-move.	ストーンエッジを\nルガルガンの Zワザに する
+384	Upgrades Kommo-o’s\nclanging scales\nto a Z-move.	ジャラランガの\nスケイルノイズを Zワザに
+386	Upgrade Solgaleo’s\nsunsteel strike\nto a Z-move.	メテオドライブを\nソルガレオの Zワザに する
+388	Upgrade Marshadow\nspectral thief\nto a Z-move.	マーシャドーの\nシャドースチールを Zワザに
+389	Upgrades alolan\nRaichu thunderbolt\nto a Z-move.	アローラライチュウの\n１０まんボルトを Zワザに
+390	Upgrade Pikachu in\na cap’s thunderbolt\nto a Z-move.	ぼうしピカチュウの\n１０まんボルトを Zワザに
+392	A held item that\nboosts the Atk and\nSp. Atk of Pikachu.	ピカチュウの こうげきと\nとくこうが あがる もちもの
+400	Boosts Latios or\nLatias’ psychic- &\ndragon-type moves.	ラティオス ラティアスの\nエスパー ドラゴンが つよく
+401	Boosts Dialga’s\ndragon- and steel-\ntype moves.	ディアルガの ドラゴンと\nはがねわざが つよく なる
+403	Boosts Giratina’s\ndragon- and ghost-\ntype moves.	ギラティナの ドラゴンと\nゴーストわざが つよく なる
+448	Extends harsh\nsunlight when the\nholder summons it.	もちぬしの にほんばれの\nじかんが のびる
+449	Extends a\nsandstorm when the\nholder summons it.	もちぬしの すなあらしの\nじかんが のびる
+451	Raises defense on\nelectric terrain,\nbut only once.	エレキフィールドで\nぼうぎょが １かい あがる
+452	Raises Sp. Def on\npsychic terrain,\nbut only once.	サイコフィールドで\nとくぼうが １かい あがる
+453	Raises Sp. Def on\nMisty terrain,\nbut only once.	ミストフィールドで\nとくぼうが １かい あがる
+454	Raises defense on\ngrassy terrain,\nbut only once.	グラスフィールドで\nぼうぎょが １かい あがる
+459	A held item that\ncasts a glare to\nreduce accuracy.	ひかりで めくらまし して\nめいちゅうを さげる
+463	A held item that\ncalms spirits and\nfosters friendship.	こころを おちつかせ\nなかよく なりやすく する
+465	A held item that\nmay cause flinching\nwhen the foe is hit.	こうげきすると あいてが\nひるむ ことが ある
+468	A held item that\nassures fleeing\nfrom wild Pokémon.	やせいの ポケモンから\nかならず にげられる
+479	Boosts moves, but\ncuts HP when the\nholder lands hits.	いりょくが あがるが\nうつたびに HPが へる
+481	If the holder has\nfull HP, it endures\none KO with 1 HP.	まんたんなら いちげきで\nたおされず HP１で のこる
+484	Cuts speed and\nmakes ground moves\nhit the holder.	すばやさが さがり\nじめんわざが あたる
+486	If the holder falls\nin love, the foe\ndoes too.	メロメロに なると あいても\nメロメロに なる
+489	Damages the holder\neach turn. Latches\non from contact.	まいターン ダメージ ふれた\nあいてに くっつく
+493	A held item that\nmay cause flinching\nwhen the foe is hit.	こうげきすると あいてが\nひるむ ことが ある
+494	Ups the defensive\nstats of Pokémon\nthat can evolve.	しんか できる ポケモンの\nぼうぎょ とくぼうを あげる
+499	Moves that have no\neffect due to type\nwill hit the holder.	こうかの ない わざも\nもちぬしには あたる
+502	If hit super\neffectively, ups\noffenses sharply.	ばつぐんを うけると\nこうげき とくこうが あがる
+522	A held item that\nheals any status\nproblem in battle.	バトルちゅう\nじょうたいいじょうを なおす
+532	{POKEBLOCK} ingredient.\nPlant in loamy soil\nto grow wepear.	ポロックの ざいりょう\nうえると セシナが そだつ
+535	Makes a Pokémon\nfriendly but lowers\nbase attack.	なつくが こうげきの\nきそポイントが さがる
+536	Makes a Pokémon\nfriendly but lowers\nbase defense.	なつくが ぼうぎょの\nきそポイントが さがる
+537	Makes a Pokémon\nfriendly but lowers\nbase Sp. Atk.	なつくが とくこうの\nきそポイントが さがる
+538	Makes a Pokémon\nfriendly but lowers\nbase Sp. Def.	なつくが とくぼうの\nきそポイントが さがる
+539	Makes a Pokémon\nfriendly but lowers\nbase speed.	なつくが すばやさの\nきそポイントが さがる
+541	{POKEBLOCK} ingredient.\nPlant in loamy soil\nto grow magost.	ポロックの ざいりょう\nうえると ゴスが そだつ
+542	{POKEBLOCK} ingredient.\nPlant in loamy soil\nto grow rabuta.	ポロックの ざいりょう\nうえると ラブタが そだつ
+544	{POKEBLOCK} ingredient.\nPlant in loamy soil\nto grow spelon.	ポロックの ざいりょう\nうえると ノワキが そだつ
+545	{POKEBLOCK} ingredient.\nPlant in loamy soil\nto grow pamtre.	ポロックの ざいりょう\nうえると シーヤが そだつ
+546	{POKEBLOCK} ingredient.\nPlant in loamy soil\nto grow watmel.	ポロックの ざいりょう\nうえると カイスが そだつ
+573	A held item that\nsharply raises a\nstat in a pinch.	どれかの のうりょくが\nピンチで ぐーんと あがる
+577	If hit by a physical\nmove, the foe will\nalso take damage.	ぶつりわざを うけると\nあいても ダメージを うける
+578	If hit by a special\nmove, the foe will\nalso take damage.	とくしゅわざを うけると\nあいても ダメージを うける
+581	{POKEBLOCK} ingredient.\nPlant in loamy soil\nto grow a mystery.	ポロックの ざいりょう\nうえると ナゾのみが そだつ
+582	Powerful, but fails\nif the user is\nhit by the foe.	つよいが あいてに こうげき\nされると ひるんで しまう
+584	Generates an\nultrasonic wave\nthat may confuse.	ちょうおんぱで あいてが\nこんらんする ことが ある
+585	Raises Sp. Atk and\nSp. Def by focusing\nthe mind.	こころを しずめて とくこう\nとくぼうを あげる
+586	A roar that makes\nthe foe switch or\nends the battle.	ほえごえで あいてを にがし\nバトルを おえる
+589	Bulks up the body\nto raise both\nattack & defense.	きんにくを ふくらませ\nこうげき ぼうぎょを あげる
+593	The foe can only\nuse attack moves\nfor 3 turns.	あいては ３ターンの あいだ\nこうげきわざしか だせない
+598	Negates all damage,\nbut may fail if used\nin succession.	ダメージを ふせぐ つづけて\nつかうと しっぱい しやすい
+603	Absorbs sunlight in\nthe 1st turn, then\nattacks next turn.	ひかりを あつめて\n２ターンめに こうげき
+604	Slams the foe with\na hard tail. It may\nlower defense.	かたい しっぽで うち\nぼうぎょを さげる ことも
+611	Hurls a dark lump\nat the foe. It may\nlower Sp. Def.	くろい かたまりを なげる\nとくぼうを さげる ことも
+612	Destroys barriers\nlike light screen\nand causes damage.	ひかりの かべを こわして\nダメージを あたえる
+627	While attacking,\nit steals the\nfoe’s held item.	こうげき しながら あいての\nもちものを うばう
+633	Slams the foe with\nthe whole body. May\nparalyze.	ぜんしんで のしかかる\nまひさせる ことも
+634	Makes a decoy with\nsome of the user’s\nHP to take hits.	じぶんの HPを けずって\nみがわりを つくりだす
+651	Confuses the foe but\nsharply raises its\nAttack.	あいてを こんらん させるが\nこうげきを ぐーんと あげる
+658	Bites with flame-\ncloaked fangs. May\nburn or flinch.	ほのおの キバで かむ\nやけど か ひるみが ある
+659	Bites with cold-\ncloaked fangs. May\nfreeze or flinch.	つめたい キバで かむ\nこおり か ひるみが ある
+660	Bites with charged\nfangs. May paralyze\nor flinch.	でんきの キバで かむ\nまひか ひるみが ある
+664	Fires an electric\nbeam. May raise the\nuser’s Sp. Atk.	でんきの ビームを うつ\nとくこうが あがる ことも
+666	Blows cold breath.\nAlways a critical\nhit.	つめたい いきは かならず\nきゅうしょに あたる
+667	Hurls an electric\norb. Hits harder if\nthe user is faster.	でんきの たまを なげる\nじぶんが はやいほど つよい
+669	A focused headbutt.\nMay make the foe\nflinch.	きあいを こめた ずつき\nひるませる ことが ある
+670	Crunches the foe.\nMay lower its\nDefense.	かみくだいて こうげき\nぼうぎょを さげる ことも
+673	A strange beam that\nmay confuse the\nfoe.	ふしぎな こうせんで\nこんらん させる ことも
+674	Stomps the ground to\nhit all and lower\nSpeed.	じめんを ふみならして\nまわりの すばやさを さげる
+675	Slashes with blades\nof air. May make the\nfoe flinch.	くうきの やいばで きる\nひるませる ことが ある
+676	Restores half the\nuser’s HP. Loses\nFlying that turn.	HPを はんぶん かいふく\nひこうタイプが きえる
+677	A whirlwind that\ndoubles the party’s\nSpeed for 4 turns.	つむじかぜで ４ターン\nみかたの すばやさが ２ばい
+680	Hits harder if the\nfoe has a status\nproblem.	じょうたいいじょうの\nあいてには いりょく ２ばい
+690	Increases the\nchance of finding\nPokémon eggs.	そだてやで タマゴが\nみつかりやすく なる
+693	Increases the\nEXP. points that\nPokémon can get.	もらえる けいけんちが\nふえる おまもり
+703	Enables Pokémon\nwith mega stones\nto mega evolve.	メガストーンを もった\nポケモンを メガシンカさせる
+706	A folding bicycle\nthat is faster than\nthe running shoes.	ランニングシューズより\nはやい じてんしゃ
+708	A folding bicycle\ncapable of jumps\nand wheelies.	ジャンプ ウイリーが できる\nおりたたみ じてんしゃ
+714	A rechargeable unit\nthat flags battle-\nready trainers.	じゅうでんしきの そうち\nさいせんの あいてが わかる
+722	A case for holding\n{POKEBLOCK}s made with\na berry blender.	きのみブレンダーで つくった\nポロックを いれる ケース
+746	A parcel for Prof.\nOak from a Pokémon\nmart’s clerk.	ショップの てんいんから\nオーキドはかせへの にもつ
+749	Gold dentures lost\nby the safari\nzone’s warden.	サファリの えんちょうが\nなくした きんの いれば
+755	An aromatic tea\nprepared by an old\nlady in Celadon.	タマムシの おばあさんの\nかおりの よい おちゃ
+762	The holder’s\nmultistrike moves\nhit more times.	おおきい めが でる\nれんぞくわざが よく あたる
+798	Sharply raises\nattack, but causes\nlasting confusion.	こうげきが ぐーんと あがり\nこんらん しつづける
+807	Raises the base\nattack stat of one\nPokémon.	１ぴきの こうげきの\nきそポイントを あげる
+808	Raises the base\ndefense stat of\none Pokémon.	１ぴきの ぼうぎょの\nきそポイントを あげる
+809	Raises the base\nSp. Atk stat of one\nPokémon.	１ぴきの とくこうの\nきそポイントを あげる
+810	Raises the base\nSp. Def stat of one\nPokémon.	１ぴきの とくぼうの\nきそポイントを あげる
+811	Raises the base\nspeed stat of one\nPokémon.	１ぴきの すばやさの\nきそポイントを あげる
+816	A local specialty\nthat heals all\nstatus problems.	じょうたいいじょうを すべて\nなおす
+820	Sharply raises\nevasiveness\nduring one battle.	バトルちゅう かいひりつが\nぐーんと あがる
+822	Sharply raises\noffensive stats\nduring one battle.	バトルちゅう こうげきと\nとくこうを ぐーんと あげる
+823	Sharply raises\noffense & defense\nduring one battle.	バトルちゅう こうげきと\nぼうぎょを ぐーんと あげる
+829	This stone enables\nClefable to mega\nevolve in battle.	ピクシーを バトルちゅうに\nメガシンカ させる いし
+830	This stone enables\nVictreebel to mega\nevolve in battle.	ウツボットを バトルちゅうに\nメガシンカ させる いし
+831	This stone enables\nStarmie to mega\nevolve in battle.	スターミーを バトルちゅうに\nメガシンカ させる いし
+832	This stone enables\nDragonite to mega\nevolve in battle.	カイリューを バトルちゅうに\nメガシンカ させる いし
+833	This stone enables\nMeganium to mega\nevolve in battle.	メガニウムを バトルちゅうに\nメガシンカ させる いし
+834	This stone enables\nFeraligatr to mega\nevolve in battle.	オーダイルを バトルちゅうに\nメガシンカ させる いし
+835	This stone enables\nSkarmory to mega\nevolve in battle.	エアームドを バトルちゅうに\nメガシンカ させる いし
+836	This stone enables\nFroslass to mega\nevolve in battle.	ユキメノコを バトルちゅうに\nメガシンカ させる いし
+837	This stone enables\nEmboar to mega\nevolve in battle.	エンブオーを バトルちゅうに\nメガシンカ させる いし
+838	This stone enables\nExcadrill to mega\nevolve in battle.	ドリュウズを バトルちゅうに\nメガシンカ させる いし
+839	This stone enables\nScolipede to mega\nevolve in battle.	ペンドラーを バトルちゅうに\nメガシンカ させる いし
+840	This stone enables\nScrafty to mega\nevolve in battle.	ズルズキンを バトルちゅうに\nメガシンカ させる いし
+841	This stone enables\nEelektross to mega\nevolve in battle.	シビルドンを バトルちゅうに\nメガシンカ させる いし
+842	This stone enables\nChandelure to mega\nevolve in battle.	シャンデラを バトルちゅうに\nメガシンカ させる いし
+843	This stone enables\nChesnaught to mega\nevolve in battle.	ブリガロンを バトルちゅうに\nメガシンカ させる いし
+844	This stone enables\nDelphox to mega\nevolve in battle.	マフォクシーを バトルで\nメガシンカ させる いし
+845	This stone enables\nGreninja to mega\nevolve in battle.	ゲッコウガを バトルちゅうに\nメガシンカ させる いし
+846	This stone enables\nPyroar to mega\nevolve in battle.	カエンジシを バトルちゅうに\nメガシンカ させる いし
+847	This stone enables\nFloette to mega\nevolve in battle.	フラエッテを バトルちゅうに\nメガシンカ させる いし
+848	This stone enables\nMalamar to mega\nevolve in battle.	カラマネロを バトルちゅうに\nメガシンカ させる いし
+849	This stone enables\nBarbaracle to mega\nevolve in battle.	ガメノデスを バトルちゅうに\nメガシンカ させる いし
+850	This stone enables\nDragalge to mega\nevolve in battle.	ドラミドロを バトルちゅうに\nメガシンカ させる いし
+851	This stone enables\nHawlucha to mega\nevolve in battle.	ルチャブルを バトルちゅうに\nメガシンカ させる いし
+852	This stone enables\nZygarde to mega\nevolve in battle.	ジガルデを バトルちゅうに\nメガシンカ させる いし
+853	This stone enables\nDrampa to mega\nevolve in battle.	ジジーロンを バトルちゅうに\nメガシンカ させる いし
+854	This stone enables\nFalinks to mega\nevolve in battle.	タイレーツを バトルちゅうに\nメガシンカ させる いし
+855	This stone enables\nHeatran to mega\nevolve in battle.	ヒードランを バトルちゅうに\nメガシンカ させる いし
+856	This stone enables\nDarkrai to mega\nevolve in battle.	ダークライを バトルちゅうに\nメガシンカ させる いし
+857	This stone enables\nZeraora to mega\nevolve in battle.	ゼラオラを バトルちゅうに\nメガシンカ させる いし
+860	This stone enables\nChimecho to mega\nevolve in battle.	チリーンを バトルちゅうに\nメガシンカ させる いし
+862	This stone enables\nStaraptor to mega\nevolve in battle.	ムクホークを バトルちゅうに\nメガシンカ させる いし
+865	This stone enables\nGolurk to mega\nevolve in battle.	ゴルーグを バトルちゅうに\nメガシンカ させる いし
+866	This stone enables\nMeowstic to mega\nevolve in battle.	ニャオニクスを バトルで\nメガシンカ させる いし
+868	This stone enables\nGolisopod to mega\nevolve in battle.	グソクムシャを バトルで\nメガシンカ させる いし
+869	This stone enables\nMagearna to mega\nevolve in battle.	マギアナを バトルちゅうに\nメガシンカ させる いし
+870	This stone enables\nScovillain to mega\nevolve in battle.	スコヴィランを バトルで\nメガシンカ させる いし
+871	This stone enables\nBaxcalibur to mega\nevolve in battle.	セグレイブを バトルちゅうに\nメガシンカ させる いし
+872	This stone enables\nTatsugiri to mega\nevolve in battle.	シャリタツを バトルちゅうに\nメガシンカ させる いし
+873	This stone enables\nGlimmora to mega\nevolve in battle.	キラフロルを バトルちゅうに\nメガシンカ させる いし
+876	A pager that calls\na party Pokémon to\nlet you ride on it.	てもちの ポケモンを よんで\nのせてもらう ポケベル
+877	An old lantern. Caves are always\nlit now, so it is no longer needed.	ふるい ランタン どうくつが\nあかるいので もう いらない
+882	A punch that heals\nthe user by half the\ndamage dealt.	ダメージの はんぶん HPを\nかいふくする パンチ
+886	Shoots boiling\nwater. May burn the\nfoe.	ねっとうを あびせる\nやけどに させる ことも
+887	Draws power from\nnature. May lower\nSp. Def.	しぜんの ちからを ひきだす\nとくぼうを さげる ことも
+888	A psychic wave that\nhits the foe’s\nDefense.	ねんぱで あいての\nぼうぎょに ダメージ
+891	Blows away hazards\nand lowers the foe’s\nevasiveness.	しょうがいぶつを ふきとばし\nかいひりつも さげる
+893	A blinding steel\nbeam. May lower the\nfoe’s Sp. Def.	はがねの ひかりを はなつ\nとくぼうを さげる ことも
+895	Erupts the ground.\nMay lower the foe’s\nSp. Def.	だいちを ふきあげる\nとくぼうを さげる ことも
+896	Plays rough with the\nfoe. May lower its\nAttack.	じゃれついて こうげき\nこうげきを さげる ことも
+901	Uses the foe’s own\nAttack stat to hit\nit.	あいての こうげきりょくを\nつかって こうげきする
+902	Breathes a special\nfire that lowers the\nfoe’s Sp. Atk.	ふしぎな ほのおを ふきかけ\nあいての とくこうを さげる
+903	A scorching wind\nthat may burn the\nfoes.	やけつく かぜで こうげき\nやけどを おわせる ことも
+906	A mighty blow that\nlowers the user’s\nAtk and Def.	つよい いちげき じぶんの\nこうげき ぼうぎょが さがる
+907	Blasts the foe with\na huge volume of\nwater.	たいりょうの みずを\nいきおいよく ふきつける
+909	A wave of sludge\nthat may poison all\nnear.	ヘドロの なみで まわりを\nおそう どくに する ことも
+910	A damaging buzz.\nMay lower Sp. Def.	ダメージを あたえる はおと\nとくぼうを さげる ことも
+911	Borrows the moon’s\npower. May lower\nSp. Atk.	つきの ちからで こうげき\nとくこうを さげる ことも
+913	Muddy water that\nhits all foes. May\nlower accuracy.	どろみずで こうげき\nめいちゅうを さげる ことも
+915	Sets floating rocks\nthat hurt foes when\nthey switch in.	うかぶ いわを しかけ\nでてきた あいてに ダメージ
+916	Scatters spikes that\nhurt foes when they\nswitch in.	まきびしを まいて でてきた\nあいてに ダメージ
+919	A fierce all-out\nattack. Lowers the\nuser’s defenses.	ぜんりょくで こうげき\nぼうぎょ とくぼうが さがる
+921	A kiss that heals\nthe user by most of\nthe damage.	キスで ダメージの おおくを\nすいとって かいふく
+923	Slams with water.\nMay lower Defense.	みずで たたきつける\nぼうぎょを さげる ことも
+931	Wraps the foe in a\nfierce wind. May\nconfuse.	はげしい かぜで つつむ\nこんらん させる ことも
+932	Calls down comets.\nSharply lowers the\nuser’s Sp. Atk.	りゅうせいを おとす\nとくこうが がくっと さがる
+933	Rampages for 2-3\nturns, then confuses\nthe user.	２ー３ターン あばれたあと\nじぶんが こんらんする
+935	Cloaks in flame to\ncharge. May burn.\nHurts the user.	ほのおを まとって とっしん\nじぶんも ダメージを うける
+937	Slams with a rugged\nbody. Hurts the\nuser.	かたい からだで ぶつかる\nじぶんも ダメージを うける
+938	Whips up leaves.\nSharply lowers the\nuser’s Sp. Atk.	はっぱを まきおこす\nとくこうが がくっと さがる
+940	Hits with the foe’s\nown item. Fails if\nit has none.	あいての もちもので うつ\nもちものが ないと しっぱい
+944	Fires three beams.\nMay burn, freeze or\nparalyze.	３つの ビームを うつ\nやけど こおり まひが ある
+947	Weakens damage for\nfive turns. Only in\nhail or snow.	５ターン ダメージを へらす\nあられか ゆきの ときのみ
+949	Intensifies gravity\nand grounds airborne\nfoes.	じゅうりょくを つよめ\nとんでいる あいてを おとす
+952	Eats the dream of a\nsleeping foe to\nheal.	ねむっている あいての\nゆめを たべて かいふくする
+955	Swaps out and passes\nstat changes to the\nnext ally.	ひかえと いれかわり\nのうりょくへんかを ひきつぐ
+958	A device for tuning\nyour Pokémon’s\nstats and traits.	ポケモンの のうりょくや\nとくせいを ちょうせい する
+960	Hearty camp curry.\nSets Ability to Clear\nBody for a day.	１にち とくせいが\nクリアボディに なる
+961	Rich golden curry.\nSets Ability to Good\nas Gold for a day.	１にち とくせいが\nおうごんのからだに なる
+965	Inflicts severe\ndamage, but makes\nthe user faint.	おおきな ダメージを あたえ\nじぶんは ひんしに なる
+969	Sweet honey curry.\nSets Ability to Serene\nGrace for a day.	１にち とくせいが\nてんのめぐみに なる
+971	Spicy camp curry.\nSets Ability to Super\nLuck for a day.	１にち とくせいが\nきょううんに なる
+972	Creamy coconut curry.\nSets Ability to Shell\nArmor for a day.	１にち とくせいが\nシェルアーマーに なる
+973	Fruity apple curry.\nSets Ability to Natural\nCure for a day.	１にち とくせいが\nしぜんかいふくに なる
+974	Savory bone curry.\nSets Ability to Rock\nHead for a day.	１にち とくせいが\nいしあたまに なる
+975	Smoked-tail curry.\nSets Ability to\nRegenerator for a day.	１にち とくせいが\nさいせいりょくに なる
+977	Finely seasoned curry.\nSets Ability to Wonder\nGuard for a day.	１にち とくせいが\nふしぎなまもりに なる
+978	Thick, creamy milk.\nGreat for making\nCoconut Curry at camp.	こくの ある ミルク\nココナッツカレーに ぴったり
+979	A crisp, juicy apple.\nGreat for making\nApple Curry at camp.	みずみずしい りんご\nりんごカレーに ぴったり
+980	Savory soup bones.\nGreat for making\nBone Curry at camp.	だしが でる スープの ほね\nホネカレーに ぴったり
+981	A savory smoked tail.\nGreat for Smoked-Tail\nCurry at a campfire.	いぶした しっぽ キャンプで\nいぶしシッポカレーが できる
+982	Soft, sliced bread.\nGreat for making\nToast Curry at camp.	やわらかい パン キャンプで\nカレーづくりに ぴったり
+983	Foresees an attack\nthat hits the foe\ntwo turns later.	２ターン あとに あたる\nこうげきを よちする
