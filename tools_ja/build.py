@@ -715,8 +715,8 @@ INPLACE = [
     (0xC2C6AC, 'What will\\n{FD 23} do?', '{FD 23}は\\nどうする？'),   # サファリの たたかい
     (0xBE18AE, '  What will the\\nold man do?', 'おじいさんは\\nどうする？'),
     (0xF5A44C, 'League champion!\\nCongratulations!', 'リーグ チャンピオン！\\nおめでとう！'),   # でんどういり の画面
-    (0xF5A46F, ' Welcome to Hall of Fame!', 'ようこそ でんどういりへ！'),
-    (0xF5A48A, '  Pokémon Journey - v1.0', 'ポケモン ジャーニー v1.0'),
+    (0xF5A46F, ' Welcome to Hall of Fame!', '  ようこそ でんどういりへ！'),   # 頭の字が まどの左で切れるので空白を足す
+    (0xF5A48A, '  Pokémon Journey - v1.0', '   ポケモン ジャーニー v1.0'),
     (0xCDD7F8, '\\n\\n\\nAkira kinashi\\n\\n\\n', '\\n\\n\\nキナシ アキラ\\n\\n\\n'),   # スタッフロール
     (0x10768A8, 'Ability', 'とくせい'),      # てもちの画面の見出し
     (0x1076AA0, 'Ability', 'とくせい'),
@@ -1181,6 +1181,8 @@ def main():
     # わざの画面の こうかの しるし（◎○△×）・トレーナーのポケモンの性格値を英語版と同じに
     import battle_fixes
     print('たたかいの直し %s' % (battle_fixes.patch(r, enc, alloc_raw, tw),))
+    import dex_fixes
+    print('ずかん・トロフィー・M-INFO などの表示の直し %d' % dex_fixes.patch(r, enc, alloc_raw, tw))
     open(OUT, 'wb').write(r.d)
     print('できた: work/journey_jp.gba  CRC32 %08X  プログラム %X まで' % (zlib.crc32(r.d), r.code))
 
