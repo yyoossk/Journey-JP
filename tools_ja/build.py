@@ -718,6 +718,7 @@ INPLACE = [
     (0xF5A46F, ' Welcome to Hall of Fame!', '  ようこそ でんどういりへ！'),   # 頭の字が まどの左で切れるので空白を足す
     (0xF5A48A, '  Pokémon Journey - v1.0', '   ポケモン ジャーニー v1.0'),
     (0xCDD7F8, '\\n\\n\\nAkira kinashi\\n\\n\\n', '\\n\\n\\nキナシ アキラ\\n\\n\\n'),   # スタッフロール
+    (0xC2C65B, 'Yes\\nno', 'はい\\nいいえ'),   # しょうぶを やめるときの えらぶ所
     (0x10768A8, 'Ability', 'とくせい'),      # てもちの画面の見出し
     (0x1076AA0, 'Ability', 'とくせい'),
     (0x10819A8, 'Relearn', 'おぼえる'),      # 能力の画面の下の帯（5 字だと A ボタンの絵に重なる）（構造体の中にあり、ポインタで指されていない）
@@ -1187,6 +1188,8 @@ def main():
     print('能力の画面・ボックス・トレーナーカード・でんどういり の直し %d' % summary_fixes.patch(r, enc, alloc_raw, tw))
     import form_fixes
     print('ずかんの すがた・コンテストわざの見出しの直し %d' % form_fixes.patch(r, enc, alloc_raw, tw))
+    import summary_fixes2
+    print('能力の画面の Exp.・Sheen・コンテストの部門・コンテストわざの説明の直し %d' % summary_fixes2.patch(r, enc, alloc_raw, tw))
     open(OUT, 'wb').write(r.d)
     print('できた: work/journey_jp.gba  CRC32 %08X  プログラム %X まで' % (zlib.crc32(r.d), r.code))
 

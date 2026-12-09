@@ -10,8 +10,8 @@ from lz77 import compress
 from asm import assemble
 
 FONT = 0x10BEC34          # 日本語の小さいフォント（8x16、2bpp、1 行 16 字で 上 0x100・下 0x100）
-TILE0 = 0x180             # 新しい字の絵の番号（VRAM 0x0600B000）
-VRAM = 0x0600B000
+TILE0 = 0x181             # 新しい字の絵の番号（VRAM 0x0600B020）。0x180 はコンテストのグラフの青い絵なので使わない
+VRAM = 0x0600B020
 CALL = 0x2A8E86           # bl 0x8145D34（配置図を展開）の一つ。飛び先はここから届く所に置く
 DECOMP = 0x08145D35
 

@@ -1,0 +1,28 @@
+# コンテストわざの説明（gContestEffects 0x08CAB174、1件 12 バイト、+4 が説明のポインタ）。番号 <TAB> 英語 <TAB> 日本語（2行）
+2	Makes a great appeal, but\nallows no more to the end.	すごい アピールだが\nあとは アピール できない
+9	Slightly startles those\nthat have made appeals.	アピールずみの ポケモンを\nすこし おどろかす
+10	Startles the last Pokémon\nto act before the user.	すぐ まえに アピールした\nポケモンを おどろかす
+11	Startles all of the Pokémon\nto act before the user.	まえに アピールした\nみんなを おどろかす
+13	Badly startles those that\nhave made appeals.	アピールずみの ポケモンを\nすごく おどろかす
+15	Startles all Pokémon that\nhave done their appeals.	アピールずみの ポケモンを\nみんな おどろかす
+16	Makes audience expect\nlittle of other contestants.	かんきゃくが ほかの\nポケモンに きたいしない
+17	Startles the Pokémon that\nhas the judge’s attention.	しんさいんの めを ひく\nポケモンを おどろかす
+18	Jams the others, and misses\none turn of appeals.	ほかを じゃまするが\nつぎの ターンは やすむ
+19	Startles Pokémon that\nmade a same-type appeal.	おなじ タイプの わざの\nポケモンを おどろかす
+20	Badly startles Pokémon\nthat made cool appeals.	かっこよさの ポケモンを\nすごく おどろかす
+21	Badly startles Pokémon\nthat made beauty appeals.	うつくしさの ポケモンを\nすごく おどろかす
+22	Badly startles Pokémon\nthat made cute appeals.	かわいさの ポケモンを\nすごく おどろかす
+23	Badly startles Pokémon\nthat made smart appeals.	かしこさの ポケモンを\nすごく おどろかす
+24	Badly startles Pokémon\nthat made tough appeals.	たくましさの ポケモンを\nすごく おどろかす
+25	Makes one Pokémon after\nthe user nervous.	あとの ポケモン １ぴきを\nきんちょう させる
+28	Badly startles Pokémon in\ngood condition.	ちょうしの いい あいてを\nすごく おどろかす
+29	The appeal works great if\nperformed first.	さいしょに つかうと\nアピールが すごく きまる
+30	The appeal works great if\nperformed last.	さいごに つかうと\nアピールが すごく きまる
+36	Works well if different in\ntype than the one before.	まえの ポケモンと ちがう\nタイプだと よく きまる
+38	Ups the user’s condition.\nHelps prevent nervousness.	ちょうしを あげて\nきんちょう しにくく なる
+39	The appeal works well if the\nuser’s condition is good.	ちょうしが いいと\nアピールが うまく いく
+42	Makes the next turn’s order\nmore easily scrambled.	つぎの じゅんばんが\nいれかわりやすく なる
+43	Scrambles the order of\nappeals on the next turn.	つぎの アピールの\nじゅんばんを いれかえる
+45	Badly startles all Pokémon\nthat made good appeals.	アピールが いい みんなを\nすごく おどろかす
+46	The appeal works best the\nmore the crowd is excited.	もりあがって いるほど\nアピールが うまく いく
+47	Temporarily stops the\ncrowd from growing excited.	しばらく かんきゃくが\nもりあがらなくなる
