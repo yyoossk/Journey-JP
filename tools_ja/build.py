@@ -714,6 +714,10 @@ INPLACE = [
     (0xEF0F58, 'Now on:', 'いまは'),
     (0xC2C6AC, 'What will\\n{FD 23} do?', '{FD 23}は\\nどうする？'),   # サファリの たたかい
     (0xBE18AE, '  What will the\\nold man do?', 'おじいさんは\\nどうする？'),
+    (0xF5A44C, 'League champion!\\nCongratulations!', 'リーグ チャンピオン！\\nおめでとう！'),   # でんどういり の画面
+    (0xF5A46F, ' Welcome to Hall of Fame!', 'ようこそ でんどういりへ！'),
+    (0xF5A48A, '  Pokémon Journey - v1.0', 'ポケモン ジャーニー v1.0'),
+    (0xCDD7F8, '\\n\\n\\nAkira kinashi\\n\\n\\n', '\\n\\n\\nキナシ アキラ\\n\\n\\n'),   # スタッフロール
     (0x10768A8, 'Ability', 'とくせい'),      # てもちの画面の見出し
     (0x1076AA0, 'Ability', 'とくせい'),
     (0x10819A8, 'Relearn', 'おぼえる'),      # 能力の画面の下の帯（5 字だと A ボタンの絵に重なる）（構造体の中にあり、ポインタで指されていない）
@@ -1124,6 +1128,12 @@ def main():
     print('道具の説明（2 行） %d' % patch_desc2(r, tw))
     print('わざの説明（2 行） %d' % patch_move_desc2(r, tw))
     patch_money_box(r)
+    # たたかいの {FD 3B}（Your / your / The opposing）：1 字目を英語の大文字・小文字（Y・y・T）でさしかえている。
+    # 日本語の「あなた」「あいて」の 1 字目「あ」にする
+    for a, en in ((0x301894, 0xD3), (0x3018AA, 0xED), (0x3018C0, 0xCE), (0x301948, 0xE8), (0x3013DA, 0xC9)):
+        r.put(a, bytes([0x01, 0x23]), bytes([en, 0x23]))
+    # 0x11AB468「Your」はほかの「Your」の訳（おまえの）でうまっているので、ここだけ「あなた」に
+    r.put(0x11AB468, enc('あなた') + b'\xff' * 2)
     # たたかいの とくせいの帯：「名前’s」をプログラムで付けている。’ を「の」にし、s を足さない
     r.put(0x115408, b'\x19\x20', b'\xb4\x20')
     r.put(0x11540E, b'\x02\xe0', b'\xcd\x29')
@@ -1139,7 +1149,8 @@ def main():
     print('ずかんの一覧の下 （指している所 %d、足した字の絵 %d）' % dex_gfx.patch_bg(r, enc, alloc_raw, tw))
     print('ずかんのけんさく （指している所 %d、足した字の絵 %d）' % dex_gfx.patch_search(r, enc, alloc_raw, tw))
     print('ずかんの絵 （指している所 %d）' % dex_gfx.patch(r, enc, alloc_raw, tw))
-    import party_ability_gfx
+    import party_ability_gfx, more_gfx
+    print('たたかい・ボックス・おかねのまど の絵の英語 （指している所 %d）' % more_gfx.patch(r, enc, alloc_raw, tw))
     print('たたかいの てもちの画面の Ability （指している所 %d）' % party_ability_gfx.patch(r, enc, alloc_raw, tw))
     print('ショップの MONEY （指している所 %d）' % patch_shop_money(r, alloc_raw, tw))
     print('能力の画面の見出し 字の絵 %d 枚（飛び先 %X、呼び出し %d か所）' % summary_labels.patch(r, tw, enc, alloc_raw))
@@ -1167,6 +1178,9 @@ def main():
     import script_guard
     for o, jp, en in script_guard.restore(r.d, r.src, script_guard.bad_slots(r.src)):
         print('スクリプトを戻した %07X %02X→%02X' % (o, jp, en))
+    # わざの画面の こうかの しるし（◎○△×）・トレーナーのポケモンの性格値を英語版と同じに
+    import battle_fixes
+    print('たたかいの直し %s' % (battle_fixes.patch(r, enc, alloc_raw, tw),))
     open(OUT, 'wb').write(r.d)
     print('できた: work/journey_jp.gba  CRC32 %08X  プログラム %X まで' % (zlib.crc32(r.d), r.code))
 

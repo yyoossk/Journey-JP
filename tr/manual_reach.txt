@@ -847,7 +847,7 @@
 @@ What’s that?\nI don’t act the way I look?\pHeh, that’s a part of my strategy!
 なんだって？\nみためと ちがう？\pへへ それも さくせんの うちさ！
 @@ Eve: I’ll team up with Jon and\nbattle together.
-イブ『ジョンと くんで\nいっしょに たたかうわ
+ユウ『タカと くんで\nいっしょに たたかうわ
 @@ {FD 06}: What, it’s only {FD 01}?\nGramps isn’t around.
 {FD 06}『なんだ {FD 01}か\nじいさんなら いないぜ
 @@ So, you’re here. I’m Brock.\nI’m Pewter’s Gym Leader.\pMy rock-hard willpower is evident\neven in my Pokémon.\pMy Pokémon are all rock hard, and\nhave true-grit determination.\pThat’s right - my Pokémon are all\nthe rock type!\pFuhaha! You’re going to challenge\nme knowing that you’ll lose?\pThat’s the trainer’s honor that\ncompels you to challenge me.\pFine, then!\nShow me your best!
