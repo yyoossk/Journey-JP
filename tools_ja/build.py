@@ -177,6 +177,10 @@ def patch_japanese_font(r):
     # 道具の説明を拾ったときの窓（StripLineBreaks がその場に入っている）：「ー」のあとの改行を
     # CHAR_ZWS（＝げ）にするので、空白にする（adds r6,#0x3a → adds r6,#0）
     r.put(0x1F8D30, b'\x00\x36', b'\x3a\x36')
+    # ずかんの まだ つかまえていない ポケモンの たかさ・おもさ（「??’??”」「????.? Lbs.」→「??? m」「???? kg」）
+    # 「.」は あとが「?」だと「。」になるので点なし
+    r.put(0xFED244, bytes.fromhex('fc130cacacac00e1ff'), bytes.fromhex('fc130cacacb4acacb2ff'[:18]))
+    r.put(0xFED258, bytes.fromhex('acacacac00dfdbffffffff'), bytes.fromhex('acacacacadac00c6d6e7ad'))
     # 数字の 3 けたごとの「,」（お金など）。日本語版のように付けない（bne → b）
     r.put(0x2EBC5E, b'\xef\xe7', b'\xef\xd1')
     # 戦闘の文の {名前} などを入れるとき、空白を NBSP（0x39）にする。日本語の 0x39 は字なので空白のままにする
@@ -689,6 +693,8 @@ INPLACE = [
     (0xC38A2C, 'Ruin maniac', 'いせきマニア', 12),
     (0xC38A3C, 'Lady', 'おじょうさま', 12),
     (0xC38A4C, 'Painter', 'えかき', 12),
+    # ずかんの まだ つかまえていない ポケモンの たかさ・おもさ（ヤード・ポンドの「??’??”」「????.? Lbs.」）。
+    # 「.」は あとが「?」だと「。」になるので点なしで
     # クラフト（材料から道具を作る）。0xCB1B1C の文から +0x54 で読まれていてポインタがない
     (0xCB1B70, 'You crafted {FD 02} {FD 03}!\\nPut away in the {FD 04} pocket.', '{FD 03}を {FD 02}こ つくった！\\n{FD 04}ポケットに しまった！'),
     (0xCB1B9E, '  There is not enough room in the Bag.\\nYour materials were kept.', '  バッグが いっぱいなので\\nざいりょうは そのまま のこした'),
