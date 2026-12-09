@@ -177,6 +177,8 @@ def patch_japanese_font(r):
     # 道具の説明を拾ったときの窓（StripLineBreaks がその場に入っている）：「ー」のあとの改行を
     # CHAR_ZWS（＝げ）にするので、空白にする（adds r6,#0x3a → adds r6,#0）
     r.put(0x1F8D30, b'\x00\x36', b'\x3a\x36')
+    # 戦闘の「しゅるい＋なまえ」（B_TRAINER1_NAME_WITH_CLASS）：空白を NBSP（0x39＝日本語の字）にしていたので「の」に
+    r.put(0x301020, b'\x19\x33', b'\x39\x33')
     # Journey が足した大きい英語フォント 14・15（体力ゲージの名前など）は日本語の字がないので、
     # 描くときは FONT_SMALL（0）の日本語の字で描く（FontFunc の「movs r2,#14/15」→「movs r2,#0」）
     r.put(0x2B0D14 + 12, b'\x00\x22', b'\x0e\x22')
@@ -577,6 +579,113 @@ INPLACE = [
     (0xD15E20, 'Chain {FD 02}', 'れんさ {FD 02}'),
     (0xD15E2C, '{F8 00}Find {F8 03}Mark {F8 01}Exit', '{F8 00}さがす {F8 03}しるし {F8 01}やめる'),
     (0xCEF960, 'Trees', 'き'),
+    # トレーナーの しゅるい（gTrainerClasses の中、13 バイト）
+    (0xC3833C, 'Hiker', 'やまおとこ', 12),
+    (0xC3834C, 'Team Aqua', 'アクアだん', 12),
+    (0xC3836C, 'Cooltrainer', 'エリートトレーナー', 12),
+    (0xC3837C, 'Bird keeper', 'とりつかい', 12),
+    (0xC3838C, 'Collector', 'コレクター', 12),
+    (0xC3839C, 'Swimmer♂', 'かいパンやろう', 12),
+    (0xC383AC, 'Team Magma', 'マグマだん', 12),
+    (0xC383BC, 'Expert', 'たつじん', 12),
+    (0xC383CC, 'Aqua Admin', 'アクアだんかんぶ', 12),
+    (0xC383DC, 'Black belt', 'からておう', 12),
+    (0xC383EC, 'Aqua leader', 'アクアだんリーダー', 12),
+    (0xC383FC, 'Hex maniac', 'オカルトマニア', 12),
+    (0xC3840C, 'Aroma lady', 'アロマなおねえさん', 12),
+    (0xC3841C, 'Ruin maniac', 'いせきマニア', 12),
+    (0xC3842C, 'Interviewer', 'インタビュアー', 12),
+    (0xC3843C, 'Tuber', 'うきわガール', 12),
+    (0xC3844C, 'Tuber', 'うきわボーイ', 12),
+    (0xC3845C, 'Lady', 'おじょうさま', 12),
+    (0xC3846C, 'Beauty', 'おとなのおねえさん', 12),
+    (0xC3847C, 'Rich Boy', 'おぼっちゃま', 12),
+    (0xC3848C, 'Pokémaniac', 'マニア', 12),
+    (0xC3849C, 'Guitarist', 'ギタリスト', 12),
+    (0xC384AC, 'Kindler', 'ひのたまおやじ', 12),
+    (0xC384BC, 'Camper', 'キャンプボーイ', 12),
+    (0xC384CC, 'Picnicker', 'ピクニックガール', 12),
+    (0xC384DC, 'Bug maniac', 'むしとりマニア', 12),
+    (0xC384EC, 'Psychic', 'サイキッカー', 12),
+    (0xC384FC, 'Gentleman', 'ジェントルマン', 12),
+    (0xC3850C, 'Elite Four', 'してんのう', 12),
+    (0xC3851C, 'Leader', 'ジムリーダー', 12),
+    (0xC3852C, 'School kid', 'じゅくがえり', 12),
+    (0xC3853C, 'Sr. And jr.', 'おやこ', 12),
+    (0xC3854C, 'Winstrate', 'ウィンストレイト', 12),
+    (0xC3855C, 'Pokéfan', 'だいすきクラブ', 12),
+    (0xC3856C, 'Youngster', 'たんぱんこぞう', 12),
+    (0xC3857C, 'Champion', 'チャンピオン', 12),
+    (0xC3858C, 'Fisherman', 'つりびと', 12),
+    (0xC3859C, 'Triathlete', 'トライアスリート', 12),
+    (0xC385AC, 'Dragon tamer', 'ドラゴンつかい', 12),
+    (0xC385BC, 'Ninja Boy', 'にんじゃごっこ', 12),
+    (0xC385CC, 'Battle girl', 'バトルガール', 12),
+    (0xC385DC, 'Parasol lady', 'パラソルおねえさん', 12),
+    (0xC385EC, 'Swimmer♀', 'ビキニのおねえさん', 12),
+    (0xC385FC, 'Twins', 'ふたごちゃん', 12),
+    (0xC3860C, 'Sailor', 'ふなのり', 12),
+    (0xC3861C, 'Cooltrainer', 'エリートトレーナー', 12),
+    (0xC3862C, 'Magma Admin', 'マグマだんかんぶ', 12),
+    (0xC3864C, 'Bug catcher', 'むしとりしょうねん', 12),
+    (0xC3866C, 'Magma leader', 'マグマだんリーダー', 12),
+    (0xC3867C, 'Lass', 'ミニスカート', 12),
+    (0xC3868C, 'Young couple', 'ラブラブカップル', 12),
+    (0xC3869C, 'Old couple', 'ろうふうふ', 12),
+    (0xC386AC, 'Sis and bro', 'きょうだい', 12),
+    (0xC386BC, 'Salon maiden', 'サロンメイデン', 12),
+    (0xC386CC, 'Dome ace', 'ドームエース', 12),
+    (0xC386DC, 'Palace maven', 'パレスガーディアン', 12),
+    (0xC386EC, 'Arena tycoon', 'アリーナキャプテン', 12),
+    (0xC386FC, 'Factory head', 'ファクトリーヘッド', 12),
+    (0xC3870C, 'Pike queen', 'チューブクイーン', 12),
+    (0xC3871C, 'Pyramid king', 'ピラミッドキング', 12),
+    (0xC3873C, 'Youngster', 'たんぱんこぞう', 12),
+    (0xC3874C, 'Bug catcher', 'むしとりしょうねん', 12),
+    (0xC3875C, 'Lass', 'ミニスカート', 12),
+    (0xC3876C, 'Sailor', 'ふなのり', 12),
+    (0xC3877C, 'Camper', 'キャンプボーイ', 12),
+    (0xC3878C, 'Picnicker', 'ピクニックガール', 12),
+    (0xC3879C, 'Pokémaniac', 'マニア', 12),
+    (0xC387AC, 'Super nerd', 'りかけいのおとこ', 12),
+    (0xC387BC, 'Hiker', 'やまおとこ', 12),
+    (0xC387CC, 'Biker', 'ぼうそうぞく', 12),
+    (0xC387DC, 'Burglar', 'どろぼう', 12),
+    (0xC387EC, 'Engineer', 'こうじいん', 12),
+    (0xC387FC, 'Fisherman', 'つりびと', 12),
+    (0xC3880C, 'Swimmer♂', 'かいパンやろう', 12),
+    (0xC3881C, 'Cue ball', 'スキンヘッズ', 12),
+    (0xC3882C, 'Gamer', 'ギャンブラー', 12),
+    (0xC3883C, 'Beauty', 'おとなのおねえさん', 12),
+    (0xC3884C, 'Swimmer♀', 'ビキニのおねえさん', 12),
+    (0xC3885C, 'Psychic', 'サイキッカー', 12),
+    (0xC3886C, 'Rocker', 'ロッカー', 12),
+    (0xC3887C, 'Juggler', 'ジャグラー', 12),
+    (0xC3888C, 'Tamer', 'もうじゅうつかい', 12),
+    (0xC3889C, 'Bird keeper', 'とりつかい', 12),
+    (0xC388AC, 'Black belt', 'からておう', 12),
+    (0xC388BC, 'Rival', 'ライバル', 12),
+    (0xC388CC, 'Scientist', 'けんきゅういん', 12),
+    (0xC388DC, 'Boss', 'ボス', 12),
+    (0xC388EC, 'Leader', 'ジムリーダー', 12),
+    (0xC388FC, 'Team Rocket', 'ロケットだん', 12),
+    (0xC3890C, 'Cooltrainer', 'エリートトレーナー', 12),
+    (0xC3891C, 'Elite Four', 'してんのう', 12),
+    (0xC3892C, 'Gentleman', 'ジェントルマン', 12),
+    (0xC3893C, 'Rival', 'ライバル', 12),
+    (0xC3894C, 'Champion', 'チャンピオン', 12),
+    (0xC3895C, 'Channeler', 'きとうし', 12),
+    (0xC3896C, 'Twins', 'ふたごちゃん', 12),
+    (0xC3897C, 'Cool couple', 'いきなカップル', 12),
+    (0xC3898C, 'Young couple', 'ラブラブカップル', 12),
+    (0xC3899C, 'Crush kin', 'からてきょうだい', 12),
+    (0xC389AC, 'Sis and bro', 'きょうだい', 12),
+    (0xC389DC, 'Crush girl', 'バトルガール', 12),
+    (0xC389EC, 'Tuber', 'うきわボーイ', 12),
+    (0xC38A1C, 'Aroma lady', 'アロマなおねえさん', 12),
+    (0xC38A2C, 'Ruin maniac', 'いせきマニア', 12),
+    (0xC38A3C, 'Lady', 'おじょうさま', 12),
+    (0xC38A4C, 'Painter', 'えかき', 12),
     # トレーナーカード（.rodata の中。プログラムからじかに指されていない）
     (0x11392A8, 'TIME', 'じかん'),
     (0x11392D8, 'Time', 'じかん'),
@@ -733,6 +842,30 @@ def patch_ptr_auto(r, tw, tr):
     return n
 
 
+def patch_trainer_names(r):
+    """トレーナーの名前（11 バイト）をカタカナに。
+    Journey の表 0xC41940（300 件）は tr/trainer_names.txt、FR の表 0xB6556C（674 件）は tr/trainer_names_fr.txt"""
+    n = 0
+    for fn, base, cnt in (('trainer_names.txt', 0xC41940, 300), ('trainer_names_fr.txt', 0xB6556C, 674)):
+        M = {}
+        for l in open(os.path.join(ROOT, 'tr', fn), encoding='utf-8').read().split('\n'):
+            if '=' in l and not l.startswith('#'):
+                k, v = l.split('=', 1)
+                M[k] = v
+        for i in range(cnt):
+            p = base + 52 * i
+            e = r.d.find(b'\xff', p, p + 11)
+            if e < 0:
+                continue
+            en = dec(bytes(r.d[p:e]))
+            if en in M:
+                j = enc(M[en])
+                assert len(j) <= 10, en
+                r.put(p, j + b'\xff' * (11 - len(j)))
+                n += 1
+    return n
+
+
 def patch_ptr_text(r, tw):
     for slot, en, jp in PTR_TEXT:
         v = struct.unpack_from('<I', r.d, slot)[0] - 0x08000000
@@ -774,6 +907,7 @@ def main():
             nlv += 1
     print('Lv の字 %d か所' % nlv)
     patch_inplace(r)
+    print('トレーナーの名前 %d 人' % patch_trainer_names(r))
     patch_ptr_text(r, tw)
     print('表から指される文（自動）%d か所' % patch_ptr_auto(r, tw, tr_all))
     patch_item_plural(r)
