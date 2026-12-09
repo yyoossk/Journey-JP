@@ -1185,6 +1185,8 @@ def main():
     print('ずかん・トロフィー・M-INFO などの表示の直し %d' % dex_fixes.patch(r, enc, alloc_raw, tw))
     import summary_fixes
     print('能力の画面・ボックス・トレーナーカード・でんどういり の直し %d' % summary_fixes.patch(r, enc, alloc_raw, tw))
+    import form_fixes
+    print('ずかんの すがた・コンテストわざの見出しの直し %d' % form_fixes.patch(r, enc, alloc_raw, tw))
     open(OUT, 'wb').write(r.d)
     print('できた: work/journey_jp.gba  CRC32 %08X  プログラム %X まで' % (zlib.crc32(r.d), r.code))
 
