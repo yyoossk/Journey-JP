@@ -687,6 +687,9 @@ INPLACE = [
     (0xC38A2C, 'Ruin maniac', 'いせきマニア', 12),
     (0xC38A3C, 'Lady', 'おじょうさま', 12),
     (0xC38A4C, 'Painter', 'えかき', 12),
+    # クラフト（材料から道具を作る）。0xCB1B1C の文から +0x54 で読まれていてポインタがない
+    (0xCB1B70, 'You crafted {FD 02} {FD 03}!\\nPut away in the {FD 04} pocket.', '{FD 03}を {FD 02}こ つくった！\\n{FD 04}ポケットに しまった！'),
+    (0xCB1B9E, '  There is not enough room in the Bag.\\nYour materials were kept.', '  バッグが いっぱいなので\\nざいりょうは そのまま のこした'),
     # トレーナーカード（.rodata の中。プログラムからじかに指されていない）
     (0x11392A8, 'TIME', 'じかん'),
     (0x11392D8, 'Time', 'じかん'),
