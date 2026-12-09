@@ -26,7 +26,7 @@ print(len(objs), objs)
 for i, (x, y) in enumerate(objs[:mx]):
     for dx, dy, face in ((0, 1, 'U'), (0, -1, 'D'), (1, 0, 'L'), (-1, 0, 'R')):
         if ok(x + dx, y + dy):
-            r = subprocess.run(['python3', P + 'nav.py', st, '/tmp/s/_np.ss', '%d,%d' % (x + dx, y + dy)], capture_output=True, text=True)
+            r = subprocess.run(['python3', P + 'nav.py', st, '/tmp/s/_np_%s.ss' % name, '%d,%d' % (x + dx, y + dy)], capture_output=True, text=True)
             if 'GOAL' in r.stdout:
                 break
     else:
@@ -35,5 +35,5 @@ for i, (x, y) in enumerate(objs[:mx]):
         print(i, 'とどかない', x, y)
         continue
     seq = '%s2 W20 A W60 . A W60 . A W60 . A W60 . A W60 . A W60 . B W30 B W30 B W30' % face
-    subprocess.run(['python3', P + 'cmp.py', '/tmp/s/_np.ss', seq, '%s_%02d' % (name, i)], capture_output=True)
+    subprocess.run(['python3', P + 'cmp.py', '/tmp/s/_np_%s.ss' % name, seq, '%s_%02d' % (name, i)], capture_output=True)
     print(i, (x, y), 'done')
