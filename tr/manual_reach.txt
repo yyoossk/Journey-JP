@@ -382,7 +382,7 @@
 @@ Area 3\neast: Center area
 ここは だい３ エリア\nひがし … ちゅうおう ひろば
 @@ Sara: Where did my boyfriend,\nErik, go?
-アツコ『ポケモンとりに いこうって\nいった のに…コージ どこなのよ！
+アツコ『ポケモンとりに いこうって\nいったのに…コージ どこなのよ！
 @@ How many did you catch?\nI’m bushed from the effort!
 おたく なんびき つかまえた？\nぼくは つかまえに つかまえて\lつかれて しまったよ
 @@ You can keep any item you find in\nthe Safari Zone.\pBut, you’ll run out of time if you\ntry for all of them at once.

@@ -803,6 +803,9 @@ def patch_item_plural(r):
 
 # 表の中のポインタ（文の前が FF でないので取り出しから外れる）を、日本語の文へ付けかえる
 PTR_TEXT = [
+    (0xAAF610, 'Iron', 'ブロムヘキシン'),   # 道具の名前（前が FF でないので取り出しから外れていた）
+    (0xEF0A6C, 'Forestbadge', 'フォレストバッジ'),   # バッジの名前（Journey で足されたもの）
+    (0x106BC24, 'Forestbadge', 'フォレストバッジ'),
     (0x11A9580, 'Buy', 'かう'),          # ショップのメニュー
     (0x11A959C, 'Buy', 'かう'),
     (0x11A9588, 'Sell', 'うる'),
@@ -902,6 +905,92 @@ def patch_inplace(r):
             continue        # 文章の差しかえですでに日本語になっている
         r.put(off, j + b'\xff' * (size - len(j)), e)
 
+# かんたん会話の単語で、英語のまま残っていたもの（1文字の「I」「A」など取り出しから外れたもの）
+EC_WORDS = {0x42A: 'シンクロ', 0x44D: 'ひらいしん', 0x44E: 'ふくがん', 0x459: 'ポケルス', 0x602: 'いちばん',
+            0xA01: 'わたし', 0xA1E: 'かれは', 0xA27: 'わたしに', 0xA29: 'わたしは', 0xA2A: 'わたしが',
+            0xA31: 'それは', 0xA3F: 'わたしたちに', 0xA41: 'わたしたちは', 0xA43: 'わたしたちが',
+            0xC09: 'あらら', 0xC1B: 'おいおいおい', 0xE0C: 'ケース', 0xE31: 'まるで', 0x1005: 'そうなの？',
+            0x1020: 'ひとつの', 0x1A25: 'パソコン'}
+
+
+def patch_easychat(r, tw):
+    """かんたん会話の決まった文（バトルフロンティア・テント・トレーナータワーなどのトレーナーのせりふ）。
+    英語の単語を並べただけでは日本語にならないので、6 語の並び（tr/easychat.tsv）が同じなら、
+    ConvertEasyChatWordsToString（0x81568E4）で日本語の文をそのまま写す。"""
+    for w, jp in EC_WORDS.items():
+        g, i = w >> 9, w & 511
+        wd = struct.unpack_from('<I', r.d, 0xD20AF8 + 12 * g + 4)[0] - 0x08000000
+        r.put(wd + 12 * i, struct.pack('<I', 0x08000000 + tw.alloc(enc(jp))))
+    path = os.path.join(ROOT, 'tr', 'easychat.tsv')
+    if not os.path.exists(path):
+        return 0
+    rows = []
+    for line in open(path, encoding='utf-8'):
+        if not line.strip() or line.startswith('#'):
+            continue
+        key, l1, l2 = (line.rstrip('\n').split('\t') + ['', ''])[:3]
+        words = [int(x, 16) for x in key.split()]
+        assert len(words) == 6, key
+        jp = l1 + ('\\n' + l2 if l2 else '')
+        rows.append((words, tw.alloc(enc(jp))))
+    tbl = bytearray()
+    for words, o in rows:
+        tbl += struct.pack('<6HI', *words, 0x08000000 + o)
+    toff = r.code
+    r.put(toff, bytes(tbl))
+    r.code = (toff + len(tbl) + 3) & ~3
+    # 入口（0x1568E4）の r0〜r3 は引数なので r3 を使う r.hook は使えない。r4 で飛ぶ形を 12 バイトで書く
+    stub = r.add_code('''
+        push {r0, r1, r2, r3}
+        muls r2, r3
+        cmp r2, #6
+        bne 8f
+        ldr r4, =TABLE
+        ldr r5, =TABLE_END
+1:
+        cmp r4, r5
+        bhs 8f
+        movs r6, #0
+2:
+        ldrh r2, [r1, r6]
+        ldrh r3, [r4, r6]
+        cmp r2, r3
+        bne 3f
+        adds r6, #2
+        cmp r6, #12
+        bne 2b
+        ldr r4, [r4, #12]
+4:
+        ldrb r2, [r4]
+        strb r2, [r0]
+        cmp r2, #0xFF
+        beq 5f
+        adds r4, #1
+        adds r0, #1
+        b 4b
+5:
+        add sp, #16
+        pop {r4, r5, r6, r7}
+        pop {r1}
+        bx r1
+3:
+        adds r4, #16
+        b 1b
+8:
+        pop {r0, r1, r2, r3}
+        mov lr, r11
+        mov r7, r10
+        mov r6, r9
+        mov r5, r8
+        push {r5, r6, r7, lr}
+        ldr r4, =0x081568F1
+        bx r4
+        .ltorg
+    '''.replace('TABLE_END', '0x%X' % (0x08000000 + toff + len(tbl))).replace('TABLE', '0x%X' % (0x08000000 + toff)))
+    r.put(0x1568E4, assemble('push {r4, r5, r6, r7, lr}\nldr r4, [pc, #4]\nbx r4\nnop\n.word 0x%X' % (0x08000000 + stub + 1), 0x1568E4),
+          bytes.fromhex('f0b5de4657464e464546e0b5'))
+    return len(rows)
+
 
 def main():
     r = Rom(open(SRC, 'rb').read())
@@ -926,6 +1015,7 @@ def main():
     patch_ptr_text(r, tw)
     print('表から指される文（自動）%d か所' % patch_ptr_auto(r, tw, tr_all))
     patch_item_plural(r)
+    print('かんたん会話の文 %d' % patch_easychat(r, tw))
     import naming_kb, naming_labels
     naming_labels.patch(r)
     naming_kb.patch(r, lambda b: tw.alloc(b[:-1]) if b.endswith(b'\xff') else alloc_raw(tw, b))
