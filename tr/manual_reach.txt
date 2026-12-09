@@ -5,17 +5,17 @@
 @@ Please do visit us again!
 また どうぞ おこしください！
 @@ That was too bad.\pI think you put in a tremendous\neffort in your battling.\pPlease come back and try again!
-ざんねんでしたね。\pでも すばらしい たたかいぶり でしたよ。\pまた ちょうせんしに きてください！
+ざんねんでしたね\pでも すばらしい たたかいぶり でしたよ\pまた ちょうせんしに きてください！
 @@ When the trainers switch places,\nthe movement can be hectic.\pTo avoid the stampede, we moved\nthe reception counter here.\pI’m sorry for the inconvenience.
-トレーナーが いれかわる ときは\nとても こみあいます。\pそれで うけつけを\nこちらに うつしました。\pごめいわくを おかけします。
+トレーナーが いれかわる ときは\nとても こみあいます\pそれで うけつけを\nこちらに うつしました\pごめいわくを おかけします
 @@ Pikachu: Pika pika!
 ピカチュウ『ピカ ピカ！
 @@ Gasp…\nGasp…
 ハァ…\nハァ…
 @@ The door is open.
-ドアが あいている。
+ドアが あいている
 @@ Please enjoy yourself.
-ごゆっくり どうぞ。
+ごゆっくり どうぞ
 @@ Red Shard
 あかいかけら
 @@ Blue Shard
@@ -23,31 +23,31 @@
 @@ Green Shard
 みどりのかけら
 @@ Okay, you wanted some coins for\nthe games?\pBut you don’t have a coin case for\nstowing the coins.
-ゲームの コインが ほしいの？\pでも コインを いれる\nコインケースを もってないわね。
+ゲームの コインが ほしいの？\pでも コインを いれる\nコインケースを もってないわね
 @@ Were you looking for coins?\pIt’s ¥1000 for 50 coins.\nWould you like some?
-コインを おもとめですか？\p50まいで 1000えんです。\nかいますか？
+コインを おもとめですか？\p50まいで 1000えんです\nかいますか？
 @@ Thank you very much!\nHere are your coins!
 ありがとう ございます！\nコインを どうぞ！
 @@ Um… You don’t appear to have\nenough money…
 あの… おかねが\nたりない みたいですけど…
 @@ Oh?\nYour coin case is full.
-あら？\nコインケースが いっぱいですね。
+あら？\nコインケースが いっぱいですね
 @@ Oh… You don’t need coins, then?\nGood luck on your adventure!
 あら… コインは いらないのね？\nぼうけん がんばってね！
 @@ Welcome.\pYou can exchange your coins for\nprizes here.
-いらっしゃいませ。\pこちらでは コインを\nけいひんと こうかん できます。
+いらっしゃいませ\pこちらでは コインを\nけいひんと こうかん できます
 @@ Which prize would you like?
 どの けいひんに しますか？
 @@ So your choice is\nthe {FD 02} {FD 03}?
 {FD 02} {FD 03}で\nよろしいですか？
 @@ It’s a pinball machine!\nIt costs 25 coins to play.
-ピンボールの きかいだ！\nあそぶには コインが 25まい いる。
+ピンボールの きかいだ！\nあそぶには コインが 25まい いる
 @@ Thank you!\nWe’ll send it to your PC at home.
-ありがとう ございます！\nおうちの パソコンに おくりますね。
+ありがとう ございます！\nおうちの パソコンに おくりますね
 @@ So your choice is {FD 02}?
 {FD 02}で よろしいですか？
 @@ I made a mistake and got two of\nthe same dolls.\pWould you like one of them?
-まちがえて おなじ にんぎょうを\n2つ もらっちゃったの。\pひとつ いる？
+まちがえて おなじ にんぎょうを\n2つ もらっちゃったの\pひとつ いる？
 @@ Here you go!
 はい どうぞ！
 @@ Huh?\nYou want it, but not right now?
@@ -55,29 +55,29 @@
 @@ Oh, don’t be so negative!\nYou can have this!
 そんな こと いわないで！\nこれ あげるから！
 @@ There’s a prize I want, but I can’t win\nthe jackpot.
-ほしい けいひんが あるのに\nおおあたりが でないんだ。
+ほしい けいひんが あるのに\nおおあたりが でないんだ
 @@ Hey, kid, if you want to play here,\nyou need a coin case.\pI think the young lady next door\nhad one. Go see her!
-おい ボウズ ここで あそぶなら\nコインケースが いるぞ。\pとなりの おねえさんが\nもってたはずだ。いってみな！
+おい ボウズ ここで あそぶなら\nコインケースが いるぞ\pとなりの おねえさんが\nもってたはずだ いってみな！
 @@ My luck can only last so long.\nThis is too much for me.\lHere, take some coins!
-ツキが いつまでも つづくとは\nかぎらないからな。もう じゅうぶんだ。\lほら コインを やるよ！
+ツキが いつまでも つづくとは\nかぎらないからな もう じゅうぶんだ\lほら コインを やるよ！
 @@ It’s easy to lose track of time in here. \nI should get back to work.
-ここに いると じかんを わすれちゃう。\nしごとに もどらなきゃ。
+ここに いると じかんを わすれちゃう\nしごとに もどらなきゃ
 @@ Coins are needed to play here\nin the Game Corner.
-ゲームコーナーで あそぶには\nコインが ひつようです。
+ゲームコーナーで あそぶには\nコインが ひつようです
 @@ This roulette thing…\nIt’s rather demanding.\pWin or lose, it’s only by luck.
-この ルーレットって…\nなかなか きびしいのよね。\pかつも まけるも うん しだい。
+この ルーレットって…\nなかなか きびしいのよね\pかつも まけるも うん しだい
 @@ Up to three coins can be used to play\nthe slots.
-スロットは コインを 3まいまで\nかけられるよ。
+スロットは コインを 3まいまで\nかけられるよ
 @@ It’s very difficult to make it stop\nright on “7.”\pIf it stops on “7” during the Reel Time\nbonus game, you’ll receive extra coins.
-『7』に ぴったり とめるのは\nとても むずかしい。\pリールタイムの ボーナスゲームで\n『7』が そろえば コインが ふえるぞ。
+『7』に ぴったり とめるのは\nとても むずかしい\pリールタイムの ボーナスゲームで\n『7』が そろえば コインが ふえるぞ
 @@ Here’s some information for you\nabout the slots.\pThe more lightning bolts you stock,\nthe more Reel Time chances you get.\pIn a game with the maximum five\nReel Time chances…\pIt is possible to receive four regular\nbonuses, then a big bonus.\pThat would total 660 coins, but it’s\nvery difficult to get.
-スロットの じょうほうを おしえよう。\pイナズマを たくさん ためるほど\nリールタイムの チャンスが ふえる。\pリールタイムが さいだい 5かいの\nゲームでは…\pふつうの ボーナス 4かいの あと\nビッグボーナスも ありうる。\pぜんぶで 660まいだ！\nでも めったに でないけどな。
+スロットの じょうほうを おしえよう\pイナズマを たくさん ためるほど\nリールタイムの チャンスが ふえる\pリールタイムが さいだい 5かいの\nゲームでは…\pふつうの ボーナス 4かいの あと\nビッグボーナスも ありうる\pぜんぶで 660まいだ！\nでも めったに でないけどな
 @@ You can’t play if you don’t have\na coin case.
-コインケースが ないと\nあそべないよ。
+コインケースが ないと\nあそべないよ
 @@ Make room for this!
 にもつを へらして おいで！
 @@ Grand! I like your style.\nI think we can be friends.\pTake this and fish, young friend!
-すばらしい！ きにいった！\nわしらは なかよく なれそうじゃ。\pこれで つりを するが よい！
+すばらしい！ きにいった！\nわしらは なかよく なれそうじゃ\pこれで つりを するが よい！
 @@ Oh…\nThat’s so disappointing…
 そうか…\nざんねんじゃのう…
 @@ Hello there, {FD 01}!\pHow are the fish biting?
@@ -95,7 +95,7 @@
 @@ Cancel
 やめる
 @@ You don’t have room for this.
-にもつが いっぱいで もてない。
+にもつが いっぱいで もてない
 @@ Eevee
 イーブイ
 @@ Flareon
@@ -113,21 +113,21 @@
 @@ Glaceon
 グレイシア
 @@ The match ended up a draw.
-しょうぶは ひきわけに なった。
+しょうぶは ひきわけに なった
 @@ {FD 01} handed over two\ntinymushrooms in exchange.
-{FD 01}は かわりに\nちいさなキノコを 2こ わたした。
+{FD 01}は かわりに\nちいさなキノコを 2こ わたした
 @@ {FD 01} handed over one\nbig mushroom in exchange.
-{FD 01}は かわりに\nおおきなキノコを 1こ わたした。
+{FD 01}は かわりに\nおおきなキノコを 1こ わたした
 @@ It’s a blank chart of some sort.\pIt has spaces for writing in\nrecords of some kind.
-なにかの ひょうの ようだ。\pなにかの きろくを\nかきこむ らんが ある。
+なにかの ひょうの ようだ\pなにかの きろくを\nかきこむ らんが ある
 @@ You don’t have enough money.
-おかねが たりない。
+おかねが たりない
 @@ The sea cleanses my body and soul!
 うみは からだも こころも\nきれいに してくれるのよ！
 @@ Dad took me to a great party on\nthe S.S. Anne at Vermilion City.
 パパが クチバシティの\nサント・アンヌごうの パーティーに\lつれていって くれたの！
 @@ You know, everything tastes great\nwhen you’re out in the wild.
-そとで たべると なんでも\nおいしく かんじるよね。
+そとで たべると なんでも\nおいしく かんじるよね
 @@ Yay, yay!\nPokémon!
 わーい わーい！\nポケモンだ！
 @@ {FD 01} booted up the PC.
@@ -135,15 +135,15 @@
 @@ Which of our services do you wish\nto use?
 どの サービスを\nごりよう ですか？
 @@ The link will be terminated if you\nleave the room. Is that okay?
-へやを でると つうしんが\nおわります。よろしいですか？
+へやを でると つうしんが\nおわります よろしいですか？
 @@ The trainer card data will\nbe overwritten.
-トレーナーカードの データを\nうわがき します。
+トレーナーカードの データを\nうわがき します
 @@ I hope to see you again!
 また おこしくださいね！
 @@ I can explain game rules to you,\nif you’d like.\pWhich game should I describe?
-よろしければ ゲームの\nルールを ごせつめい します。\pどの ゲームに しますか？
+よろしければ ゲームの\nルールを ごせつめい します\pどの ゲームに しますか？
 @@ “Dodrio berry-picking”\pCommand Dodrio’s three heads to\ncatch falling berries.\pPress right, up, or left on the\n{F9 04} control pad to move the heads.\pTo play this game, you must have\na Dodrio.
-『ドードリオの きのみどり』\pドードリオの 3つの あたまで\nおちてくる きのみを うけとります。\p{F9 04}ボタンの みぎ うえ ひだりで\nあたまを うごかします。\pあそぶには ドードリオが\nひつようです。
+『ドードリオの きのみどり』\pドードリオの 3つの あたまで\nおちてくる きのみを うけとります\p{F9 04}ボタンの みぎ うえ ひだりで\nあたまを うごかします\pあそぶには ドードリオが\nひつようです
 @@ All right, which game did you want\nto play?
 では どの ゲームで\nあそびますか？
 @@ Which Pokémon would you like to\nenter?
@@ -153,39 +153,39 @@
 @@ So, how about it?\nMay I see your profile?
 それで どうでしょう？\nあなたの プロフィールを みせて もらえます？
 @@ You make your own profile by putting\ntogether four words or phrases.\pHere, I’ll show you an example of a\nprofile using four pieces of text.\pYou can switch those four pieces with\nother text pieces any which way you\llike to make your own profile.\pThere are a lot of text pieces that\nyou can use.\pThey are arranged in groups like\nPokémon, lifestyles, and hobbies so\lit is easier to look them up.\pSo, first, choose the group of text\npieces to display a list of choices.\pThen, pick the choice you want.\pRepeat for the remaining text choices,\nand you’ll have your very own profile.
-プロフィールは 4つの ことばを\nくみあわせて つくります。\pでは 4つの ことばを つかった\nプロフィールの れいを みせますね。\pこの 4つの ことばを ほかの ことばに\nすきなように かえて\lじぶんの プロフィールを つくります。\pつかえる ことばは\nたくさん あります。\pポケモン せいかつ しゅみ などの\nグループに わかれているので\lさがしやすいですよ。\pまず グループを えらんで\nことばの いちらんを だします。\pつぎに つかいたい ことばを えらびます。\pのこりの ことばも おなじように えらべば\nあなただけの プロフィールの できあがり！
+プロフィールは 4つの ことばを\nくみあわせて つくります\pでは 4つの ことばを つかった\nプロフィールの れいを みせますね\pこの 4つの ことばを ほかの ことばに\nすきなように かえて\lじぶんの プロフィールを つくります\pつかえる ことばは\nたくさん あります\pポケモン せいかつ しゅみ などの\nグループに わかれているので\lさがしやすいですよ\pまず グループを えらんで\nことばの いちらんを だします\pつぎに つかいたい ことばを えらびます\pのこりの ことばも おなじように えらべば\nあなただけの プロフィールの できあがり！
 @@ Yes! Thank you!\nSo, let’s see it, then.
-やった！ ありがとう！\nでは みせて ください。
+やった！ ありがとう！\nでは みせて ください
 @@ Oh, no, really?\pI imagine someone like you would have\na wonderful profile…
 ええっ ほんとうに？\pあなたなら すてきな プロフィールに\nなると おもうのに…
 @@ Oh? You’re not into it right now?\pWell, anytime is good by me!
 あら？ いまは きぶんじゃない？\pでは いつでも どうぞ！
 @@ Hello there, trainer!\nYou’ve got a wonderful smile.
-こんにちは トレーナーさん！\nすてきな えがお ですね。
+こんにちは トレーナーさん！\nすてきな えがお ですね
 @@ May I see your new profile?
 あたらしい プロフィールを\nみせて もらえます？
 @@ Yes! Thank you!\pI hope it’s even better than the profile\nyou showed me before.
-やった！ ありがとう！\pまえの プロフィールより\nもっと すてきだと いいな。
+やった！ ありがとう！\pまえの プロフィールより\nもっと すてきだと いいな
 @@ F-fantastic!\pYour profile, it’s wonderful!\nIt really says what you’re about.\pWhy, anyone hearing this profile would\nbe captivated by you!\pThank you!
-す すばらしい！\pすてきな プロフィール！\nあなたらしさが よく でています。\pこれを きいたら だれでも\nあなたに むちゅうに なりますよ！\pありがとう！
+す すばらしい！\pすてきな プロフィール！\nあなたらしさが よく でています\pこれを きいたら だれでも\nあなたに むちゅうに なりますよ！\pありがとう！
 @@ The ferry to Slateport is…\pI beg your pardon?\nCan we sail to this place on the map?\pI know someone who will help you better.\nPlease wait.
-カイナゆきの ふねは…\pえっ？ この ちずの ばしょへ\nふねを だせるか ですって？\pくわしい ひとが いるので\nしょうしょう おまちください。
+カイナゆきの ふねは…\pえっ？ この ちずの ばしょへ\nふねを だせるか ですって？\pくわしい ひとが いるので\nしょうしょう おまちください
 @@ The ferry to Slateport is…\pOh?\nThat pass…
 カイナゆきの ふねは…\pおや？\nその パスは…
 @@ Aye, right, then!\nSail home we will!
 よーし わかった！\nかえるとしよう！
 @@ Aye, right, as you like, then.
-よーし すきに するがいい。
+よーし すきに するがいい
 @@ What’s up, youngster?\pWhat, it’s you who’s supposed to have\na tattered old map?\pLet’s have a look.\n… … … … … …\pBoy, this is quite a ways away.\nI’m afraid I can’t help you…
-どうした わかいの？\pなに？ ふるい ちずを もっているのは\nおまえさん なのか？\pどれ みせてみろ。\n… … … … … …\pこれは ずいぶん とおいのう。\nわるいが ちからには なれん…
+どうした わかいの？\pなに？ ふるい ちずを もっているのは\nおまえさん なのか？\pどれ みせてみろ\n… … … … … …\pこれは ずいぶん とおいのう\nわるいが ちからには なれん…
 @@ Briney: Hold on a second!\pWhat’s the idea of turning down\nsomeone that I owe so much to?
 ハギ『ちょっと まて！\pおんじんの たのみを ことわるとは\nどういう ことじゃ！
 @@ {FD 01}{FD 05}, I’m terribly sorry.\pYou came to me seeking my help,\nand we almost turned you away.\pWell, let me make things right.\pWe’ll sail right away, of course!\pLet’s find this island on\nthis old sea map!
-{FD 01}{FD 05} すまなかった。\pせっかく たよって きてくれたのに\nことわる ところじゃった。\pでは つぐないを させてくれ。\pもちろん すぐに しゅっこう じゃ！\pこの ふるい かいずの しまを\nさがしに いこう！
+{FD 01}{FD 05} すまなかった\pせっかく たよって きてくれたのに\nことわる ところじゃった\pでは つぐないを させてくれ\pもちろん すぐに しゅっこう じゃ！\pこの ふるい かいずの しまを\nさがしに いこう！
 @@ Is it you who brought that odd\nticket?\pWhere you’re trying to go is an island\nthat’s far, far away.\pNo one knows what awaits there…\pThe very thought excites my blood\nas a sailing man!\pGet on board, youngster!
-その かわった チケットを\nもってきたのは おまえさんか？\pいきたいのは ずっと ずっと\nとおくの しまじゃ。\pそこに なにが あるのか\nだれも しらん…\pふなのりの ちが さわぐわい！\pさあ のれ わかいの！
+その かわった チケットを\nもってきたのは おまえさんか？\pいきたいのは ずっと ずっと\nとおくの しまじゃ\pそこに なにが あるのか\nだれも しらん…\pふなのりの ちが さわぐわい！\pさあ のれ わかいの！
 @@ Is it you who brought those\nodd tickets?\p… … …HM.\pThese tickets will get you to islands\nthat are far, far away.\pNo one knows what awaits there,\nor what may happen there.\pThe very thought excites my blood\nas a sailing man!\pGet on board, youngster!\nWhere shall we sail first?
-その かわった チケットを\nもってきたのは おまえさんか？\p… … …ふむ。\pこの チケットで ずっと ずっと\nとおくの しまへ いけるぞ。\pそこに なにが あるのか\nなにが おこるのか だれも しらん。\pふなのりの ちが さわぐわい！\pさあ のれ わかいの！\nまず どこへ いく？
+その かわった チケットを\nもってきたのは おまえさんか？\p… … …ふむ\pこの チケットで ずっと ずっと\nとおくの しまへ いけるぞ\pそこに なにが あるのか\nなにが おこるのか だれも しらん\pふなのりの ちが さわぐわい！\pさあ のれ わかいの！\nまず どこへ いく？
 @@ Did… Did you hear that?\nThat low growling from deep in there.\pAre you sure it’s safe?\nDo you think we should leave?
 き… きこえたか？\nおくから ひくい うなりごえが…\pほんとうに だいじょうぶか？\nひきかえした ほうが よくないか？
 @@ Too bad!\nThe bag is full…
@@ -318,7 +318,7 @@
 @@ Even us sailors have Pokémon, too!
 ふなのり だって\nポケモン ぐらい もってるぜ！
 @@ I like feisty kids like you!
-こういう げんきな こども\nおれは すきだぜ！\n
+こういう げんきな こども\nおれは すきだぜ！
 @@ You know what they say about\nsailors and battling!
 ふなのりに\nケンカは つきものだ やるか！
 @@ Your spirit sank me!
@@ -374,7 +374,7 @@
 @@ Awooh!
 ひゅー どろどろ
 @@ Rest house
-きゅうけい ハウス … いこい
+きゅうけいじょ
 @@ Center area
 ここは ちゅうおう ひろば
 @@ Area 1\nwest: Center area
@@ -739,11 +739,11 @@
 @@ Hm? They don’t sell Moomoo Milk\nin this shop?\pI suppose I’ll have to walk up\nto the farm for it.
 ん？ この みせには\nモーモーミルクが ないのか？\pしかたない ぼくじょうまで\nあるいて かいに いくか
 @@ Bold {FC 01 06}{FC 03 07}+Def{FC 01 02}{FC 03 03}/{FC 01 04}{FC 03 05}-Atk
-ずぶとい {FC 01 06}{FC 03 07}+ぼう{FC 01 02}{FC 03 03}/{FC 01 04}{FC 03 05}-こう
+ずぶとい {FC 01 06}{FC 03 07}{F9 04}ぼう{FC 01 02}{FC 03 03}/{FC 01 04}{FC 03 05}-こう
 @@ Naive {FC 01 06}{FC 03 07}+Spe{FC 01 02}{FC 03 03}/{FC 01 04}{FC 03 05}-SpD
-むじゃき {FC 01 06}{FC 03 07}+すば{FC 01 02}{FC 03 03}/{FC 01 04}{FC 03 05}-とくぼう
+むじゃき {FC 01 06}{FC 03 07}{F9 04}すば{FC 01 02}{FC 03 03}/{FC 01 04}{FC 03 05}-とくぼう
 @@ Calm {FC 01 06}{FC 03 07}+SpD{FC 01 02}{FC 03 03}/{FC 01 04}{FC 03 05}-Atk
-おだやか {FC 01 06}{FC 03 07}+とくぼう{FC 01 02}{FC 03 03}/{FC 01 04}{FC 03 05}-こう
+おだやか {FC 01 06}{FC 03 07}{F9 04}とくぼう{FC 01 02}{FC 03 03}/{FC 01 04}{FC 03 05}-こう
 @@ Brr! The wind from that island\nis freezing!
 ブルル！ あの しまから ふく かぜは\nこおりつく ように つめたい！
 @@ Lying back, rocked by the waves…\nIt’s exquisite.
@@ -833,13 +833,13 @@
 @@ The Miltank behind the fence are\nso calm and friendly.\pThe milk and honey from this\nfarm are great for campfires!
 さくの なかの ミルタンクは\nとても おとなしくて ひとなつっこいの\pこの ぼくじょうの ミルクと ハチミツは\nキャンプファイヤーに ぴったりよ！
 @@ Lonely {FC 01 06}{FC 03 07}+Atk{FC 01 02}{FC 03 03}/{FC 01 04}{FC 03 05}-Def
-さみしがり {FC 01 06}{FC 03 07}+こうげき{FC 01 02}{FC 03 03}/{FC 01 04}{FC 03 05}-ぼうぎょ
+さみしがり {FC 01 06}{FC 03 07}{F9 04}こうげき{FC 01 02}{FC 03 03}/{FC 01 04}{FC 03 05}-ぼうぎょ
 @@ Timid {FC 01 06}{FC 03 07}+Spe{FC 01 02}{FC 03 03}/{FC 01 04}{FC 03 05}-Atk
-おくびょう {FC 01 06}{FC 03 07}+すばやさ{FC 01 02}{FC 03 03}/{FC 01 04}{FC 03 05}-こうげき
+おくびょう {FC 01 06}{FC 03 07}{F9 04}すばやさ{FC 01 02}{FC 03 03}/{FC 01 04}{FC 03 05}-こうげき
 @@ Quiet {FC 01 06}{FC 03 07}+SpA{FC 01 02}{FC 03 03}/{FC 01 04}{FC 03 05}-Spe
-れいせい {FC 01 06}{FC 03 07}+とくこう{FC 01 02}{FC 03 03}/{FC 01 04}{FC 03 05}-すばやさ
+れいせい {FC 01 06}{FC 03 07}{F9 04}とくこう{FC 01 02}{FC 03 03}/{FC 01 04}{FC 03 05}-すばやさ
 @@ Sassy {FC 01 06}{FC 03 07}+SpD{FC 01 02}{FC 03 03}/{FC 01 04}{FC 03 05}-Spe
-なまいき {FC 01 06}{FC 03 07}+とくぼう{FC 01 02}{FC 03 03}/{FC 01 04}{FC 03 05}-すばやさ
+なまいき {FC 01 06}{FC 03 07}{F9 04}とくぼう{FC 01 02}{FC 03 03}/{FC 01 04}{FC 03 05}-すばやさ
 @@ The weather’s gorgeous!\nPerfect for a battle!
 すばらしい てんき！\nしょうぶに もってこいだ！
 @@ We’re the Kanto rider federation!\nVroom! Vavavavooom! Vroom!\pMy bike’s wimpy, so I have to\nmake exhaust noises myself!
@@ -923,11 +923,11 @@
 @@ I came all the way out here to\nfind rare Pokémon in the grass.\pDidn’t catch any yet, though!
 めずらしい ポケモンを さがしに\nくさむらまで はるばる きたんだ\pでも まだ 1ぴきも つかまえてない！
 @@ Brave {FC 01 06}{FC 03 07}+Atk{FC 01 02}{FC 03 03}/{FC 01 04}{FC 03 05}-Spe
-ゆうかん {FC 01 06}{FC 03 07}+こうげき{FC 01 02}{FC 03 03}/{FC 01 04}{FC 03 05}-すばやさ
+ゆうかん {FC 01 06}{FC 03 07}{F9 04}こうげき{FC 01 02}{FC 03 03}/{FC 01 04}{FC 03 05}-すばやさ
 @@ Hasty {FC 01 06}{FC 03 07}+Spe{FC 01 02}{FC 03 03}/{FC 01 04}{FC 03 05}-Def
-せっかち {FC 01 06}{FC 03 07}+すばやさ{FC 01 02}{FC 03 03}/{FC 01 04}{FC 03 05}-ぼうぎょ
+せっかち {FC 01 06}{FC 03 07}{F9 04}すばやさ{FC 01 02}{FC 03 03}/{FC 01 04}{FC 03 05}-ぼうぎょ
 @@ Rash {FC 01 06}{FC 03 07}+SpA{FC 01 02}{FC 03 03}/{FC 01 04}{FC 03 05}-SpD
-うっかりや {FC 01 06}{FC 03 07}+とくこう{FC 01 02}{FC 03 03}/{FC 01 04}{FC 03 05}-とくぼう
+うっかりや {FC 01 06}{FC 03 07}{F9 04}とくこう{FC 01 02}{FC 03 03}/{FC 01 04}{FC 03 05}-とくぼう
 @@ Oh, my… You look like a kind\nTrainer who cares for Pokémon.\pI was given this Pokémon Egg by a\ntraveler, you see.\pA Grass, Fire, or Water Pokémon\nshould hatch from it, I’m told.\pPlease, will you take this Egg\nand raise it?
 あら… あなた ポケモンを\nだいじにする やさしい トレーナーね\pじつは たびの ひとから\nポケモンの タマゴを もらったの\pくさか ほのおか みずの ポケモンが\nうまれるって きいたわ\pおねがい この タマゴを\nもらって そだてて くれない？
 @@ I like that cap you have.\nMaybe I should wear one, too…
@@ -1013,11 +1013,11 @@ E-M-バブル
 @@ I’ve been studying Pokémon Natures\nfor years.\pBring me a {FC 01 04}{FC 03 05}Heart Scale{FC 1D}, and\nI can change your Pokémon’s Nature.
 わたしは なんねんも ポケモンの\nせいかくを けんきゅう しているの\p{FC 01 04}{FC 03 05}ハートのウロコ{FC 1D}を もってくれば\nポケモンの せいかくを かえてあげる
 @@ Lax {FC 01 06}{FC 03 07}+Def{FC 01 02}{FC 03 03}/{FC 01 04}{FC 03 05}-SpD
-のうてんき {FC 01 06}{FC 03 07}+ぼう{FC 01 02}{FC 03 03}/{FC 01 04}{FC 03 05}-とくぼう
+のうてんき {FC 01 06}{FC 03 07}{F9 04}ぼう{FC 01 02}{FC 03 03}/{FC 01 04}{FC 03 05}-とくぼう
 @@ Mild {FC 01 06}{FC 03 07}+SpA{FC 01 02}{FC 03 03}/{FC 01 04}{FC 03 05}-Def
-おっとり {FC 01 06}{FC 03 07}+とくこう{FC 01 02}{FC 03 03}/{FC 01 04}{FC 03 05}-ぼう
+おっとり {FC 01 06}{FC 03 07}{F9 04}とくこう{FC 01 02}{FC 03 03}/{FC 01 04}{FC 03 05}-ぼう
 @@ Gentle {FC 01 06}{FC 03 07}+SpD{FC 01 02}{FC 03 03}/{FC 01 04}{FC 03 05}-Def
-おとなしい {FC 01 06}{FC 03 07}+とくぼう{FC 01 02}{FC 03 03}/{FC 01 04}{FC 03 05}-ぼう
+おとなしい {FC 01 06}{FC 03 07}{F9 04}とくぼう{FC 01 02}{FC 03 03}/{FC 01 04}{FC 03 05}-ぼう
 @@ Welcome to the Nugget Bridge!\pDefeat all five trainers on this\nbridge, then come talk to me for\la fabulous prize!
 ゴールデンボールブリッジへ ようこそ！\pこの はしの トレーナー 5にんを\nたおしてから はなしかけてくれたら\lすてきな しょうひんを あげるよ！
 @@ The salty tang of the sea…\nIt tickles my heart.
@@ -1095,7 +1095,7 @@ E-M-バブル
 @@ Selphy: Oh?\nDo I know you from somewhere?\pOh, but that doesn’t matter.\pI am exquisitely bored.\nPlease, hear my wish.
 アキホ『あら？\nどこかで おあいしたかしら？\pまあ どうでも いいですわ\pわたくし とっても たいくつなの\nおねがいを きいて くださる？
 @@ The fire has died down to ashes.\pIt needs {FC 01 04}{FC 03 05}Wood{FC 01 02}{FC 03 03} to burn again,\nbut you don’t have any.
-ひが きえて はいに なっている\pもう いちど もやすには\n{FC 01 04}{FC 03 05}まき{FC 01 02}{FC 03 03}が いるが もっていない
+ひが きえて はいに なっている\pもう いちど もやすには\n{FC 01 04}{FC 03 05}もくざい{FC 01 02}{FC 03 03}が いるが もっていない
 @@ The spirit smiled and faded into\nthe dark.
 たましいは ほほえんで\nやみの なかへ きえていった
 @@ You should be proud of yourself,\nhaving battled your way through\lVictory Road so courageously.\pIn recognition of your feat,\nI’ll teach you double-edge.\pWould you like me to teach that\ntechnique?

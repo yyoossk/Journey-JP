@@ -34,7 +34,8 @@ def width(line):
 
 
 def codes(s):
-    return sorted(x for x in re.findall(r'\{[^}]*\}', s) if x != '{PKMN}')
+    # {F9 04} は日本語フォントの「+」（「+」0x2E は日本語では「ん」になる）。原文の「+」のかわりに使う
+    return sorted(x for x in re.findall(r'\{[^}]*\}', s) if x not in ('{PKMN}', '{F9 04}'))
 
 
 def check(path):

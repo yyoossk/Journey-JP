@@ -31,7 +31,8 @@ for path in sys.argv[1:]:
         for seg in re.split(r'\\[npl]', ja):
             if width(seg) > 25:
                 msg.append('長い行: ' + seg)
-        if sorted(re.findall(r'\{[^}]*\}', en)) != sorted(re.findall(r'\{[^}]*\}', ja)):
+        # {F9 04} は日本語フォントの「+」（原文の「+」のかわり）なので数えない
+        if sorted(x for x in re.findall(r'\{[^}]*\}', en) if x != '{F9 04}') != sorted(x for x in re.findall(r'\{[^}]*\}', ja) if x != '{F9 04}'):
             msg.append('制御コードがちがう')
         if msg:
             bad += 1
