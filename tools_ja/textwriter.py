@@ -7,10 +7,13 @@ sys.path.insert(0, HERE)
 from charmap import enc, dec
 
 ROM_BASE = 0x08000000
-SCRIPT_LO, SCRIPT_HI = 0x340000, 0x500000   # マップのスクリプトがある範囲
+# マップのスクリプトがある範囲（v1.0.4。スクリプトは 0x30BBCF〜0x43F6A1。v1.0.1 は 0x340000〜0x500000 で、
+# 同じ所（前後のデータが同じ）に合わせた）
+from romscan import CODE_END as SCRIPT_LO
+SCRIPT_HI = 0x49D5E8
 
 
-def map_header_slots(d, table=0x12C6FC4):
+def map_header_slots(d, table=0x133CA28):    # gMapGroups の中（v1.0.4。v1.0.1 は 0x12C6FC4）
     """マップのヘッダーの +0〜+0F（4 つのポインタ）のバイトの場所の集まり"""
     P = lambda o: struct.unpack_from('<I', d, o)[0]
     ok = lambda v: 0x08000000 <= v < 0x0A000000
@@ -33,6 +36,21 @@ def map_header_slots(d, table=0x12C6FC4):
     return out
 
 
+def _ptr_positions(d, targets):
+    """{t: [ROM_BASE+t の 4 バイトがある場所（そろっていない所も、小さい順）]}。一度も無い t は入らない"""
+    import numpy as np
+    a = np.frombuffer(bytes(d), dtype=np.uint8)
+    n = len(a) - 3
+    v = (a[:n].astype(np.uint32) | (a[1:n + 1].astype(np.uint32) << 8)
+         | (a[2:n + 2].astype(np.uint32) << 16) | (a[3:n + 3].astype(np.uint32) << 24))
+    want = np.array(sorted(ROM_BASE + t for t in targets), dtype=np.uint32)
+    hit = np.nonzero(np.isin(v, want))[0]
+    out = collections.defaultdict(list)
+    for i, x in zip(hit.tolist(), v[hit].tolist()):
+        out[x - ROM_BASE].append(i)
+    return out
+
+
 class TextWriter:
     def __init__(self, rom, data_base, data_end):
         self.r = rom
@@ -51,12 +69,14 @@ class TextWriter:
         d = bytes(self.r.d)
         reach = set(reachable(d))
         # スクリプトの命令のあと（02/03 の次）から始まる本当の文章も加える
+        #  （ROM の中を 1 つずつ find すると v1.0.4 では 10 分以上かかるので、まとめて調べる。結果は同じ）
+        cand = set()
         for t in list(reach):
             e = d.find(b'\xff', t)
             for k in range(t + 1, min(e, t + 48)):
-                if d[k - 1] in (2, 3) and d[k] not in (0xff, 0xfe) \
-                        and d.find(struct.pack('<I', ROM_BASE + k)) >= 0:
-                    reach.add(k)
+                if d[k - 1] in (2, 3) and d[k] not in (0xff, 0xfe):
+                    cand.add(k)
+        reach |= set(_ptr_positions(d, cand))
         # スクリプトの loadword 0（0F 00 ＋ポインタ）で読む文（木・がけ・ジムの再戦など、マップから直接たどれない所）
         import re as _re
         for m in _re.finditer(rb'\x0f\x00(...)\x08', d[SCRIPT_LO:SCRIPT_HI], _re.S):
@@ -64,14 +84,12 @@ class TextWriter:
             if SCRIPT_LO <= t < 0x1000000 and d[t - 1] in (0xff, 2, 3):
                 reach.add(t)
         # たどれる文章は、ROM のどこにあるポインタも（そろっていないものも）書きかえる
-        for t in sorted(reach):
-            ptr = struct.pack('<I', ROM_BASE + t)
+        pos = _ptr_positions(d, reach)
+        for t in sorted(pos):
             have = set(self.refs.get(t, []))
-            i = d.find(ptr)
-            while i >= 0:
+            for i in pos[t]:
                 if i not in have:
                     self.refs[t].append(i)
-                i = d.find(ptr, i + 1)
         # 文章らしくない始まり（1 文字だけ・ポインタの表）は、そこを指すポインタ（そらをとぶ の表など）まで
         # 付けかえてこわすので外す
         for t in list(self.refs):

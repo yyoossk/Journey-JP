@@ -1340,7 +1340,7 @@ def main():
     if JP_SKIP & set(_STEPS):
         print('【JP_SKIP】とばした部分: %s（この ROM は 試し用。そのまま配らない）' % ','.join(x for x in _STEPS if x in JP_SKIP))
     open(OUT, 'wb').write(r.d)
-    print('できた: work/journey_jp.gba  CRC32 %08X  プログラム %X まで' % (zlib.crc32(r.d), r.code))
+    print('できた: %s  CRC32 %08X  プログラム %X まで' % (os.path.relpath(OUT, ROOT), zlib.crc32(r.d), r.code))
 
 if __name__ == '__main__':
     main()

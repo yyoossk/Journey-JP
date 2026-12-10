@@ -1,0 +1,2454 @@
+{
+ "0401818.bin": {
+  "old": "0x401818",
+  "new": "0x39ED8C",
+  "how": "bytes256",
+  "size": null,
+  "note": "gfx_cache.get が作った名前ではない（大きさなし）。今のプログラムからは使われていない"
+ },
+ "0494684.bin": {
+  "old": "0x494684",
+  "new": "0x431C6C",
+  "how": "bytes256",
+  "size": null,
+  "note": "gfx_cache.get が作った名前ではない（大きさなし）。今のプログラムからは使われていない"
+ },
+ "04F4EE4.bin": {
+  "old": "0x4F4EE4",
+  "new": "0x44A308",
+  "how": "bytes128",
+  "size": null,
+  "note": "gfx_cache.get が作った名前ではない（大きさなし）。今のプログラムからは使われていない"
+ },
+ "04F5950.bin": {
+  "old": "0x4F5950",
+  "new": "0x44F469",
+  "how": "bytes16",
+  "size": null,
+  "note": "gfx_cache.get が作った名前ではない（大きさなし）。今のプログラムからは使われていない"
+ },
+ "04F5D80.bin": {
+  "old": "0x4F5D80",
+  "new": "0x451E56",
+  "how": "bytes256",
+  "size": null,
+  "note": "gfx_cache.get が作った名前ではない（大きさなし）。今のプログラムからは使われていない"
+ },
+ "04F6B30.bin": {
+  "old": "0x4F6B30",
+  "new": null,
+  "how": "not found",
+  "size": null,
+  "note": "gfx_cache.get が作った名前ではない（大きさなし）。今のプログラムからは使われていない"
+ },
+ "04FDF5C.bin": {
+  "old": "0x4FDF5C",
+  "new": "0x459B0D",
+  "how": "bytes16",
+  "size": null,
+  "note": "gfx_cache.get が作った名前ではない（大きさなし）。今のプログラムからは使われていない"
+ },
+ "0514930.bin": {
+  "old": "0x514930",
+  "new": null,
+  "how": "not found",
+  "size": null,
+  "note": "gfx_cache.get が作った名前ではない（大きさなし）。今のプログラムからは使われていない"
+ },
+ "0529A04.bin": {
+  "old": "0x529A04",
+  "new": "0xA724BC",
+  "how": "bytes128",
+  "size": null,
+  "note": "gfx_cache.get が作った名前ではない（大きさなし）。今のプログラムからは使われていない"
+ },
+ "0A84C84_2A8.bin": {
+  "old": "0xA84C84",
+  "new": null,
+  "how": "not found",
+  "size": "0x2A8"
+ },
+ "0A84E98_1000.bin": {
+  "old": "0xA84E98",
+  "new": "0xF6F96C",
+  "how": "bytes256",
+  "size": "0x1000",
+  "new_file": "work/gfx_v104/0F6F96C_1000.bin",
+  "same_as_old": true
+ },
+ "0A856D8_55AC.bin": {
+  "old": "0xA856D8",
+  "new": null,
+  "how": "not found",
+  "size": "0x55AC"
+ },
+ "0A85890_1000.bin": {
+  "old": "0xA85890",
+  "new": "0xF704DC",
+  "how": "bytes256",
+  "size": "0x1000",
+  "new_file": "work/gfx_v104/0F704DC_1000.bin",
+  "same_as_old": true
+ },
+ "0B2F370.bin": {
+  "old": "0xB2F370",
+  "new": "0x576134",
+  "how": "bytes256",
+  "size": null,
+  "note": "gfx_cache.get が作った名前ではない（大きさなし）。今のプログラムからは使われていない"
+ },
+ "0B31464.bin": {
+  "old": "0xB31464",
+  "new": null,
+  "how": "not found",
+  "size": null,
+  "note": "gfx_cache.get が作った名前ではない（大きさなし）。今のプログラムからは使われていない"
+ },
+ "0B76CDC.bin": {
+  "old": "0xB76CDC",
+  "new": "0x89D488",
+  "how": "bytes64",
+  "size": null,
+  "note": "gfx_cache.get が作った名前ではない（大きさなし）。今のプログラムからは使われていない"
+ },
+ "0B780C4.bin": {
+  "old": "0xB780C4",
+  "new": null,
+  "how": "not found",
+  "size": null,
+  "note": "gfx_cache.get が作った名前ではない（大きさなし）。今のプログラムからは使われていない"
+ },
+ "0B781F8.bin": {
+  "old": "0xB781F8",
+  "new": null,
+  "how": "not found",
+  "size": null,
+  "note": "gfx_cache.get が作った名前ではない（大きさなし）。今のプログラムからは使われていない"
+ },
+ "0B78A4C.bin": {
+  "old": "0xB78A4C",
+  "new": null,
+  "how": "not found",
+  "size": null,
+  "note": "gfx_cache.get が作った名前ではない（大きさなし）。今のプログラムからは使われていない"
+ },
+ "0B78A64.bin": {
+  "old": "0xB78A64",
+  "new": null,
+  "how": "not found",
+  "size": null,
+  "note": "gfx_cache.get が作った名前ではない（大きさなし）。今のプログラムからは使われていない"
+ },
+ "0B7950C.bin": {
+  "old": "0xB7950C",
+  "new": null,
+  "how": "not found",
+  "size": null,
+  "note": "gfx_cache.get が作った名前ではない（大きさなし）。今のプログラムからは使われていない"
+ },
+ "0B79938.bin": {
+  "old": "0xB79938",
+  "new": null,
+  "how": "not found",
+  "size": null,
+  "note": "gfx_cache.get が作った名前ではない（大きさなし）。今のプログラムからは使われていない"
+ },
+ "0B79950.bin": {
+  "old": "0xB79950",
+  "new": null,
+  "how": "not found",
+  "size": null,
+  "note": "gfx_cache.get が作った名前ではない（大きさなし）。今のプログラムからは使われていない"
+ },
+ "0B79968.bin": {
+  "old": "0xB79968",
+  "new": null,
+  "how": "not found",
+  "size": null,
+  "note": "gfx_cache.get が作った名前ではない（大きさなし）。今のプログラムからは使われていない"
+ },
+ "0B79980.bin": {
+  "old": "0xB79980",
+  "new": null,
+  "how": "not found",
+  "size": null,
+  "note": "gfx_cache.get が作った名前ではない（大きさなし）。今のプログラムからは使われていない"
+ },
+ "0B7A214.bin": {
+  "old": "0xB7A214",
+  "new": null,
+  "how": "not found",
+  "size": null,
+  "note": "gfx_cache.get が作った名前ではない（大きさなし）。今のプログラムからは使われていない"
+ },
+ "0B7A800.bin": {
+  "old": "0xB7A800",
+  "new": null,
+  "how": "not found",
+  "size": null,
+  "note": "gfx_cache.get が作った名前ではない（大きさなし）。今のプログラムからは使われていない"
+ },
+ "0B7A8CC.bin": {
+  "old": "0xB7A8CC",
+  "new": null,
+  "how": "not found",
+  "size": null,
+  "note": "gfx_cache.get が作った名前ではない（大きさなし）。今のプログラムからは使われていない"
+ },
+ "0B7A8E8.bin": {
+  "old": "0xB7A8E8",
+  "new": null,
+  "how": "not found",
+  "size": null,
+  "note": "gfx_cache.get が作った名前ではない（大きさなし）。今のプログラムからは使われていない"
+ },
+ "0B7A904.bin": {
+  "old": "0xB7A904",
+  "new": null,
+  "how": "not found",
+  "size": null,
+  "note": "gfx_cache.get が作った名前ではない（大きさなし）。今のプログラムからは使われていない"
+ },
+ "0B7C374.bin": {
+  "old": "0xB7C374",
+  "new": null,
+  "how": "not found",
+  "size": null,
+  "note": "gfx_cache.get が作った名前ではない（大きさなし）。今のプログラムからは使われていない"
+ },
+ "0B7C9BC.bin": {
+  "old": "0xB7C9BC",
+  "new": null,
+  "how": "not found",
+  "size": null,
+  "note": "gfx_cache.get が作った名前ではない（大きさなし）。今のプログラムからは使われていない"
+ },
+ "0B7EE74.bin": {
+  "old": "0xB7EE74",
+  "new": null,
+  "how": "not found",
+  "size": null,
+  "note": "gfx_cache.get が作った名前ではない（大きさなし）。今のプログラムからは使われていない"
+ },
+ "0BC5EF4.bin": {
+  "old": "0xBC5EF4",
+  "new": "0x8A18CC",
+  "how": "bytes128",
+  "size": null,
+  "note": "gfx_cache.get が作った名前ではない（大きさなし）。今のプログラムからは使われていない"
+ },
+ "0BC92FC.bin": {
+  "old": "0xBC92FC",
+  "new": null,
+  "how": "not found",
+  "size": null,
+  "note": "gfx_cache.get が作った名前ではない（大きさなし）。今のプログラムからは使われていない"
+ },
+ "0BC93AC.bin": {
+  "old": "0xBC93AC",
+  "new": null,
+  "how": "not found",
+  "size": null,
+  "note": "gfx_cache.get が作った名前ではない（大きさなし）。今のプログラムからは使われていない"
+ },
+ "0BC9738.bin": {
+  "old": "0xBC9738",
+  "new": null,
+  "how": "not found",
+  "size": null,
+  "note": "gfx_cache.get が作った名前ではない（大きさなし）。今のプログラムからは使われていない"
+ },
+ "0BC9764.bin": {
+  "old": "0xBC9764",
+  "new": null,
+  "how": "not found",
+  "size": null,
+  "note": "gfx_cache.get が作った名前ではない（大きさなし）。今のプログラムからは使われていない"
+ },
+ "0BC97F0.bin": {
+  "old": "0xBC97F0",
+  "new": "0x89411C",
+  "how": "bytes64",
+  "size": null,
+  "note": "gfx_cache.get が作った名前ではない（大きさなし）。今のプログラムからは使われていない"
+ },
+ "0BC98CC.bin": {
+  "old": "0xBC98CC",
+  "new": null,
+  "how": "not found",
+  "size": null,
+  "note": "gfx_cache.get が作った名前ではない（大きさなし）。今のプログラムからは使われていない"
+ },
+ "0BC9DBC.bin": {
+  "old": "0xBC9DBC",
+  "new": "0x809380",
+  "how": "bytes256",
+  "size": null,
+  "note": "gfx_cache.get が作った名前ではない（大きさなし）。今のプログラムからは使われていない"
+ },
+ "0BC9E68.bin": {
+  "old": "0xBC9E68",
+  "new": "0x80942C",
+  "how": "bytes128",
+  "size": null,
+  "note": "gfx_cache.get が作った名前ではない（大きさなし）。今のプログラムからは使われていない"
+ },
+ "0BC9F18.bin": {
+  "old": "0xBC9F18",
+  "new": "0x8092DC",
+  "how": "bytes128",
+  "size": null,
+  "note": "gfx_cache.get が作った名前ではない（大きさなし）。今のプログラムからは使われていない"
+ },
+ "0BC9FBC.bin": {
+  "old": "0xBC9FBC",
+  "new": "0x8987C0",
+  "how": "bytes256",
+  "size": null,
+  "note": "gfx_cache.get が作った名前ではない（大きさなし）。今のプログラムからは使われていない"
+ },
+ "0BCA984.bin": {
+  "old": "0xBCA984",
+  "new": null,
+  "how": "not found",
+  "size": null,
+  "note": "gfx_cache.get が作った名前ではない（大きさなし）。今のプログラムからは使われていない"
+ },
+ "0BCA9C4.bin": {
+  "old": "0xBCA9C4",
+  "new": null,
+  "how": "not found",
+  "size": null,
+  "note": "gfx_cache.get が作った名前ではない（大きさなし）。今のプログラムからは使われていない"
+ },
+ "0BCAFF4.bin": {
+  "old": "0xBCAFF4",
+  "new": null,
+  "how": "not found",
+  "size": null,
+  "note": "gfx_cache.get が作った名前ではない（大きさなし）。今のプログラムからは使われていない"
+ },
+ "0BCB0CC.bin": {
+  "old": "0xBCB0CC",
+  "new": "0x828DD0",
+  "how": "bytes64",
+  "size": null,
+  "note": "gfx_cache.get が作った名前ではない（大きさなし）。今のプログラムからは使われていない"
+ },
+ "0BCC21C.bin": {
+  "old": "0xBCC21C",
+  "new": null,
+  "how": "not found",
+  "size": null,
+  "note": "gfx_cache.get が作った名前ではない（大きさなし）。今のプログラムからは使われていない"
+ },
+ "0BCE67C.bin": {
+  "old": "0xBCE67C",
+  "new": null,
+  "how": "not found",
+  "size": null,
+  "note": "gfx_cache.get が作った名前ではない（大きさなし）。今のプログラムからは使われていない"
+ },
+ "0BD6ABC.bin": {
+  "old": "0xBD6ABC",
+  "new": "0x838450",
+  "how": "bytes128",
+  "size": null,
+  "note": "gfx_cache.get が作った名前ではない（大きさなし）。今のプログラムからは使われていない"
+ },
+ "0BD6DF4.bin": {
+  "old": "0xBD6DF4",
+  "new": "0x837A78",
+  "how": "bytes256",
+  "size": null,
+  "note": "gfx_cache.get が作った名前ではない（大きさなし）。今のプログラムからは使われていない"
+ },
+ "0BE1464.bin": {
+  "old": "0xBE1464",
+  "new": "0x8076F4",
+  "how": "bytes256",
+  "size": null,
+  "note": "gfx_cache.get が作った名前ではない（大きさなし）。今のプログラムからは使われていない"
+ },
+ "0BE14E4.bin": {
+  "old": "0xBE14E4",
+  "new": "0x807774",
+  "how": "bytes256",
+  "size": null,
+  "note": "gfx_cache.get が作った名前ではない（大きさなし）。今のプログラムからは使われていない"
+ },
+ "0BE1570.bin": {
+  "old": "0xBE1570",
+  "new": "0x807800",
+  "how": "bytes128",
+  "size": null,
+  "note": "gfx_cache.get が作った名前ではない（大きさなし）。今のプログラムからは使われていない"
+ },
+ "0BE1B80.bin": {
+  "old": "0xBE1B80",
+  "new": "0x82CE48",
+  "how": "bytes64",
+  "size": null,
+  "note": "gfx_cache.get が作った名前ではない（大きさなし）。今のプログラムからは使われていない"
+ },
+ "0BE1BE0.bin": {
+  "old": "0xBE1BE0",
+  "new": "0x82CE00",
+  "how": "bytes64",
+  "size": null,
+  "note": "gfx_cache.get が作った名前ではない（大きさなし）。今のプログラムからは使われていない"
+ },
+ "0C2C260.bin": {
+  "old": "0xC2C260",
+  "new": null,
+  "how": "not found",
+  "size": null,
+  "note": "gfx_cache.get が作った名前ではない（大きさなし）。今のプログラムからは使われていない"
+ },
+ "0C39048.bin": {
+  "old": "0xC39048",
+  "new": "0x82D7FC",
+  "how": "bytes256",
+  "size": null,
+  "note": "gfx_cache.get が作った名前ではない（大きさなし）。今のプログラムからは使われていない"
+ },
+ "0C461EC.bin": {
+  "old": "0xC461EC",
+  "new": null,
+  "how": "not found",
+  "size": null,
+  "note": "gfx_cache.get が作った名前ではない（大きさなし）。今のプログラムからは使われていない"
+ },
+ "0C46358.bin": {
+  "old": "0xC46358",
+  "new": null,
+  "how": "not found",
+  "size": null,
+  "note": "gfx_cache.get が作った名前ではない（大きさなし）。今のプログラムからは使われていない"
+ },
+ "0C48034.bin": {
+  "old": "0xC48034",
+  "new": "0x82E2B4",
+  "how": "bytes256",
+  "size": null,
+  "note": "gfx_cache.get が作った名前ではない（大きさなし）。今のプログラムからは使われていない"
+ },
+ "0C488E4.bin": {
+  "old": "0xC488E4",
+  "new": null,
+  "how": "not found",
+  "size": null,
+  "note": "gfx_cache.get が作った名前ではない（大きさなし）。今のプログラムからは使われていない"
+ },
+ "0C489C4.bin": {
+  "old": "0xC489C4",
+  "new": null,
+  "how": "not found",
+  "size": null,
+  "note": "gfx_cache.get が作った名前ではない（大きさなし）。今のプログラムからは使われていない"
+ },
+ "0C48A3C.bin": {
+  "old": "0xC48A3C",
+  "new": null,
+  "how": "not found",
+  "size": null,
+  "note": "gfx_cache.get が作った名前ではない（大きさなし）。今のプログラムからは使われていない"
+ },
+ "0C4CE8C.bin": {
+  "old": "0xC4CE8C",
+  "new": null,
+  "how": "not found",
+  "size": null,
+  "note": "gfx_cache.get が作った名前ではない（大きさなし）。今のプログラムからは使われていない"
+ },
+ "0C4EC8C.bin": {
+  "old": "0xC4EC8C",
+  "new": "0x52E7A4",
+  "how": "bytes16",
+  "size": null,
+  "note": "gfx_cache.get が作った名前ではない（大きさなし）。今のプログラムからは使われていない"
+ },
+ "0C66EF8_1A00.bin": {
+  "old": "0xC66EF8",
+  "new": "0x80132C",
+  "how": "bytes256",
+  "size": "0x1A00",
+  "new_file": "work/gfx_v104/080132C_1A00.bin",
+  "same_as_old": true
+ },
+ "0C78340.bin": {
+  "old": "0xC78340",
+  "new": null,
+  "how": "not found",
+  "size": null,
+  "note": "gfx_cache.get が作った名前ではない（大きさなし）。今のプログラムからは使われていない"
+ },
+ "0C79528.bin": {
+  "old": "0xC79528",
+  "new": null,
+  "how": "not found",
+  "size": null,
+  "note": "gfx_cache.get が作った名前ではない（大きさなし）。今のプログラムからは使われていない"
+ },
+ "0C7F870.bin": {
+  "old": "0xC7F870",
+  "new": "0x55E224",
+  "how": "bytes256",
+  "size": null,
+  "note": "gfx_cache.get が作った名前ではない（大きさなし）。今のプログラムからは使われていない"
+ },
+ "0C7FCD4.bin": {
+  "old": "0xC7FCD4",
+  "new": "0x54FFB0",
+  "how": "bytes256",
+  "size": null,
+  "note": "gfx_cache.get が作った名前ではない（大きさなし）。今のプログラムからは使われていない"
+ },
+ "0C8916C.bin": {
+  "old": "0xC8916C",
+  "new": "0x559748",
+  "how": "bytes256",
+  "size": null,
+  "note": "gfx_cache.get が作った名前ではない（大きさなし）。今のプログラムからは使われていない"
+ },
+ "0C8A58C.bin": {
+  "old": "0xC8A58C",
+  "new": "0x559FA8",
+  "how": "bytes256",
+  "size": null,
+  "note": "gfx_cache.get が作った名前ではない（大きさなし）。今のプログラムからは使われていない"
+ },
+ "0C8C63C.bin": {
+  "old": "0xC8C63C",
+  "new": "0x55C6F8",
+  "how": "bytes256",
+  "size": null,
+  "note": "gfx_cache.get が作った名前ではない（大きさなし）。今のプログラムからは使われていない"
+ },
+ "0C8C898.bin": {
+  "old": "0xC8C898",
+  "new": "0x55CDC0",
+  "how": "bytes256",
+  "size": null,
+  "note": "gfx_cache.get が作った名前ではない（大きさなし）。今のプログラムからは使われていない"
+ },
+ "0C90AF4.bin": {
+  "old": "0xC90AF4",
+  "new": null,
+  "how": "not found",
+  "size": null,
+  "note": "gfx_cache.get が作った名前ではない（大きさなし）。今のプログラムからは使われていない"
+ },
+ "0C90C8C.bin": {
+  "old": "0xC90C8C",
+  "new": null,
+  "how": "not found",
+  "size": null,
+  "note": "gfx_cache.get が作った名前ではない（大きさなし）。今のプログラムからは使われていない"
+ },
+ "0C92628.bin": {
+  "old": "0xC92628",
+  "new": "0x809C48",
+  "how": "bytes256",
+  "size": null,
+  "note": "gfx_cache.get が作った名前ではない（大きさなし）。今のプログラムからは使われていない"
+ },
+ "0C94294.bin": {
+  "old": "0xC94294",
+  "new": null,
+  "how": "not found",
+  "size": null,
+  "note": "gfx_cache.get が作った名前ではない（大きさなし）。今のプログラムからは使われていない"
+ },
+ "0C948E8.bin": {
+  "old": "0xC948E8",
+  "new": "0x7AD4A0",
+  "how": "bytes32",
+  "size": null,
+  "note": "gfx_cache.get が作った名前ではない（大きさなし）。今のプログラムからは使われていない"
+ },
+ "0C96F90.bin": {
+  "old": "0xC96F90",
+  "new": "0x562E48",
+  "how": "bytes256",
+  "size": null,
+  "note": "gfx_cache.get が作った名前ではない（大きさなし）。今のプログラムからは使われていない"
+ },
+ "0C97120.bin": {
+  "old": "0xC97120",
+  "new": "0x562FD8",
+  "how": "bytes256",
+  "size": null,
+  "note": "gfx_cache.get が作った名前ではない（大きさなし）。今のプログラムからは使われていない"
+ },
+ "0C971BC.bin": {
+  "old": "0xC971BC",
+  "new": "0x563074",
+  "how": "bytes128",
+  "size": null,
+  "note": "gfx_cache.get が作った名前ではない（大きさなし）。今のプログラムからは使われていない"
+ },
+ "0C9B370.bin": {
+  "old": "0xC9B370",
+  "new": "0x5661CC",
+  "how": "bytes256",
+  "size": null,
+  "note": "gfx_cache.get が作った名前ではない（大きさなし）。今のプログラムからは使われていない"
+ },
+ "0CA6560.bin": {
+  "old": "0xCA6560",
+  "new": "0x8A1778",
+  "how": "bytes256",
+  "size": null,
+  "note": "gfx_cache.get が作った名前ではない（大きさなし）。今のプログラムからは使われていない"
+ },
+ "0CA790C.bin": {
+  "old": "0xCA790C",
+  "new": "0x8A167C",
+  "how": "bytes64",
+  "size": null,
+  "note": "gfx_cache.get が作った名前ではない（大きさなし）。今のプログラムからは使われていない"
+ },
+ "0CA7A60.bin": {
+  "old": "0xCA7A60",
+  "new": null,
+  "how": "not found",
+  "size": null,
+  "note": "gfx_cache.get が作った名前ではない（大きさなし）。今のプログラムからは使われていない"
+ },
+ "0CAB818.bin": {
+  "old": "0xCAB818",
+  "new": "0x89F9A4",
+  "how": "bytes32",
+  "size": null,
+  "note": "gfx_cache.get が作った名前ではない（大きさなし）。今のプログラムからは使われていない"
+ },
+ "0CACCA0.bin": {
+  "old": "0xCACCA0",
+  "new": "0x89F924",
+  "how": "bytes128",
+  "size": null,
+  "note": "gfx_cache.get が作った名前ではない（大きさなし）。今のプログラムからは使われていない"
+ },
+ "0CAFAA4.bin": {
+  "old": "0xCAFAA4",
+  "new": "0x574240",
+  "how": "bytes256",
+  "size": null,
+  "note": "gfx_cache.get が作った名前ではない（大きさなし）。今のプログラムからは使われていない"
+ },
+ "0CB19B4.bin": {
+  "old": "0xCB19B4",
+  "new": null,
+  "how": "not found",
+  "size": null,
+  "note": "gfx_cache.get が作った名前ではない（大きさなし）。今のプログラムからは使われていない"
+ },
+ "0CB776C.bin": {
+  "old": "0xCB776C",
+  "new": "0x57ECFC",
+  "how": "bytes128",
+  "size": null,
+  "note": "gfx_cache.get が作った名前ではない（大きさなし）。今のプログラムからは使われていない"
+ },
+ "0CB78DC.bin": {
+  "old": "0xCB78DC",
+  "new": "0x6FFFF4",
+  "how": "bytes16",
+  "size": null,
+  "note": "gfx_cache.get が作った名前ではない（大きさなし）。今のプログラムからは使われていない"
+ },
+ "0CE4B10.bin": {
+  "old": "0xCE4B10",
+  "new": "0x584434",
+  "how": "bytes256",
+  "size": null,
+  "note": "gfx_cache.get が作った名前ではない（大きさなし）。今のプログラムからは使われていない"
+ },
+ "0CE4CC4.bin": {
+  "old": "0xCE4CC4",
+  "new": "0x580D90",
+  "how": "bytes128",
+  "size": null,
+  "note": "gfx_cache.get が作った名前ではない（大きさなし）。今のプログラムからは使われていない"
+ },
+ "0CE5B58.bin": {
+  "old": "0xCE5B58",
+  "new": "0xFA5C24",
+  "how": "bytes128",
+  "size": null,
+  "note": "gfx_cache.get が作った名前ではない（大きさなし）。今のプログラムからは使われていない"
+ },
+ "0CE5BA0.bin": {
+  "old": "0xCE5BA0",
+  "new": null,
+  "how": "not found",
+  "size": null,
+  "note": "gfx_cache.get が作った名前ではない（大きさなし）。今のプログラムからは使われていない"
+ },
+ "0CEEEC0.bin": {
+  "old": "0xCEEEC0",
+  "new": null,
+  "how": "not found",
+  "size": null,
+  "note": "gfx_cache.get が作った名前ではない（大きさなし）。今のプログラムからは使われていない"
+ },
+ "0CEEF0C.bin": {
+  "old": "0xCEEF0C",
+  "new": null,
+  "how": "not found",
+  "size": null,
+  "note": "gfx_cache.get が作った名前ではない（大きさなし）。今のプログラムからは使われていない"
+ },
+ "0CEEF44.bin": {
+  "old": "0xCEEF44",
+  "new": null,
+  "how": "not found",
+  "size": null,
+  "note": "gfx_cache.get が作った名前ではない（大きさなし）。今のプログラムからは使われていない"
+ },
+ "0CEF454.bin": {
+  "old": "0xCEF454",
+  "new": null,
+  "how": "not found",
+  "size": null,
+  "note": "gfx_cache.get が作った名前ではない（大きさなし）。今のプログラムからは使われていない"
+ },
+ "0D12FE0.bin": {
+  "old": "0xD12FE0",
+  "new": "0x5B92C8",
+  "how": "bytes256",
+  "size": null,
+  "note": "gfx_cache.get が作った名前ではない（大きさなし）。今のプログラムからは使われていない"
+ },
+ "0D13AFC.bin": {
+  "old": "0xD13AFC",
+  "new": "0x5B8810",
+  "how": "bytes256",
+  "size": null,
+  "note": "gfx_cache.get が作った名前ではない（大きさなし）。今のプログラムからは使われていない"
+ },
+ "0D159F0.bin": {
+  "old": "0xD159F0",
+  "new": "0x5B9FE0",
+  "how": "bytes32",
+  "size": null,
+  "note": "gfx_cache.get が作った名前ではない（大きさなし）。今のプログラムからは使われていない"
+ },
+ "0D173E4.bin": {
+  "old": "0xD173E4",
+  "new": "0x5BBE20",
+  "how": "bytes256",
+  "size": null,
+  "note": "gfx_cache.get が作った名前ではない（大きさなし）。今のプログラムからは使われていない"
+ },
+ "0D17524.bin": {
+  "old": "0xD17524",
+  "new": "0x5BBCF4",
+  "how": "bytes256",
+  "size": null,
+  "note": "gfx_cache.get が作った名前ではない（大きさなし）。今のプログラムからは使われていない"
+ },
+ "0D17650.bin": {
+  "old": "0xD17650",
+  "new": "0x5BBF60",
+  "how": "bytes256",
+  "size": null,
+  "note": "gfx_cache.get が作った名前ではない（大きさなし）。今のプログラムからは使われていない"
+ },
+ "0D18AB0.bin": {
+  "old": "0xD18AB0",
+  "new": "0x5BB394",
+  "how": "bytes256",
+  "size": null,
+  "note": "gfx_cache.get が作った名前ではない（大きさなし）。今のプログラムからは使われていない"
+ },
+ "0D197B0.bin": {
+  "old": "0xD197B0",
+  "new": "0x5BA128",
+  "how": "bytes256",
+  "size": null,
+  "note": "gfx_cache.get が作った名前ではない（大きさなし）。今のプログラムからは使われていない"
+ },
+ "0D19DEC_1A00.bin": {
+  "old": "0xD19DEC",
+  "new": "0xFA80E4",
+  "how": "pointer (0xFB0200 / コード 0x272268 から指される。同じ中身が 0xFA0C94 にもある)",
+  "size": "0x1A00",
+  "new_file": "work/gfx_v104/0FA80E4_1A00.bin",
+  "same_as_old": true
+ },
+ "0D1AF34.bin": {
+  "old": "0xD1AF34",
+  "new": "0x7C16B0",
+  "how": "bytes64",
+  "size": null,
+  "note": "gfx_cache.get が作った名前ではない（大きさなし）。今のプログラムからは使われていない"
+ },
+ "0E30CE8.bin": {
+  "old": "0xE30CE8",
+  "new": "0x11C0D1C",
+  "how": "bytes256",
+  "size": null,
+  "note": "gfx_cache.get が作った名前ではない（大きさなし）。今のプログラムからは使われていない"
+ },
+ "0E31DB8.bin": {
+  "old": "0xE31DB8",
+  "new": "0x11C05B0",
+  "how": "bytes32",
+  "size": null,
+  "note": "gfx_cache.get が作った名前ではない（大きさなし）。今のプログラムからは使われていない"
+ },
+ "0EE3F94.bin": {
+  "old": "0xEE3F94",
+  "new": "0x6F0734",
+  "how": "bytes256",
+  "size": null,
+  "note": "gfx_cache.get が作った名前ではない（大きさなし）。今のプログラムからは使われていない"
+ },
+ "0EE4964.bin": {
+  "old": "0xEE4964",
+  "new": "0x6EF04C",
+  "how": "bytes256",
+  "size": null,
+  "note": "gfx_cache.get が作った名前ではない（大きさなし）。今のプログラムからは使われていない"
+ },
+ "0EE4B74.bin": {
+  "old": "0xEE4B74",
+  "new": "0x6EF25C",
+  "how": "bytes256",
+  "size": null,
+  "note": "gfx_cache.get が作った名前ではない（大きさなし）。今のプログラムからは使われていない"
+ },
+ "0EEA758.bin": {
+  "old": "0xEEA758",
+  "new": null,
+  "how": "not found",
+  "size": null,
+  "note": "gfx_cache.get が作った名前ではない（大きさなし）。今のプログラムからは使われていない"
+ },
+ "0EEFDC0.bin": {
+  "old": "0xEEFDC0",
+  "new": null,
+  "how": "not found",
+  "size": null,
+  "note": "gfx_cache.get が作った名前ではない（大きさなし）。今のプログラムからは使われていない"
+ },
+ "0EF0124.bin": {
+  "old": "0xEF0124",
+  "new": null,
+  "how": "not found",
+  "size": null,
+  "note": "gfx_cache.get が作った名前ではない（大きさなし）。今のプログラムからは使われていない"
+ },
+ "0F011A4.bin": {
+  "old": "0xF011A4",
+  "new": null,
+  "how": "not found",
+  "size": null,
+  "note": "gfx_cache.get が作った名前ではない（大きさなし）。今のプログラムからは使われていない"
+ },
+ "0F011B4.bin": {
+  "old": "0xF011B4",
+  "new": null,
+  "how": "not found",
+  "size": null,
+  "note": "gfx_cache.get が作った名前ではない（大きさなし）。今のプログラムからは使われていない"
+ },
+ "0F013A4.bin": {
+  "old": "0xF013A4",
+  "new": null,
+  "how": "not found",
+  "size": null,
+  "note": "gfx_cache.get が作った名前ではない（大きさなし）。今のプログラムからは使われていない"
+ },
+ "0F2D830.bin": {
+  "old": "0xF2D830",
+  "new": "0x716124",
+  "how": "bytes256",
+  "size": null,
+  "note": "gfx_cache.get が作った名前ではない（大きさなし）。今のプログラムからは使われていない"
+ },
+ "0F2F94C.bin": {
+  "old": "0xF2F94C",
+  "new": "0x79AE34",
+  "how": "bytes128",
+  "size": null,
+  "note": "gfx_cache.get が作った名前ではない（大きさなし）。今のプログラムからは使われていない"
+ },
+ "0F2F9F8.bin": {
+  "old": "0xF2F9F8",
+  "new": "0x79AEE0",
+  "how": "bytes32",
+  "size": null,
+  "note": "gfx_cache.get が作った名前ではない（大きさなし）。今のプログラムからは使われていない"
+ },
+ "0F4B5C4.bin": {
+  "old": "0xF4B5C4",
+  "new": "0x79AF60",
+  "how": "bytes256",
+  "size": null,
+  "note": "gfx_cache.get が作った名前ではない（大きさなし）。今のプログラムからは使われていない"
+ },
+ "0F4C550.bin": {
+  "old": "0xF4C550",
+  "new": "0x7ADEB4",
+  "how": "bytes256",
+  "size": null,
+  "note": "gfx_cache.get が作った名前ではない（大きさなし）。今のプログラムからは使われていない"
+ },
+ "0F4E898.bin": {
+  "old": "0xF4E898",
+  "new": "0x716830",
+  "how": "bytes128",
+  "size": null,
+  "note": "gfx_cache.get が作った名前ではない（大きさなし）。今のプログラムからは使われていない"
+ },
+ "0F57DC8.bin": {
+  "old": "0xF57DC8",
+  "new": "0x7AC024",
+  "how": "bytes256",
+  "size": null,
+  "note": "gfx_cache.get が作った名前ではない（大きさなし）。今のプログラムからは使われていない"
+ },
+ "0F59384.bin": {
+  "old": "0xF59384",
+  "new": "0x7A5BA0",
+  "how": "bytes256",
+  "size": null,
+  "note": "gfx_cache.get が作った名前ではない（大きさなし）。今のプログラムからは使われていない"
+ },
+ "0F5A2AC.bin": {
+  "old": "0xF5A2AC",
+  "new": "0x8C7D80",
+  "how": "bytes128",
+  "size": null,
+  "note": "gfx_cache.get が作った名前ではない（大きさなし）。今のプログラムからは使われていない"
+ },
+ "0F5D7F0.bin": {
+  "old": "0xF5D7F0",
+  "new": "0x7AB258",
+  "how": "bytes256",
+  "size": null,
+  "note": "gfx_cache.get が作った名前ではない（大きさなし）。今のプログラムからは使われていない"
+ },
+ "0F5E5BC.bin": {
+  "old": "0xF5E5BC",
+  "new": "0x7AA484",
+  "how": "bytes256",
+  "size": null,
+  "note": "gfx_cache.get が作った名前ではない（大きさなし）。今のプログラムからは使われていない"
+ },
+ "0F7F3C8.bin": {
+  "old": "0xF7F3C8",
+  "new": "0x943CBC",
+  "how": "bytes64",
+  "size": null,
+  "note": "gfx_cache.get が作った名前ではない（大きさなし）。今のプログラムからは使われていない"
+ },
+ "0F80B64.bin": {
+  "old": "0xF80B64",
+  "new": null,
+  "how": "not found",
+  "size": null,
+  "note": "gfx_cache.get が作った名前ではない（大きさなし）。今のプログラムからは使われていない"
+ },
+ "0F80C7C.bin": {
+  "old": "0xF80C7C",
+  "new": null,
+  "how": "not found",
+  "size": null,
+  "note": "gfx_cache.get が作った名前ではない（大きさなし）。今のプログラムからは使われていない"
+ },
+ "0F81108.bin": {
+  "old": "0xF81108",
+  "new": "0xFB25F8",
+  "how": "bytes16",
+  "size": null,
+  "note": "gfx_cache.get が作った名前ではない（大きさなし）。今のプログラムからは使われていない"
+ },
+ "0F8111C.bin": {
+  "old": "0xF8111C",
+  "new": null,
+  "how": "not found",
+  "size": null,
+  "note": "gfx_cache.get が作った名前ではない（大きさなし）。今のプログラムからは使われていない"
+ },
+ "0F8175C.bin": {
+  "old": "0xF8175C",
+  "new": "0x945B18",
+  "how": "bytes256",
+  "size": null,
+  "note": "gfx_cache.get が作った名前ではない（大きさなし）。今のプログラムからは使われていない"
+ },
+ "0F857A0.bin": {
+  "old": "0xF857A0",
+  "new": null,
+  "how": "not found",
+  "size": null,
+  "note": "gfx_cache.get が作った名前ではない（大きさなし）。今のプログラムからは使われていない"
+ },
+ "0FB8B48.bin": {
+  "old": "0xFB8B48",
+  "new": "0xFA2958",
+  "how": "bytes16",
+  "size": null,
+  "note": "gfx_cache.get が作った名前ではない（大きさなし）。今のプログラムからは使われていない"
+ },
+ "0FBC7F0.bin": {
+  "old": "0xFBC7F0",
+  "new": "0x7BA0F0",
+  "how": "bytes128",
+  "size": null,
+  "note": "gfx_cache.get が作った名前ではない（大きさなし）。今のプログラムからは使われていない"
+ },
+ "0FBC964.bin": {
+  "old": "0xFBC964",
+  "new": "0x983084",
+  "how": "bytes32",
+  "size": null,
+  "note": "gfx_cache.get が作った名前ではない（大きさなし）。今のプログラムからは使われていない"
+ },
+ "0FBEA4C.bin": {
+  "old": "0xFBEA4C",
+  "new": "0x7BA188",
+  "how": "bytes128",
+  "size": null,
+  "note": "gfx_cache.get が作った名前ではない（大きさなし）。今のプログラムからは使われていない"
+ },
+ "0FE9010.bin": {
+  "old": "0xFE9010",
+  "new": null,
+  "how": "not found",
+  "size": null,
+  "note": "gfx_cache.get が作った名前ではない（大きさなし）。今のプログラムからは使われていない"
+ },
+ "0FE9060.bin": {
+  "old": "0xFE9060",
+  "new": null,
+  "how": "not found",
+  "size": null,
+  "note": "gfx_cache.get が作った名前ではない（大きさなし）。今のプログラムからは使われていない"
+ },
+ "0FE92E4.bin": {
+  "old": "0xFE92E4",
+  "new": "0x9BC7A4",
+  "how": "bytes32",
+  "size": null,
+  "note": "gfx_cache.get が作った名前ではない（大きさなし）。今のプログラムからは使われていない"
+ },
+ "0FE9440.bin": {
+  "old": "0xFE9440",
+  "new": "0x7C8814",
+  "how": "bytes64",
+  "size": null,
+  "note": "gfx_cache.get が作った名前ではない（大きさなし）。今のプログラムからは使われていない"
+ },
+ "0FE9FC4.bin": {
+  "old": "0xFE9FC4",
+  "new": "0x7C86BC",
+  "how": "bytes128",
+  "size": null,
+  "note": "gfx_cache.get が作った名前ではない（大きさなし）。今のプログラムからは使われていない"
+ },
+ "0FEBB0C.bin": {
+  "old": "0xFEBB0C",
+  "new": "0x7C8AD8",
+  "how": "bytes256",
+  "size": null,
+  "note": "gfx_cache.get が作った名前ではない（大きさなし）。今のプログラムからは使われていない"
+ },
+ "0FEBBA0.bin": {
+  "old": "0xFEBBA0",
+  "new": "0x7C8B6C",
+  "how": "bytes128",
+  "size": null,
+  "note": "gfx_cache.get が作った名前ではない（大きさなし）。今のプログラムからは使われていない"
+ },
+ "0FEBC24.bin": {
+  "old": "0xFEBC24",
+  "new": "0x7C8914",
+  "how": "bytes256",
+  "size": null,
+  "note": "gfx_cache.get が作った名前ではない（大きさなし）。今のプログラムからは使われていない"
+ },
+ "0FEBCA8.bin": {
+  "old": "0xFEBCA8",
+  "new": "0x7C8998",
+  "how": "bytes256",
+  "size": null,
+  "note": "gfx_cache.get が作った名前ではない（大きさなし）。今のプログラムからは使われていない"
+ },
+ "0FECC70.bin": {
+  "old": "0xFECC70",
+  "new": "0x7FE864",
+  "how": "bytes128",
+  "size": null,
+  "note": "gfx_cache.get が作った名前ではない（大きさなし）。今のプログラムからは使われていない"
+ },
+ "0FECE88.bin": {
+  "old": "0xFECE88",
+  "new": null,
+  "how": "not found",
+  "size": null,
+  "note": "gfx_cache.get が作った名前ではない（大きさなし）。今のプログラムからは使われていない"
+ },
+ "0FECEA8.bin": {
+  "old": "0xFECEA8",
+  "new": null,
+  "how": "not found",
+  "size": null,
+  "note": "gfx_cache.get が作った名前ではない（大きさなし）。今のプログラムからは使われていない"
+ },
+ "0FECED8.bin": {
+  "old": "0xFECED8",
+  "new": null,
+  "how": "not found",
+  "size": null,
+  "note": "gfx_cache.get が作った名前ではない（大きさなし）。今のプログラムからは使われていない"
+ },
+ "0FECFC4.bin": {
+  "old": "0xFECFC4",
+  "new": null,
+  "how": "not found",
+  "size": null,
+  "note": "gfx_cache.get が作った名前ではない（大きさなし）。今のプログラムからは使われていない"
+ },
+ "0FED144.bin": {
+  "old": "0xFED144",
+  "new": "0x9BC7F4",
+  "how": "bytes32",
+  "size": null,
+  "note": "gfx_cache.get が作った名前ではない（大きさなし）。今のプログラムからは使われていない"
+ },
+ "0FED38C.bin": {
+  "old": "0xFED38C",
+  "new": "0x7C87B8",
+  "how": "bytes64",
+  "size": null,
+  "note": "gfx_cache.get が作った名前ではない（大きさなし）。今のプログラムからは使われていない"
+ },
+ "0FED50C.bin": {
+  "old": "0xFED50C",
+  "new": null,
+  "how": "not found",
+  "size": null,
+  "note": "gfx_cache.get が作った名前ではない（大きさなし）。今のプログラムからは使われていない"
+ },
+ "0FED534.bin": {
+  "old": "0xFED534",
+  "new": "0x9BE998",
+  "how": "bytes64",
+  "size": null,
+  "note": "gfx_cache.get が作った名前ではない（大きさなし）。今のプログラムからは使われていない"
+ },
+ "0FED534_800.bin": {
+  "old": "0xFED534",
+  "new": "0x9BE998",
+  "how": "bytes64",
+  "size": "0x800",
+  "new_file": "work/gfx_v104/09BE998_800.bin",
+  "same_as_old": false
+ },
+ "0FED534_C0.bin": {
+  "old": "0xFED534",
+  "new": "0x9BE998",
+  "how": "bytes64",
+  "size": "0xC0",
+  "new_file": "work/gfx_v104/09BE998_C0.bin",
+  "same_as_old": true
+ },
+ "0FF4DD4.bin": {
+  "old": "0xFF4DD4",
+  "new": "0x7C7F94",
+  "how": "bytes256",
+  "size": null,
+  "note": "gfx_cache.get が作った名前ではない（大きさなし）。今のプログラムからは使われていない"
+ },
+ "0FF4DD4_500.bin": {
+  "old": "0xFF4DD4",
+  "new": "0x7C7F94",
+  "how": "bytes256",
+  "size": "0x500",
+  "new_file": "work/gfx_v104/07C7F94_500.bin",
+  "same_as_old": true
+ },
+ "0FF4ED8.bin": {
+  "old": "0xFF4ED8",
+  "new": "0x7C7E98",
+  "how": "bytes128",
+  "size": null,
+  "note": "gfx_cache.get が作った名前ではない（大きさなし）。今のプログラムからは使われていない"
+ },
+ "0FF582C.bin": {
+  "old": "0xFF582C",
+  "new": "0x7C8868",
+  "how": "bytes128",
+  "size": null,
+  "note": "gfx_cache.get が作った名前ではない（大きさなし）。今のプログラムからは使われていない"
+ },
+ "0FF58D8.bin": {
+  "old": "0xFF58D8",
+  "new": "0x7C8618",
+  "how": "bytes128",
+  "size": null,
+  "note": "gfx_cache.get が作った名前ではない（大きさなし）。今のプログラムからは使われていない"
+ },
+ "0FF59BC.bin": {
+  "old": "0xFF59BC",
+  "new": null,
+  "how": "not found",
+  "size": null,
+  "note": "gfx_cache.get が作った名前ではない（大きさなし）。今のプログラムからは使われていない"
+ },
+ "104AE74.bin": {
+  "old": "0x104AE74",
+  "new": "0xF73268",
+  "how": "bytes64",
+  "size": null,
+  "note": "gfx_cache.get が作った名前ではない（大きさなし）。今のプログラムからは使われていない"
+ },
+ "104B218.bin": {
+  "old": "0x104B218",
+  "new": null,
+  "how": "not found",
+  "size": null,
+  "note": "gfx_cache.get が作った名前ではない（大きさなし）。今のプログラムからは使われていない"
+ },
+ "104B228.bin": {
+  "old": "0x104B228",
+  "new": null,
+  "how": "not found",
+  "size": null,
+  "note": "gfx_cache.get が作った名前ではない（大きさなし）。今のプログラムからは使われていない"
+ },
+ "104B22C.bin": {
+  "old": "0x104B22C",
+  "new": null,
+  "how": "not found",
+  "size": null,
+  "note": "gfx_cache.get が作った名前ではない（大きさなし）。今のプログラムからは使われていない"
+ },
+ "104B420.bin": {
+  "old": "0x104B420",
+  "new": "0xF77F6C",
+  "how": "bytes64",
+  "size": null,
+  "note": "gfx_cache.get が作った名前ではない（大きさなし）。今のプログラムからは使われていない"
+ },
+ "104B5DC.bin": {
+  "old": "0x104B5DC",
+  "new": null,
+  "how": "not found",
+  "size": null,
+  "note": "gfx_cache.get が作った名前ではない（大きさなし）。今のプログラムからは使われていない"
+ },
+ "104C134.bin": {
+  "old": "0x104C134",
+  "new": "0x7C4F50",
+  "how": "bytes256",
+  "size": null,
+  "note": "gfx_cache.get が作った名前ではない（大きさなし）。今のプログラムからは使われていない"
+ },
+ "104D6A4.bin": {
+  "old": "0x104D6A4",
+  "new": "0xF74660",
+  "how": "bytes256",
+  "size": null,
+  "note": "gfx_cache.get が作った名前ではない（大きさなし）。今のプログラムからは使われていない"
+ },
+ "104DFC8.bin": {
+  "old": "0x104DFC8",
+  "new": "0xF74F84",
+  "how": "bytes256",
+  "size": null,
+  "note": "gfx_cache.get が作った名前ではない（大きさなし）。今のプログラムからは使われていない"
+ },
+ "1050274.bin": {
+  "old": "0x1050274",
+  "new": "0x7C4564",
+  "how": "bytes256",
+  "size": null,
+  "note": "gfx_cache.get が作った名前ではない（大きさなし）。今のプログラムからは使われていない"
+ },
+ "1053994.bin": {
+  "old": "0x1053994",
+  "new": "0x7B2240",
+  "how": "bytes256",
+  "size": null,
+  "note": "gfx_cache.get が作った名前ではない（大きさなし）。今のプログラムからは使われていない"
+ },
+ "1053F78.bin": {
+  "old": "0x1053F78",
+  "new": "0xF7B984",
+  "how": "bytes256",
+  "size": null,
+  "note": "gfx_cache.get が作った名前ではない（大きさなし）。今のプログラムからは使われていない"
+ },
+ "105463C.bin": {
+  "old": "0x105463C",
+  "new": "0x7F6DDC",
+  "how": "bytes128",
+  "size": null,
+  "note": "gfx_cache.get が作った名前ではない（大きさなし）。今のプログラムからは使われていない"
+ },
+ "105741C.bin": {
+  "old": "0x105741C",
+  "new": "0x7F0E14",
+  "how": "bytes128",
+  "size": null,
+  "note": "gfx_cache.get が作った名前ではない（大きさなし）。今のプログラムからは使われていない"
+ },
+ "105749C.bin": {
+  "old": "0x105749C",
+  "new": "0x7F0F34",
+  "how": "bytes256",
+  "size": null,
+  "note": "gfx_cache.get が作った名前ではない（大きさなし）。今のプログラムからは使われていない"
+ },
+ "10575C0.bin": {
+  "old": "0x10575C0",
+  "new": "0x7F0E94",
+  "how": "bytes128",
+  "size": null,
+  "note": "gfx_cache.get が作った名前ではない（大きさなし）。今のプログラムからは使われていない"
+ },
+ "1057A24.bin": {
+  "old": "0x1057A24",
+  "new": "0x7F3358",
+  "how": "bytes128",
+  "size": null,
+  "note": "gfx_cache.get が作った名前ではない（大きさなし）。今のプログラムからは使われていない"
+ },
+ "1057ADC.bin": {
+  "old": "0x1057ADC",
+  "new": "0x7F3200",
+  "how": "bytes128",
+  "size": null,
+  "note": "gfx_cache.get が作った名前ではない（大きさなし）。今のプログラムからは使われていない"
+ },
+ "1057B6C.bin": {
+  "old": "0x1057B6C",
+  "new": "0x7F2794",
+  "how": "bytes128",
+  "size": null,
+  "note": "gfx_cache.get が作った名前ではない（大きさなし）。今のプログラムからは使われていない"
+ },
+ "1058790.bin": {
+  "old": "0x1058790",
+  "new": "0x7F3624",
+  "how": "bytes256",
+  "size": null,
+  "note": "gfx_cache.get が作った名前ではない（大きさなし）。今のプログラムからは使われていない"
+ },
+ "10588A4.bin": {
+  "old": "0x10588A4",
+  "new": "0x7F3500",
+  "how": "bytes256",
+  "size": null,
+  "note": "gfx_cache.get が作った名前ではない（大きさなし）。今のプログラムからは使われていない"
+ },
+ "105961C.bin": {
+  "old": "0x105961C",
+  "new": "0x7F5890",
+  "how": "bytes256",
+  "size": null,
+  "note": "gfx_cache.get が作った名前ではない（大きさなし）。今のプログラムからは使われていない"
+ },
+ "1059764.bin": {
+  "old": "0x1059764",
+  "new": "0x7F4758",
+  "how": "bytes256",
+  "size": null,
+  "note": "gfx_cache.get が作った名前ではない（大きさなし）。今のプログラムからは使われていない"
+ },
+ "105BB0C.bin": {
+  "old": "0x105BB0C",
+  "new": "0x7F6D30",
+  "how": "bytes128",
+  "size": null,
+  "note": "gfx_cache.get が作った名前ではない（大きさなし）。今のプログラムからは使われていない"
+ },
+ "105E75C.bin": {
+  "old": "0x105E75C",
+  "new": "0xF86FB0",
+  "how": "bytes64",
+  "size": null,
+  "note": "gfx_cache.get が作った名前ではない（大きさなし）。今のプログラムからは使われていない"
+ },
+ "105F518.bin": {
+  "old": "0x105F518",
+  "new": null,
+  "how": "not found",
+  "size": null,
+  "note": "gfx_cache.get が作った名前ではない（大きさなし）。今のプログラムからは使われていない"
+ },
+ "105F5BC.bin": {
+  "old": "0x105F5BC",
+  "new": "0xF93584",
+  "how": "bytes16",
+  "size": null,
+  "note": "gfx_cache.get が作った名前ではない（大きさなし）。今のプログラムからは使われていない"
+ },
+ "105F8D0.bin": {
+  "old": "0x105F8D0",
+  "new": "0xF9345C",
+  "how": "bytes16",
+  "size": null,
+  "note": "gfx_cache.get が作った名前ではない（大きさなし）。今のプログラムからは使われていない"
+ },
+ "105F940.bin": {
+  "old": "0x105F940",
+  "new": "0xF9356C",
+  "how": "bytes16",
+  "size": null,
+  "note": "gfx_cache.get が作った名前ではない（大きさなし）。今のプログラムからは使われていない"
+ },
+ "105FC84.bin": {
+  "old": "0x105FC84",
+  "new": null,
+  "how": "not found",
+  "size": null,
+  "note": "gfx_cache.get が作った名前ではない（大きさなし）。今のプログラムからは使われていない"
+ },
+ "1065840.bin": {
+  "old": "0x1065840",
+  "new": "0xF94C40",
+  "how": "bytes128",
+  "size": null,
+  "note": "gfx_cache.get が作った名前ではない（大きさなし）。今のプログラムからは使われていない"
+ },
+ "1065A20.bin": {
+  "old": "0x1065A20",
+  "new": "0xF94AA4",
+  "how": "bytes256",
+  "size": null,
+  "note": "gfx_cache.get が作った名前ではない（大きさなし）。今のプログラムからは使われていない"
+ },
+ "10676FC.bin": {
+  "old": "0x10676FC",
+  "new": "0xF8F828",
+  "how": "bytes256",
+  "size": null,
+  "note": "gfx_cache.get が作った名前ではない（大きさなし）。今のプログラムからは使われていない"
+ },
+ "1069B30.bin": {
+  "old": "0x1069B30",
+  "new": "0xFA0480",
+  "how": "bytes256",
+  "size": null,
+  "note": "gfx_cache.get が作った名前ではない（大きさなし）。今のプログラムからは使われていない"
+ },
+ "1069C44.bin": {
+  "old": "0x1069C44",
+  "new": "0xFA0594",
+  "how": "bytes128",
+  "size": null,
+  "note": "gfx_cache.get が作った名前ではない（大きさなし）。今のプログラムからは使われていない"
+ },
+ "106A670_100.bin": {
+  "old": "0x106A670",
+  "new": "0x7FED50",
+  "how": "bytes64",
+  "size": "0x100",
+  "new_file": "work/gfx_v104/07FED50_100.bin",
+  "same_as_old": true
+ },
+ "106C094.bin": {
+  "old": "0x106C094",
+  "new": null,
+  "how": "not found",
+  "size": null,
+  "note": "gfx_cache.get が作った名前ではない（大きさなし）。今のプログラムからは使われていない"
+ },
+ "106CEF0.bin": {
+  "old": "0x106CEF0",
+  "new": "0x7FEDBC",
+  "how": "bytes128",
+  "size": null,
+  "note": "gfx_cache.get が作った名前ではない（大きさなし）。今のプログラムからは使われていない"
+ },
+ "10749D8.bin": {
+  "old": "0x10749D8",
+  "new": "0xF9F038",
+  "how": "bytes32",
+  "size": null,
+  "note": "gfx_cache.get が作った名前ではない（大きさなし）。今のプログラムからは使われていない"
+ },
+ "1074C68.bin": {
+  "old": "0x1074C68",
+  "new": null,
+  "how": "not found",
+  "size": null,
+  "note": "gfx_cache.get が作った名前ではない（大きさなし）。今のプログラムからは使われていない"
+ },
+ "1075F34.bin": {
+  "old": "0x1075F34",
+  "new": "0xF9EBA0",
+  "how": "bytes256",
+  "size": null,
+  "note": "gfx_cache.get が作った名前ではない（大きさなし）。今のプログラムからは使われていない"
+ },
+ "1078014.bin": {
+  "old": "0x1078014",
+  "new": "0xFA1764",
+  "how": "bytes256",
+  "size": null,
+  "note": "gfx_cache.get が作った名前ではない（大きさなし）。今のプログラムからは使われていない"
+ },
+ "10781E8.bin": {
+  "old": "0x10781E8",
+  "new": "0xFA1938",
+  "how": "bytes256",
+  "size": null,
+  "note": "gfx_cache.get が作った名前ではない（大きさなし）。今のプログラムからは使われていない"
+ },
+ "1078F40_800.bin": {
+  "old": "0x1078F40",
+  "new": "0xFA8A54",
+  "how": "bytes64",
+  "size": "0x800",
+  "new_file": "work/gfx_v104/0FA8A54_800.bin",
+  "same_as_old": true
+ },
+ "1078F80_40.bin": {
+  "old": "0x1078F80",
+  "new": "0xFA8A28",
+  "how": "bytes32",
+  "size": "0x40",
+  "new_file": "work/gfx_v104/0FA8A28_40.bin",
+  "same_as_old": true
+ },
+ "1078FAC_80.bin": {
+  "old": "0x1078FAC",
+  "new": "0xFA9AF4",
+  "how": "bytes128",
+  "size": "0x80",
+  "new_file": "work/gfx_v104/0FA9AF4_80.bin",
+  "same_as_old": true
+ },
+ "1078FF4_80.bin": {
+  "old": "0x1078FF4",
+  "new": "0xFA9B3C",
+  "how": "bytes64",
+  "size": "0x80",
+  "new_file": "work/gfx_v104/0FA9B3C_80.bin",
+  "same_as_old": true
+ },
+ "1079004_300.bin": {
+  "old": "0x1079004",
+  "new": "0xFA9B4C",
+  "how": "bytes64",
+  "size": "0x300",
+  "new_file": "work/gfx_v104/0FA9B4C_300.bin",
+  "same_as_old": true
+ },
+ "1079060_80.bin": {
+  "old": "0x1079060",
+  "new": "0xFA8A94",
+  "how": "bytes64",
+  "size": "0x80",
+  "new_file": "work/gfx_v104/0FA8A94_80.bin",
+  "same_as_old": true
+ },
+ "10790F8_80.bin": {
+  "old": "0x10790F8",
+  "new": "0xFA9AB8",
+  "how": "bytes32",
+  "size": "0x80",
+  "new_file": "work/gfx_v104/0FA9AB8_80.bin",
+  "same_as_old": true
+ },
+ "1079330.bin": {
+  "old": "0x1079330",
+  "new": "0xFA9BA8",
+  "how": "bytes256",
+  "size": null,
+  "note": "gfx_cache.get が作った名前ではない（大きさなし）。今のプログラムからは使われていない"
+ },
+ "1079330_2000.bin": {
+  "old": "0x1079330",
+  "new": "0xFA9BA8",
+  "how": "bytes256",
+  "size": "0x2000",
+  "new_file": "work/gfx_v104/0FA9BA8_2000.bin",
+  "same_as_old": false
+ },
+ "1079488.bin": {
+  "old": "0x1079488",
+  "new": "0xFA9D00",
+  "how": "bytes256",
+  "size": null,
+  "note": "gfx_cache.get が作った名前ではない（大きさなし）。今のプログラムからは使われていない"
+ },
+ "1079488_2000.bin": {
+  "old": "0x1079488",
+  "new": "0xFA9D00",
+  "how": "bytes256",
+  "size": "0x2000",
+  "new_file": "work/gfx_v104/0FA9D00_2000.bin",
+  "same_as_old": false
+ },
+ "1079654_2000.bin": {
+  "old": "0x1079654",
+  "new": "0xFA9F8C",
+  "how": "bytes256",
+  "size": "0x2000",
+  "new_file": "work/gfx_v104/0FA9F8C_2000.bin",
+  "same_as_old": true
+ },
+ "107A1A8.bin": {
+  "old": "0x107A1A8",
+  "new": null,
+  "how": "not found",
+  "size": null,
+  "note": "gfx_cache.get が作った名前ではない（大きさなし）。今のプログラムからは使われていない"
+ },
+ "107A894.bin": {
+  "old": "0x107A894",
+  "new": "0xFA5684",
+  "how": "bytes16",
+  "size": null,
+  "note": "gfx_cache.get が作った名前ではない（大きさなし）。今のプログラムからは使われていない"
+ },
+ "107B42C.bin": {
+  "old": "0x107B42C",
+  "new": "0xFAC750",
+  "how": "bytes256",
+  "size": null,
+  "note": "gfx_cache.get が作った名前ではない（大きさなし）。今のプログラムからは使われていない"
+ },
+ "107B600.bin": {
+  "old": "0x107B600",
+  "new": "0xFAC924",
+  "how": "bytes128",
+  "size": null,
+  "note": "gfx_cache.get が作った名前ではない（大きさなし）。今のプログラムからは使われていない"
+ },
+ "107B6D4_1000.bin": {
+  "old": "0x107B6D4",
+  "new": "0xFACAD8",
+  "how": "bytes256",
+  "size": "0x1000",
+  "new_file": "work/gfx_v104/0FACAD8_1000.bin",
+  "same_as_old": true
+ },
+ "107BF10.bin": {
+  "old": "0x107BF10",
+  "new": null,
+  "how": "not found",
+  "size": null,
+  "note": "gfx_cache.get が作った名前ではない（大きさなし）。今のプログラムからは使われていない"
+ },
+ "107C030.bin": {
+  "old": "0x107C030",
+  "new": "0xFA6F6C",
+  "how": "bytes32",
+  "size": null,
+  "note": "gfx_cache.get が作った名前ではない（大きさなし）。今のプログラムからは使われていない"
+ },
+ "107C298.bin": {
+  "old": "0x107C298",
+  "new": "0xFA66F0",
+  "how": "bytes128",
+  "size": null,
+  "note": "gfx_cache.get が作った名前ではない（大きさなし）。今のプログラムからは使われていない"
+ },
+ "107C30C.bin": {
+  "old": "0x107C30C",
+  "new": "0xFA6764",
+  "how": "bytes16",
+  "size": null,
+  "note": "gfx_cache.get が作った名前ではない（大きさなし）。今のプログラムからは使われていない"
+ },
+ "107CE74.bin": {
+  "old": "0x107CE74",
+  "new": null,
+  "how": "not found",
+  "size": null,
+  "note": "gfx_cache.get が作った名前ではない（大きさなし）。今のプログラムからは使われていない"
+ },
+ "107CE90_2000.bin": {
+  "old": "0x107CE90",
+  "new": "0xFAD358",
+  "how": "bytes256",
+  "size": "0x2000",
+  "new_file": "work/gfx_v104/0FAD358_2000.bin",
+  "same_as_old": false
+ },
+ "107E028_2000.bin": {
+  "old": "0x107E028",
+  "new": "0xFAE6DC",
+  "how": "bytes256",
+  "size": "0x2000",
+  "new_file": "work/gfx_v104/0FAE6DC_2000.bin",
+  "same_as_old": false
+ },
+ "107E184_600.bin": {
+  "old": "0x107E184",
+  "new": "0xFAE838",
+  "how": "bytes256",
+  "size": "0x600",
+  "new_file": "work/gfx_v104/0FAE838_600.bin",
+  "same_as_old": true
+ },
+ "107E2C8_20.bin": {
+  "old": "0x107E2C8",
+  "new": "0xFAEEFC",
+  "how": "bytes256",
+  "size": "0x20",
+  "new_file": "work/gfx_v104/0FAEEFC_20.bin",
+  "same_as_old": true
+ },
+ "107E84C_180.bin": {
+  "old": "0x107E84C",
+  "new": "0xFAEC8C",
+  "how": "bytes64",
+  "size": "0x180",
+  "new_file": "work/gfx_v104/0FAEC8C_180.bin",
+  "same_as_old": true
+ },
+ "107E8BC_20.bin": {
+  "old": "0x107E8BC",
+  "new": "0xFAEA18",
+  "how": "bytes32",
+  "size": "0x20",
+  "new_file": "work/gfx_v104/0FAEA18_20.bin",
+  "same_as_old": true
+ },
+ "107E8DC_80.bin": {
+  "old": "0x107E8DC",
+  "new": "0xFAEBE8",
+  "how": "bytes64",
+  "size": "0x80",
+  "new_file": "work/gfx_v104/0FAEBE8_80.bin",
+  "same_as_old": true
+ },
+ "107E920_280.bin": {
+  "old": "0x107E920",
+  "new": "0xFAE97C",
+  "how": "bytes128",
+  "size": "0x280",
+  "new_file": "work/gfx_v104/0FAE97C_280.bin",
+  "same_as_old": true
+ },
+ "107EBB0.bin": {
+  "old": "0x107EBB0",
+  "new": "0xFAF420",
+  "how": "bytes256",
+  "size": null,
+  "note": "gfx_cache.get が作った名前ではない（大きさなし）。今のプログラムからは使われていない"
+ },
+ "107EBB0_1000.bin": {
+  "old": "0x107EBB0",
+  "new": "0xFAF420",
+  "how": "bytes256",
+  "size": "0x1000",
+  "new_file": "work/gfx_v104/0FAF420_1000.bin",
+  "same_as_old": true
+ },
+ "107EBB0_4000.bin": {
+  "old": "0x107EBB0",
+  "new": "0xFAF420",
+  "how": "bytes256",
+  "size": "0x4000",
+  "new_file": "work/gfx_v104/0FAF420_4000.bin",
+  "same_as_old": true
+ },
+ "107ED0C_600.bin": {
+  "old": "0x107ED0C",
+  "new": "0xFAF57C",
+  "how": "bytes256",
+  "size": "0x600",
+  "new_file": "work/gfx_v104/0FAF57C_600.bin",
+  "same_as_old": true
+ },
+ "107EE8C.bin": {
+  "old": "0x107EE8C",
+  "new": "0xFAF6FC",
+  "how": "bytes256",
+  "size": null,
+  "note": "gfx_cache.get が作った名前ではない（大きさなし）。今のプログラムからは使われていない"
+ },
+ "107EE8C_2000.bin": {
+  "old": "0x107EE8C",
+  "new": "0xFAF6FC",
+  "how": "bytes256",
+  "size": "0x2000",
+  "new_file": "work/gfx_v104/0FAF6FC_2000.bin",
+  "same_as_old": false
+ },
+ "107EE8C_800.bin": {
+  "old": "0x107EE8C",
+  "new": "0xFAF6FC",
+  "how": "bytes256",
+  "size": "0x800",
+  "new_file": "work/gfx_v104/0FAF6FC_800.bin",
+  "same_as_old": true
+ },
+ "107EFF4_C00.bin": {
+  "old": "0x107EFF4",
+  "new": "0xFAF864",
+  "how": "bytes256",
+  "size": "0xC00",
+  "new_file": "work/gfx_v104/0FAF864_C00.bin",
+  "same_as_old": true
+ },
+ "107F8F8.bin": {
+  "old": "0x107F8F8",
+  "new": "0xFB01A4",
+  "how": "bytes64",
+  "size": null,
+  "note": "gfx_cache.get が作った名前ではない（大きさなし）。今のプログラムからは使われていない"
+ },
+ "107F8F8_800.bin": {
+  "old": "0x107F8F8",
+  "new": "0xFB01A4",
+  "how": "bytes64",
+  "size": "0x800",
+  "new_file": "work/gfx_v104/0FB01A4_800.bin",
+  "same_as_old": true
+ },
+ "107F9C4.bin": {
+  "old": "0x107F9C4",
+  "new": "0xFB0270",
+  "how": "bytes128",
+  "size": null,
+  "note": "gfx_cache.get が作った名前ではない（大きさなし）。今のプログラムからは使われていない"
+ },
+ "107F9C4_800.bin": {
+  "old": "0x107F9C4",
+  "new": "0xFB0270",
+  "how": "bytes128",
+  "size": "0x800",
+  "new_file": "work/gfx_v104/0FB0270_800.bin",
+  "same_as_old": true
+ },
+ "107FD70.bin": {
+  "old": "0x107FD70",
+  "new": "0xFB0FF4",
+  "how": "bytes256",
+  "size": null,
+  "note": "gfx_cache.get が作った名前ではない（大きさなし）。今のプログラムからは使われていない"
+ },
+ "108007C.bin": {
+  "old": "0x108007C",
+  "new": "0xFB0A74",
+  "how": "bytes256",
+  "size": null,
+  "note": "gfx_cache.get が作った名前ではない（大きさなし）。今のプログラムからは使われていない"
+ },
+ "108007C_800.bin": {
+  "old": "0x108007C",
+  "new": "0xFB0A74",
+  "how": "bytes256",
+  "size": "0x800",
+  "new_file": "work/gfx_v104/0FB0A74_800.bin",
+  "same_as_old": true
+ },
+ "10801E4.bin": {
+  "old": "0x10801E4",
+  "new": "0xFB0BDC",
+  "how": "bytes128",
+  "size": null,
+  "note": "gfx_cache.get が作った名前ではない（大きさなし）。今のプログラムからは使われていない"
+ },
+ "10801E4_800.bin": {
+  "old": "0x10801E4",
+  "new": "0xFB0BDC",
+  "how": "bytes128",
+  "size": "0x800",
+  "new_file": "work/gfx_v104/0FB0BDC_800.bin",
+  "same_as_old": true
+ },
+ "1080360.bin": {
+  "old": "0x1080360",
+  "new": "0xFB1228",
+  "how": "bytes256",
+  "size": null,
+  "note": "gfx_cache.get が作った名前ではない（大きさなし）。今のプログラムからは使われていない"
+ },
+ "1080360_800.bin": {
+  "old": "0x1080360",
+  "new": "0xFB1228",
+  "how": "bytes256",
+  "size": "0x800",
+  "new_file": "work/gfx_v104/0FB1228_800.bin",
+  "same_as_old": true
+ },
+ "1080534.bin": {
+  "old": "0x1080534",
+  "new": "0xFB0978",
+  "how": "bytes128",
+  "size": null,
+  "note": "gfx_cache.get が作った名前ではない（大きさなし）。今のプログラムからは使われていない"
+ },
+ "1080534_800.bin": {
+  "old": "0x1080534",
+  "new": "0xFB0978",
+  "how": "bytes128",
+  "size": "0x800",
+  "new_file": "work/gfx_v104/0FB0978_800.bin",
+  "same_as_old": true
+ },
+ "1080630.bin": {
+  "old": "0x1080630",
+  "new": "0xFB0CD8",
+  "how": "bytes128",
+  "size": null,
+  "note": "gfx_cache.get が作った名前ではない（大きさなし）。今のプログラムからは使われていない"
+ },
+ "1080630_800.bin": {
+  "old": "0x1080630",
+  "new": "0xFB0CD8",
+  "how": "bytes128",
+  "size": "0x800",
+  "new_file": "work/gfx_v104/0FB0CD8_800.bin",
+  "same_as_old": true
+ },
+ "108072C.bin": {
+  "old": "0x108072C",
+  "new": "0xFB0EF8",
+  "how": "bytes128",
+  "size": null,
+  "note": "gfx_cache.get が作った名前ではない（大きさなし）。今のプログラムからは使われていない"
+ },
+ "108072C_800.bin": {
+  "old": "0x108072C",
+  "new": "0xFB0EF8",
+  "how": "bytes128",
+  "size": "0x800",
+  "new_file": "work/gfx_v104/0FB0EF8_800.bin",
+  "same_as_old": true
+ },
+ "1080828.bin": {
+  "old": "0x1080828",
+  "new": "0xFB1100",
+  "how": "bytes256",
+  "size": null,
+  "note": "gfx_cache.get が作った名前ではない（大きさなし）。今のプログラムからは使われていない"
+ },
+ "1080828_800.bin": {
+  "old": "0x1080828",
+  "new": "0xFB1100",
+  "how": "bytes256",
+  "size": "0x800",
+  "new_file": "work/gfx_v104/0FB1100_800.bin",
+  "same_as_old": true
+ },
+ "1080950_3000.bin": {
+  "old": "0x1080950",
+  "new": "0xFB147C",
+  "how": "bytes256",
+  "size": "0x3000",
+  "new_file": "work/gfx_v104/0FB147C_3000.bin",
+  "same_as_old": true
+ },
+ "1081804.bin": {
+  "old": "0x1081804",
+  "new": null,
+  "how": "not found",
+  "size": null,
+  "note": "gfx_cache.get が作った名前ではない（大きさなし）。今のプログラムからは使われていない"
+ },
+ "11368C8.bin": {
+  "old": "0x11368C8",
+  "new": "0x11BDF40",
+  "how": "bytes256",
+  "size": null,
+  "note": "gfx_cache.get が作った名前ではない（大きさなし）。今のプログラムからは使われていない"
+ },
+ "113908C.bin": {
+  "old": "0x113908C",
+  "new": "0x7BC400",
+  "how": "bytes16",
+  "size": null,
+  "note": "gfx_cache.get が作った名前ではない（大きさなし）。今のプログラムからは使われていない"
+ },
+ "11390A0.bin": {
+  "old": "0x11390A0",
+  "new": "0x7BBA7C",
+  "how": "bytes16",
+  "size": null,
+  "note": "gfx_cache.get が作った名前ではない（大きさなし）。今のプログラムからは使われていない"
+ },
+ "113A4B0.bin": {
+  "old": "0x113A4B0",
+  "new": "0x11CBB44",
+  "how": "bytes256",
+  "size": null,
+  "note": "gfx_cache.get が作った名前ではない（大きさなし）。今のプログラムからは使われていない"
+ },
+ "113A620.bin": {
+  "old": "0x113A620",
+  "new": "0x11CBA70",
+  "how": "bytes128",
+  "size": null,
+  "note": "gfx_cache.get が作った名前ではない（大きさなし）。今のプログラムからは使われていない"
+ },
+ "113B4C4.bin": {
+  "old": "0x113B4C4",
+  "new": "0x7BB640",
+  "how": "bytes256",
+  "size": null,
+  "note": "gfx_cache.get が作った名前ではない（大きさなし）。今のプログラムからは使われていない"
+ },
+ "113B668.bin": {
+  "old": "0x113B668",
+  "new": "0x7BC058",
+  "how": "bytes256",
+  "size": null,
+  "note": "gfx_cache.get が作った名前ではない（大きさなし）。今のプログラムからは使われていない"
+ },
+ "113B7D0.bin": {
+  "old": "0x113B7D0",
+  "new": "0x7BB8A8",
+  "how": "bytes256",
+  "size": null,
+  "note": "gfx_cache.get が作った名前ではない（大きさなし）。今のプログラムからは使われていない"
+ },
+ "113B9A4.bin": {
+  "old": "0x113B9A4",
+  "new": "0x7BC258",
+  "how": "bytes256",
+  "size": null,
+  "note": "gfx_cache.get が作った名前ではない（大きさなし）。今のプログラムからは使われていない"
+ },
+ "113BB4C.bin": {
+  "old": "0x113BB4C",
+  "new": "0x7BB7E4",
+  "how": "bytes128",
+  "size": null,
+  "note": "gfx_cache.get が作った名前ではない（大きさなし）。今のプログラムからは使われていない"
+ },
+ "113BC10.bin": {
+  "old": "0x113BC10",
+  "new": "0x7BC1C0",
+  "how": "bytes128",
+  "size": null,
+  "note": "gfx_cache.get が作った名前ではない（大きさなし）。今のプログラムからは使われていない"
+ },
+ "119A6B4.bin": {
+  "old": "0x119A6B4",
+  "new": null,
+  "how": "not found",
+  "size": null,
+  "note": "gfx_cache.get が作った名前ではない（大きさなし）。今のプログラムからは使われていない"
+ },
+ "119A8D4.bin": {
+  "old": "0x119A8D4",
+  "new": null,
+  "how": "not found",
+  "size": null,
+  "note": "gfx_cache.get が作った名前ではない（大きさなし）。今のプログラムからは使われていない"
+ },
+ "119AA38.bin": {
+  "old": "0x119AA38",
+  "new": null,
+  "how": "not found",
+  "size": null,
+  "note": "gfx_cache.get が作った名前ではない（大きさなし）。今のプログラムからは使われていない"
+ },
+ "119AA84.bin": {
+  "old": "0x119AA84",
+  "new": null,
+  "how": "not found",
+  "size": null,
+  "note": "gfx_cache.get が作った名前ではない（大きさなし）。今のプログラムからは使われていない"
+ },
+ "119AC1C.bin": {
+  "old": "0x119AC1C",
+  "new": null,
+  "how": "not found",
+  "size": null,
+  "note": "gfx_cache.get が作った名前ではない（大きさなし）。今のプログラムからは使われていない"
+ },
+ "119F374.bin": {
+  "old": "0x119F374",
+  "new": null,
+  "how": "not found",
+  "size": null,
+  "note": "gfx_cache.get が作った名前ではない（大きさなし）。今のプログラムからは使われていない"
+ },
+ "11A1E44.bin": {
+  "old": "0x11A1E44",
+  "new": "0x7B9D3C",
+  "how": "bytes32",
+  "size": null,
+  "note": "gfx_cache.get が作った名前ではない（大きさなし）。今のプログラムからは使われていない"
+ },
+ "11A1F5C.bin": {
+  "old": "0x11A1F5C",
+  "new": "0x1245A38",
+  "how": "bytes16",
+  "size": null,
+  "note": "gfx_cache.get が作った名前ではない（大きさなし）。今のプログラムからは使われていない"
+ },
+ "11A202C.bin": {
+  "old": "0x11A202C",
+  "new": "0x1245AA8",
+  "how": "bytes64",
+  "size": null,
+  "note": "gfx_cache.get が作った名前ではない（大きさなし）。今のプログラムからは使われていない"
+ },
+ "11A20F8.bin": {
+  "old": "0x11A20F8",
+  "new": "0x1245AF4",
+  "how": "bytes16",
+  "size": null,
+  "note": "gfx_cache.get が作った名前ではない（大きさなし）。今のプログラムからは使われていない"
+ },
+ "11A22BC.bin": {
+  "old": "0x11A22BC",
+  "new": "0x7FE65C",
+  "how": "bytes32",
+  "size": null,
+  "note": "gfx_cache.get が作った名前ではない（大きさなし）。今のプログラムからは使われていない"
+ },
+ "11A2D78.bin": {
+  "old": "0x11A2D78",
+  "new": "0x7C0F98",
+  "how": "bytes256",
+  "size": null,
+  "note": "gfx_cache.get が作った名前ではない（大きさなし）。今のプログラムからは使われていない"
+ },
+ "11A2E6C.bin": {
+  "old": "0x11A2E6C",
+  "new": "0x7C108C",
+  "how": "bytes256",
+  "size": null,
+  "note": "gfx_cache.get が作った名前ではない（大きさなし）。今のプログラムからは使われていない"
+ },
+ "11A3530.bin": {
+  "old": "0x11A3530",
+  "new": "0x7C0520",
+  "how": "bytes256",
+  "size": null,
+  "note": "gfx_cache.get が作った名前ではない（大きさなし）。今のプログラムからは使われていない"
+ },
+ "11A3DCC.bin": {
+  "old": "0x11A3DCC",
+  "new": "0x7B9E0C",
+  "how": "bytes256",
+  "size": null,
+  "note": "gfx_cache.get が作った名前ではない（大きさなし）。今のプログラムからは使われていない"
+ },
+ "11A6A20.bin": {
+  "old": "0x11A6A20",
+  "new": "0x127260C",
+  "how": "bytes256",
+  "size": null,
+  "note": "gfx_cache.get が作った名前ではない（大きさなし）。今のプログラムからは使われていない"
+ },
+ "11E9554_200.bin": {
+  "old": "0x11E9554",
+  "new": "0x568014",
+  "how": "bytes256",
+  "size": "0x200",
+  "new_file": "work/gfx_v104/0568014_200.bin",
+  "same_as_old": true
+ },
+ "11E96C4_200.bin": {
+  "old": "0x11E96C4",
+  "new": "0x568184",
+  "how": "bytes256",
+  "size": "0x200",
+  "new_file": "work/gfx_v104/0568184_200.bin",
+  "same_as_old": true
+ },
+ "11F8850.bin": {
+  "old": "0x11F8850",
+  "new": null,
+  "how": "not found",
+  "size": null,
+  "note": "gfx_cache.get が作った名前ではない（大きさなし）。今のプログラムからは使われていない"
+ },
+ "11F8A94.bin": {
+  "old": "0x11F8A94",
+  "new": null,
+  "how": "not found",
+  "size": null,
+  "note": "gfx_cache.get が作った名前ではない（大きさなし）。今のプログラムからは使われていない"
+ },
+ "11F8ADC.bin": {
+  "old": "0x11F8ADC",
+  "new": null,
+  "how": "not found",
+  "size": null,
+  "note": "gfx_cache.get が作った名前ではない（大きさなし）。今のプログラムからは使われていない"
+ },
+ "11F9460.bin": {
+  "old": "0x11F9460",
+  "new": "0x9C08B8",
+  "how": "bytes256",
+  "size": null,
+  "note": "gfx_cache.get が作った名前ではない（大きさなし）。今のプログラムからは使われていない"
+ },
+ "11FA09C.bin": {
+  "old": "0x11FA09C",
+  "new": "0x9C14F4",
+  "how": "bytes256",
+  "size": null,
+  "note": "gfx_cache.get が作った名前ではない（大きさなし）。今のプログラムからは使われていない"
+ },
+ "11FA09C_500.bin": {
+  "old": "0x11FA09C",
+  "new": "0x9C14F4",
+  "how": "bytes256",
+  "size": "0x500",
+  "new_file": "work/gfx_v104/09C14F4_500.bin",
+  "same_as_old": true
+ },
+ "11FA228.bin": {
+  "old": "0x11FA228",
+  "new": "0x9C1680",
+  "how": "bytes256",
+  "size": null,
+  "note": "gfx_cache.get が作った名前ではない（大きさなし）。今のプログラムからは使われていない"
+ },
+ "11FA228_500.bin": {
+  "old": "0x11FA228",
+  "new": "0x9C1680",
+  "how": "bytes256",
+  "size": "0x500",
+  "new_file": "work/gfx_v104/09C1680_500.bin",
+  "same_as_old": true
+ },
+ "11FA3C0.bin": {
+  "old": "0x11FA3C0",
+  "new": "0x9C1818",
+  "how": "bytes256",
+  "size": null,
+  "note": "gfx_cache.get が作った名前ではない（大きさなし）。今のプログラムからは使われていない"
+ },
+ "11FA3C0_540.bin": {
+  "old": "0x11FA3C0",
+  "new": "0x9C1818",
+  "how": "bytes256",
+  "size": "0x540",
+  "new_file": "work/gfx_v104/09C1818_540.bin",
+  "same_as_old": true
+ },
+ "11FA3C0_800.bin": {
+  "old": "0x11FA3C0",
+  "new": "0x9C1818",
+  "how": "bytes256",
+  "size": "0x800",
+  "new_file": "work/gfx_v104/09C1818_800.bin",
+  "same_as_old": false
+ },
+ "11FA4E8.bin": {
+  "old": "0x11FA4E8",
+  "new": "0x9C1940",
+  "how": "bytes256",
+  "size": null,
+  "note": "gfx_cache.get が作った名前ではない（大きさなし）。今のプログラムからは使われていない"
+ },
+ "11FA4E8_540.bin": {
+  "old": "0x11FA4E8",
+  "new": "0x9C1940",
+  "how": "bytes256",
+  "size": "0x540",
+  "new_file": "work/gfx_v104/09C1940_540.bin",
+  "same_as_old": true
+ },
+ "11FA4E8_800.bin": {
+  "old": "0x11FA4E8",
+  "new": "0x9C1940",
+  "how": "bytes256",
+  "size": "0x800",
+  "new_file": "work/gfx_v104/09C1940_800.bin",
+  "same_as_old": false
+ },
+ "11FA5E0.bin": {
+  "old": "0x11FA5E0",
+  "new": "0x9C1A38",
+  "how": "bytes256",
+  "size": null,
+  "note": "gfx_cache.get が作った名前ではない（大きさなし）。今のプログラムからは使われていない"
+ },
+ "11FA5E0_540.bin": {
+  "old": "0x11FA5E0",
+  "new": "0x9C1A38",
+  "how": "bytes256",
+  "size": "0x540",
+  "new_file": "work/gfx_v104/09C1A38_540.bin",
+  "same_as_old": true
+ },
+ "11FA69C.bin": {
+  "old": "0x11FA69C",
+  "new": "0x9C1AF4",
+  "how": "bytes256",
+  "size": null,
+  "note": "gfx_cache.get が作った名前ではない（大きさなし）。今のプログラムからは使われていない"
+ },
+ "11FA69C_540.bin": {
+  "old": "0x11FA69C",
+  "new": "0x9C1AF4",
+  "how": "bytes256",
+  "size": "0x540",
+  "new_file": "work/gfx_v104/09C1AF4_540.bin",
+  "same_as_old": true
+ },
+ "11FA69C_800.bin": {
+  "old": "0x11FA69C",
+  "new": "0x9C1AF4",
+  "how": "bytes256",
+  "size": "0x800",
+  "new_file": "work/gfx_v104/09C1AF4_800.bin",
+  "same_as_old": false
+ },
+ "11FA740.bin": {
+  "old": "0x11FA740",
+  "new": "0x9C1B98",
+  "how": "bytes256",
+  "size": null,
+  "note": "gfx_cache.get が作った名前ではない（大きさなし）。今のプログラムからは使われていない"
+ },
+ "11FA740_540.bin": {
+  "old": "0x11FA740",
+  "new": "0x9C1B98",
+  "how": "bytes256",
+  "size": "0x540",
+  "new_file": "work/gfx_v104/09C1B98_540.bin",
+  "same_as_old": true
+ },
+ "11FA740_800.bin": {
+  "old": "0x11FA740",
+  "new": "0x9C1B98",
+  "how": "bytes256",
+  "size": "0x800",
+  "new_file": "work/gfx_v104/09C1B98_800.bin",
+  "same_as_old": false
+ },
+ "11FA944.bin": {
+  "old": "0x11FA944",
+  "new": "0x9C1D9C",
+  "how": "bytes256",
+  "size": null,
+  "note": "gfx_cache.get が作った名前ではない（大きさなし）。今のプログラムからは使われていない"
+ },
+ "11FA944_540.bin": {
+  "old": "0x11FA944",
+  "new": "0x9C1D9C",
+  "how": "bytes256",
+  "size": "0x540",
+  "new_file": "work/gfx_v104/09C1D9C_540.bin",
+  "same_as_old": true
+ },
+ "11FA944_800.bin": {
+  "old": "0x11FA944",
+  "new": "0x9C1D9C",
+  "how": "bytes256",
+  "size": "0x800",
+  "new_file": "work/gfx_v104/09C1D9C_800.bin",
+  "same_as_old": false
+ },
+ "11FAA44.bin": {
+  "old": "0x11FAA44",
+  "new": "0x9C1E9C",
+  "how": "bytes256",
+  "size": null,
+  "note": "gfx_cache.get が作った名前ではない（大きさなし）。今のプログラムからは使われていない"
+ },
+ "11FAAC8.bin": {
+  "old": "0x11FAAC8",
+  "new": "0x9C1F20",
+  "how": "bytes256",
+  "size": null,
+  "note": "gfx_cache.get が作った名前ではない（大きさなし）。今のプログラムからは使われていない"
+ },
+ "11FAAC8_500.bin": {
+  "old": "0x11FAAC8",
+  "new": "0x9C1F20",
+  "how": "bytes256",
+  "size": "0x500",
+  "new_file": "work/gfx_v104/09C1F20_500.bin",
+  "same_as_old": true
+ },
+ "11FABD0.bin": {
+  "old": "0x11FABD0",
+  "new": "0x9C2028",
+  "how": "bytes256",
+  "size": null,
+  "note": "gfx_cache.get が作った名前ではない（大きさなし）。今のプログラムからは使われていない"
+ },
+ "11FAC88.bin": {
+  "old": "0x11FAC88",
+  "new": "0x9C20E0",
+  "how": "bytes256",
+  "size": null,
+  "note": "gfx_cache.get が作った名前ではない（大きさなし）。今のプログラムからは使われていない"
+ },
+ "11FAC88_300.bin": {
+  "old": "0x11FAC88",
+  "new": "0x9C20E0",
+  "how": "bytes256",
+  "size": "0x300",
+  "new_file": "work/gfx_v104/09C20E0_300.bin",
+  "same_as_old": true
+ },
+ "11FAD28_1E00.bin": {
+  "old": "0x11FAD28",
+  "new": "0x9C2180",
+  "how": "bytes256",
+  "size": "0x1E00",
+  "new_file": "work/gfx_v104/09C2180_1E00.bin",
+  "same_as_old": true
+ },
+ "11FB304_1000.bin": {
+  "old": "0x11FB304",
+  "new": "0x9C275C",
+  "how": "bytes256",
+  "size": "0x1000",
+  "new_file": "work/gfx_v104/09C275C_1000.bin",
+  "same_as_old": true
+ },
+ "11FB784_C00.bin": {
+  "old": "0x11FB784",
+  "new": "0x9C2BDC",
+  "how": "bytes256",
+  "size": "0xC00",
+  "new_file": "work/gfx_v104/09C2BDC_C00.bin",
+  "same_as_old": true
+ },
+ "11FBAB0_1A00.bin": {
+  "old": "0x11FBAB0",
+  "new": "0x9C2F08",
+  "how": "bytes256",
+  "size": "0x1A00",
+  "new_file": "work/gfx_v104/09C2F08_1A00.bin",
+  "same_as_old": true
+ },
+ "11FC1C0_2000.bin": {
+  "old": "0x11FC1C0",
+  "new": "0x9C3618",
+  "how": "bytes256",
+  "size": "0x2000",
+  "new_file": "work/gfx_v104/09C3618_2000.bin",
+  "same_as_old": true
+ },
+ "11FC568_2000.bin": {
+  "old": "0x11FC568",
+  "new": "0x9C39C0",
+  "how": "bytes256",
+  "size": "0x2000",
+  "new_file": "work/gfx_v104/09C39C0_2000.bin",
+  "same_as_old": true
+ },
+ "11FC930_1A00.bin": {
+  "old": "0x11FC930",
+  "new": "0x9C3D88",
+  "how": "bytes256",
+  "size": "0x1A00",
+  "new_file": "work/gfx_v104/09C3D88_1A00.bin",
+  "same_as_old": true
+ },
+ "133F36C.bin": {
+  "old": "0x133F36C",
+  "new": null,
+  "how": "not found",
+  "size": null,
+  "note": "gfx_cache.get が作った名前ではない（大きさなし）。今のプログラムからは使われていない"
+ }
+}

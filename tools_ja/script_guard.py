@@ -7,7 +7,7 @@
 # マップのスクリプト（2/4 の条件つきの表も）、std スクリプトの表から、命令を 1 つずつ読んでたどる。
 # goto/call/goto_if/call_if、trainerbattle のあとのスクリプト、dynmultichoice の文章もたどる。
 #
-# Journey のスクリプトの命令の表（0x34CE8C、0x00〜0xEA の 235 個）はエメラルド
+# Journey のスクリプトの命令の表（v1.0.4 は 0x2EA394。v1.0.1 は 0x34CE8C、0x00〜0xEA の 235 個）はエメラルド
 # （pokeemerald-expansion）の番号。引数の長さは、ROM の中の各命令の処理（Thumb）を見て合わせた。
 # 知らない命令・おかしな命令が出たら、その道はそこでやめる（そこまでのバイトだけ数える）。
 #
@@ -113,15 +113,35 @@ TB_PTRS = {4: 'T', 8: 'T', 12: 'P', 20: 'T', 24: 'T', 28: 'P', 32: 'T', 36: 'T'}
 # 'createmon' は expansion の ScrCmd_createmon（side B, slot B, species H, level H, flags W,
 # そのあと flags の立っているビットの数だけ H）
 NATIVE_ARGS = {
-    0x0A1B5579: 2, 0x0A1B56ED: 1, 0x0A1B797D: 4, 0x0A1BCBA1: 1, 0x0A251149: 2, 0x0A1B7B6D: 4,
-    0x0A1B7A69: 2, 0x0A2584B1: 3, 0x0A1B5E59: 1, 0x0A168035: 4, 0x0A1C0241: 0, 0x0A1C038D: 0,
-    0x0A1BCBF1: 1, 0x0A258589: 3, 0x0808A6D1: 1, 0x0811D0E5: 1, 0x08090245: 1, 0x0825AC65: 2,
-    0x0A258661: 4, 0x0A2E5859: 2, 0x0A168181: 2, 0x0A2503A9: 1, 0x0A258789: 2,
-    0x0A25B4E5: 'createmon',
+    # v1.0.4 のアドレス（v1.0.1 の表からスクリプトのならびを合わせて対応を取った。かっこの中は v1.0.1）
+    0x0A18C459: 2,      # (0x0A1B5579)
+    0x0A18CA8D: 1,      # (0x0A1B56ED)
+    0x0A18C9FD: 4,      # (0x0A1B797D)
+    0x0A192EA9: 1,      # (0x0A1BCBA1)
+    0x0A226A21: 2,      # (0x0A251149)
+    0x0A18CBF5: 4,      # (0x0A1B7B6D)
+    0x0A18CAF5: 2,      # (0x0A1B7A69)
+    0x0A22A201: 3,      # (0x0A2584B1)
+    0x0A18CA6D: 1,      # (0x0A1B5E59)
+    0x0A146241: 4,      # (0x0A168035)
+    0x0A192C95: 0,      # (0x0A1C0241)
+    0x0A192E95: 0,      # (0x0A1C038D)
+    0x0A192EF9: 1,      # (0x0A1BCBF1)
+    0x0A22A299: 3,      # (0x0A258589)
+    0x0807E191: 1,      # (0x0808A6D1)
+    0x08100F95: 1,      # (0x0811D0E5)
+    0x0807DBB5: 1,      # (0x08090245)
+    0x0822AA39: 2,      # (0x0825AC65)
+    0x0A22A95D: 4,      # (0x0A258661)
+    # (0x0A2E5859: 2) は v1.0.1 でも たどれない所（文の後ろ）からしか呼ばれていなかった。v1.0.4 では同じ関数が見つからないので外した
+    0x0A146325: 2,      # (0x0A168181)
+    0x0A225319: 1,      # (0x0A2503A9)
+    0x0A22A9F1: 2,      # (0x0A258789)
+    0x0A22A55D: 'createmon',   # (0x0A25B4E5)
 }
 
-STD_SCRIPTS = (0x34DD64, 13)       # gStdScripts（callstd の番号の表）
-CMD_TABLE = (0x34CE8C, 235)        # gScriptCmdTable
+STD_SCRIPTS = (0x2EB26C, 13)       # gStdScripts（callstd の番号の表）
+CMD_TABLE = (0x2EA394, 235)        # gScriptCmdTable
 
 
 def u16(d, o):

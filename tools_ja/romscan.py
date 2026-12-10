@@ -4,7 +4,8 @@ import numpy as np
 import collections
 
 ROM_BASE = 0x08000000
-CODE_END = 0x340000      # Journey のプログラム（ここまでの定数は C のコードのもの）
+CODE_END = 0x2DD508      # Journey v1.0.4 のプログラムと定数の終わり（＝スクリプトの範囲の始め。v1.0.1 は 0x340000）
+                         # プログラムそのものは 0x2A8B00 まで、そのあとは C の定数の表（.rodata）
 
 
 def starts_text(d, t):
@@ -34,7 +35,7 @@ def find_refs(d, only_text_starts=True):
     m = (v > ROM_BASE) & (v < ROM_BASE + len(a))
     pos = np.nonzero(m)[0]
     tg = (v[pos] - ROM_BASE).astype(np.int64)
-    # プログラムの定数（4 バイトそろえ、0x340000 より前）から指されている 4 バイトそろえの場所は、
+    # プログラムの定数（4 バイトそろえ、CODE_END より前）から指されている 4 バイトそろえの場所は、
     # C の文字列の始まり（前のバイトが FF でなくてもよい）
     code = set(tg[(pos % 4 == 0) & (pos < CODE_END) & (tg % 4 == 0)].tolist())
     if only_text_starts:

@@ -1,13 +1,13 @@
 """Journey のマップの表 → イベント → スクリプトをたどって、使われている文章の場所を集める
 （エメラルドから残っているだけの文章と、Journey で本当に出る文章を分けるため）。
 スクリプトの中は 1 バイトずつ見て、ROM を指す 4 バイトがあれば、その先が文章なら記録し、
-スクリプトの場所（0x340000〜0x500000）ならさらにたどる。多めに拾うのはかまわない。"""
+スクリプトの場所（SCRIPT_LO〜SCRIPT_HI）ならさらにたどる。多めに拾うのはかまわない。"""
 import os, sys, struct
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 from fr_align import maps, is_text, u32, R
 
-SCRIPT_LO, SCRIPT_HI = 0x340000, 0x500000
+from textwriter import SCRIPT_LO, SCRIPT_HI   # v1.0.4 の範囲
 
 
 def reachable(d):
