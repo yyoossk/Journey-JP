@@ -1159,6 +1159,8 @@ def main():
     print('ずかんの絵 （指している所 %d）' % dex_gfx.patch(r, enc, alloc_raw, tw))
     import party_ability_gfx, more_gfx
     print('たたかい・ボックス・おかねのまど の絵の英語 （指している所 %d）' % more_gfx.patch(r, enc, alloc_raw, tw))
+    import bag_gfx
+    print('バッグの SEL INFO・てもちの画面の長いわざの名前・小さいョ （%d）' % bag_gfx.patch(r, enc, alloc_raw, tw))
     print('たたかいの てもちの画面の Ability （指している所 %d）' % party_ability_gfx.patch(r, enc, alloc_raw, tw))
     print('ショップの MONEY （指している所 %d）' % patch_shop_money(r, alloc_raw, tw))
     print('能力の画面の見出し 字の絵 %d 枚（飛び先 %X、呼び出し %d か所）' % summary_labels.patch(r, tw, enc, alloc_raw))
