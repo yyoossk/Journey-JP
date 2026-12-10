@@ -455,7 +455,12 @@ def patch(r, enc, alloc_raw, tw):
             skipped.append('%07X %s refs' % (off, en))
     #   「Time」のあと（0xFA7A69〜0xFA7A6B）は次の文（4 バイトそろえ）までの すきま（00）なので、そこまで使う
     if bytes(src[0xFA7A64:0xFA7A6C]) == enc('Time') + b'\xff\x00\x00\x00' and hof_refs_ok(0xFA7A64):
-        r.put(0xFA7A64, enc('プレイじかん') + b'\xff', enc('Time') + b'\xff\x00\x00')
+        #   名前の辞書の「Time → じかん」が先に書いていることがある（どちらでもよい）
+        cur = bytes(r.d[0xFA7A64:0xFA7A6C])
+        if cur not in (enc('Time') + b'\xff\x00\x00\x00', enc('じかん') + b'\xff' + b'\x00' * 4,
+                       enc('じかん') + b'\xff' + bytes(src[0xFA7A68:0xFA7A6C])):
+            raise SystemExit('ちがう中身 0FA7A64: %s' % cur.hex())
+        r.put(0xFA7A64, enc('プレイじかん') + b'\xff')
         n += 1
     else:
         skipped.append('FA7A64 Time')
