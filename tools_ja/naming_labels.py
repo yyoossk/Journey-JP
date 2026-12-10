@@ -9,10 +9,11 @@ GLYPHS = {
     'B': ['111.', '1..1', '1..1', '111.', '1..1', '1..1', '111.'],
     'C': ['.11.', '1..1', '1...', '1...', '1...', '1..1', '.11.'],
 }
+# アドレスは Journey v1.0.4（中身は v1.0.1 の 0xFBDF40・0xFBDEA0・0xFBDE00 と同じ。指すのは 0x981A9C〜0x981AAC の表）
 LABELS = {
-    0xFBDF40: ('かな', 7, 6, 1, True),    # UPPER のページへ切りかえるボタン（今はひらがな）。この画像だけ 1=文字・6=ふち・7=背景
-    0xFBDEA0: ('カナ', 9, 8, 1, False),
-    0xFBDE00: ('ABC', 0xB, 0xA, 1, False),
+    0x7BA680: ('かな', 7, 6, 1, True),    # UPPER のページへ切りかえるボタン（今はひらがな）。この画像だけ 1=文字・6=ふち・7=背景
+    0x7BA5E0: ('カナ', 9, 8, 1, False),
+    0x7BA540: ('ABC', 0xB, 0xA, 1, False),
 }
 
 
@@ -52,6 +53,16 @@ def tiles(px):
     return bytes(out)
 
 
+# 英語版の絵の先頭 16 バイト（ちがう ROM には書かない）
+EN_HEAD = {
+    0x7BA680: bytes.fromhex('61171611611716666117167661171676'),
+    0x7BA5E0: bytes.fromhex('19989999199899991998119819188881'),
+    0x7BA540: bytes.fromhex('bbbbbbbbbbbb1bba1ba111a1a11a1aaa'),
+}
+
+
 def patch(r):
     for off, (text, bg, sh, fg, ol) in LABELS.items():
-        r.put(off, tiles(bitmap(text, bg, sh, fg, ol)))
+        if bytes(r.src[off:off + 16]) != EN_HEAD[off]:
+            raise SystemExit('naming_labels: 英語版とちがう %07X' % off)
+        r.put(off, tiles(bitmap(text, bg, sh, fg, ol)), bytes(r.src[off:off + 96]))

@@ -3,6 +3,7 @@
   build.py から  form_fixes.patch(r, enc, alloc_raw, tw)  で呼ぶ（かならず summary_labels・summary_fixes の あと。
   ROM を書き出す前）。
 英語版と同じ中身か（r.src）を確かめてから書く。ちがうときは書かずに知らせる（skipped）。
+アドレスは Journey v1.0.4（roms/journey_v104.gba）のもの（文・絵の中身は v1.0.1 と同じ）。
 """
 import struct
 from lz77 import compress
@@ -13,28 +14,29 @@ R = 0x08000000
 
 
 # ---------------------------------------------------------------- 1. ずかんの「すがた」のページの下の帯
-#   0x8303138（下の帯を描く関数）が 0x91F8B30 ＋ 0x20 / ＋ 0x38 を AddTextPrinterParameterized3 にわたす
-#   （ポインタの表はない。+0x00 は「しんか」のページの帯で dex_fixes が直した）。
-#   +0x20（0x11F8B50）：すがたが ある ポケモン   「✚Forms ⒶCheck STARTEvos」
-#   +0x38（0x11F8B68）：すがたが ない ポケモン   「ⒶForm mode  STARTEvos」
+#   0x81E02F8（下の帯を描く関数）が 0x89BFF88 ＋ 0x20 / ＋ 0x38 を AddTextPrinterParameterized3 にわたす
+#   （ポインタの表はない。0x89BFF88 を指すのは 0x1E0390・0x1E0560。+0x00 は「しんか」のページの帯で dex_fixes が直した）。
+#   +0x20（0x9BFFA8）：すがたが ある ポケモン   「✚Forms ⒶCheck STARTEvos」
+#   +0x38（0x9BFFC0）：すがたが ない ポケモン   「ⒶForm mode  STARTEvos」
 #   「しんか」のページの「✚しんか Ⓐみる STARTすがた」に合わせる
 FORMS_BAR = [
-    (0x11F8B50, '{F8 0C}Forms {F8 00}Check {F8 04}Evos', '{F8 0C}すがた {F8 00}みる {F8 04}しんか', 23),
-    (0x11F8B68, '{F8 00}Form mode  {F8 04}Evos', '{F8 00}すがた {F8 04}しんか', 20),
+    (0x9BFFA8, '{F8 0C}Forms {F8 00}Check {F8 04}Evos', '{F8 0C}すがた {F8 00}みる {F8 04}しんか', 23),
+    (0x9BFFC0, '{F8 00}Form mode  {F8 04}Evos', '{F8 00}すがた {F8 04}しんか', 20),
 ]
 
 
 # ---------------------------------------------------------------- 2. コンテストわざの App. / Jam
-#   能力の画面の コンテストわざの くわしい所（BG1、配置図 0x107F9C4 → 0x0200B404）の 15・18 行目の 0〜3 列。
-#   summary_labels が 配置図の展開（bl 0x8145D34）に はさんだ プログラム（配置図ごとに 番号を書きかえる表と、
+#   能力の画面の コンテストわざの くわしい所（BG1、配置図 0xFB0270）の 15・18 行目の 0〜3 列。
+#   summary_labels が 配置図の展開（bl 0x81221D4）に はさんだ プログラム（配置図ごとに 番号を書きかえる表と、
 #   0x0600B000 へ展開する字の絵）に、この配置図の分を足す（表と字の絵を 新しく置きなおし、プログラムの
 #   中の 2 つのポインタだけを かえる）
-CONTEST_MAP = 0x107F9C4
+CONTEST_MAP = 0xFB0270
+SUMMARY_CODE = (0x260000, 0x280000)  # 能力の画面のプログラム（CONTEST_MAP を指すのは 0x271774）
 CONTEST_BOXES = [(15, 0, 4, 'アピール', 2, None, 2, 7), (18, 0, 4, 'ぼうがい', 0, None, 3, 7)]
-CALL = summary_labels.CALL           # 0x2A8E86（ここの bl の飛び先 → プログラム）
-DECOMP = summary_labels.DECOMP       # 0x08145D35
-VRAM = summary_labels.VRAM           # 0x0600B000
-TILE0 = summary_labels.TILE0         # 0x180
+CALL = summary_labels.CALL           # 0x2714E6（ここの bl の飛び先 → プログラム）
+DECOMP = summary_labels.DECOMP       # 0x081221D5
+VRAM = summary_labels.VRAM           # 0x0600B020
+TILE0 = summary_labels.TILE0         # 0x181
 
 
 def _bl_target(d, j):
@@ -51,7 +53,7 @@ def _find_label_wrapper(r):
     """summary_labels の プログラムの ポインタの所（DECOMP・表・字の絵・VRAM の 4 つ）を さがす"""
     d = r.d
     tr = _bl_target(d, CALL)
-    if tr is None or tr == 0x145D34:
+    if tr is None or tr == summary_labels.DECOMP_OFF:
         return None
     if bytes(d[tr:tr + 4]) != bytes.fromhex('004a1047'):     # ldr r2,[pc,#0] ; bx r2
         return None
@@ -66,7 +68,7 @@ def _find_label_wrapper(r):
 def patch_contest_labels(r, enc, alloc_raw, tw, skipped):
     d = r.d
     # 英語版で この配置図が 同じ所から 展開されているか（ポインタの所が英語版と同じ）
-    if struct.pack('<I', R + CONTEST_MAP) not in r.src[0x2A0000:0x2B0000]:
+    if struct.pack('<I', R + CONTEST_MAP) not in r.src[SUMMARY_CODE[0]:SUMMARY_CODE[1]]:
         skipped.append('%07X contest map' % CONTEST_MAP)
         return 0
     lit = _find_label_wrapper(r)
@@ -115,10 +117,10 @@ def patch_contest_labels(r, enc, alloc_raw, tw, skipped):
 
 
 # ---------------------------------------------------------------- 3. 「すがた」のページの上の見出し
-#   「すがた」のページは 自分の配置図（0x11FA5E0。字の絵は「しんか」のページと同じ 0x11FB784）を読むので、
-#   dex_tabs が「しんか」のページ（0x11FA69C）に した 見出しの直しが なく、「しんか」の所が「| か」になっていた。
+#   「すがた」のページは 自分の配置図（0x9C1A38。字の絵は「しんか」のページと同じ 0x9C2BDC）を読むので、
+#   dex_tabs が「しんか」のページ（0x9C1AF4）に した 見出しの直しが なく、「しんか」の所が「| か」になっていた。
 #   英語版で 2 つの配置図の 上の 2 行が同じなのを確かめ、今の「しんか」の配置図の 上の 2 行を写す
-FORMS_MAP, EVO_MAP = 0x11FA5E0, 0x11FA69C
+FORMS_MAP, EVO_MAP = 0x9C1A38, 0x9C1AF4
 
 
 def _map_slots(src, addr):

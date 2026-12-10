@@ -7,25 +7,26 @@
   3. コンテストの部門の絵（かっこよさ など）を、小さい手がきの字（はば 5・高さ 7）で描きなおす
   4. 2 行に入らない コンテストわざの説明を tr/contest_desc2.tsv の文にする
 英語版と同じ中身か（r.src）を確かめてから書く。ちがうときは書かずに知らせる（skipped）。
+アドレスは Journey v1.0.4（roms/journey_v104.gba）のもの（絵・配置図の中身は v1.0.1 と同じ）。
 """
 import os
 import struct
 import gfx_cache
 from lz77 import compress
 from summary_labels import glyph
-from summary_fixes import _lz77_dec, _slots, _current, _bg_size, _ink, _unpack, _pack, _tile_px, _tile_bytes, _orient
+from summary_fixes import TYPE_ICON_COPIES, type_icon_slots, _lz77_dec, _slots, _current, _bg_size, _ink, _unpack, _pack, _tile_px, _tile_bytes, _orient
 
 R = 0x08000000
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
 
 # ---------------------------------------------------------------- 1・2. BG2 の見出し（Exp.・Next Lv.・Sheen）
-#   能力の画面の BG2 は 字の絵 0x1080950（0x180 こ、tANS）を 9 つの配置図が つかう（ページごとに 1 つ）。
+#   能力の画面の BG2 は 字の絵 0xFB147C（0x180 こ、tANS）を 9 つの配置図が つかう（ページごとに 1 つ）。
 #   見出しは BG の絵なので、字の絵の あいている所（何もない絵で、どの配置図も つかっていない 0x117〜）に
-#   日本語の見出しの絵を足し、メモ（0x1080534）・コンテスト（0x108007C）の配置図の その所だけを かえる。
+#   日本語の見出しの絵を足し、メモ（0xFB0978）・コンテスト（0xFB0A74）の配置図の その所だけを かえる。
 #   （ほかの 7 つの配置図は summary_labels の表で あとから 番号を かえるので、ここでは さわらない）
-BG_TILES = 0x1080950
-BG_MAPS = [0x1080828, 0x108072C, 0x1080630, 0x1080534, 0x107F8F8, 0x1080360, 0x10801E4, 0x107F9C4, 0x108007C]
+BG_TILES = 0xFB147C
+BG_MAPS = [0xFB1100, 0xFB0EF8, 0xFB0CD8, 0xFB0978, 0xFB01A4, 0xFB1228, 0xFB0BDC, 0xFB0270, 0xFB0A74]
 BG, FG, SHADOW = 4, 6, 5
 #   配置図 → (左の列, 上の行, 列の数, 行の数, 英語版の配置図の確かめ（行, 列, 番号）,
 #            [(見出しの中の x0, x1, y0, y1（region の中の ドット）, 日本語)])
@@ -34,9 +35,9 @@ BG, FG, SHADOW = 4, 6, 5
 #         「つぎの レベルまで」は 54 ドットで入らないので「つぎのレベル」
 #   コンテスト：Sheen は 16 行目の 3 ドット目〜18 行目の 4 ドット目、0〜4 列（40 ドット）
 BG_LABELS = {
-    0x1080534: (0, 13, 6, 5, [(13, 2, 0xCD), (14, 2, 0xCF), (16, 1, 0xD4), (16, 5, 0xD8)],
+    0xFB0978: (0, 13, 6, 5, [(13, 2, 0xCD), (14, 2, 0xCF), (16, 1, 0xD4), (16, 5, 0xD8)],
                 [(0, 47, 3, 18, 'けいけんち'), (0, 47, 20, 35, 'つぎのレベル')]),
-    0x108007C: (0, 16, 5, 3, [(17, 1, 0xC5), (17, 4, 0xC8)],
+    0xFB0A74: (0, 16, 5, 3, [(17, 1, 0xC5), (17, 4, 0xC8)],
                 [(0, 39, 3, 20, 'けづや')]),
 }
 
@@ -137,11 +138,11 @@ def patch_bg_labels(r, enc, alloc_raw, tw, skipped):
 
 
 # ---------------------------------------------------------------- 3. コンテストの部門の絵
-#   能力の画面のタイプの絵（0xD19DEC、32x16 を 26 こ）の 21〜25 番。わざの一覧と、コンテストのページの
+#   能力の画面のタイプの絵（0xFA80E4。v1.0.4 では 同じ絵が 0xFA0C94 にもあり、両方を直す。32x16 を 26 こ）の 21〜25 番。わざの一覧と、コンテストのページの
 #   五角形のまわりで つかう。字の所は 高さ 7（4〜10 行目）・はば 28（2〜29 列）しかなく、16 ドットの字を
 #   つめて描くと読めないので、はば 5 まで・高さ 7 の 小さい かなを 手で描いた。
 #   summary_fixes が置いた 今の絵（LZ77）を展開し、英語版の絵から 字を消して 描きなおす
-TYPE_SUMMARY = 0xD19DEC
+TYPE_SUMMARY = 0xFA80E4
 TYPE_SIZE = 26 * 256
 CONTEST_NAMES = ['かっこよさ', 'うつくしさ', 'かわいさ', 'かしこさ', 'たくましさ']
 KANA = {
@@ -163,12 +164,16 @@ C_Y0, C_X0, C_X1 = 4, 2, 29        # 字の上の行・字を置ける 左右の
 
 
 def patch_contest_icons(r, skipped):
-    slots = _slots(r.src, TYPE_SUMMARY)
-    if not slots:
+    sl = type_icon_slots(r.src)
+    if not sl:
         skipped.append('contest icons: slot')
         return 0
+    slots = [s for s, a in sl]
     cur = struct.unpack_from('<I', r.d, slots[0])[0] - R
-    now = _lz77_dec(r.d, cur) if cur != TYPE_SUMMARY else None
+    now = _lz77_dec(r.d, cur) if cur not in TYPE_ICON_COPIES else None
+    if any(struct.unpack_from('<I', r.d, s)[0] != R + cur for s in slots):
+        skipped.append('contest icons: 指している絵が そろっていない')
+        return 0
     if now is None or len(now) < TYPE_SIZE:
         skipped.append('contest icons: summary_fixes の絵が ない')
         return 0
@@ -198,10 +203,10 @@ def patch_contest_icons(r, skipped):
 
 
 # ---------------------------------------------------------------- 4. コンテストわざの説明
-#   gContestEffects（0x08CAB174、1 件 12 バイト：部門・アピール・ぼうがい・0、+4 説明、+8 関数）。
-#   能力の画面（0x2AE772〜）は 説明を 0x082EF134 で 最大幅 136（0x88）に 自動で折り返して 2 行の窓に出すので、
+#   gContestEffects（0x08573F20、1 件 12 バイト：部門・アピール・ぼうがい・0、+4 説明、+8 関数）。
+#   能力の画面（0x26F03A〜）は 説明を 最大幅 136（0x88）に 自動で折り返して 2 行の窓に出すので、
 #   3 行になる文は 3 行目が切れる。tr/contest_desc2.tsv の 2 行に入る文を 新しく置き、ポインタだけ かえる
-CONTEST_EFFECTS = 0xCAB174
+CONTEST_EFFECTS = 0x573F20
 CONTEST_EFFECT_COUNT = 48
 
 

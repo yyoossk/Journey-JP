@@ -2,29 +2,31 @@
 
 見出しは BG の画像（tANS で圧縮した字の絵と配置図）で、元の絵は ROM からそのまま読めない。そこで
 ・日本語の見出しの字の絵を新しく 0x180 番から作り、VRAM 0x0600B000 へ LZ77 で展開する
-・配置図の展開（bl 0x8145D34(src, dest)）の後で、見出しの所の番号を新しい字の絵に書きかえる（左右の反転は消し、パレットは残す）
-見出しの地（背景の色 4・区切り線の色 5）は元の絵を見て下の PAGES に書いた。"""
+・配置図の展開（bl 0x81221D4(src, dest)）の後で、見出しの所の番号を新しい字の絵に書きかえる（左右の反転は消し、パレットは残す）
+見出しの地（背景の色 4・区切り線の色 5）は元の絵を見て下の PAGES に書いた。
+アドレスは Journey v1.0.4（roms/journey_v104.gba）のもの（絵・配置図・フォントの中身は v1.0.1 と同じ）。"""
 import bisect
 import struct
 from lz77 import compress
 from asm import assemble
 
-FONT = 0x10BEC34          # 日本語の小さいフォント（8x16、2bpp、1 行 16 字で 上 0x100・下 0x100）
+FONT = 0x74D63C           # 日本語の小さいフォント（8x16、2bpp、1 行 16 字で 上 0x100・下 0x100）
 TILE0 = 0x181             # 新しい字の絵の番号（VRAM 0x0600B020）。0x180 はコンテストのグラフの青い絵なので使わない
 VRAM = 0x0600B020
-CALL = 0x2A8E86           # bl 0x8145D34（配置図を展開）の一つ。飛び先はここから届く所に置く
-DECOMP = 0x08145D35
+CALL = 0x2714E6           # bl 0x81221D4（配置図を展開）の一つ。飛び先はここから届く所に置く
+DECOMP = 0x081221D5       # DecompressDataWithHeaderWram（v1.0.1 では 0x8145D34）
+DECOMP_OFF = DECOMP - 0x08000001
 
 # 配置図（ROM の場所）→ [(上の行, 左の列, 列の数, 日本語, 字の上の端, 区切り線の行)]
 #   見出しの中は 16 行（上の行の 8 + 下の行の 8）。日本語の字は 16 行のうち 2〜11 行目に絵がある
 PAGES = {
-    0x1080828: [(4, 1, 4, 'なまえ', -1, 12), (6, 1, 4, 'タイプ', -1, 12),
+    0xFB1100: [(4, 1, 4, 'なまえ', -1, 12), (6, 1, 4, 'タイプ', -1, 12),
                 (8, 1, 4, 'おや', -1, 12), (10, 1, 4, 'せいかく', -1, 12)],
-    0x108072C: [(11, 1, 4, 'とくせい', 2, 0)],
-    0x107F8F8: [(15, 0, 4, 'いりょく', 2, None, 3, 7), (18, 0, 4, 'めいちゅう', 0, None, 1, 6)],   # 技のくわしい所（BG1）
+    0xFB0EF8: [(11, 1, 4, 'とくせい', 2, 0)],
+    0xFB01A4: [(15, 0, 4, 'いりょく', 2, None, 3, 7), (18, 0, 4, 'めいちゅう', 0, None, 1, 6)],   # 技のくわしい所（BG1）
 }
 # 見出しの外にはみ出していた英語の字の所（配置図の 行, 列 → 字の絵の番号）
-EXTRA = {0x1080828: [(8, 5, 0x44)]}      # Trainer の r → 何もない右はし
+EXTRA = {0xFB1100: [(8, 5, 0x44)]}      # Trainer の r → 何もない右はし
 BG, SEP, FG, SHADOW = 4, 5, 6, 5
 
 
@@ -84,7 +86,10 @@ def find_free(tw, lo, hi, size):
             return None
         s = (i + 4 + 3) & ~3
         j = bisect.bisect_left(tw.starts, i)
-        if (j >= len(tw.starts) or tw.starts[j] > s + size + 4) and d[i - 1] == 0xFF:
+        # 英語版でも FF だった所（v1.0.4 には 絵・パレットの中に FF の並びがある）は使わない。
+        # 文の書きかえで あいた所（英語版では文があった所）だけを使う
+        if (j >= len(tw.starts) or tw.starts[j] > s + size + 4) and d[i - 1] == 0xFF \
+                and b'\xff' * 4 not in tw.r.src[s - 4:s + size + 4]:
             return s
         i += size
 
@@ -159,12 +164,12 @@ def patch(r, tw, enc, alloc_raw):
     tr = find_free(tw, CALL - 0x3F0000 if CALL > 0x3F0000 else 0x340000, CALL + 0x3F0000, 8)
     assert tr is not None, '飛び先を置く所がない'
     r.put(tr, assemble('ldr r2, [pc, #0]\nbx r2\n.word 0x%X' % (0x08000001 + wrapper), tr))
-    # 配置図を展開する呼び出し（bl 0x8145D34）を、届くものは全部飛び先へ（ページの切りかえなどで何か所もある）
+    # 配置図を展開する呼び出し（bl 0x81221D4）を、届くものは全部飛び先へ（ページの切りかえなどで何か所もある）
     calls = 0
     for j in range(max(0, tr - 0x3FF000), min(0x340000, tr + 0x3FF000), 2):
         if d[j + 1] & 0xF8 == 0xF0 and d[j + 3] & 0xF8 == 0xF8:
             try:
-                if bytes(d[j:j + 4]) == bl(j, 0x145D34):
+                if bytes(d[j:j + 4]) == bl(j, DECOMP_OFF):
                     r.put(j, bl(j, tr))
                     calls += 1
             except AssertionError:

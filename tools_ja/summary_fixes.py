@@ -4,6 +4,7 @@
   dex_fixes のすぐ後、ROM を書き出す前）。タイプの絵・ボックスの小さいまどは、その 2 つが作った絵
   （LZ77）を展開して、その上に直す。
 英語版と同じ中身か（r.src）を確かめてから書く。ちがうときは書かずに知らせる（skipped）。
+アドレスは Journey v1.0.4（roms/journey_v104.gba）のもの。
 """
 import struct
 import gfx_cache
@@ -14,7 +15,12 @@ R = 0x08000000
 
 
 # ---------------------------------------------------------------- タイプの絵（能力の画面・ボックス）
-TYPE_SUMMARY = 0xD19DEC          # Journey の能力の画面のタイプの絵（32x16 を 26 こ。左に印、右に 3 文字の英語）
+TYPE_SUMMARY = 0xFA80E4          # Journey の能力の画面のタイプの絵（32x16 を 26 こ。左に印、右に 3 文字の英語）
+#   v1.0.4 では 同じ絵（展開した中身も同じ）が 2 つある（v1.0.1 は 0xD19DEC の 1 つ）：
+#     0xFA80E4 … 能力の画面（定数 0x272268・スプライトの表 0xFB0200、tag 0x7532）
+#     0xFA0C94 … もう 1 つの画面（スプライトの表 0xFA0898、tag 0x7538）
+#   両方を 同じ日本語の絵にする（展開した中身が同じなのを gfx_cache で確かめてから）
+TYPE_ICON_COPIES = (0xFA80E4, 0xFA0C94)
 TYPE_SIZE = 26 * 256
 # 印をやめて、絵の はば いっぱい（30 ドット）に名前を書く（日本版の 第3世代と同じく 名前だけ）
 TYPE_NAMES = ['？？？', 'ノーマル', 'かくとう', 'ひこう', 'どく', 'じめん', 'いわ', 'むし', 'ゴースト', 'はがね',
@@ -101,31 +107,43 @@ def _type_badge(d, px, codes):
         x += b - a + 1 + gap
 
 
+def type_icon_slots(src):
+    """TYPE_ICON_COPIES のどれかを指す 4 バイトそろえの場所（英語版で）。(場所, 元の絵) のリスト"""
+    out = []
+    for a in TYPE_ICON_COPIES:
+        old = struct.pack('<I', R + a)
+        i = src.find(old)
+        while i >= 0:
+            if i % 4 == 0:
+                out.append((i, a))
+            i = src.find(old, i + 1)
+    return out
+
+
 def patch_type_icons(r, enc, alloc_raw, tw, skipped):
     buf = gfx_cache.get(TYPE_SUMMARY, TYPE_SIZE)
+    if any(gfx_cache.get(a, TYPE_SIZE) != buf for a in TYPE_ICON_COPIES):
+        skipped.append('type icons: 2 つの絵の中身がちがう')
+        return 0
     out = bytearray(buf)
     for k in range(21):
         px = _unpack(buf, k)
         _type_badge(r.d, px, enc(TYPE_NAMES[k]))
         out[k * 256:(k + 1) * 256] = _pack(px)
-    slots = []
-    old = struct.pack('<I', R + TYPE_SUMMARY)
-    i = r.src.find(old)
-    while i >= 0:
-        if i % 4 == 0:
-            slots.append(i)
-        i = r.src.find(old, i + 1)
+    slots = type_icon_slots(r.src)
     if not slots:
         skipped.append('type icons: no slot')
         return 0
     # コンテストの絵（21〜25）は type_icons が日本語にしたものを そのまま使う（今 指している LZ77 の絵から取る）
-    cur = struct.unpack_from('<I', r.d, slots[0])[0] - R
-    if cur != TYPE_SUMMARY:
-        now = _lz77_dec(r.d, cur)
-        if now and len(now) >= TYPE_SIZE:
-            out[21 * 256:] = now[21 * 256:TYPE_SIZE]
+    for s, a in slots:
+        cur = struct.unpack_from('<I', r.d, s)[0] - R
+        if cur != a:
+            now = _lz77_dec(r.d, cur)
+            if now and len(now) >= TYPE_SIZE:
+                out[21 * 256:] = now[21 * 256:TYPE_SIZE]
+                break
     z = alloc_raw(tw, compress(bytes(out)))
-    for s in slots:
+    for s, a in slots:
         r.put(s, struct.pack('<I', R + z))
     return len(slots)
 
@@ -293,7 +311,7 @@ def _draw_prop(d, codes, px, x0, x1, ytop, fg, shadow, gaps=(2, 1, 0)):
         x += b - a + 1 + gap
 
 
-POP_TILES, POP_MAP = 0x107ED0C, 0x107EBB0      # ボックスの START の小さいまど（more_gfx と同じ）
+POP_TILES, POP_MAP = 0xFAF57C, 0xFAF420        # ボックスの START の小さいまど（more_gfx と同じ。指すのは 0x26460C・0x264610）
 SPA, SPD = 'とくこう', 'とくぼう'
 
 
@@ -313,25 +331,33 @@ def patch_box_popup(r, enc, alloc_raw, tw, skipped):
 
 
 # ---------------------------------------------------------------- トレーナーカードの じかん
-TC_HOOK = 0x2BD5C4
-TC_EN = bytes.fromhex('454b224000930121')   # ldr r3,[pc,#0x114] ; ands r2,r4 ; str r3,[sp] ; movs r1,#1
+#   v1.0.4 の 0x827FC50 の関数。時間を ConvertIntToDecimalStringN（0x823FA4C）で gStringVar4（r5）にして、
+#   0x827FD30〜 で AddTextPrinterParameterized3（0x81B0220）の引数を そろえる：
+#     str r3,[sp,#4]（r3 = r11 = -1）; ldr r3,[pc,#0x11c]（0x827FE50 の 文字の色の表 0x91CB0E8）; ands r2,r4 ; str r3,[sp]
+TC_HOOK = 0x27FD30
+TC_EN = bytes.fromhex('0193474b22400093')
+TC_COLOR_LIT = 0x0827FE50              # もとの ldr r3,[pc,#0x11c] が読む所
 
 
 def patch_trainer_card_time(r, skipped):
     """トレーナーカードの「2:01」。時間は ConvertIntToDecimalStringN(gStringVar4, 時間, 右寄せ, 3) で
     「  2」にしてから x に描き、「:」を x+18 に描く（英語の字は 1 字 6 ドット）。日本語では右寄せの空白が
     8 ドットなので、数字が右へずれて「:」と重なっていた（「317」に見える）。
-    描く前（0x2BD5C4）に、頭の空白を消して、その数 × 6 ドット 右から描く（「:」と分の位置はそのまま）"""
+    描く前（0x27FD30）に、頭の空白を消して、その数 × 6 ドット 右から描く（「:」と分の位置はそのまま）。
+    入口の飛び先は r3 を こわすので、もとの str r3,[sp,#4] は r11（同じ値）から する。r5 = gStringVar4、
+    r6 は このあと「分」の x に使うので さわらない。戻るのは 0x27FD38（movs r1,#1）"""
     if bytes(r.src[TC_HOOK:TC_HOOK + 8]) != TC_EN or bytes(r.d[TC_HOOK:TC_HOOK + 8]) != TC_EN:
         skipped.append('%07X trainer card time' % TC_HOOK)
         return 0
     r.hook(TC_HOOK, TC_EN, '''
-        ldr r3, =0x082BD6DC         @ もとの ldr r3,[pc,#0x114] の値（文字の色の表）
+        mov r3, r11                 @ もとの str r3,[sp,#4]
+        str r3, [sp, #4]
+        ldr r3, =0x%X         @ もとの ldr r3,[pc,#0x11c] の値（文字の色の表）
         ldr r3, [r3]
         str r3, [sp]
-        movs r2, #0                 @ 頭の空白の数（r6 = gStringVar4）
+        movs r2, #0                 @ 頭の空白の数（r5 = gStringVar4）
     1:
-        ldrb r3, [r6, r2]
+        ldrb r3, [r5, r2]
         cmp r3, #0
         bne 2f
         adds r2, #1
@@ -342,8 +368,8 @@ def patch_trainer_card_time(r, skipped):
         movs r0, #0                 @ 空白のぶん 前へつめる（FF まで）
     3:
         adds r1, r0, r2
-        ldrb r3, [r6, r1]
-        strb r3, [r6, r0]
+        ldrb r3, [r5, r1]
+        strb r3, [r5, r0]
         adds r0, #1
         cmp r3, #0xFF
         bne 3b
@@ -354,11 +380,10 @@ def patch_trainer_card_time(r, skipped):
         adds r2, r2, r4
         lsls r2, r2, #24
         lsrs r2, r2, #24
-        movs r1, #1
         ldr r3, =RET
         bx r3
         .ltorg
-    ''')
+    ''' % TC_COLOR_LIT)
     return 1
 
 
@@ -377,22 +402,22 @@ def patch(r, enc, alloc_raw, tw):
         r.put(off, j + b'\xff')
         n += 1
 
-    # --- 1. 能力の画面の トレーナーメモ（0x82ADEE0 の関数が 文を えらんで {F7 xx} をうめる）
+    # --- 1. 能力の画面の トレーナーメモ（0x826B858 の関数が 文を えらんで {F7 xx} をうめる）
     #   F7 00＝青い字、F7 01＝もとの色、F7 02＝せいかく、F7 03＝レベル、F7 04＝場所。
     #   ファイアレッド 日本版の「がんばりや せいかく」「Lv.5のとき ○○で であった」に合わせる
-    #   （r6＝0x10818C0 に +0x6C・+0x28・+0x38 を足して指すものは、同じ場所に書く）
-    inplace(0x108192C, '{F7 00}{F7 02}{F7 01}{F7 05} by nature', '{F7 00}{F7 02}{F7 01}{F7 05} せいかく')
+    #   （v1.0.4 では どの文も 0x826B9A8〜0x826B9F0 の定数 1 か所ずつから指される。同じ場所に書く）
+    inplace(0xFAFDFC, '{F7 00}{F7 02}{F7 01}{F7 05} by nature', '{F7 00}{F7 02}{F7 01}{F7 05} せいかく')
     #   字は FONT 2（日本語は 1 字 10 ドット）、まどの はばは 143 ドットくらい。場所の名前は長いと 9 字
     #   （「チャンピオンロードで であった」は 150 で入らない）ので、場所を 1 行目に、レベルと「であった」を 2 行目に
-    inplace(0x1081890, 'Met when it was {F9 05}. {F7 01}{F7 03}{F7 01}\\nLocation: {F7 00}{F7 04}{F7 01}',
+    inplace(0xFAFD60, 'Met when it was {F9 05}. {F7 01}{F7 03}{F7 01}\\nLocation: {F7 00}{F7 04}{F7 01}',
             '{F7 00}{F7 04}{F7 01}で\\n{F9 05}{F7 01}{F7 03}{F7 01}のとき であった')
-    inplace(0x1081874, 'Met somewhere at {F9 05}. {F7 01}{F7 03}{F7 01}',
+    inplace(0xFAFD44, 'Met somewhere at {F9 05}. {F7 01}{F7 03}{F7 01}',
             'どこかで\\n{F9 05}{F7 01}{F7 03}{F7 01}のとき であった')
-    inplace(0x10818BC, 'Met in a fateful encounter\\nat {F9 05}. {F7 01}{F7 03}{F7 01}',
+    inplace(0xFAFD8C, 'Met in a fateful encounter\\nat {F9 05}. {F7 01}{F7 03}{F7 01}',
             '{F9 05}{F7 01}{F7 03}{F7 01}のとき\\nうんめいてきに であった')
-    inplace(0x10818F8, 'Seems to have met at {F9 05}. {F7 01}{F7 03}{F7 01}\\nLocation: {F7 00}{F7 04}{F7 01}',
+    inplace(0xFAFDC8, 'Seems to have met at {F9 05}. {F7 01}{F7 03}{F7 01}\\nLocation: {F7 00}{F7 04}{F7 01}',
             '{F7 00}{F7 04}{F7 01}で\\n{F9 05}{F7 01}{F7 03}{F7 01}のとき であったようだ')
-    inplace(0x108184C, 'Hatched from an egg\\nLocation: {F7 00}{F7 04}{F7 01}',
+    inplace(0xFAFD1C, 'Hatched from an egg\\nLocation: {F7 00}{F7 04}{F7 01}',
             '{F7 00}{F7 04}{F7 01}で\\nタマゴから かえった')
 
     # --- 2. タイプの絵（能力の画面・ボックスの つよさ）
@@ -404,17 +429,36 @@ def patch(r, enc, alloc_raw, tw):
     # --- 4. トレーナーカードの じかん の「:」
     n += patch_trainer_card_time(r, skipped)
 
-    # --- 5. でんどういり の さいごの まど（0x81B08E2 などで r9＝0x8F5A3E4 に +0x54・+0x28・+0x60 を足して指す）
+    # --- 5. でんどういり の さいごの まど
+    #   v1.0.4 では 同じ中身の文は 1 つにまとめられ、プログラムの定数から直に指される。どれも でんどういり の
+    #   2 つの関数（0x8181E..・0x81839..、ポケモンごとの所は 0x818224x・0x8183D4x）だけが使うのを確かめた：
+    #     「Name」0xFA780C ← 0x181F54・0x1839F8
+    #     「IDNo.」0xFA7804 ← 0x181F60・0x183A04・0x182248・0x183D44（ポケモンごとの「IDNo.00772」も同じ文）
+    #     「Time」0xFA7A64 ← 0x181F68・0x183A0C（トレーナーカードの Time は べつの所）
     #   ファイアレッド 日本版の「なまえ」「IDNo．」（．は 0xB8。0xAD だと 後が数字でないので「。」になる）・「プレイじかん」
-    #   IDNo. は上の ポケモンごとの「IDNo.00772」（同じ文を写してから数字をつなげる）にも使われる
-    inplace(0xF5A438, 'Name', 'なまえ')
-    inplace(0xF5A40C, 'IDNo.', 'IDNo{B8}')
-    #   「Time」のあと（0xF5A449〜0xF5A44B）は次の文（4 バイトそろえ）までの すきま（00）なので、そこまで使う
-    if bytes(src[0xF5A444:0xF5A44C]) == enc('Time') + b'\xff\x00\x00\x00':
-        r.put(0xF5A444, enc('プレイじかん') + b'\xff')
+    HOF = {0xFA780C: (0x181F54, 0x1839F8), 0xFA7804: (0x181F60, 0x183A04, 0x182248, 0x183D44),
+           0xFA7A64: (0x181F68, 0x183A0C)}
+
+    def hof_refs_ok(off):
+        p = struct.pack('<I', R + off)
+        found = set()
+        i = src.find(p)
+        while i >= 0:
+            found.add(i)
+            i = src.find(p, i + 1)
+        return found == set(HOF[off])
+
+    for off, en, jp in ((0xFA780C, 'Name', 'なまえ'), (0xFA7804, 'IDNo.', 'IDNo{B8}')):
+        if hof_refs_ok(off):
+            inplace(off, en, jp)
+        else:
+            skipped.append('%07X %s refs' % (off, en))
+    #   「Time」のあと（0xFA7A69〜0xFA7A6B）は次の文（4 バイトそろえ）までの すきま（00）なので、そこまで使う
+    if bytes(src[0xFA7A64:0xFA7A6C]) == enc('Time') + b'\xff\x00\x00\x00' and hof_refs_ok(0xFA7A64):
+        r.put(0xFA7A64, enc('プレイじかん') + b'\xff', enc('Time') + b'\xff\x00\x00')
         n += 1
     else:
-        skipped.append('F5A444 Time')
+        skipped.append('FA7A64 Time')
 
     if skipped:
         print('summary_fixes: 英語版とちがうので書かなかった:', skipped)

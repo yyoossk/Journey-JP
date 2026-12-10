@@ -10,14 +10,19 @@ R = 0x08000000
 
 
 # ---------------------------------------------------------------- 1. わざの PP
-#   PP は 0x82ACAD6〜 で ConvertIntToDecimalStringN(gStringVar1, PP, 右寄せ, 2)・(gStringVar2, 最大 PP, 右寄せ, 2) にして、
-#   DynamicPlaceholderTextUtil_ExpandPlaceholders(gStringVar4, 「{F7 00}/{F7 01}」0x90816F4)（0x82FCF3C）で つなげ、
+#   （アドレスは Journey v1.0.4）
+#   PP は 0x826CE4C〜 で ConvertIntToDecimalStringN（0x823FA4C）(gStringVar1 0x0203BF54, PP, 右寄せ, 2)・
+#   (gStringVar2 0x0203BE54, 最大 PP, 右寄せ, 2) にして、DynamicPlaceholderTextUtil_ExpandPlaceholders
+#   （0x8132F28）(gStringVar4 0x0203B96C（r5）, 「{F7 00}/{F7 01}」0x8FAFEA4) で つなげ、
 #   小さいまどの x=0 から描く。1 けたの PP は頭に右寄せの空白（0x00）が入る。英語の空白は 6 ドット（数字と同じ）だが、
 #   日本語では 空白は日本語の字（8 ドット）なので「 8/ 8」は 4 ドット右へずれて、右はしの「8」が わくで切れる。
-#   → つなげたあと（0x2ACB0C）、gStringVar4 の空白を「FC 11 06」（6 ドット すすめる）に かえる
+#   → つなげる呼び出し（0x26CE88 の bl）を はさみ、gStringVar4 の空白を「FC 11 06」（6 ドット すすめる）に かえる
 #   （トレーナーカードの じかん・お金のまど と同じく、空白のぶんを英語の幅にする）
-PP_HOOK = 0x2ACB0C
-PP_EN = bytes.fromhex('200050f015fa0122')   # movs r0,r4 ; bl 0x82FCF3C（ExpandPlaceholders）; movs r2,#1
+#   0x26CE88：bl 0x8132F28 ; ldr r3,[r4,#0x4c] ; movs r2,#1（r0・r1 は このあと 書きなおされるので 戻りに r1 を使う）
+PP_HOOK = 0x26CE88
+PP_EN = bytes.fromhex('c6f64ef8e36c0122')   # bl 0x8132F28（ExpandPlaceholders）; ldr r3,[r4,#0x4c]; movs r2,#1
+EXPAND = 0x08132F29
+GSTRINGVAR1 = 0x0203BF54
 
 
 def patch_pp(r, skipped):
@@ -25,18 +30,18 @@ def patch_pp(r, skipped):
         skipped.append('%07X move PP' % PP_HOOK)
         return 0
     r.hook(PP_HOOK, PP_EN, '''
-        movs r0, r4                 @ r4 = gStringVar4、r1 = 「{F7 00}/{F7 01}」
-        ldr r3, =0x082FCF3D
+        movs r0, r5                 @ r5 = gStringVar4、r1 = 「{F7 00}/{F7 01}」
+        ldr r3, =0x%X
         bl 9f
-        ldr r0, =0x02003DB8         @ gStringVar1（もう使い終わった）へ うつす
+        ldr r0, =0x%X         @ gStringVar1（もう使い終わった）へ うつす
         movs r1, #0
     1:
-        ldrb r2, [r4, r1]
+        ldrb r2, [r5, r1]
         strb r2, [r0, r1]
         adds r1, #1
         cmp r2, #0xFF
         bne 1b
-        movs r3, r4                 @ gStringVar4 へ 書きもどす（空白 → FC 11 06）
+        movs r3, r5                 @ gStringVar4 へ 書きもどす（空白 → FC 11 06）
     2:
         ldrb r2, [r0]
         adds r0, #1
@@ -55,34 +60,36 @@ def patch_pp(r, skipped):
         adds r3, #1
         cmp r2, #0xFF
         bne 2b
-        movs r2, #1                 @ もとの movs r2,#1
-        ldr r3, =RET
-        bx r3
+        ldr r3, [r4, #0x4c]         @ もとの ldr r3,[r4,#0x4c] ; movs r2,#1
+        movs r2, #1
+        ldr r1, =RET
+        bx r1
     9:
         bx r3
         .ltorg
-    ''')
+    ''' % (EXPAND, GSTRINGVAR1))
     return 1
 
 
 # ---------------------------------------------------------------- 2. 下の帯（わざのページ・コンテストわざのページ）
-#   0x82AFC58：まど 5 に START の絵を x=10 に描き（0x82AFCDE movs r2,#10）、「Relearn」（0x90819A8）を x=36
-#   （0x2AFD48 の 00 24 00 24 ＝ x・currentX）から、そのあと「Info」を 右はし 108 に そろえて描き、
-#   その 10 ドット左に Ⓐ の絵を描く。日本語の「せつめい」は 32 ドット（Info は 19）なので Ⓐ が 66 まで来て、
-#   36 から 32 ドットの「おぼえる」の「る」に重なる。
+#   （アドレスは Journey v1.0.4）0x826D4C8：まど 5 に START の絵を x=10 に描き（0x826D530 movs r2,#10）、
+#   「Relearn」（0x8FAFF70）を AddTextPrinterParameterized4（0x81B0400）で x=36（0x826D546 movs r2,#0x24）から、
+#   そのあと「Info」を 右はし 108 に そろえて描き（0x826D028）、その 10 ドット左に Ⓐ の絵を描く。
+#   日本語の「せつめい」は 32 ドット（Info は 19）なので Ⓐ が 66 まで来て、36 から 32 ドットの「おぼえる」の「る」に重なる。
 #   → 右はし（ほかのページと そろっている）は そのままにして、START の絵と「おぼえる」を 6 ドット左へ
 #     （START x=4、おぼえる x=30。START と字の間は英語版と同じ 3 ドット、「る」と Ⓐ の間は 4 ドット）
 #   START の絵の位置はページごとにちがう（右寄せの組）ので、ここだけ動かしても目立たない
-BAR_START = 0x2AFCDE        # movs r2, #10
-BAR_TEXT_X = 0x2AFD48       # ldr r2,[pc,#0x48]（0x82AFCFE）だけが使う
+#   （v1.0.1 では x は 0x2AFD48 の定数 00 24 00 24 だったが、v1.0.4 では movs r2,#0x24 の命令）
+BAR_START = 0x26D530        # movs r2, #10
+BAR_TEXT_X = 0x26D546       # movs r2, #0x24
 
 
 def patch_bar(r, skipped):
-    if bytes(r.src[BAR_START:BAR_START + 2]) != b'\x0a\x22' or bytes(r.src[BAR_TEXT_X:BAR_TEXT_X + 4]) != b'\x00\x24\x00\x24':
+    if bytes(r.src[BAR_START:BAR_START + 2]) != b'\x0a\x22' or bytes(r.src[BAR_TEXT_X:BAR_TEXT_X + 2]) != b'\x24\x22':
         skipped.append('%07X summary bar' % BAR_START)
         return 0
     r.put(BAR_START, b'\x04\x22', b'\x0a\x22')
-    r.put(BAR_TEXT_X, b'\x00\x1e\x00\x1e', b'\x00\x24\x00\x24')
+    r.put(BAR_TEXT_X, b'\x1e\x22', b'\x24\x22')
     return 2
 
 
