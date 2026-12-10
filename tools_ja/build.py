@@ -1202,6 +1202,8 @@ def main():
     import dexnav_fixes, misc_fixes
     print('ポケトレ・たたかいの じょうほうの画面の直し %d' % dexnav_fixes.patch(r, enc, alloc_raw, tw))
     print('クラフト・わざを おもいださせる画面・ずかんの種族値・ボックスの小さいまど の直し %d' % misc_fixes.patch(r, enc, alloc_raw, tw))
+    import final_fixes
+    print('ボックスの名前・たたかいの じょうほうの画面の「+」の直し %d' % final_fixes.patch(r, enc, alloc_raw, tw))
     open(OUT, 'wb').write(r.d)
     print('できた: work/journey_jp.gba  CRC32 %08X  プログラム %X まで' % (zlib.crc32(r.d), r.code))
 
