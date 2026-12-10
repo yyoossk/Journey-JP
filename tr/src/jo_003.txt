@@ -1,300 +1,300 @@
-@@ 0412695
+@@ 03AFC0C
+I can’t say what will hatch\nfrom it.\pRaise it with care, and it will\nserve you well!
+
+@@ 03AFC61
 Hm…\nYou need five {FC 01 04}{FC 03 05}{FD 02}{FC 1D}.
 
-@@ 04126B3
+@@ 03AFC7F
 Oh, your party is full.\pCome back after you store a\nPokémon in a PC.
 
-@@ 04126F8
+@@ 03AFCC4
 Come back anytime you have\nshards to trade!
 
-@@ 04132CB
+@@ 03B0897
 If you bring me a {FC 01 04}{FC 03 05}Bottle Cap{FC 1D} or a\n{FC 01 04}{FC 03 05}Gold Bottle Cap{FC 1D}, I can boost a\lPokémon’s stats right away!
 
-@@ 0413338
+@@ 03B0904
 With a {FC 01 04}{FC 03 05}Bottle Cap{FC 1D}, I can max one\nstat. With a {FC 01 04}{FC 03 05}Gold Bottle Cap{FC 1D}, all\lsix stats!\pWould you like to do some\nHyper Training?
 
-@@ 04133C0
+@@ 03B098C
 Which Pokémon should I put\nthrough Hyper Training?
 
-@@ 04133F3
+@@ 03B09BF
 Which Bottle Cap would you like\nto use for {FD 02}?
 
-@@ 0413422
+@@ 03B09EE
 Use 1 {FC 01 04}{FC 03 05}Gold Bottle Cap{FC 1D} to maximize\nall of {FD 02}’s stats?
 
-@@ 041345F
+@@ 03B0A2B
 Which of {FD 02}’s stats\nshould I Hyper Train?
 
-@@ 0413489
+@@ 03B0A55
 All done! {FD 02} got even\nstronger from Hyper Training!
 
-@@ 04134BD
+@@ 03B0A89
 All done! Every one of\n{FD 02}’s stats is now maxed!
 
-@@ 04134ED
+@@ 03B0AB9
 Whoa there! That’s an Egg!\nI can’t Hyper Train an Egg!
 
-@@ 0413524
+@@ 03B0AF0
 {FD 02} has already reached its\nmaximum potential in every stat!
 
-@@ 0413560
+@@ 03B0B2C
 Very well! Come back anytime you\nwant to do Hyper Training.
 
-@@ 0413974
+@@ 03B0F40
 I’m the fishing guru!\nI simply looove fishing!\pBut a rod is a serious tool, young\nfriend. Prove yourself first!\pCome back with\n{FC 01 04}{FC 03 05}one Gym badge{FC 1D}.
 
-@@ 0413C66
+@@ 03B1232
 Here goes the bait…\nHere it comes!
 
-@@ 0413C89
+@@ 03B1255
 Heal up and train hard.\nThat beast is no Magikarp!
 
-@@ 0413CBC
+@@ 03B1288
 It dove back into the sea…\nCome back when you’re ready!
 
-@@ 0413EFB
+@@ 03B14C7
 The wish to see the Pokémon you\nraise grow strong right away…\pHave you ever felt that way?\nI’m sure you have.\pI spent a long time at the Safari\nZone looking for Chansey, too.\pI ended up with an extra one of\nthese. Please, take it!
 
-@@ 0413FE2
+@@ 03B15AE
 Give that Lucky Egg to a Pokémon\nto hold in battle.\pIt will earn more Exp. Points than\nusual, so it’ll grow in no time!
 
-@@ 041405A
+@@ 03B1626
 How do you use the Lucky Egg?\nThere’s nothing to it.\pJust have a Pokémon in your party\nhold onto it.\pFilled with happiness, it helps\nthat Pokémon earn extra Exp.\lPoints in every battle.
 
-@@ 0414FB1
+@@ 03B259C
 That badge is proof you survived\nmy lightning, kid!\pCome back for a rematch, and\nI’ll show you a real shock!
 
-@@ 041501E
+@@ 03B2609
 You’re special, kid!\nTake this, too!
 
-@@ 0415043
+@@ 03B262E
 {FD 01} received {FD 03}\nfrom Lt. Surge.
 
-@@ 0415062
+@@ 03B264D
 {FD 03} contains\n{FD 02}.\pTeach it to an electric Pokémon!
 
-@@ 04150B3
+@@ 03B269E
 Now that’s a shocker!\pYou’re the real deal, kid!\pFine, then, take the Thunder Badge!\p{FD 01} received the Thunder Badge\nfrom Lt. Surge!{FC 17}{FC 0B 71 01}{FC 0A}{FC 18}
 
-@@ 0415734
+@@ 03B2D1F
 {FD 01} received the Mega Bracelet\nfrom Lt. Surge.
 
-@@ 0415762
+@@ 03B2D4D
 Give a Pokémon its Mega Stone and\nhit START before choosing a move.\pOne Mega Evolution per battle!\nNow go out and shock ’em, kid!
 
-@@ 04157E4
+@@ 03B2DCF
 Whoa, your Bag is packed, kid!\nClear a spot and come back!
 
-@@ 04158D9
+@@ 03B2EC4
 Whoa!\nYou’re the real deal, kid!
 
-@@ 04158FA
+@@ 03B2EE5
 A good jolt keeps a soldier sharp!\pDrop by anytime you want another\nhigh-voltage fight, kid!
 
-@@ 0415B22
+@@ 03B310D
 1F: Service counter\p2F: Trainer’s Market\nItems, medicine & TMs\p3F: Hold Item Corner\nType items & battle gear\p4F: Wiseman Gifts\nEvolution items & Megas\p5F: Drugstore\nVitamins & Nature Mints\pRooftop square:\nVending machines
 
-@@ 0415C00
+@@ 03B31EB
 1F: Reception
 
-@@ 0415CE1
+@@ 03B32C9
 Top-grade items for trainers!\p2F: Trainer’s Market\nItems, medicine & TMs
 
-@@ 04160FE
+@@ 03B36E6
 Gear up for every battle!\p3F: Hold Item Corner\nType items & battle gear
 
-@@ 041650F
+@@ 03B3AF7
 Special
 
-@@ 041651E
+@@ 03B3B06
 Is there anything else?
 
-@@ 04167C9
+@@ 03B3DC1
 Express yourself with gifts!\p4F: Wiseman Gifts\nEvolution items & Megas\pNew stock with each Badge!
 
-@@ 0416897
+@@ 03B3E8F
 Mega Stones for Mega Evolution!\pHow may I serve you?
 
-@@ 04168CC
+@@ 03B3EC4
 Sorry! Evolution items are sold to\ntrainers with {FC 01 04}{FC 03 05}three or more Badges{FC 1D}.
 
-@@ 041691B
+@@ 03B3F13
 Sorry! Stones are sold to\ntrainers with {FC 01 04}{FC 03 05}one or more Badges{FC 1D}.
 
-@@ 0416BBA
+@@ 03B41B2
 5F: Drugstore\nVitamins & Nature Mints
 
-@@ 041779E
+@@ 03B4D96
 Oh, dearie, you and your Pokémon\nmust be tired.\pI brewed a little too much tea.\nWon’t you take some?
 
-@@ 0417803
+@@ 03B4DFB
 A sip helps a Pokémon learn a\nlittle more from its battles.\pIt’s my special blend. The warmth\nstays with them for half a day!
 
-@@ 0418693
+@@ 03B5C90
 Kid, do you want to play?\pThere are pinball tables for Meowth,\nSeel, Diglett and even Gengar!\pJust don’t let the ball slip\nbetween the flippers!
 
-@@ 0418724
+@@ 03B5D21
 What’s up?\nWant to try the roulette?\pBet on a Pokémon, a color or both,\nand hope the ball lands there.\pIt hasn’t landed on mine all day…
 
-@@ 04187AD
+@@ 03B5DAA
 Hey, what? You’re throwing me off!\pBetting on a single spot pays the\nmost, but it hardly ever hits.\pNow shoo! I’m on a roll here!
 
-@@ 0419E35
+@@ 03B7432
 I used to own one of these dusty old\nDropspin machines.\pThe manual always said ’Use the\ndirectional buttons to tilt and\lchange the drop speed…’\pI’ve always wondered what that\nmeans.
 
-@@ 0419EEB
+@@ 03B74E8
 Gah!\nI blew it all on that Onix game.\pYou need to be careful…\pYou only win 2 coins for\nevery point in these machines.
 
-@@ 0419F61
+@@ 03B755E
 Looking to bet on the Derby?\nWe’ve gone digital!\pUse one of the tablets\nin front of the counter.
 
-@@ 0419FC2
+@@ 03B75BF
 It’s not all about condition.\pAt the end of the day, it’s\nreally all luck.\pSometimes it’s best to just\npick your favorite!
 
-@@ 041A03D
+@@ 03B763A
 I come here for the food.\pIt’s no Celadon Cafe…\nBut it’ll do.
 
-@@ 041A07B
+@@ 03B7678
 Each machine has its own prizes.\nHoppip has common Pokémon.\pPhanpy has uncommon Pokémon.\nTeddiursa has rare Pokémon.\pBellossom has ultra-rare Pokémon.\nIt needs {FC 01 04}{FC 03 05}seven gym badges{FC 1D}.\pPrizes arrive in their first form,\nat a level close to your team.\pYour bet and POKéDEX affect the\nchance of getting a new Pokémon.
 
-@@ 041A1B8
+@@ 03B77B5
 I’m on the lookout for cheaters.\nNobody likes a cheater!
 
-@@ 041A1F1
+@@ 03B77EE
 You need a valid Trainer ID\nto enter the Game Corner.\pLet’s see…\p…\pHmm…\p…\pEverything looks good here.\nEnjoy the Game Corner!
 
-@@ 041A26E
+@@ 03B786B
 Enjoy the Game Corner!
 
-@@ 041A285
+@@ 03B7882
 A Dropspin machine!\nIt’s 3 coins per ball.
 
-@@ 041A45B
+@@ 03B7A58
 Which prize section would you\nlike to browse?
 
-@@ 041A489
+@@ 03B7A86
 Specials
 
-@@ 041A492
+@@ 03B7A8F
 Pseudo-Legends
 
-@@ 041A4D8
+@@ 03B7AD5
 It’s a blackjack table!\nWant to play?
 
-@@ 041A4FE
+@@ 03B7AFB
 It’s the Celadon Derby!\nWant to place a bet?
 
-@@ 041A52B
+@@ 03B7B28
 It’s Onix!\nIt costs 25 coins to play.
 
-@@ 041A551
+@@ 03B7B4E
 It’s Flutterfree!\nIt costs 25 coins to play.
 
-@@ 041A57E
+@@ 03B7B7B
 It’s a pinball machine!\nIt costs 25 coins to play.
 
-@@ 041A5B1
+@@ 03B7BAE
 It’s Block Builder!\nIt costs 25 coins to play.
 
-@@ 041A613
+@@ 03B7C10
 It’s a pinball machine!\nIt costs 50 coins to play.
 
-@@ 041A646
+@@ 03B7C43
 It’s a pinball machine!\nIt costs 100 coins to play.
 
-@@ 041A67A
+@@ 03B7C77
 It’s Voltorb Flip!\nIt costs 50 coins to play.
 
-@@ 041A6A8
+@@ 03B7CA5
 Too bad.\nTry again soon!
 
-@@ 041A70B
+@@ 03B7D08
 You won\n{FD 02} coins!
 
-@@ 041A71D
+@@ 03B7D1A
 It’s a pinball machine!\pYou don’t have enough coins…
 
-@@ 041A752
+@@ 03B7D4F
 It’s Onix!\pYou don’t have enough coins…
 
-@@ 041A77A
+@@ 03B7D77
 It’s Flutterfree!\pYou don’t have enough coins…
 
-@@ 041A7A9
+@@ 03B7DA6
 It’s Block Builder!\pYou don’t have enough coins…
 
-@@ 041A7DA
+@@ 03B7DD7
 It’s Voltorb Flip!\pYou don’t have enough coins…
 
-@@ 041A839
+@@ 03B7E36
 You’ve made {FD 02} coins.\nKeep going?
 
-@@ 041AA8B
+@@ 03B8088
 Celadon has something for\neveryone.\pFor me, it’s the Game Corner.
 
-@@ 041ABA0
+@@ 03B819D
 Some say blackjack is about skill.\nOthers say it’s about luck.\pI say it’s about having fun…\nand maybe winning big!
 
-@@ 041AC13
+@@ 03B8210
 You can bet anything divisible\nby 10 here.\pMaybe you should go all in!
 
-@@ 041AC5A
+@@ 03B8257
 You want to play Voltorb Flip?\pYou need to be on the other\nside of the table.
 
-@@ 041ACA8
+@@ 03B82A5
 Try the other side of\nthe table, pal.
 
-@@ 041AF25
+@@ 03B8522
 Huh? Looks like you need\na coin case.
 
-@@ 041AF4B
+@@ 03B8548
 Welcome to the Game Corner!\pWin enough coins, and the prize\ncounter has some rare goodies.\pJust remember to take a break\nnow and then!
 
-@@ 041AFD2
+@@ 03B85CF
 Blackjack is all about knowing\nwhen to stop.\pGet as close to 21 as you can.\nOne card too many, and you lose!
 
-@@ 041B0FC
+@@ 03B86F9
 You need 500 Coins to play.
 
-@@ 041B118
+@@ 03B8715
 Your prize was placed in your Bag!
 
-@@ 041B13B
+@@ 03B8738
 Your Bag cannot hold the prize.\nYour 500 Coins were returned.
 
-@@ 041B21A
-Your Silph scope can reveal the\nghosts in Pokémon Tower.
+@@ 03B8817
+Your Silph Scope can reveal the\nghosts in Pokémon Tower.
 
-@@ 041B3D1
+@@ 03B89CE
 Insert one to three Coins, then\npress {F8 00} to stop each reel.\pLine up matching symbols to win\nbig!\pYou can also press {F8 05} anytime\nto check the payout table.
 
-@@ 041B481
+@@ 03B8A7E
 Move to a spot on the board and\npress {F8 00} to place your bet.\pYou can wager on a single space,\na row, or even a whole column.\pIf the ball lands on your pick,\nyou’ll win Coins!
 
-@@ 041B54C
+@@ 03B8B49
 Press {F8 00} or {F8 01} to flip\nthe flippers.\pUse {F8 0B} to nudge and tilt\nthe table.\pHit Meowth with the ball to make\njewels appear.\pGrab the jewels before time runs\nout to earn Coins!
 
-@@ 041B614
+@@ 03B8C11
 Press {F8 00} or {F8 01} to flip\nthe flippers.\pUse {F8 0B} to nudge and tilt\nthe table.\pAim for Seel when it pops up and\nkeep hitting it for a streak!\pScore twenty points before time\nruns out.
 
-@@ 041B6E4
+@@ 03B8CE1
 Press {F8 00} or {F8 01} to flip\nthe flippers.\pUse {F8 0B} to nudge and tilt\nthe table.\pHit every Diglett target to bring\nout Dugtrio.\pThen hit Dugtrio to clear the\ntable!
 
-@@ 041B79E
+@@ 03B8D9B
 Press {F8 00} or {F8 01} to flip\nthe flippers.\pUse {F8 0B} to nudge and tilt\nthe table.\pHit Gastly and then Haunter to\nmake Gengar appear.\pDefeat Gengar before time runs\nout to clear the table!
 
-@@ 041B867
+@@ 03B8E64
 Pick a board with {F8 0B}, then\npress {F8 00} to drop a ball.\pEach ball costs three Coins.\nUse {F8 0C} to tilt as it falls!\pWherever the ball lands decides\nyour prize.
 
-@@ 041B913
+@@ 03B8F10
 Choose a runner with {F8 0B},\nthen press {F8 00} to confirm.\pAdjust your bet with {F8 0A} and\npress {F8 00} to start the race.\pCheck each runner’s condition\nand odds before you wager!\pIf your pick wins, you’ll take\nhome the prize. Good luck!
 
-@@ 041BA0A
+@@ 03B9007
 Press {F8 00} to make Butterfree\nflap its wings.\pGuide it safely through the gaps\nand watch out for those pipes!\pThe farther you fly, the more\nCoins you’ll earn.
 
-@@ 041BAC2
+@@ 03B90BF
 Press {F8 00} to stop the moving\nblocks onto the row below.\pAny blocks that don’t line up\nwill drop right off.\pYou can cash out a prize partway\nup, or aim for the top!
-
-@@ 041BB77
-Steer Onix with {F8 0C} to\ngobble up the food.\pOnix grows longer with each bite,\nso don’t hit a wall or yourself!\pEvery point you score is worth\ntwo Coins.
 

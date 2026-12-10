@@ -1,477 +1,477 @@
-@@ 0445D05
+@@ 03E32D3
 We may look silly standing here\nlike this, but I can still battle.
 
-@@ 0445D48
+@@ 03E3316
 I’m a rambling, gaming dude!\nI’m on a winning streak!
 
-@@ 0445D7E
+@@ 03E334C
 What’s a cute, round, and fluffy\nPokémon?\pYou already know, don’t you?
 
-@@ 0445DC5
+@@ 03E3393
 My bike’s still acting up, man.
 
-@@ 0445DE5
+@@ 03E33B3
 Okay, kid!\nDon’t expect mercy this time!
 
-@@ 0445E0E
+@@ 03E33DC
 Eli: Our twin power became even\nbetter!
 
-@@ 0445E36
+@@ 03E3404
 Anne: Our twin power powered up!
 
-@@ 0445E57
+@@ 03E3425
 We’re to battle again?\nThis time, you’re mine!
 
-@@ 0445E86
+@@ 03E3454
 I haven’t forgotten you were with\nthose good-looking Pokémon.
 
-@@ 0445EC4
+@@ 03E3492
 I’m taking Rock Tunnel to go to\nLavender…\pBut I keep getting stopped by\neveryone along the way…
 
-@@ 0445F24
+@@ 03E34F2
 Don’t you dare patronize me today!\nWe’re playing for keeps!
 
-@@ 0445F60
+@@ 03E352E
 Bwahaha!\nGreat! I was bored again, eh!
 
-@@ 0445F87
+@@ 03E3555
 Hahaha!\nA little toughie, as always!
 
-@@ 0445FAC
+@@ 03E357A
 I got up early every day to train\nmy Pokémon from cocoons!
 
-@@ 0445FE7
+@@ 03E35B5
 Hahahaha!\nI’ll win this time!
 
-@@ 0446005
+@@ 03E35D3
 Go win, my super bug Pokémon!
 
-@@ 0446023
+@@ 03E35F1
 Wow, you came here again?\nMaybe you’re a pokémaniac, too?\lWant to see my collection?
 
-@@ 0446078
+@@ 03E3646
 Ha-hahah-ah-ha!\nI can’t stop sneezing!
 
-@@ 044609F
+@@ 03E366D
 Hi, kid!\nDid I show you my Pokémon?
 
-@@ 04460C3
+@@ 03E3691
 I went out to a Pokémon Gym again.\p…But I lost as usual.
 
-@@ 04460FC
+@@ 03E36CA
 Ah!\nThis mountain air is delicious!\lIt’s so good, I can’t leave!
 
-@@ 044613D
+@@ 03E370B
 My head is starting to spin.\nI’ve been hiking for too long…
 
-@@ 0446179
+@@ 03E3747
 Win, lose, or draw!\nNow for our rematch!
 
-@@ 04461A2
+@@ 03E3770
 Competing is the ultimate thrill.\nI still can’t get enough!
 
-@@ 04461DE
+@@ 03E37AC
 You know, right?\nLet’s go, but don’t cheat!
 
-@@ 044620A
+@@ 03E37D8
 Hi, there!\pBut be careful!\nI’m still laying down some cables!
 
-@@ 0446248
+@@ 03E3816
 I became a trainer a while ago.\nBut, I think I can win.
 
-@@ 0446280
+@@ 03E384E
 Fwahaha!\nI have never lost!\p…And if I did, I’ve forgotten all\nabout it!
 
-@@ 04462C8
+@@ 03E3896
 I have never won before…\pPerhaps I am destined to remain\nthat way…
 
-@@ 044630B
+@@ 03E38D9
 I’m the best in my class.\nI train every morning and night!
 
-@@ 0446346
+@@ 03E3914
 Keep your eyes out for live wires!
 
-@@ 0446369
+@@ 03E3937
 I raised my Pokémon carefully.\nThey should be ready by now.\lThis time, they should win, too.
 
-@@ 04463C6
+@@ 03E3994
 Yeah!\nI got a bite, here!\lTh-this might be the real thing!
 
-@@ 0446401
+@@ 03E39CF
 You’re finally here.\nFishing is a waiting game.
 
-@@ 0446431
+@@ 03E39FF
 Still can’t find a moon stone…\nHave you found one?
 
-@@ 0446464
+@@ 03E3A32
 Electricity has always been my\nspecialty.\pI don’t know a thing about Pokémon\nof the sea, though.
 
-@@ 04464C5
+@@ 03E3A93
 The fishing fool vs. Pokémon kid!\nAnother round, fight!
 
-@@ 04464FD
+@@ 03E3ACB
 I love fishing, don’t get me wrong.\nBut, I wish I had more work…\l…It’s hard to give up fishing!
 
-@@ 044655D
+@@ 03E3B2B
 What’s catching?\pYou’ll never know unless you beat\nme!
 
-@@ 0446594
+@@ 03E3B62
 Jes: I’ll win here today and\npropose to my Gia.
 
-@@ 04465C4
+@@ 03E3B92
 Gia: Hey, Jes…\nI’ve been waiting a long time now.\pIf we win today, I’ll marry you!
 
-@@ 0446617
+@@ 03E3BE5
 My bird Pokémon remember you!
 
-@@ 0446635
+@@ 03E3C03
 I want to be the best trainer \nwhile I’m a kid!
 
-@@ 0446665
+@@ 03E3C33
 Wow!\nYou got more cool badges!
 
-@@ 0446684
+@@ 03E3C52
 My cutely grown Pokémon wish to\nbecome reacquainted with you.
 
-@@ 04466C2
+@@ 03E3C90
 I cleaned out my savings and\nbought more carbos.
 
-@@ 04466F3
+@@ 03E3CC1
 I’m not going to lose this time.\nThe wind’s blowing my way!
 
-@@ 044672F
+@@ 03E3CFD
 Oh, you’re back?\pSure, I’ll play again with you,\nsweetie.
 
-@@ 0446769
+@@ 03E3D37
 Can’t you forget that you battled\nwith me?
 
-@@ 0446794
+@@ 03E3D62
 What’re you starin’ at?
 
-@@ 0446818
+@@ 03E3DE6
 My bird Pokémon should be ready\nfor battle this time.
 
-@@ 044684E
+@@ 03E3E1C
 Are you using TMs on Pokémon?\nJust holding them is useless.
 
-@@ 04468BF
+@@ 03E3E8D
 The legend of the winged mirages…\nYou’ve heard it, right?
 
-@@ 04468F9
+@@ 03E3EC7
 I’m really not into it, but okay.\nLet’s go!
 
-@@ 0446925
+@@ 03E3EF3
 Hey!\nI remember you!\pC’mon, c’mon.\nLet’s go, let’s go, let’s go!
 
-@@ 0446966
+@@ 03E3F34
 You’re here again, huh?\nShut up and battle.
 
-@@ 0446992
+@@ 03E3F60
 We’ve been riding here because of\nthe wide-open spaces.
 
-@@ 04469CA
+@@ 03E3F98
 Pokémon battle, right?\nCool! Rumble!
 
-@@ 04469EF
+@@ 03E3FBD
 Kiri: Jan, I hope we win today.
 
-@@ 0446A0F
+@@ 03E3FDD
 Jan: Kiri, here we go!\nLet’s win for sure this time!
 
-@@ 0446A44
+@@ 03E4012
 I’m going to keep battling with the\nPokémon I got in trades.
 
-@@ 0446A81
+@@ 03E404F
 You look gentle, so I think I can\nbeat you.\pI’ll give it one more go!
 
-@@ 0446AC7
+@@ 03E4095
 When I whistle, bird Pokémon\ngather around.\pThey’re amazingly cute!
 
-@@ 0446B0B
+@@ 03E40D9
 Hmm? My birds are shivering!\nWait, aren’t you that trainer…
 
-@@ 0446B47
+@@ 03E4115
 Oh, you’re a little cutie!\nSo like a darling Pokémon!\lI remember you now!
 
-@@ 0446B91
+@@ 03E415F
 I raise Pokémon for protection\nbecause I live alone.\pThat hasn’t changed.
 
-@@ 0446BDB
+@@ 03E41A9
 Hey, kid! C’mon!\nI got these off some loser!
 
-@@ 0446C3A
+@@ 03E4208
 What’s cool and happening?\nTrading Pokémon, of course.
 
-@@ 0446C71
+@@ 03E423F
 Want to play with my Pokémon\nagain?
 
-@@ 0446C95
+@@ 03E4263
 Mya: Hi, we keep meeting,\ndon’t we?\pHelp me train my little brother\nagain?
 
-@@ 0446CE0
+@@ 03E42AE
 Ron: My sister’s gotten more\npowerful…
 
-@@ 0446D07
+@@ 03E42D5
 What do you want?
 
-@@ 0446D19
+@@ 03E42E7
 Nice bike!\nHand it over quick!
 
-@@ 0446D38
+@@ 03E4306
 Come out and play, little mouse.\nI’ll treat you right!
 
-@@ 0446D6F
+@@ 03E433D
 Hey, wait a second!\nDon’t call me and then run away!
 
-@@ 0446DA4
+@@ 03E4372
 I’m feeling hungry and mean!\nI really need a punching bag!
 
-@@ 0446DDF
+@@ 03E43AD
 Hey, there!\nWe’ll have ourselves a good time!
 
-@@ 0446E0D
+@@ 03E43DB
 Jed: Are you here to see our\nlove, which knows no bounds?
 
-@@ 0446E7C
+@@ 03E444A
 I told you, there’s no getting rich\nquick in battling kids.
 
-@@ 0446EE4
+@@ 03E44B2
 You out for a stroll?
 
-@@ 0446F20
+@@ 03E44EE
 Voltorb’s going to seriously\nelectrify you today!
 
-@@ 0446F52
+@@ 03E4520
 I leveled up my Pokémon, but it\nabsolutely won’t evolve. Why?
 
-@@ 0446F90
+@@ 03E455E
 Gaah! I really need to exercise\nand seriously trim some flab!
 
-@@ 0446FDA
+@@ 03E45A8
 Yep, that’s a nice bike!\nHow’s it handle?
 
-@@ 044701F
+@@ 03E45ED
 I’ve been checking every grassy\narea for new Pokémon.\pBut it’s not always easy…
 
-@@ 044706F
+@@ 03E463D
 Koorukukukoo!\nIs my birdcall getting better?
 
-@@ 044709C
+@@ 03E466A
 I warned you before, this is my\nturf!\pI don’t want you coming around.
 
-@@ 04470E2
+@@ 03E46B0
 I’m almost warmed up to go\nout for a swim.
 
-@@ 044710D
+@@ 03E46DB
 Wait! Slow down!\nWhat if you have a heart attack?
 
-@@ 044713F
+@@ 03E470D
 I love swimming!\nI guess you’re the surfing type.
 
-@@ 0447171
+@@ 03E473F
 What’s beyond the horizon?\nHave you seen?
 
-@@ 044719B
+@@ 03E4769
 I tried diving for Pokémon again,\nbut it was a no-go like before.
 
-@@ 04471DD
+@@ 03E47AB
 I look at the sea to forget all\nthe bad things that happened.\p…Like losing to you the last time!
 
-@@ 044723E
+@@ 03E480C
 You always get to ride your\nPokémon…\pIt looks so relaxing.\nCan I have it if I win?
 
-@@ 04472B4
+@@ 03E4882
 These waters are treacherous!\nYou shouldn’t come back here!
 
-@@ 04472F0
+@@ 03E48BE
 I swam here with my friends…\nI’m tired…\lMust we really battle again?
 
-@@ 0447335
+@@ 03E4903
 Lia: You know my brother just\nbecame a trainer, right?\pI want to make him better, so I\nneed your help again.
 
-@@ 04473A2
+@@ 03E4970
 Luc: My big sis taught me all\nabout Pokémon.\pI wonder if I’m better?
 
-@@ 04473E7
+@@ 03E49B5
 The water is shallow here.\nThere are many people swimming.
 
-@@ 0447422
+@@ 03E49F0
 Are you jealous that I’m\nvacationing on seafoam?
 
-@@ 0447489
+@@ 03E4A57
 Were you on vacation, too?
 
-@@ 04474A4
+@@ 03E4A72
 Check out my physique!\pIt’s even more buff than ever\nbefore!
 
-@@ 04474E1
+@@ 03E4AAF
 Why are you riding a Pokémon?\nHaven’t you learned to swim yet?
 
-@@ 044753D
+@@ 03E4B0B
 My boyfriend gave me big pearls.\nAnd, they’ve grown bigger!
 
-@@ 0447579
+@@ 03E4B47
 I swam here from Cinnabar Island.\nIt wasn’t easy, like I said.
 
-@@ 04475FC
+@@ 03E4BCA
 You want to know if the fish are\nbiting?
 
-@@ 0447625
+@@ 03E4BF3
 I got a big haul again!\nWanna go for it once more?
 
-@@ 044768C
+@@ 03E4C5A
 I caught my Pokémon at sea.\nAnd that’s where I train them.
 
-@@ 04476C7
+@@ 03E4C95
 Right now, I’m in another triathlon\nmeet!
 
-@@ 0447711
+@@ 03E4CDF
 Hey, cut it out already.\nYou always scare away the fish!
 
-@@ 044776C
+@@ 03E4D3A
 Lil: Huh? A battle again?\nIan, can’t you do it alone?
 
-@@ 04477A2
+@@ 03E4D70
 Ian: My sis is still a slob.\nHelp me get her into shape!
 
-@@ 04477DB
+@@ 03E4DA9
 I won’t lose while I’m here!
 
-@@ 0447839
+@@ 03E4E07
 I’m a cool guy.\nI’ve got a girlfriend!\pI’ll show her how cool I am for\nsure this time!
 
-@@ 0447890
+@@ 03E4E5E
 Hi!\nMy boyfriend is cool!\lMy conditioning’s good today!
 
-@@ 04478C8
+@@ 03E4E96
 I had this feeling…\nI knew I had to battle you again!
 
-@@ 044792F
+@@ 03E4EFD
 I just trained up on Mt. Moon,\nbut I’ve still got gas in the tank!
 
-@@ 0447972
+@@ 03E4F40
 A pokémaniac lives on the cape.\nHave you seen his collection?
 
-@@ 04479B0
+@@ 03E4F7E
 You’re going to see Bill again?\nFirst, we battle!
 
-@@ 0447B67
+@@ 03E5135
 Lying back, rocked by the waves…\nI don’t notice time slipping by…
 
-@@ 0447BA9
+@@ 03E5177
 The weather’s gorgeous!\nI’ll try not to spoil it.
 
-@@ 0447BDB
+@@ 03E51A9
 My sunburn is starting to hurt…
 
-@@ 0447BFB
+@@ 03E51C9
 The fire bird’s mountain casts\na huge shadow…
 
-@@ 0447C29
+@@ 03E51F7
 I have this strong feeling that\nI can win this time!
 
-@@ 0447C5E
+@@ 03E522C
 Wait! Wait a second!\nI’m sure I’ve hooked a big one!
 
-@@ 0447C93
+@@ 03E5261
 You’ll help me out with my\ntraining again?
 
-@@ 0447CBE
+@@ 03E528C
 We haven’t missed a single day of\ntraining yet!
 
-@@ 0447CEE
+@@ 03E52BC
 Every morning, before breakfast,\nI swim around this island…\lThree times!
 
-@@ 0447D37
+@@ 03E5305
 Dress appropriately for battle!\nLose that frivolous outfit, I said!
 
-@@ 0447DBA
+@@ 03E5388
 I ate too much again, so will you\nbattle us for some exercise?
 
-@@ 0447DF9
+@@ 03E53C7
 Kia: My big brother and I make\nan awesome combination!\pWe won’t lose this time!
 
-@@ 0447E49
+@@ 03E5417
 Mik: Together with Kia, we’re\nafraid of nothing!\pWe’ll prove it to you this time!
 
-@@ 0447E9B
+@@ 03E5469
 Are we to battle again?
 
-@@ 0447EB3
+@@ 03E5481
 From where have you come, and\nwhere are you bound?
 
-@@ 0447EE6
+@@ 03E54B4
 I want to swim without my float\nring soon.
 
-@@ 0447F24
+@@ 03E54F2
 Oh, no, didn’t I tell you already?\nPlease, stay away from me!
 
-@@ 0447F62
+@@ 03E5530
 Joy: We’ve gotten stronger!\nLots and lots!
 
-@@ 0447F8D
+@@ 03E555B
 Meg: You can’t beat us today!
 
-@@ 0447FAB
+@@ 03E5579
 Oh, hello!\pAre you raising your Pokémon in a\ngood environment?
 
-@@ 0447FEA
+@@ 03E55B8
 With these hands, I will create\nmy victory today.
 
-@@ 044801C
+@@ 03E55EA
 Must I repeat myself?\nI’m trying to paint.\lPlease keep out of my sight!
 
-@@ 0448064
+@@ 03E5632
 I haven’t made any progress…\nI still can’t get the right angle…
 
-@@ 04480A4
+@@ 03E5672
 Oh, you will give me another\nopportunity to match wits with you?
 
-@@ 04480E5
+@@ 03E56B3
 They’re almost finished making the\npool for my Pokémon.\pYou must drop in for a visit.
 
-@@ 044813B
+@@ 03E5709
 I’m a good runner.\nI’ve gotten even faster!
 
-@@ 0448167
+@@ 03E5735
 I say, friend!\nLet us enjoy our time together!
 
-@@ 0448196
+@@ 03E5764
 I’m the eldest of the bird\nbrothers. Remember me?\pThat’s right, I’m the one who loves\nbirds for their beaks!
 
-@@ 0448203
+@@ 03E57D1
 I’m the middle kid of the bird\nbrothers.\pI’m the one that loves wings.\nLet’s battle again!
 
-@@ 044825E
+@@ 03E582C
 I’m the youngest of the bird\nbrothers.\pI love birds for their down.\nI didn’t think I’d see you again!
 
-@@ 04482C4
+@@ 03E5892
 I’m still having no luck at all.\nA battle’d be a change of pace!
 
-@@ 0448305
+@@ 03E58D3
 Gasp… Gasp…\pI swam here from Six Island’s port\nin one go again.
 
-@@ 0448345
+@@ 03E5913
 You always come along while I’m\nswimming.
 
-@@ 044836F
+@@ 03E593D
 Ava: Let’s have another\ntwo-on-two marine battle today!
 
-@@ 04483A7
+@@ 03E5975
 Geb: My big sister and I are way\ntougher than before!
 
-@@ 04483DD
+@@ 03E59AB
 …Huh?\pI envision my house, but teleport\nalways brings me here!
 
-@@ 044841C
+@@ 03E59EA
 Oh, hello.\nA pleasant breeze is blowing again.
 
-@@ 044844B
+@@ 03E5A19
 Hehehe, I’m practicing in secret\nagain.
 
-@@ 0448473
+@@ 03E5A41
 What, you’re sick of seeing\nswimmers like me?\pAww, don’t be hatin’!\nBattle with me again.
 
-@@ 04484CD
+@@ 03E5A9B
 Sigh…\nMy boyfriend’s busy again…
 

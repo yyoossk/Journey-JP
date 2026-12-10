@@ -1,315 +1,315 @@
-@@ 03FA9DA
+@@ 0397F4B
 Pokémon trainer fan club\pMany trainers have scribbled their\nnames on this sign.
 
-@@ 03FAA2A
+@@ 0397F9B
 This fan club…\nNo one here has a clue!\pHow could they not recognize\nthe brilliance that is Lance?\pHe stands for justice!\nHe’s cool, and yet passionate!\lHe’s the greatest, Lance!
 
-@@ 03FADBB
+@@ 039832F
 Ahoy, there!\nWhere do you want to sail?
 
-@@ 03FADE3
+@@ 0398357
 Here we are on an island smack in\nthe middle of nowhere.\pWe’re lucky to have an upstanding\nyoung man like Celio here.\pMy granddaughter was in a tizzy\nover Celio’s friend.\pSomething about a famous\npokémaniac?\pI’m not sure what that means, but\nCelio is quite the man!
 
-@@ 03FAEED
+@@ 0398461
 My granddaughter was in a tizzy\nover a new breakthrough.\pShe said we now have PC linkage\nwith people in Kanto.\pI’m not sure what that means, but\nCelio is quite the man!
 
-@@ 03FAF96
+@@ 039850A
 My granddaughter was in a tizzy\nover a new breakthrough.\pShe said we finally have PC linkage\nwith people in Hoenn.\pI’m not sure what that means, but\nCelio is quite the man.\pHe would make a fine husband for\nmy granddaughter!
 
-@@ 03FB076
+@@ 03985EA
 One Island\nfriends gather at knot island
 
-@@ 03FB09F
+@@ 0398613
 Expanding the Pokémon world!\nPokémon net center
 
-@@ 03FB0DF
+@@ 0398653
 Hi, sight-seeing, are you?\nIsn’t the warm climate here great?
 
-@@ 03FB3A0
+@@ 0398914
 Skip & chomp!\nJoyful Game Corner
 
-@@ 03FB3C1
+@@ 0398935
 Danger! Fast current!\nFishing and surfing prohibited!
 
-@@ 03FB3F7
+@@ 039896B
 Oh!\nHello, welcome to my shop!\pWe’ve only opened up recently.\pOur merchandise is limited, but I\nhope we can serve your needs.
 
-@@ 03FB475
+@@ 03989E9
 I can’t tell you how grateful I am\nfor your rescue of lostelle.\pThanks to your feat, the people of\nThree Island have changed their\lattitudes about Kanto people.\pAnd, I’m from Kanto, you see.\pThe people of Three Island\nhelped me add to my merchandise.
 
-@@ 03FB570
+@@ 0398AE4
 Hi! I’m giving it my best here.\nI hope you do too, {FD 01}.
 
-@@ 03FB5A7
+@@ 0398B1B
 Oh, hello, {FD 01}!\nWelcome!\pI’ve started bringing in items from\ndistant lands.\pI’ve got some rare items in, too.\nPlease have a look!
 
-@@ 03FB628
+@@ 0398B9C
 That fellow there, he moved here\nfrom Celadon City.\pHe started up a shop with his\nyounger brother.\pYou have to wonder if he knew what\nhe was getting into.
 
-@@ 03FB6C3
+@@ 0398C37
 The shopkeeper’s brother took\na job at the Game Corner.\pHe’s trying to pull together money\nso they can buy more merchandise.
 
-@@ 03FB740
+@@ 0398CB4
 Listen, listen.\nDid you know?\pA famous trainer came to the\nisland a little while back.\pHe’s one of the Elite Four.\nHis name is Bruno.\pHe went away disappointed when he\nfound out that they were all sold\lout of rage candybars.
 
-@@ 03FB821
+@@ 0398D95
 The discerning trainer knows to\nbuy rare items here!
 
-@@ 03FB856
+@@ 0398DCA
 There’s an old woman who lives in\na cottage out on the cape.\pShe gives the eye to Pokémon.\nIt’s a bit unnerving.
 
-@@ 03FB8C7
+@@ 0398E3B
 Boing! Boing!\nHave you tried the jumping game?\pThe Pokémon you can enter…\nBoing!\pSome go boing!\pAnd some go boooooooing!\pDid you know that?\nBoing!
 
-@@ 03FBEFF
+@@ 0399473
 Hyahoo!\pFrom this day on, this island\nbelongs to us!
 
-@@ 03FBF34
+@@ 03994A8
 We don’t need you people bringing\nyour noise and trouble here!\pWe’re asking you to go back to\nKanto!
 
-@@ 03FBF99
+@@ 039950D
 Hey, go cry somewhere else.\nOur boss is on his way.\pWhen he gets here, we’ll give you\na k-rad motorbike show you won’t\lsoon forget!
 
-@@ 03FC01D
+@@ 0399591
 W-what!? Not on your life!\nGet off the island now!
 
-@@ 03FC050
+@@ 03995C4
 Who’s gonna make me?
 
-@@ 03FC065
+@@ 03995D9
 Are you the boss?\nGo back to Kanto right now!
 
-@@ 03FC093
+@@ 0399607
 Hah?\pI just got here, pal.\pWhat’s with the hostile attitude?\nIt’s mighty cold of you!
 
-@@ 03FC0E9
+@@ 039965D
 Your gang of followers have been\nraising havoc on their bikes.\pDo you have any idea how much\ntrouble they’ve caused us on the\lisland?
 
-@@ 03FC16F
+@@ 03996E3
 No, man, I don’t get it at all.\pLook at this place.\nWhat do you do for entertainment?\pYou ought to be thanking us for\nlivening up this sleepy village.\pBut hey, if you insist, you can try\nmaking us leave.
 
-@@ 03FC23B
+@@ 03997AF
 Grr… You cowards…\nSo tough in a pack…
 
-@@ 03FC261
+@@ 03997D5
 You, what are you staring at?\nDon’t you know it’s not polite?\pYou wanna make something of it\nor what?
 
-@@ 03FC2C7
+@@ 039983B
 That’s smart.\nKeep your nose out of this.
 
-@@ 03FC2F1
+@@ 0399865
 Heh, I like your guts.\nYou’ll be losing money to me, but…
 
-@@ 03FC32B
+@@ 039989F
 Wha…\nWhat is this kid?!
 
-@@ 03FC343
+@@ 03998B7
 Aww, man…\nDon’t you dare laugh!
 
-@@ 03FC363
+@@ 03998D7
 Aren’t you from Kanto?\nYou should be on our side!
 
-@@ 03FC395
+@@ 0399909
 Stop fooling around!
 
-@@ 03FC3AA
+@@ 039991E
 What’s the matter with you,\ngetting all hot like that?\pTotally uncool, man!
 
-@@ 03FC3F6
+@@ 039996A
 We invited the boss out here,\nbut you had to mess it up!\pYou embarrassed us, man!
 
-@@ 03FC456
+@@ 03999CA
 Boss, I’m telling you, you’ve gotta\ndo something about this kid!
 
-@@ 03FC497
+@@ 0399A0B
 I’ve been watching you, and I’d say\nyou’ve done enough.\pWhat are you, their friend or\nsomething?\pThen I guess you’ll be battling me\nin their place.
 
-@@ 03FC52B
+@@ 0399A9F
 All right, enough!\nWe’ll leave like you wanted!\pWe’ll be happy to see the last of\nthis boring island!
 
-@@ 03FC591
+@@ 0399B05
 Humph! Yeah, go right on hanging\naround with these hayseeds!
 
-@@ 03FC5CE
+@@ 0399B42
 Thank you! Those goons were\nnothing but bad trouble.\pOh, look, your Pokémon got hurt\non my account.
 
-@@ 03FC632
+@@ 0399BA6
 {FD 01} was given\na full restore.
 
-@@ 03FC64F
+@@ 0399BC3
 Oh?\nYour bag is full.
 
-@@ 03FC665
+@@ 0399BD9
 You’ve got seriously impressive\nPokémon with you.
 
-@@ 03FC697
+@@ 0399C0B
 It’d be fantastic if someone as\nstrong as you lived here.\pI hope you’ll at least stay here\na while.\p…I beg your pardon?\nYou’re looking for lostelle?\pLostelle went off towards bond\nbridge a while ago.
 
-@@ 03FC75F
+@@ 0399CD3
 Three Island is actually the most\npopulous of the islands here.\pStill, it could be less sleepy.\pBut I wouldn’t want to see goons\nlike those bikers here again.
 
-@@ 03FC7FE
+@@ 0399D72
 I’m going to train my Doduo in the\nBerry Forest.\pWhen it evolves, I’m going to play\na game on Two Island.
 
-@@ 03FCA61
+@@ 0399FD5
 Lorelei has returned.\pDid she find the city life too\nstressful, I wonder?
 
-@@ 03FCAAB
+@@ 039A01F
 Lorelei has gone back.\pThe Lapras she has, I imagine it\nto be the one she met as a child.\pI believe it was in Icefall Cave\nthat she caught it.\pPerhaps that Pokémon has been with\nher ever since.
 
-@@ 03FCB6D
+@@ 039A0E1
 {FD 06}: Hey!\n{FD 01}!\pWhat are you doing here in the\nSevii Islands?\pYou should quit copying me,\nyou know?\pAnyways, I already got my Pokémon\negg, so I’m done with this island.\pHeh, I bet you don’t even know\nabout Pokémon eggs.\pYou’ll never fill your national\nPokédex that way.\pBy the way, I saw someone we both\nknow on this island.\pWhy don’t you go look around if\nit makes you curious?\pMe, I don’t have the time to\nwaste.\pBe smelling ya!
 
-@@ 03FCD19
+@@ 039A28D
 Oh, you found me!\nPlease don’t tell Lorelei.\pDid you know that Lorelei has lots\nand lots of stuffed dolls?\pEvery time she comes back to\nFour Island, her collection grows!
 
-@@ 03FCDC4
+@@ 039A338
 Ooh, chilly!\pI made a slushie using ice I\nshaved inside Icefall Cave.\pIt’s chilly and tasty!
 
-@@ 03FCE21
+@@ 039A395
 Lorelei’s house
 
-@@ 03FCE81
+@@ 039A3F5
 Oh, this stinks. I wanted to play in\nthe meadow.\pBut they put up a weird building\non it, so I can’t play there.
 
-@@ 03FCEF1
+@@ 039A465
 It’s been getting busier around\nthese parts lately.\pI haven’t been catching many good\nfish lately, either.
 
-@@ 03FD041
+@@ 039A5B5
 Well, that’s fine, too.
 
-@@ 03FD059
+@@ 039A5CD
 All right, pick which Pokémon\nI should teach it to.
 
-@@ 03FD08D
+@@ 039A601
 If only we could keep getting\nstronger and stronger, eh?
 
-@@ 03FD0C6
+@@ 039A63A
 Seven Island\nquest island of infinity
 
-@@ 03FD0EC
+@@ 039A660
 These islands are called the Sevii\nislands because there are seven.\p…Or at least that’s what the young\npeople believe.\pThe truth is, these islands are so\nnamed because they are said to\lhave been made in seven days.
 
-@@ 03FD1C3
+@@ 039A737
 This island has been left virtually\nuntouched in its natural state.\pIt could be a little difficult to\nhike around because of that.
 
-@@ 03FD294
+@@ 039A808
 Keep going this way and you’ll get\nto the Water Path.\pStay on that and you’ll get to\nthe Ruin Valley.
 
-@@ 03FD2FA
+@@ 039A86E
 When you’re this far away from the\ncity, the sky at night is fantastic.
 
-@@ 03FD454
-Please come see us if you need\nPoké balls for catching Pokémon.
+@@ 039A9C8
+Please come see us if you need\nPoké Balls for catching Pokémon.
 
-@@ 03FD494
+@@ 039AA08
 {FD 01} put the potion away in\nthe bag’s items pocket.
 
-@@ 03FD4C6
+@@ 039AA3A
 See those ledges along the road?\pIt’s a bit scary, but you can jump\nfrom them.\pYou can get back to Pallet Town\nquicker that way.
 
-@@ 03FD547
+@@ 039AABB
 Route 1\nPallet Town - Viridian City
 
-@@ 03FD689
+@@ 039ABFD
 Diglett’s Cave
 
-@@ 03FD700
+@@ 039AC74
 Hey!\nI saw you in Viridian Forest!
 
-@@ 03FD723
+@@ 039AC97
 You beat me again!
 
-@@ 03FD736
+@@ 039ACAA
 There are other kinds of Pokémon\nthan the ones you find in forests.
 
-@@ 03FD77A
+@@ 039ACEE
 Hi!\nI like shorts!\pThey’re delightfully comfy and\neasy to wear!
 
-@@ 03FD7CE
+@@ 039AD42
 Are you using a Pokémon Center’s\nPC for storing your Pokémon?\pEach box can hold up to\n30 Pokémon.
 
-@@ 03FD830
+@@ 039ADA4
 Excuse me!\nYou looked at me, didn’t you?
 
-@@ 03FD859
+@@ 039ADCD
 You’re mean!
 
-@@ 03FD866
+@@ 039ADDA
 You shouldn’t be staring if you\ndon’t want to battle!
 
-@@ 03FD89C
+@@ 039AE10
 Are you a trainer?\nLet’s get with it right away!
 
-@@ 03FD8CD
+@@ 039AE41
 If I had new Pokémon, I would’ve\nwon!
 
-@@ 03FD8F3
+@@ 039AE67
 If a Pokémon box on the PC gets\nfull, just switch to another box.
 
-@@ 03FD935
+@@ 039AEA9
 That look you gave me…\nIt’s so intriguing!
 
-@@ 03FD960
+@@ 039AED4
 Be nice!
 
-@@ 03FD969
+@@ 039AEDD
 You can avoid battles by not\nletting trainers see you.
 
-@@ 03FD9A0
+@@ 039AF14
 Hey! You’re not wearing shorts!\nWhat’s wrong with you?
 
-@@ 03FD9D7
+@@ 039AF4B
 Lost!\nLost! Lost!
 
-@@ 03FD9E9
+@@ 039AF5D
 I always wear shorts, even in\nwinter. That’s my policy.
 
-@@ 03FDA21
+@@ 039AF95
 I’ll battle you with the Pokémon\nI just caught.
 
-@@ 03FDA51
+@@ 039AFC5
 Done like dinner!
 
-@@ 03FDA63
+@@ 039AFD7
 Trained Pokémon are stronger than\nthe wild ones.
 
-@@ 03FDA94
+@@ 039B008
 Eek!\nDid you touch me?
 
-@@ 03FDAAB
+@@ 039B01F
 That’s it?
 
-@@ 03FDAB6
+@@ 039B02A
 Route 4 is at the foot of\nMt. Moon.
 
-@@ 03FDADA
+@@ 039B04E
 Route 3\nMt. Moon ahead
 
-@@ 03FDB3D
+@@ 039B0B1
 I came to Mt. Moon in search of\nmushroom Pokémon.
 
-@@ 03FDB6F
+@@ 039B0E3
 After all I did to catch them!
 
-@@ 03FDB8E
+@@ 039B102
 There might not be any more\nmushrooms here.\pI think I got them all.
 
-@@ 03FDBD2
+@@ 039B146
 Mt. Moon\ntunnel entrance
 
-@@ 03FDBEB
+@@ 039B15F
 Route 4\nMt. Moon - Cerulean City
 
-@@ 03FDC0C
+@@ 039B180
 A punch of roaring ferocity!\pPacked with destructive power!\pWhen the chips are down,\nmega punch is the ultimate attack!\lYou agree, yes?\pNow!\nLet me teach it to your Pokémon!
 
-@@ 03FDCBA
+@@ 039B22E
 You’ll be back when you understand\nthe worth of mega punch.
 
-@@ 03FDCF6
+@@ 039B26A
 Fine!\nWhich Pokémon will learn it?
 
-@@ 03FDD19
+@@ 039B28D
 Now, we are comrades in the way of\npunching!\pYou should go before you’re seen\nby the misguided fool who trains\lonly his silly kicking over there.
 

@@ -1,651 +1,651 @@
-@@ 040056B
+@@ 039DADF
 You know who’d win, you and me\none-on-one!
 
-@@ 0400596
+@@ 039DB0A
 Route 14\nwest to Fuchsia City
 
-@@ 04005B4
+@@ 039DB28
 Kiri: Jan, let’s try really,\nreally hard together.
 
-@@ 04005E7
+@@ 039DB5B
 Kiri: Whimper…\nWe lost, didn’t we?
 
-@@ 040060A
+@@ 039DB7E
 Kiri: Did we lose because of me?
 
-@@ 040062B
+@@ 039DB9F
 Kiri: We can battle if you have\ntwo Pokémon.
 
-@@ 0400658
+@@ 039DBCC
 Jan: Kiri, here we go!\nWe have to try hard!
 
-@@ 0400684
+@@ 039DBF8
 Jan: Eeeeh!\nNo fair!
 
-@@ 0400699
+@@ 039DC0D
 Jan: Kiri, don’t cry!\nWe’ll just try harder next time.
 
-@@ 04006D0
+@@ 039DC44
 Jan: You want to battle?\nYou don’t have enough Pokémon.
 
-@@ 0400750
+@@ 039DCC4
 Not good enough!
 
-@@ 0400761
+@@ 039DCD5
 You can’t change the nickname of\nany Pokémon you get in a trade.\pOnly the original trainer can get\nthe nickname changed.
 
-@@ 04007DA
+@@ 039DD4E
 You look gentle, so I think I can\nbeat you.\pI’ll give it a go!
 
-@@ 0400819
+@@ 039DD8D
 No, wrong!
 
-@@ 0400824
+@@ 039DD98
 I’m afraid of bikers. They look so\nugly and mean!
 
-@@ 0400856
+@@ 039DDCA
 When I whistle, I can summon bird\nPokémon.
 
-@@ 0400881
+@@ 039DDF5
 Ow!\nThat’s tragic!
 
-@@ 0400894
+@@ 039DE08
 Maybe I’m not cut out for battles.\nI’m not the right type, I guess.
 
-@@ 04008D8
+@@ 039DE4C
 Hmm? My birds are shivering!\nYou’re good, aren’t you?
 
-@@ 040090E
+@@ 039DE82
 Just as I thought!
 
-@@ 0400921
+@@ 039DE95
 This is so obvious, you should know\nthis, but…\pMoves like earthquake and fissure\nhave no effect on bird Pokémon.
 
-@@ 0400992
+@@ 039DF06
 Oh, you’re a little cutie!\nSo like a darling Pokémon!
 
-@@ 04009C8
+@@ 039DF3C
 You looked so cute, too!
 
-@@ 04009E1
+@@ 039DF55
 I forgive you.\nI can take it.\lI’m a big girl now.
 
-@@ 0400A13
+@@ 039DF87
 I raise Pokémon for protection\nbecause I live alone.
 
-@@ 0400A48
+@@ 039DFBC
 Pokémon isn’t about winning or\nlosing for me.
 
-@@ 0400A76
+@@ 039DFEA
 I love having my Pokémon greet me\nwhen I get home.\pIt’s so reassuring.
 
-@@ 0400ABD
+@@ 039E031
 Hey, kid! C’mon!\nI just got these off some loser!
 
-@@ 0400AEF
+@@ 039E063
 Why not?
 
-@@ 0400AF8
+@@ 039E06C
 Life’s too short.\nIt’s cool to live as an outlaw.\lTeam Rocket rules!
 
-@@ 0400B3D
+@@ 039E0B1
 Fork over all your cash when you\nlose to me, kid!
 
-@@ 0400B6F
+@@ 039E0E3
 That can’t be true!
 
-@@ 0400B83
+@@ 039E0F7
 I was just joking about the money.\nDon’t take me all serious.
 
-@@ 0400BC1
+@@ 039E135
 What’s cool and happening?\nTrading Pokémon!
 
-@@ 0400BED
+@@ 039E161
 I said trade!
 
-@@ 0400BFB
+@@ 039E16F
 I trade Pokémon with my friends\nall the time.
 
-@@ 0400C29
+@@ 039E19D
 Want to play with my Pokémon?
 
-@@ 0400C47
+@@ 039E1BB
 I was too impatient!
 
-@@ 0400C5C
+@@ 039E1D0
 I’ll go train with weaker people.
 
-@@ 0400C7E
+@@ 039E1F2
 Route 15\nwest to Fuchsia City
 
-@@ 0400C9C
+@@ 039E210
 Mya: You’re perfect.\nHelp me train my little brother?
 
-@@ 0400CD2
+@@ 039E246
 Mya: Ron, you have to focus!\nConcentrate on what you’re doing!
 
-@@ 0400D11
+@@ 039E285
 Mya: Okay, we’ll turn it up.\nI’ll add to our training menu!
 
-@@ 0400D4D
+@@ 039E2C1
 Mya: Do you want to challenge us?\nYou’ll need two Pokémon, though.
 
-@@ 0400D90
+@@ 039E304
 Ron: My sister gets scary when we\nlose.
 
-@@ 0400DB8
+@@ 039E32C
 Ron: Oh, no, no…\nSis, I’m sorry!
 
-@@ 0400DD9
+@@ 039E34D
 Ron: Oh, bleah…\nI wish I had a nice sister…
 
-@@ 0400E05
+@@ 039E379
 Ron: Did you want to battle with\nmy sister and me?\pYou need two Pokémon, then.
 
-@@ 0400EA9
+@@ 039E41D
 Don’t you dare laugh!
 
-@@ 0400EBF
+@@ 039E433
 We like just hanging here.\nWhat’s it to you?
 
-@@ 0400EEC
+@@ 039E460
 Nice bike!\nHand it over!
 
-@@ 0400F05
+@@ 039E479
 Knockout!
 
-@@ 0400F0F
+@@ 039E483
 Forget it, who needs your bike!
 
-@@ 0400F2F
+@@ 039E4A3
 Come out and play, little mouse!
 
-@@ 0400F50
+@@ 039E4C4
 You little rat!
 
-@@ 0400F60
+@@ 039E4D4
 I hate losing!\nGet out of my face!
 
-@@ 0400F83
+@@ 039E4F7
 Hey, you just bumped me!
 
-@@ 0400F9C
+@@ 039E510
 Kaboom!
 
-@@ 0400FA4
+@@ 039E518
 We’ll always be hanging around here\neven if you don’t like it.\pYou can detour to Vermilion from\nFuchsia going along the coast.
 
-@@ 0401023
+@@ 039E597
 I’m feeling hungry and mean!\nI need a punching bag!
 
-@@ 0401057
+@@ 039E5CB
 Bad, bad, bad!
 
-@@ 0401066
+@@ 039E5DA
 If I’m going to have Pokémon, they\nmay as well be ferocious.\pI’d use them to leave my enemies\nin tatters.
 
-@@ 04010D0
+@@ 039E644
 Hey, there!\nLet’s have ourselves a good time!
 
-@@ 04010FE
+@@ 039E672
 Don’t make me mad!
 
-@@ 0401111
+@@ 039E685
 I get my kicks by harassing people\nwith my stinking Pokémon.\pThey’re great for startling people.\nAnd, they bite, too.
 
-@@ 0401187
+@@ 039E6FB
 Enjoy the slope!\nCycling road
 
-@@ 04011A5
+@@ 039E719
 Route 16\nCeladon City - Fuchsia City
 
-@@ 04011CA
+@@ 039E73E
 Jed: Our love knows no bounds.\nWe’re in love and we show it!
 
-@@ 0401207
+@@ 039E77B
 Jed: Oh, no!\nMy love has seen me as a loser!
 
-@@ 0401234
+@@ 039E7A8
 Jed: Listen, Lea.\nYou need to focus less on me.
 
-@@ 0401264
+@@ 039E7D8
 Jed: You have just one Pokémon?\nIs there no love in your heart?
 
-@@ 04012A4
+@@ 039E818
 Lea: Sometimes, the intensity of\nour love scares me.
 
-@@ 04012D9
+@@ 039E84D
 Lea: Ohh! But Jed looks cool\neven in a loss!
 
-@@ 0401306
+@@ 039E87A
 Lea: Ehehe, I’m sorry.\nJed is so cool.
 
-@@ 040132D
+@@ 039E8A1
 Lea: Oh, you don’t have two\nPokémon with you?\pDoesn’t it feel lonely for you or\nyour Pokémon?
 
-@@ 04014D1
+@@ 039EA45
 Burned out!
 
-@@ 04014DD
+@@ 039EA51
 You can find good stuff lying\naround on cycling road.\pThere’s good money in picking them\nup and selling them.
 
-@@ 040154B
+@@ 039EABF
 I’m mighty proud of my bod, kiddo.\nCome on!
 
-@@ 040157D
+@@ 039EAF1
 I could belly-bump you outta\nhere!
 
-@@ 04015A0
+@@ 039EB14
 You heading to Fuchsia?
 
-@@ 04015B8
+@@ 039EB2C
 Crash and burn!
 
-@@ 04015C8
+@@ 039EB3C
 I love racing downhill!
 
-@@ 04015E0
+@@ 039EB54
 We’re bikers!\nWe rule the roads, man!
 
-@@ 0401606
+@@ 039EB7A
 Smoked!
 
-@@ 040160E
+@@ 039EB82
 Are you looking for adventure?
 
-@@ 040162D
+@@ 039EBA1
 Let Voltorb electrify you!
 
-@@ 0401648
+@@ 039EBBC
 Grounded out!
 
-@@ 0401656
+@@ 039EBCA
 I got my Voltorb at the abandoned\nPower Plant.
 
-@@ 0401685
+@@ 039EBF9
 I leveled up my Pokémon, but it\nwon’t evolve. Why?
 
-@@ 04016B8
+@@ 039EC2C
 Why, you!
 
-@@ 04016C2
+@@ 039EC36
 Maybe some Pokémon need element\nstones to evolve.
 
-@@ 04016F4
+@@ 039EC68
 I need a little exercise!
 
-@@ 040170E
+@@ 039EC82
 Whew!\nGood workout!
 
-@@ 0401722
+@@ 039EC96
 I’m sure I lost weight there!
 
-@@ 0401740
+@@ 039ECB4
 Be a rebel!
 
-@@ 040174C
+@@ 039ECC0
 Aaaargh!
 
-@@ 0401755
+@@ 039ECC9
 Be ready to fight for your beliefs!
 
-@@ 0401779
+@@ 039ECED
 Nice bike!\nHow’s it handle?
 
-@@ 040179C
+@@ 039ED10
 The slope makes it hard to steer.
 
-@@ 04017BE
+@@ 039ED32
 Get lost, kid!\nI’m bushed!
 
-@@ 04017D9
+@@ 039ED4D
 Are you satisfied?
 
-@@ 04017EC
+@@ 039ED60
 I need to catch a few z’s!
 
-@@ 0401807
+@@ 039ED7B
 It’s a notice.\pWatch out for discarded items.
 
-@@ 0401835
+@@ 039EDA9
 Trainer tips\pAll Pokémon are unique.\pEven Pokémon of the same species\nand level grow at different rates.
 
-@@ 040189E
+@@ 039EE12
 Trainer tips\pPress the B button to stay in place\nwhile on a slope.
 
-@@ 04018E1
+@@ 039EE55
 Route 17\nCeladon City - Fuchsia City
 
-@@ 0401906
+@@ 039EE7A
 It’s a notice!\pDon’t throw the game, throw Poké\nballs instead!
 
-@@ 0401945
+@@ 039EEB9
 Cycling road\nslope ends here!
 
-@@ 04019D0
+@@ 039EF44
 Tch!
 
-@@ 04019D5
+@@ 039EF49
 I wish I had a bike!
 
-@@ 04019EA
+@@ 039EF5E
 Kurukkoo!\nHow do you like my birdcall?
 
-@@ 0401A11
+@@ 039EF85
 I had to bug you!
 
-@@ 0401A23
+@@ 039EF97
 I collect sea Pokémon on weekends\nbecause the sea is so close.
 
-@@ 0401A62
+@@ 039EFD6
 This is my turf!\nGet out of here!
 
-@@ 0401A84
+@@ 039EFF8
 Darn!
 
-@@ 0401A8A
+@@ 039EFFE
 This is my fave area for catching\nPokémon.
 
-@@ 0401AB5
+@@ 039F029
 Route 18\nCeladon City - Fuchsia City
 
-@@ 0401ADA
+@@ 039F04E
 Cycling road\nno pedestrians permitted!
 
-@@ 0401B47
+@@ 039F0BB
 All warmed up!
 
-@@ 0401B56
+@@ 039F0CA
 Thanks, kid!\nI’m ready for a swim.
 
-@@ 0401B79
+@@ 039F0ED
 Wait! Slow down!\nYou’ll have a heart attack!
 
-@@ 0401BA6
+@@ 039F11A
 Ooh!\nThat’s chilly!
 
-@@ 0401BBA
+@@ 039F12E
 Watch out for Tentacool.\nThey sting so painfully.
 
-@@ 0401BEC
+@@ 039F160
 I love swimming!\nWhat about you?
 
-@@ 0401C0D
+@@ 039F181
 Belly flop!
 
-@@ 0401C19
+@@ 039F18D
 I can beat even marine Pokémon\nat swimming.
 
-@@ 0401C45
+@@ 039F1B9
 What’s beyond the horizon?
 
-@@ 0401C60
+@@ 039F1D4
 Glub!
 
-@@ 0401C66
+@@ 039F1DA
 I see a couple of islands over\nyonder!
 
-@@ 0401C8D
+@@ 039F201
 I tried diving for Pokémon, but it\nwas a no-go.
 
-@@ 0401CBD
+@@ 039F231
 Help!
 
-@@ 0401CC3
+@@ 039F237
 I guess you have to fish for sea\nPokémon.
 
-@@ 0401CED
+@@ 039F261
 I look at the sea to forget all\nthe bad things that happened.
 
-@@ 0401D2B
+@@ 039F29F
 Ooh!\nTraumatic!
 
-@@ 0401D3B
+@@ 039F2AF
 I’m looking at the sea to forget\nthe bad thing that happened!
 
-@@ 0401D79
+@@ 039F2ED
 Oh, I just love your ride!\nCan I have it if I win?
 
-@@ 0401DAC
+@@ 039F320
 Oh! I lost!
 
-@@ 0401DB8
+@@ 039F32C
 It’s still a long way to go to\nSeafoam Islands…\pI want to go back to Fuchsia…
 
-@@ 0401E06
+@@ 039F37A
 Swimming’s great!\nSunburns aren’t!
 
-@@ 0401E29
+@@ 039F39D
 Shocker!
 
-@@ 0401E32
+@@ 039F3A6
 My boyfriend wanted to swim to\nSeafoam Islands.
 
-@@ 0401E62
+@@ 039F3D6
 Ahoy, there!\nThese waters are treacherous!
 
-@@ 0401E8D
+@@ 039F401
 Ooh!\nDangerous!
 
-@@ 0401E9D
+@@ 039F411
 M-my legs! They cramped up!\nGlub, glub…
 
-@@ 0401EC5
+@@ 039F439
 I swam here with my friends…\nI’m tired…
 
-@@ 0401EED
+@@ 039F461
 I’m exhausted…
 
-@@ 0401EFC
+@@ 039F470
 If I were to ride a Pokémon on\nthe sea, I’d like a Lapras.\pLapras is so big, I bet it\nwould keep me dry on water.
 
-@@ 0401F6E
+@@ 039F4E2
 Sea Route 19\nFuchsia City - Seafoam Islands
 
-@@ 0401F9A
+@@ 039F50E
 Lia: I’m looking after my brother.\nHe just became a trainer.
 
-@@ 0401FD7
+@@ 039F54B
 Lia: That’s no way to treat my\nlittle brother!
 
-@@ 0402006
+@@ 039F57A
 Lia: Do you have a younger\nbrother?\pI hope you’re teaching him all\nsorts of things.
 
-@@ 040205A
+@@ 039F5CE
 Lia: I want to battle together\nwith my little brother.\pDon’t you have two Pokémon?
 
-@@ 04020AD
+@@ 039F621
 Luc: My big sis taught me how\nto swim and train Pokémon.
 
-@@ 04020E6
+@@ 039F65A
 Luc: Oh, wow!\nSomeone tougher than my big sis!
 
-@@ 0402115
+@@ 039F689
 Luc: My big sis is strong and nice.\nI think she’s awesome!
 
-@@ 0402150
+@@ 039F6C4
 Luc: I don’t want to if I can’t\nbattle you with my big sis.\pDon’t you have two Pokémon?
 
-@@ 0402231
+@@ 039F7A5
 Splash!
 
-@@ 0402239
+@@ 039F7AD
 I wish I could ride my Pokémon.\nI bet you’re not tired.
 
-@@ 0402271
+@@ 039F7E5
 Seafoam is a quiet getaway.\nI’m vacationing here.
 
-@@ 04022A3
+@@ 039F817
 Quit it!
 
-@@ 04022AC
+@@ 039F820
 There’s a huge cavern underneath\nthis island.
 
-@@ 04022DA
+@@ 039F84E
 I love floating with the fishes\nhere among the waves.
 
-@@ 0402310
+@@ 039F884
 Yowch!
 
-@@ 0402317
+@@ 039F88B
 Want to float with me?
 
-@@ 040232E
+@@ 039F8A2
 Are you on vacation, too?
 
-@@ 0402348
+@@ 039F8BC
 No mercy at all!
 
-@@ 0402359
+@@ 039F8CD
 Seafoam used to be a single island\nin the distant past.
 
-@@ 0402391
+@@ 039F905
 Check out my buff physique!
 
-@@ 04023AD
+@@ 039F921
 Wimpy!
 
-@@ 04023B4
+@@ 039F928
 I should’ve been buffing up my\nPokémon, not me!
 
-@@ 04023E4
+@@ 039F958
 Why are you riding a Pokémon?\nCan’t you swim?
 
-@@ 0402412
+@@ 039F986
 Ouch!\nTorpedoed!
 
-@@ 0402423
+@@ 039F997
 Riding a Pokémon sure looks fun!
 
-@@ 0402444
+@@ 039F9B8
 I rode my bird Pokémon here.
 
-@@ 0402461
+@@ 039F9D5
 Oh, no!\nNow what am I to do?
 
-@@ 040247E
+@@ 039F9F2
 My birds are exhausted.\nThey can’t fly me back!
 
-@@ 04024AE
+@@ 039FA22
 My boyfriend gave me big pearls.
 
-@@ 04024CF
+@@ 039FA43
 Oh, no!\nMy pearls were in them!
 
-@@ 04024EF
+@@ 039FA63
 Will my pearls grow bigger inside\nCloyster?
 
-@@ 040251B
+@@ 039FA8F
 I swam here from Cinnabar Island.\nIt wasn’t easy, I tell you.
 
-@@ 0402559
+@@ 039FACD
 I’m so disappointed!
 
-@@ 040256E
+@@ 039FAE2
 Pokémon have taken over an\nabandoned mansion on Cinnabar.\pThey call it the Pokémon Mansion\nnow.
 
-@@ 04025CE
+@@ 039FB42
 Cinnabar, in the west, has a lab\nfor Pokémon.\pMy daddy works there.
 
-@@ 0402612
+@@ 039FB86
 Wait!\nYou’re supposed to wait!
 
-@@ 0402631
+@@ 039FBA5
 Cinnabar is a volcanic island.\pI heard it rose out of the sea\nwhen a volcano erupted.
 
-@@ 0402687
+@@ 039FBFB
 Seafoam Islands
 
-@@ 0402697
+@@ 039FC0B
 Strong trainers and water Pokémon\nare common sights in these parts.\pThey say that Misty of the\nCerulean gym trains here.
 
-@@ 0402710
+@@ 039FC84
  You want to know if the fish are\nbiting?
 
-@@ 040273A
+@@ 039FCAE
 Dang!
 
-@@ 0402740
+@@ 039FCB4
 I can’t catch anything good.\nNot one good Pokémon to be had!
 
-@@ 040277D
+@@ 039FCF1
 I got a big haul!\nWanna go for it?
 
-@@ 04027A0
+@@ 039FD14
 Heheh, Magikarp just don’t make\nthe grade, do they?
 
-@@ 04027D4
+@@ 039FD48
 I seem to only catch Magikarp!
 
-@@ 04027F3
+@@ 039FD67
 The sea cleanses my body and soul!
 
-@@ 040281C
+@@ 039FD90
 The sea is great and all, but I\nlike the mountains, too.
 
-@@ 040288B
+@@ 039FDFF
  I caught my Pokémon at sea.
 
-@@ 040288C
+@@ 039FE00
 I caught my Pokémon at sea.
 
-@@ 04028A8
+@@ 039FE1C
 Diver!!\nDown!!
 
-@@ 04028B7
+@@ 039FE2B
 Where’d you catch your Pokémon?
 
-@@ 04028D7
+@@ 039FE4B
 Right now, I’m in a triathlon meet.
 
-@@ 04028FB
+@@ 039FE6F
 Pant…\nPant… Pant…
 
-@@ 040290D
+@@ 039FE81
 I’m beat! But, I still have the\nbike race and marathon left!
 
-@@ 040294A
+@@ 039FEBE
 Ahh!\nFeel the sun and the wind!
 
-@@ 040296A
+@@ 039FEDE
 Yow!\nI lost!
 
-@@ 0402977
+@@ 039FEEB
 I’m sunburnt to a crisp!
 
-@@ 0402990
+@@ 039FF04
 Hey, don’t scare away the fish!
 
-@@ 04029B0
+@@ 039FF24
 Sorry! I’m just so frustrated from\nnot catching anything.
 
-@@ 04029EA
+@@ 039FF5E
 Sheesh, I haven’t caught a thing.\nCould this place actually be a\lgiant pool or something?
 
-@@ 0402A44
+@@ 039FFB8
 Keep me company till I get a hit.
 
-@@ 0402A66
+@@ 039FFDA
 That burned some time.
 
-@@ 0402A7D
+@@ 039FFF1
 Oh wait!\nI got a bite! Yeah!
 
-@@ 0402A9A
+@@ 03A000E
 Lil: Huh? A battle?\nIan, can’t you do it alone?
 
-@@ 0402ACA
+@@ 03A003E
 Lil: Oh, see?\nWe lost. Happy now?
 
-@@ 0402AEC
+@@ 03A0060
 Lil: I’m tired.\nCan’t we go home already?
 
-@@ 0402B16
+@@ 03A008A
 Lil: Huh? A battle?\nI can’t be bothered to do it alone.\lBring two Pokémon, won’t you?
 
-@@ 0402B6C
+@@ 03A00E0
 Ian: My sis doesn’t get enough\nexercise, so I made her come.
 
-@@ 0402BA9
+@@ 03A011D
 Ian: Awww, sis!\nGet it together!
 

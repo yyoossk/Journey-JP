@@ -59,7 +59,7 @@ def check(path):
         if re.search(r'[一-内冇-鿿、。％〜（）＆]', j):
             errs.append('%s 使えない文字' % k)
         # 英語の複数形の s だけが入る {FD 01} は、日本語では使わない
-        if codes(j) != codes(src[k]) and k not in ('04F6FEC',):
+        if codes(j) != codes(src[k]) and k not in ('04F6FEC', '0452404'):
             errs.append('%s 制御コードがちがう %s / 原文 %s' % (k, codes(j), codes(src[k])))
         if not re.search(r'\\[nlp]', src[k]):
             # 改行のない原文：メニューの項目・戦闘のメッセージなど

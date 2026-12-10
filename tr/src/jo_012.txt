@@ -1,822 +1,744 @@
-@@ 05033C3
-You know the tales the old\ntravelers told.
-
-@@ 05033EE
-A new Pokémon named Mew…\nAnd a clone that grew too strong…\pThat’s it! My next story!\nPlease, take this as thanks!
-
-@@ 0503460
-Icy caves on the sea\nbetween Fuchsia and Cinnabar.
-
-@@ 0503493
-the fishing guru’s brother
-
-@@ 05034AF
-The last one waits on\nthe 3rd floor at night.
-
-@@ 05034DD
-Revive the old amber from\nthe Pewter museum.
-
-@@ 050350A
-Harbor terror
-
-@@ 0503553
-Another diary waits on\nthe 2nd floor.
-
-@@ 0503579
-An abandoned plant full\nof Electric Pokémon.
-
-@@ 05035A6
-First whisper
-
-@@ 05035B4
-The campfire on Route 24’s\nhill, at night.
-
-@@ 0503600
-Name that Pokémon
-
-@@ 0503612
-Fresh water x3
-
-@@ 0503621
-Whoa! Dark tunnels, zappy\nPokémon and frozen caves?!\pSo cool! Here, take these!\nThey work great in caves!
-
-@@ 050368B
-My Clefairy stares at the moon\nevery night…\pLast night it hopped out of the\nwindow and never came back!\pI think it went toward Mt. Moon.\nPlease, will you find it?
-
-@@ 050372E
-A diary lies on the 3rd\nfloor of the mansion.
-
-@@ 050375C
-Defeat or catch the huge\nGyarados in the harbor.
-
-@@ 050378D
-15 bites! Grand!\nYou have the spirit of an angler!\pTake these! They’re made for\nPokémon on the hook!
-
-@@ 05037F2
-My grandson says the milk was\nthe best part of his shift!
-
-@@ 050382C
-Tower whispers
-
-@@ 050383B
-Tutor pilgrimage
-
-@@ 050384C
-Ancient Pokémon live again,\nthanks to you!
-
-@@ 0503877
-The harbor at sunset,\nfrom 5 to 7 PM.
-
-@@ 050389D
-The curry tastes even better\nnow that the recipe is safe!
-
-@@ 05038D7
-Yippee! I’m on vacation!\nMy sis brought me along!\pBut she won’t let me go into\nany caves… Boo!\pHey! You’re a trainer, right?\nWill you explore caves for me?\pDiglett’s cave, Rock Tunnel,\nthe Power Plant and Seafoam!
-
-@@ 05039AD
-the fishing guru
-
-@@ 05039BE
-Best friends
-
-@@ 05039D9
-It wandered deep into\nthe caves of Mt. Moon.
-
-@@ 0503A06
-Moonlight wanderer
-
-@@ 0503A19
-Ask the man who lost it\nall at the slots.
-
-@@ 0503A43
-Vermilion’s harbor is calm\nonce more.
-
-@@ 0503A69
-Living fossils!\nWhat a time to be a scientist!
-
-@@ 0503A98
-Tell those tales to someone\nsomeday. That’s how they live.
-
-@@ 0503AD3
-Diary: Feb. 6
-
-@@ 0503AE1
-Last whisper
-
-@@ 0503AEE
-Every full moon we go up on the\nroof. Clefairy dances, I listen!
-
-@@ 0503B2F
-The sleeping giant
-
-@@ 0503B42
-The campfire on the\nRoute 13 shore, at night.
-
-@@ 0503B70
-My recipe! It’s really back!\pYou’re a real detective!\nPlease, take this!
-
-@@ 0503BC0
-A long tunnel dug by\nDiglett, east of Route 2.
-
-@@ 0503BEF
-Angler’s challenge
-
-@@ 0503C02
-Hello there, {FD 01}!\nHow are the fish biting?\pA true angler fishes every day!\nHow about a little challenge?\pHook 15 Pokémon with any rod,\nthen come back and tell me!
-
-@@ 0503CA4
-Living fossils
-
-@@ 0503CB3
-{FD 02} of the {FD 03} scenes so far!\pDawn, sunset and night.\nThe light changes with the hour.
-
-@@ 0503D08
-The usual static\nencounters.
-
-@@ 0503D2A
-The usual moves.
-
-@@ 0503D3B
-The usual types.
-
-@@ 0503D4C
-Fast clock speed: 60x\n(1 game day every 24 minutes).
-
-@@ 0503D9B
-Randomized type\neffectiveness.
-
-@@ 0503DBA
-Shiny Pokémon bypass capture quotas.
-
-@@ 0503DDF
-A shiny rate of 1 in 4096.
-
-@@ 0503DFA
-Scale strategic EVs: 48 to 508 total.
-
-@@ 0503E20
-Keep the copied team permanently.
-
-@@ 0503E42
-A team restricted to Fire.
-
-@@ 0503E5D
-Trainers pay x3.0 prize money.
-
-@@ 0503E88
-A shiny rate of 1 in 2048.
-
-@@ 0503EAA
-Trainers score KOs, status, and\nsmart party choices.
-
-@@ 0503EDF
-Without a level cap. Foes scale\nlike Normal.
-
-@@ 0503F12
-A team restricted to\nElectric.
-
-@@ 0503F3F
-NPCs and recipes keep their\nusual badge requirements.
-
-@@ 0503F75
-Nuzlocke
-
-@@ 0503F7E
-A stricter cap; foes match or\nbeat your best Pokémon.
-
-@@ 0503FB4
-Keep legendary species unchanged.
-
-@@ 0503FD6
-Poison damage
-
-@@ 0503FE4
-Cemetery
-
-@@ 0503FED
-Time speed
-
-@@ 0504008
-A randomly selected team\ntype.
-
-@@ 0504027
-Trainers with two or more Pokémon\nfight in Double Battles.
-
-@@ 0504062
-Randomized moves.
-
-@@ 050407B
-Edit your Pokémon’s stats, IVs,\nEVs, and EV lock from the party.
-
-@@ 05040C6
-The usual prices.
-
-@@ 05040D8
-Custom rules
-
-@@ 05040EB
-Randomized evolutions.
-
-@@ 0504108
-A team restricted to Dark.
-
-@@ 0504123
-Prev
-
-@@ 0504128
-The usual type\neffectiveness.
-
-@@ 0504146
-Set each base stat to 255.
-
-@@ 0504161
-Trainers pay x1.5 prize money.
-
-@@ 0504185
-Starter {PKMN}
-
-@@ 0504195
-Set each base stat to 500.
-
-@@ 05041B0
-Difficulty
-
-@@ 05041BB
-Trainers pay x2.0 prize money.
-
-@@ 05041E3
-Classic rules
-
-@@ 05041F1
-A shiny rate of 1 in 256.
-
-@@ 050420B
-With randomization\ndisabled.
-
-@@ 0504228
-Evo lines
-
-@@ 0504232
-Include legendary species in the pool.
-
-@@ 0504259
-Evolutions
-
-@@ 0504264
-Player EVs
-
-@@ 050426F
-Badge requirement
-
-@@ 0504281
-Normal rules; losing erases\nthe save.
-
-@@ 05042A7
-A team restricted to\nPsychic.
-
-@@ 05042C5
-The usual trainer parties.
-
-@@ 05042E0
-Often
-
-@@ 05042E6
-A team restricted to Rock.
-
-@@ 0504301
-Player items
-
-@@ 050430E
-Keep trainer IVs from their teams.
-
-@@ 0504331
-A team restricted to\nNormal.
-
-@@ 0504361
-A team restricted to Bug.
-
-@@ 0504388
-Trainer AI
-
-@@ 0504393
-Trainers pay no prize money.
-
-@@ 05043B5
-Trainer items
-
-@@ 05043D5
-The usual party size.
-
-@@ 05043EB
-Poisoned Pokémon lose HP every 4\nsteps in the overworld.
-
-@@ 0504424
-Abilities
-
-@@ 050442E
-Standard trainer AI behavior.
-
-@@ 050444C
-Using Escape Rope and Dig.
-
-@@ 0504467
-Consumable held items (Berries,\nGems, etc.) return after battle.
-
-@@ 05044B4
-Rain, sandstorms, and fog come\nless often.
-
-@@ 05044E4
-Extrem
-
-@@ 05044EB
-Randomized types.
-
-@@ 05044FD
-Random
-
-@@ 0504504
-Ruthless omniscient AI that reads\nswitches and punishes setup.
-
-@@ 0504543
-A team restricted to\nFighting.
-
-@@ 0504562
+@@ 046CD6C
 An EXP multiplier of x0.5.
 
-@@ 050457D
+@@ 046CD87
 The usual starter species.
 
-@@ 0504598
+@@ 046CDA2
 Fainting
 
-@@ 05045A1
+@@ 046CDAB
 The usual items.
 
-@@ 05045B7
+@@ 046CDC1
 Only doubles
 
-@@ 05045C4
+@@ 046CDCE
 Trainers pay x0.5 prize money.
 
-@@ 05045E3
+@@ 046CDED
 Scale strategic EVs to 508 total.
 
-@@ 0504605
+@@ 046CE0F
 Allow only Poké Balls during battle.
 
-@@ 050462A
+@@ 046CE34
 The usual abilities.
 
-@@ 050463F
+@@ 046CE49
 Randomized items.
 
-@@ 050465D
+@@ 046CE67
+All trainers and bosses scale 0-2\nlevels above your best Pokémon.
+
+@@ 046CEA9
 Challenges
 
-@@ 0504668
+@@ 046CEB4
 Mirror thief
 
-@@ 0504678
+@@ 046CEC4
 Shiny clause
 
-@@ 0504685
+@@ 046CED1
 A shiny rate of 1 in 512.
 
-@@ 05046A2
+@@ 046CEEE
 Blocking all evolutions.
 
-@@ 05046BB
+@@ 046CF07
 Release fainted Pokémon permanently.
 
-@@ 05046E0
+@@ 046CF2C
 Shiny chance
 
-@@ 05046ED
+@@ 046CF39
 Player IVs
 
-@@ 05046F8
+@@ 046CF44
 The usual chance to flee.
 
-@@ 0504719
+@@ 046CF65
 Shiny Pokémon obey capture quotas.
 
-@@ 050473C
+@@ 046CF88
 Ultra expensive!
 
-@@ 0504759
+@@ 046CFA5
 No capture or fainting restrictions.
 
-@@ 050477E
+@@ 046CFCA
 Poisoned Pokémon take no damage\noutside of battle.
 
-@@ 05047B1
+@@ 046CFFD
 An EXP multiplier of x0.0.
 
-@@ 05047CC
+@@ 046D018
 Press {F8 00} to review your rules and\nbegin the adventure.
 
-@@ 0504803
+@@ 046D04F
 Include every generation.
 
-@@ 050481D
+@@ 046D069
 Less escapes
 
-@@ 050482A
+@@ 046D076
 Select randomization settings\nbelow.
 
-@@ 050484F
+@@ 046D09B
 Blocking trainer battle\nitems.
 
-@@ 050486E
+@@ 046D0BA
 Prices multiplied by five.
 
-@@ 0504889
+@@ 046D0D5
 The usual type matchups.
 
-@@ 05048A2
+@@ 046D0EE
 Prices multiplied by ten.
 
-@@ 05048BC
+@@ 046D108
 Consumable held items (Berries,\nGems, etc.) are used up in battle.
 
-@@ 0504904
+@@ 046D150
 Default clock speed: 12x\n(1 game day every 2 hours).
 
-@@ 0504939
+@@ 046D185
 Randomized abilities.
 
-@@ 050494F
+@@ 046D19B
 An EXP multiplier of x1.5.
 
-@@ 050496A
+@@ 046D1B6
 Stopping after one\nevolution.
 
-@@ 0504988
+@@ 046D1D4
 Blocking these dungeon\nexits.
 
-@@ 05049B5
+@@ 046D1F2
 Unrestricted evolutions.
 
-@@ 05049CE
+@@ 046D20B
 Allow normal EV training.
 
-@@ 05049E8
+@@ 046D225
 Allowing trainer battle\nitems.
 
-@@ 0504A07
+@@ 046D244
 A team restricted to\nDragon.
 
-@@ 0504A24
+@@ 046D261
 Fewer successful escapes.
 
-@@ 0504A3E
+@@ 046D27B
 Level cap
 
-@@ 0504A4E
+@@ 046D28B
 An EXP multiplier of x2.0.
 
-@@ 0504A76
+@@ 046D2B3
 GEN scope
 
-@@ 0504A8B
+@@ 046D2C8
 Rain, sandstorms, and fog come\nmore often.
 
-@@ 0504ABB
+@@ 046D2F8
 An EXP multiplier of x1.0.
 
-@@ 0504AD6
+@@ 046D313
+Eggs hatch almost instantly\nafter taking a step.
+
+@@ 046D344
 Battle using your own party.
 
-@@ 0504AF9
+@@ 046D367
 The usual evolution lines.
 
-@@ 0504B14
+@@ 046D382
 Clock passes at 24x speed\n(1 game day every 1 hour).
 
-@@ 0504B49
+@@ 046D3B7
 BST equalizer
 
-@@ 0504B57
+@@ 046D3C5
 A team restricted to\nFlying.
 
-@@ 0504B74
+@@ 046D3E2
 Randomized wild species.
 
-@@ 0504B8D
+@@ 046D3FB
 Without a team type limit.
 
-@@ 0504BAD
+@@ 046D41B
 Randomizer
 
-@@ 0504BB8
+@@ 046D426
 Competitive switching, coverage,\nand move prediction.
 
-@@ 0504BEE
+@@ 046D45C
 Scale strategic EVs to 384 total.
 
-@@ 0504C19
+@@ 046D47E
 A team restricted to\nPoison.
 
-@@ 0504C3C
+@@ 046D4A1
 Evo limit
 
-@@ 0504C46
+@@ 046D4AB
 Megas stay transformed permanently\nwhile holding a Mega Stone.
 
-@@ 0504C85
+@@ 046D4EA
 One type only
 
-@@ 0504C93
+@@ 046D4F8
 A shiny rate of 1 in 1024.
 
-@@ 0504CAE
+@@ 046D513
 Keep trainer EVs from their teams.
 
-@@ 0504CD1
+@@ 046D536
 Nicknames
 
-@@ 0504CDB
+@@ 046D540
 The usual evolutions.
 
-@@ 0504CF1
+@@ 046D556
 Allow battle items and Poké Balls.
 
-@@ 0504D14
+@@ 046D579
 Gen 1-3 families and later evolutions.
 
-@@ 0504D3B
+@@ 046D5A0
 Randomized static\nencounters.
 
-@@ 0504D59
+@@ 046D5BE
 Dupes clause
 
-@@ 0504D66
+@@ 046D5CB
 Trainer money
 
-@@ 0504D74
+@@ 046D5D9
+Egg hatch
+
+@@ 046D5E3
+A cap using the next Gym ace’s\nstandard level.
+
+@@ 046D612
 Catches give no streak bonus.
 
-@@ 0504D92
+@@ 046D630
 Requiring Pokémon\nnicknames.
 
-@@ 0504DAF
+@@ 046D64D
 Pokémon stats, IVs, and EVs\nfollow normal progression.
 
-@@ 0504DE6
+@@ 046D684
 Store dead Pokémon; never\nwithdraw them.
 
-@@ 0504E0F
+@@ 046D6AD
 Set each base stat to 100.
 
-@@ 0504E2A
+@@ 046D6C8
 Mostly clear days; rain, sand, and\nfog depend on the region.
 
-@@ 0504E71
+@@ 046D70F
 Disable healing services.
 
-@@ 0504E8B
+@@ 046D729
 Effectiveness
 
-@@ 0504E99
+@@ 046D737
 Very fast clock speed: 120x\n(1 game day every 12 minutes).
 
-@@ 0504ED4
+@@ 046D772
 A team restricted to\nGround.
 
-@@ 0504EF1
+@@ 046D78F
 One encounter per area and\npermanent fainting.
 
-@@ 0504F20
+@@ 046D7BE
 A team restricted to Ice.
 
-@@ 0504F3A
+@@ 046D7D8
 Features
 
-@@ 0504F56
+@@ 046DB64
 {FD 02} objects in the wall!\n{F8 00} Dig {F8 02}{F8 03} Tools {F8 01} End
 
-@@ 0504F87
+@@ 046DB95
 {FD 02}\nwas obtained!
 
-@@ 0504FB7
-Too bad!\nYour Bag is full!
-
-@@ 0504FD2
+@@ 046DBA6
 Everything was dug up!
 
-@@ 0504FE9
+@@ 046DBBD
 You put away your tools.
 
-@@ 0505002
-Hide and disable the quick\nPoké Ball shortcut.
+@@ 046DBD6
+Too bad!\nYour Bag is full!
 
-@@ 0505037
-Mute music while keeping\nsound effects and cries.
+@@ 046DF9B
+Sprays a hide-melting acid.\nMay lower Sp. Def.
 
-@@ 0505069
-Enable background music.
+@@ 046E154
+Bloom Ward
 
-@@ 0505082
-Mid-battle evo
+@@ 046E2D9
+Weakens all attacks if\nused in hail or snow.
 
-@@ 05050A7
-Surf music
+@@ 046E446
+For 4 turns, prevents foe\nfrom using last used move.
 
-@@ 05050B7
-Slate
+@@ 046E588
+If the foe is ko’d, attack\nis drastically raised.
 
-@@ 05050BD
+@@ 046E913
+Allures the foes to harshly\nlower evasiveness.
+
+@@ 046E9E0
+A blazing dash that\nalways strikes first.
+
+@@ 046EAFF
+Super effective on water-\ntypes. May cause freezing.
+
+@@ 046F017
+Binds and squeezes the foe\nfor 4 or 5 turns.
+
+@@ 046F0C9
+A kick that inflicts more\ndamage on heavier foes.
+
+@@ 046F306
+Traps the foe in a cage of\nelectricity for 4 or 5 turns.
+
+@@ 046F559
+Kindle Spirit
+
+@@ 046F5D4
+Traps the foe in a raging\nvortex for 4 to 5 turns.
+
+@@ 046F70E
+Traps and hurts the foe in\nquicksand for 4 or 5 turns.
+
+@@ 046F896
+Boosts the Defense of Ice-\ntype Pokémon for 5 turns.
+
+@@ 046F93C
+Traps and squeezes the\nfoe for 4 or 5 turns.
+
+@@ 046FB87
+Phoenix Talon
+
+@@ 046FC0C
+Forces the body to grow and\nraises attack and Sp. Atk.
+
+@@ 046FCB7
+Rains embers on all foes.\nMay inflict a burn.
+
+@@ 046FF2E
+Envelops the foes in a toxic\ngas that poisons.
+
+@@ 046FF5D
+Cinder Storm
+
+@@ 0470799
+A geyser erupts under the\nfoe. May lower accuracy.
+
+@@ 0470B02
+Causes fainting. Unlikely to\nhit if user isn’t ice-type.
+
+@@ 0470E9A
+Summons a hailstorm that\nstrikes every turn.
+
+@@ 0470F14
+Flashes a light that\ndrastically raises Sp. Atk.
+
+@@ 0471197
+Blooms with calm petals.\nUps Sp. Atk and Sp. Def.
+
+@@ 04711F4
+A 2-turn move with a\nhigh critical-hit ratio.
+
+@@ 0471444
+Howls to raise the spirit\nand raises allies’ attack.
+
+@@ 0471498
+Fires hard seeds at the\nfoe. Hits twice in a row.
+
+@@ 04714CA
+Hits the foes with an icy\nstorm that may freeze.
+
+@@ 0471706
+Electric bursts always go\nfirst and raise evasion.
+
+@@ 04717EC
+May cause flinching or\nleave the foe frozen.
+
+@@ 0471819
+Shoots bubbles that absorb\nall the damage inflicted.
+
+@@ 04719A4
+Rakes with burning claws.\nHigh critical-hit ratio.
+
+@@ 0471DD9
+A storm of petals and\npollen. May cause sleep.
+
+@@ 0471E08
+Geyser Burst
+
+@@ 0471E57
+Wraps and squeezes the foe\n4 or 5 times with vines, etc.
+
+@@ 0472966
+Mud weakens electric-\ntype moves for 5 turns.
+
+@@ 0472D14
+Spores cling to the foes,\nharshly lowering speed.
+
+@@ 047314C
+Changes the user’s type into\nthe first known move’s type.
+
+@@ 047369C
+Fires rings of water that\nalways lower speed.
+
+@@ 04737D1
+Crunches with sharp fangs.\nMay lower defense.
+
+@@ 047396C
+Burns up certain items,\nmaking them unusable.
+
+@@ 04739B6
+Wraps in a veil of mist.\nUps defense and Sp. Def.
+
+@@ 0473DA7
+Whips up a wind that boosts\nallies’ speed for 4 turns.
+
+@@ 0473EDA
+The foe can use only attack\nmoves for 3 turns.
+
+@@ 04743DB
+Ember Dash
+
+@@ 04743F1
+Traps the foe in a ring of\nfire for 4 or 5 turns.
+
+@@ 0474991
+Binds the foe with string\nto harshly lower its speed.
+
+@@ 0474B6A
+Maelstrom
+
+@@ 0475086
+Makes the foe repeat its\nlast move over 3 turns.
+
+@@ 04751B6
+Bramble Crush
+
+@@ 0475444
+Powerful, but leaves the\nuser immobile the next turn.
+
+@@ 04756AD
+Thorny vines crush the foe.\nMay lower defense.
+
+@@ 04758B7
+The foe is infested and\nattacked for 4 or 5 turns.
+
+@@ 0475DFC
+Hearthfire
+
+@@ 0476067
+Charges up power for up to\n3 turns. Raises defenses.
+
+@@ 0476368
+The user switches places\nwith another party Pokémon.
+
+@@ 0476511
+Traps and hurts the foe in\na whirlpool for 4 or 5 turns.
+
+@@ 0476902
+Pollen Burst
+
+@@ 0477019
+Blasts the foes with a snowy\ngust. May cause freezing.
+
+@@ 0477050
+Plants seeds that drain\nhalf the damage dealt.
+
+@@ 04771CE
+Ice dynamax attack.\nSummons a hailstorm.
+
+@@ 0477594
+Causes an uproar for 3\nturns and prevents sleep.
+
+@@ 0477988
+Falls on the foe as a huge\nball of water. May flinch.
+
+@@ 0477A2F
+Sap Siphon
+
+@@ 0477DA6
 Pikachu, Ph.D.
 
-@@ 0505110
-Hold {F8 01} to surf at the faster speed.
-
-@@ 0505135
-Catch chance
-
-@@ 0505142
-Autorun (surf)
-
-@@ 0505151
-Play a minigame to reel in\nwhat you hook.
-
-@@ 050517B
-Show and enable the {F8 03} shortcut\nfor your last used Poké Ball.
-
-@@ 05051C2
+@@ 0477DC8
 Oricorio Pa’u
 
-@@ 05051D0
-Allow more wild Pokémon to\nappear in open areas.
-
-@@ 0505201
-Show type effectiveness icons\nnext to moves in battle.
-
-@@ 0505238
-Hold {F8 01} to use the Running Shoes.
-
-@@ 050525A
-Dim Pokémon overworld sprites\nwith ambient lighting.
-
-@@ 050528F
-Bike music
-
-@@ 050529A
-Teal
-
-@@ 050529F
-The first healthy Pokémon in your\nparty follows you.
-
-@@ 05052DA
-Faster
-
-@@ 05052F1
-Battle what you hook right away.
-
-@@ 0505312
-Only Pokémon that enter battle\ngain EXP. Points.
-
-@@ 0505343
+@@ 0477DDC
 Oricorio Baile
 
-@@ 0505363
-Fishing game
-
-@@ 0505370
-Show the standard number of\nvisible wild Pokémon nearby.
-
-@@ 05053A9
-Play move and Pokémon animations.
-
-@@ 05053D6
+@@ 0477DF4
 Pikachu Belle
 
-@@ 05053E4
-Show the capture chance when\nBall prompt is enabled.
-
-@@ 0505419
-Display measurements in\nfeet and pounds.
-
-@@ 0505442
+@@ 0477E02
 Oricorio Pom-Pom
 
-@@ 0505453
-Use {F8 02} as an additional {F8 00} button.
-
-@@ 050547D
+@@ 0477E27
 Pikachu Pop Star
 
-@@ 050548E
-Play surf music while surfing.
-
-@@ 05054B8
-Allow large overworld Pokémon\nto follow you.
-
-@@ 05054E5
-Pokémon glow
-
-@@ 05054F2
-Battle options
-
-@@ 050554C
-Fast intro
-
-@@ 05055AC
-Surf at the faster speed\nwithout holding {F8 01}.
-
-@@ 05055D9
-Choose the color used by\ntext window borders.
-
-@@ 0505607
+@@ 0477E54
 Rock Star Pikachu
 
-@@ 0505620
+@@ 0477E6D
 Pikachu Libre
 
-@@ 0505635
-Hide and disable the {F8 03} battle\ninfo screen against trainers.
-
-@@ 0505672
-Share EXP. Points with all\nPokémon in your party.
-
-@@ 05056A7
-Skip move and Pokémon animations.
-
-@@ 05056C9
-Big followers
-
-@@ 05056D7
-Follower
-
-@@ 05056E0
-Heal automatically on approaching\nNurse Joy without dialogue.
-
-@@ 050572F
-Metric
-
-@@ 050573D
-Keep the map music\nwhile cycling.
-
-@@ 0505769
-Display measurements in\nmeters and kilograms.
-
-@@ 0505797
-Play cycling music while\nriding a bicycle.
-
-@@ 05057C2
-Imperial
-
-@@ 05057D4
-Talk to trainers to battle them.\nStory battles stay mandatory.
-
-@@ 0505813
-Trainers challenge you on sight.\nUse their original sight ranges.
-
-@@ 0505855
-Keep your Pokémon in battle after\ndefeating an opposing Pokémon.
-
-@@ 0505896
+@@ 0477E9D
 Basculin White
 
-@@ 05058B2
-Hide type effectiveness icons\nin battle.
+@@ 0477EAC
+Let’s Go
 
-@@ 05058DB
-Faster Joy
-
-@@ 05058E6
-Keep the map music\nwhile surfing.
-
-@@ 0505908
-Orange
-
-@@ 050590F
-Hide followers larger than 32x32.
-
-@@ 0505946
-Allow active Pokémon to evolve\nat the end of a turn in battle.
-
-@@ 0505985
-Use the usual battle pacing.
-
-@@ 05059AF
-Hide the capture chance on\nthe Poké Ball prompt.
-
-@@ 0505A1C
-Fast battles
-
-@@ 0505A29
-Choose how quickly dialogue appears.\nFaster displays text instantly.
-
-@@ 0505A6E
-Skip the opening slide animation\nat the start of battles.
-
-@@ 0505AA8
+@@ 0477EC8
 Oricorio Sensu
 
-@@ 0505AB7
+@@ 0477ED7
+Partner Eevee
+
+@@ 0477EF8
+Hide and disable the quick\nPoké Ball shortcut.
+
+@@ 0477F74
+Mute music while keeping\nsound effects and cries.
+
+@@ 0477FA6
+Enable background music.
+
+@@ 0477FBF
+Mid-battle evo
+
+@@ 0478027
+Surf music
+
+@@ 0478037
+Slate
+
+@@ 0478077
+Hold {F8 01} to surf at the faster speed.
+
+@@ 047809C
+Catch chance
+
+@@ 04780A9
+Autorun (surf)
+
+@@ 04780B8
+Play a minigame to reel in\nwhat you hook.
+
+@@ 04780E2
+Show and enable the {F8 03} shortcut\nfor your last used Poké Ball.
+
+@@ 0478120
+Allow more wild Pokémon to\nappear in open areas.
+
+@@ 0478151
+Show type effectiveness icons\nnext to moves in battle.
+
+@@ 0478188
+Hold {F8 01} to use the Running Shoes.
+
+@@ 04781AA
+Dim Pokémon overworld sprites\nwith ambient lighting.
+
+@@ 04781DF
+Bike music
+
+@@ 04781EA
+Teal
+
+@@ 04781EF
+The first healthy Pokémon in your\nparty follows you.
+
+@@ 047822A
+Faster
+
+@@ 047823B
+Battle what you hook right away.
+
+@@ 047825C
+Only Pokémon that enter battle\ngain EXP. Points.
+
+@@ 0478319
+Fishing game
+
+@@ 0478326
+Show the standard number of\nvisible wild Pokémon nearby.
+
+@@ 047835F
+Play move and Pokémon animations.
+
+@@ 047838C
+Show the capture chance when\nBall prompt is enabled.
+
+@@ 04783C1
+Display measurements in\nfeet and pounds.
+
+@@ 04783EA
+Use {F8 02} as an additional {F8 00} button.
+
+@@ 047840D
+Play surf music while surfing.
+
+@@ 0478437
+Allow large overworld Pokémon\nto follow you.
+
+@@ 0478471
+Pokémon glow
+
+@@ 047847E
+Battle options
+
+@@ 04784C2
+Fast intro
+
+@@ 0478517
+Surf at the faster speed\nwithout holding {F8 01}.
+
+@@ 0478544
+Choose the color used by\ntext window borders.
+
+@@ 04785C0
+Hide and disable the {F8 03} battle\ninfo screen against trainers.
+
+@@ 04785FD
+Share EXP. Points with all\nPokémon in your party.
+
+@@ 0478632
+Skip move and Pokémon animations.
+
+@@ 0478654
+Big followers
+
+@@ 0478662
+Follower
+
+@@ 047866B
+Heal automatically on approaching\nNurse Joy without dialogue.
+
+@@ 04786BA
+Metric
+
+@@ 04786C8
+Keep the map music\nwhile cycling.
+
+@@ 04786EA
+Display measurements in\nmeters and kilograms.
+
+@@ 0478718
+Play cycling music while\nriding a bicycle.
+
+@@ 0478743
+Imperial
+
+@@ 047874C
+Talk to trainers to battle them.\nStory battles stay mandatory.
+
+@@ 047878B
+Trainers challenge you on sight.\nUse their original sight ranges.
+
+@@ 04787CD
+Keep your Pokémon in battle after\ndefeating an opposing Pokémon.
+
+@@ 047881B
+Hide type effectiveness icons\nin battle.
+
+@@ 0478844
+Faster Joy
+
+@@ 047884F
+Keep the map music\nwhile surfing.
+
+@@ 0478871
+Orange
+
+@@ 0478878
+Hide followers larger than 32x32.
+
+@@ 04788A0
+Allow active Pokémon to evolve\nat the end of a turn in battle.
+
+@@ 04788DF
+Use the usual battle pacing.
+
+@@ 0478903
+Hide the capture chance on\nthe Poké Ball prompt.
+
+@@ 047896A
+Fast battles
+
+@@ 0478977
+Choose how quickly dialogue appears.\nFaster displays text instantly.
+
+@@ 04789BC
+Skip the opening slide animation\nat the start of battles.
+
+@@ 04789F6
 Pokémon overworld glowing parts\nstay lit in darkness.
 
-@@ 0505AED
-Partner Eevee
+@@ 0478A2C
+Use the normal Pokémon Center\ndialogue and healing animation.
+
+@@ 0478A70
+Use {F8 02}/{F8 03} as directional buttons\non supported screens.
+
+@@ 0478AC2
+Play separate left and right\naudio channels.
+
+@@ 0478E55
+Linking Cord / Trade
+
+@@ 047C1C8
+Draws electr. To up Sp. Atk.
+
+@@ 047F913
+Don’t you dare patronize me\nagain!\pI’ve trained hard.\nWill you battle me seriously?
+
+@@ 047F967
+I found a Moon Stone at last!\pMy Pokémon evolved, just like I\nsaid. Want to battle?
+
+@@ 047F9BB
+You sank my sailor’s pride!\nI’ve been patching it up since.\pWill you face me again?
+
+@@ 047FA0F
+What! You snuck up on me again!\pFine. I found stronger Pokémon.\nWill you test them?
+
+@@ 047FA63
+Ah, a familiar face…\pMy Pokémon friends remember you.\nWill you battle us once more?
+
+@@ 047FAB7
+How’s your chemistry grade now?\pMine’s perfect. So is my strategy.\nWant to test it?
+
+@@ 047FB0B
+Remember the Pokémon I had just\ncaught? I trained them since!\pWant to battle again?
+
+@@ 047FB5F
+Whoa! You startled me!\pYou’re no kid lost in the dark\nanymore, huh? Care to battle?
+
+@@ 0488896
+Draws water to up Sp. Atk.
+
+@@ 048F61D
+Ups Speed in hail or snow.
+
+@@ 04915FF
+Ups defense on entry once.
+
+@@ 04921BD
+I’m hungry and mean today!\pAnd you’re the only punching bag\nthat hits back. Up for a fight?
 

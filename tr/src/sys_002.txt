@@ -1,258 +1,258 @@
-@@ 047EDE0
+@@ 041C3C8
 This is going to be a fantastic\nPokédex.\lThat’s the feeling I’m getting.
 
-@@ 047EE29
+@@ 041C411
 You’ve collected this many…\nYour talent is remarkable!
 
-@@ 047EE60
+@@ 041C448
 Have you visited the Safari Zone?\pI hear there are some Pokémon that\ncan only be caught there.
 
-@@ 047EEBF
+@@ 041C4A7
 You’ve finally reached\nthe 100-kind mark.\pThis is an impressive Pokédex!
 
-@@ 047EF08
+@@ 041C4F0
 There might be Pokémon that can be\nfound using rock smash.
 
-@@ 047EF43
+@@ 041C52B
 You should get some more Pokémon\nby trading with others.
 
-@@ 047EF7C
+@@ 041C564
 I’ve heard of Pokémon that evolve\nwhen they come to fully love their\ltrainers.
 
-@@ 047EFCB
+@@ 041C5B3
 I had no idea that there were so\nmany Pokémon species in the Hoenn\lregion.
 
-@@ 047F016
+@@ 041C5FE
 On occasion, some Pokémon appear\nin large numbers like outbreaks.\pDon’t miss opportunities like\nthose.
 
-@@ 047F07D
+@@ 041C665
 One can get a very good idea about\nthe Pokémon of the Hoenn region\lby looking through your Pokédex.
 
-@@ 047F0E1
+@@ 041C6C9
 I would say you already qualify as\na Pokémon professor, and a good\lone, too!
 
-@@ 047F12E
+@@ 041C716
 With a Pokédex this complete,\nyou’re a real professional at this!
 
-@@ 047F170
+@@ 041C758
 You’re very close to completing\nthis Pokédex.\lI can feel it in my bones!
 
-@@ 047F1B9
+@@ 041C7A1
 Congratulations!\nYour Pokédex is complete!
 
-@@ 047F1E4
+@@ 041C7CC
 Hmhm…\nOn a nationwide basis…\pYou’ve seen {FD 02} Pokémon,\nand you’ve caught {FD 03} Pokémon…
 
-@@ 047F237
+@@ 041C81F
 Oak: Good to see you!\nHow is your Pokédex coming along?\pHere, let me take a look.
 
-@@ 0480532
+@@ 041DB1A
 Dad: Hi, {FD 01}!\pI just received a very rare berry.\nI’d like you to have it.
 
-@@ 048057B
+@@ 041DB63
 If you see berries growing in loamy\nsoil, feel free to take them.\pBut make sure you plant a berry in the\nsame spot. That’s common courtesy.\pHere, I’ll share this with you.
 
-@@ 0480627
+@@ 041DC0F
 The way you look, you must be a\ntrainer, no?\pTrainers often make Pokémon hold\nberries.\pIt’s up to you whether to grow berries\nor use them.
 
-@@ 04806B2
+@@ 041DC9A
 I watered the plants every day.\nThey grew lots of flowers.\pAnd they gave me lots of berries, too.\pHere you go!\nYou can have it!
 
-@@ 0480732
+@@ 041DD1A
 I’m going to try really hard and make\nberries in different colors.\pI hope you try hard, too!
 
-@@ 048078F
+@@ 041DD77
 I wonder what color berries I’ll look\nfor today?
 
-@@ 04807C0
+@@ 041DDA8
 I love using the berry crush machine,\nso I’m collecting berries.\pI’ll share one with you, if you’d like.
 
-@@ 0480829
+@@ 041DE11
 You should try the berry crush\nmachine with your friends.
 
-@@ 0480863
+@@ 041DE4B
 Which berry should be planted?\nShould you use or hoard berries?\pIt’s fun to think about.
 
-@@ 04808BC
+@@ 041DEA4
 Berries grow by soaking up sunlight.\pWe help the berries grow by watering\nthem regularly.\pIt’s an expression of love, isn’t it?
 
-@@ 048093C
+@@ 041DF24
 Yes, yes.\nYou understand what I mean.\pYou should take this.
 
-@@ 0480978
+@@ 041DF60
 Oh… But it is important to make your\nown impressions, I guess…\pYou can have this.
 
-@@ 04809CA
+@@ 041DFB2
 I think that berry is rare.\nI hope you raise it with loving care.
 
-@@ 0480A0C
+@@ 041DFF4
 I’ll get more berries from\nthe berry master.
 
-@@ 0480A39
+@@ 041E021
 When it gets right down to it…\pThe same way suits suit me perfectly,\na crisp breeze suits the sea.\pAnd you, a berry suits you to a “t”…\pWhy should that be so?
 
-@@ 0480AD8
+@@ 041E0C0
 When it gets right down to it…\pIt’s because you’re a trainer!
 
-@@ 0480B7B
+@@ 041E163
 You may call me the berry master.\pI dream of filling the world with\nbeautiful flowers, so I raise berries\land hand them out to everyone.\pYou’re deserving of one!
 
-@@ 0480C1D
+@@ 041E205
 Why be stingy?\nTake another!
 
-@@ 0480C3A
+@@ 041E222
 Be sure to visit the pretty petal\nflower shop near Rustboro.\pLet flowers fill the world!
 
-@@ 0480C93
+@@ 041E27B
 I’m done for today.\nCome again another day.\pLet flowers fill the world!
 
-@@ 0480CDB
+@@ 041E2C3
 The way my husband grows berries,\noh, he’s the best in the world.\pHe makes me proud, that he does.\pIncidentally, child, have you heard\na good saying lately?
 
-@@ 0480D78
+@@ 041E360
 Ah! What a remarkable saying!\nInspirational, it is!\pI want you to have this.
 
-@@ 0480DC5
+@@ 041E3AD
 Oh! A good saying it is.\nYou’re quite remarkable.\pI want you to have this.
 
-@@ 0480E10
+@@ 041E3F8
 Our four grandchildren should become\nmore accomplished than my husband.\pJoy never goes out of my life!
 
-@@ 0480E7B
+@@ 041E463
 Hello!\pThis is the pretty petal flower shop.\nSpreading flowers all over the world!
 
-@@ 0480ECE
+@@ 041E4B6
 {FD 01}{FD 05}, would you like to learn about\nberries?
 
-@@ 0480EFB
+@@ 041E4E3
 Your name is?\p{FD 01}{FD 05}.\nThat’s a nice name.\p{FD 01}{FD 05}, would you like to learn about\nberries?
 
-@@ 0480F50
+@@ 041E538
 Berries grow on trees that thrive\nonly in soft, loamy soil.\pIf you take some berries, be sure to\nplant one in the loamy soil again.\pA planted berry will soon sprout,\ngrow into a plant, flower beautifully,\lthen grow berries again.\pI want to see the whole wide world\nfilled with beautiful flowers.\lThat’s my dream.\pPlease help me, {FD 01}{FD 05}. Plant berries\nand bring more flowers into the world.
 
-@@ 04810D4
+@@ 041E6BC
 Flowers bring so much happiness to\npeople, don’t they?
 
-@@ 048110B
+@@ 041E6F3
 Hello!\pThe more attention you give to flowers,\nthe more beautifully they bloom.\pYou’ll like tending flowers. I’m sure\nof it. You can have this.
 
-@@ 048119B
+@@ 041E783
 While berry plants are growing,\nwater them with the Wailmer pail.\pOh, another thing.\pIf you don’t pick berries for a while,\nthey’ll drop off onto the ground.\lBut they’ll sprout again.\pIsn’t that awesome?\nIt’s like they have the will to live.
 
-@@ 048128D
+@@ 041E875
 I’m trying to be like my big sisters.\nI’m growing flowers, too!\pHere you go!\nIt’s for you!
 
-@@ 04812E8
+@@ 041E8D0
 You can plant a berry and grow it big,\nor you can make a Pokémon hold it.\pBut now they have a machine that mixes\nup different berries and makes candies\lfor Pokémon.\pI want some candy, too.
 
-@@ 04813A5
+@@ 041E98D
 Hi, what’s your name?\p… … …  … … …  … … …\nOkay. That’s nice!\pMy name is Kiri.\pMy mommy and daddy named me that so\nI would grow healthy and warmhearted.\lThat’s what they wished.\pYou can have one of these.
 
-@@ 0481471
+@@ 041EA59
 Kiri will give you this berry, too!\nI really like it lots!
 
-@@ 04814AC
+@@ 041EA94
 I wonder what kind of wish is included\nin your name.
 
-@@ 04814E1
+@@ 041EAC9
 Spring, summer, autumn, and winter.\pIf you’re born in springtime, do you like\nthe spring, and if you’re born in the\lsummer, do you like the summer?
 
-@@ 0481575
+@@ 041EB5D
 Then Kiri was born in the autumn,\nso I love the autumn!\pWhich season do you like?
 
-@@ 04815C7
+@@ 041EBAF
 Oh…\nIt doesn’t matter…\pThere’s so much that I want to know…
 
-@@ 049F99F
+@@ 043CF87
 Heh! My Pokémon totally rules!\nIt’s cooler than any Pokémon!\pI was lipping off with a swagger in\nmy step like that when the chairman\lchewed me out.\pThat took the swagger out of my step.\pIf you’d like, I’ll teach the move\nswagger to a Pokémon of yours.
 
-@@ 049FA9B
+@@ 043D083
 What, no? Can’t you get into\nthe spirit of things?
 
-@@ 049FACE
+@@ 043D0B6
 All right, which Pokémon wants to\nlearn how to swagger?
 
-@@ 049FB06
+@@ 043D0EE
 I’ll just praise my Pokémon from now\non without the swagger.
 
-@@ 049FB43
+@@ 043D12B
 Did you know that you can go from\nhere a long way in that direction\lwithout changing direction?\pI might even be able to roll\nthat way.\pDo you think your Pokémon will\nwant to roll, too?\pI can teach one the move rollout\nif you’d like.
 
-@@ 049FC2C
+@@ 043D214
 You don’t need to be shy about it.\nLet’s roll!
 
-@@ 049FC5B
+@@ 043D243
 Ehehe, sure thing! It’d be great if\nthe Pokémon looked like me.
 
-@@ 049FC9B
+@@ 043D283
 Rolling around in the grass makes me\nhappy. Come on, let’s roll!
 
-@@ 049FCDC
+@@ 043D2C4
 There’s a move that gets stronger\nwhen you keep using it in a row.\pIt’s a bug-type move, and it is\nwickedly cool.\pIt’s called fury cutter.\nWant me to teach it to a Pokémon?
 
-@@ 049FD89
+@@ 043D371
 We’re not on the same wavelength.
 
-@@ 049FDAB
+@@ 043D393
 Yay!\nShow me which Pokémon I should teach.
 
-@@ 049FDD6
+@@ 043D3BE
 I get a thrill watching to see if\nthe move keeps hitting in succession!
 
-@@ 049FE1E
+@@ 043D406
 Ah, young one!\pI am also a young one, but I mimic\nthe styles and speech of the elderly\lfolks of this town.\pWhat do you say, young one?\nWould you agree to it if I were to\loffer to teach the move mimic?
 
-@@ 049FEE7
+@@ 043D4CF
 Oh, boo! I wanted to teach mimic\nto your Pokémon!
 
-@@ 049FF19
+@@ 043D501
 Fwofwo! And so I shall!\nLet me see the Pokémon\lyou wish me to teach.
 
-@@ 049FF5E
+@@ 043D546
 Mimic is a move of great depth.\pCould you execute it to perfection\nas well as me…?
 
-@@ 049FFB1
+@@ 043D599
 I want all sorts of things!\nBut I used up my allowance…\pWouldn’t it be nice if there were\na spell that made money appear when\lyou waggle a finger?\pIf you want, I can teach your Pokémon\nthe move metronome.\pMoney won’t appear, but your Pokémon\nwill waggle a finger. Yes?
 
-@@ 04A00BE
+@@ 043D6A6
 Okay. I’ll be here if you change\nyour mind.
 
-@@ 04A00EA
+@@ 043D6D2
 Okay! I’ll teach it!\nWhich Pokémon should I teach?
 
-@@ 04A011D
+@@ 043D705
 When a Pokémon waggles its finger\nlike a metronome, all sorts of nice\lthings happen.\pWouldn’t it be nice if we could\nuse it, too?
 
-@@ 04A019F
+@@ 043D787
 Humph! My wife relies on hidden\npower to stay awake.\pShe should just take a nap like I do,\nand sleep talk.\pI can teach your Pokémon how to\nsleep talk instead. Interested?
 
-@@ 04A024A
+@@ 043D832
 Oh, fine, fine. You want to stay awake\nwith hidden power, too…
 
-@@ 04A0289
+@@ 043D871
 Ah, an appreciative child!\nWhich Pokémon should I teach?
 
-@@ 04A02C2
+@@ 043D8AA
 I’ve never once gotten my wife’s\ncoin trick right.\pI would be happy if I got it right\neven as I sleep talk…
 
-@@ 04A032E
+@@ 043D916
 When I see the wide world from up\nhere on the roof…\pI think about how nice it would be\nif there were more than just one me\lso I could enjoy all sorts of lives.\pOf course it’s not possible.\nGiggle…\pI know! Would you be interested in\nhaving a Pokémon learn substitute?
 
-@@ 04A0439
+@@ 043DA21
 Oh, no?\pA Pokémon can make a copy of\nitself using it, you know.
 
-@@ 04A0479
+@@ 043DA61
 Giggle…\nWhich Pokémon do you want me to\lteach substitute?
 
-@@ 04A04B3
+@@ 043DA9B
 We human beings should enjoy our\nown lives to the utmost!\pI hope you’ll get that way, too!
 
-@@ 04A050E
+@@ 043DAF6
 I can’t do this anymore!\pIt’s utterly hopeless!\pI’m a fighting-type trainer,\nso I can’t win at the Mossdeep gym\lno matter how hard I try!\pArgh! Punch! Punch! Punch!\nPunch! Punch! Punch!\pWhat, don’t look at me that way!\nI’m only hitting the ground!\pOr do you want me to teach your\nPokémon dynamicpunch?
 
-@@ 04A063C
+@@ 043DC24
 Darn! You’re even making fun of me?\nPunch! Punch! Punch!
 
-@@ 04A0675
+@@ 043DC5D
 What? You do? You’re a good person!\nWhich Pokémon should I teach?
 

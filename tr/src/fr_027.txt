@@ -1,0 +1,30 @@
+@@ 1244EEC
+There is a member who can no\nlonger remain available.\p
+
+@@ 1244F24
+The other trainer(s) is/are not\nready yet.\p
+
+@@ 1244F50
+You can’t transmit with a trainer\nwho is too far away.\p
+
+@@ 1244F88
+The other trainer doesn’t appear\nto be available now…\p
+
+@@ 1244FC0
+5-Player\nmode
+
+@@ 1244FD0
+4-Player\nmode
+
+@@ 1244FE0
+3-Player\nmode
+
+@@ 1244FF0
+2-Player\nmode
+
+@@ 1245000
+3 players\nneeded.
+
+@@ 1245014
+2 players\nneeded.
+

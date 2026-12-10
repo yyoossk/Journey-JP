@@ -1,897 +1,381 @@
-@@ 0E1BF54
-{FD 02} seems unhappy somehow…
-
-@@ 0E1BF70
-{FD 02} is nervous.
-
-@@ 0E1BF80
-{FD 02} is trying very hard to\nkeep up with you…
-
-@@ 0E1BFAC
-{FD 02} seems to be about to\nfall over!
-
-@@ 0E1BFD0
-{FD 02} is going to fall down!\n
-
-@@ 0E1BFEC
-{FD 02} is not happy.
-
-@@ 0E1C000
-{FD 02} seems a little tired.
-
-@@ 0E1C01C
-{FD 02} is stepping on your\nfeet!
-
-@@ 0E1C03C
-{FD 02} is dizzy.
-
-@@ 0E1C04C
-{FD 02} looked off into the\ndistance and barked!
-
-@@ 0E1C078
-{FD 02} is on the lookout!
-
-@@ 0E1C090
-{FD 02} is staring intently into\nthe distance.
-
-@@ 0E1C0BC
-{FD 02} is very eager.
-
-@@ 0E1C0D0
-{FD 02} danced a wonderful\ndance!
-
-@@ 0E1C0F0
-{FD 02} let out a battle cry.
-
-@@ 0E1C10C
-{FD 02} is gazing around\nrestlessly.
-
-@@ 0E1C12C
-{FD 02} is looking this way and\nsmiling.
-
-@@ 0E1C150
-Your Pokémon is looking around\nrestlessly.
-
-@@ 0E1C17C
-Your Pokémon yawned loudly!
-
-@@ 0E1C198
-{FD 02} is wandering around.
-
-@@ 0E1C1B0
-{FD 02} is staring patiently at\nnothing at all.
-
-@@ 0E1C1DC
-{FD 02} is standing guard.
-
-@@ 0E1C1F4
-{FD 02} is steadily poking at\nthe ground.
-
-@@ 0E1C21C
-{FD 02} is very composed and\nsure of itself!
-
-@@ 0E1C244
-Your Pokémon seems happy about the\ngreat weather.
-
-@@ 0E1C278
-{FD 02} happily cuddled up to\nyou!
-
-@@ 0E1C298
-{FD 02} faced this way and\ngrinned.
-
-@@ 0E1C2B8
-{FD 02} seems very happy to see\nyou!
-
-@@ 0E1C2D8
-Your Pokémon is smelling the scent\nof flowers.
-
-@@ 0E1C308
-{FD 02} gives you a happy look\nand a smile.
-
-@@ 0E1C330
-{FD 02} gave you a sunny look!
-
-@@ 0E1C34C
-{FD 02} is somehow forcing\nitself to keep going.
-
-@@ 0E1C378
-{FD 02} looks very interested.
-
-@@ 0E1C394
-{FD 02} is wandering around and\nlistening to the different sounds.
-
-@@ 0E1C3D4
-{FD 02} is very eager!
-
-@@ 0E1C3E8
-{FD 02} nodded slowly.
-
-@@ 0E1C3FC
-{FD 02} is so happy that it\ncan’t stand still!
-
-@@ 0E1C428
-{FD 02} seems to be very happy!
-
-@@ 0E1C444
-{FD 02} is full of life!
-
-@@ 0E1C458
-{FD 02} is happily cuddling up\nto you!
-
-@@ 0E1C47C
-{FD 02} is doing its best to\nkeep up with you.
-
-@@ 0E1C4A8
-{FD 02} looks like it wants to\nlead!
-
-@@ 0E1C4C8
-Your Pokémon stretched out its body\nand is relaxing.
-
-@@ 0E1C500
-{FD 02} is poking at your belly.
-
-@@ 0E1C51C
-Your Pokémon has caught the scent of\nsmoke.
-
-@@ 0E1C548
-{FD 02} is still feeling great!
-
-@@ 0E1C564
-{FD 02} is jumping for joy!
-
-@@ 0E1C57C
-{FD 02} is smelling the scents\nof the surrounding air.
-
-@@ 0E1C5B0
-{FD 02} put in extra effort.
-
-@@ 0E1C5C8
-{FD 02} looks very happy.
-
-@@ 0E1C5E0
-{FD 02} is glowing with health.
-
-@@ 0E1C5FC
-{FD 02} seems to be feeling\ngreat about walking with you!
-
-@@ 0E1C634
-{FD 02} is composed.
-
-@@ 0E1C644
-{FD 02} is coming along happily.
-
-@@ 0E1C660
-{FD 02} is happy but shy.
-
-@@ 0E1C678
-{FD 02} began poking you in the\nstomach.
-
-@@ 0E1C69C
-{FD 02} is disturbed by the\nabnormal weather!
-
-@@ 0E1C6E0
-{FD 02}’s burn looks painful!
-
-@@ 0E1C70C
-{FD 02} seems to relax as it\nhears the sound of rustling leaves…
-
-@@ 0E1C748
-{FD 02} is staring at its\nreflection in the water.
-
-@@ 0E1C778
+@@ 0717FA8
 {FD 02} seems to be happy about\nthe rain!
 
-@@ 0E1C7A0
+@@ 0717FD0
 {FD 02} is listening to the\nsound of the waterfall.
 
-@@ 0E1C7E0
+@@ 0718010
+{FD 02} is looking at the\nsurging sea.
+
+@@ 0718034
+Your Pokémon is staring intently at\nthe sea!
+
+@@ 0718064
+{FD 02} is staring at the sea.
+
+@@ 0718080
 {FD 02} seems very cold.
 
-@@ 0E1C834
+@@ 07180D4
+{FD 02} seems somehow sad…
+
+@@ 07180EC
+{FD 02} is trembling with fear.
+
+@@ 0718108
 {FD 02} is growling softly.
 
-@@ 0E1C84C
+@@ 0718120
 Your Pokémon has a flower petal on\nits face!
 
-@@ 0E1C898
+@@ 0718160
+Your Pokémon seems surprised to\ntouch ice.
+
+@@ 071818C
+Your Pokémon almost slipped and fell\nover!
+
+@@ 07181B8
+A cold wind suddenly blew by!
+
+@@ 07181E4
+{FD 02} is cautious about the\nconfined area!
+
+@@ 071820C
+{FD 02} is feeling nervous and a\ntouch claustrophobic.
+
+@@ 0718240
 Your Pokémon is happily looking at\nyour footprints!
 
-@@ 0E1C8CC
+@@ 0718274
 {FD 02} is playing around,\nplucking bits of grass.
 
-@@ 0E1C8FC
+@@ 07182A4
 Your Pokémon is blowing sand in the\nair!
 
-@@ 0E1C928
+@@ 07182D0
 Waah! Your Pokémon suddenly splashed\nwater!
 
-@@ 0E1C970
+@@ 0718308
+{FD 02} is listening to the\nsound of the machines.
+
+@@ 0718348
+{FD 02} doesn’t want to get off\nthe boat yet!
+
+@@ 0718374
+{FD 02} is dancing along with\nthe rolling of the ship.
+
+@@ 07183A8
+{FD 02} is swaying with the\nboat!
+
+@@ 07183C8
+{FD 02} seems to want to touch\nthe machines!
+
+@@ 07183F0
 {FD 02} seems very interested in\nthe bicycles.
 
-@@ 0E1C9C8
+@@ 0718448
+{FD 02} is staring intently at\nthe shelves.
+
+@@ 0718470
+Your Pokémon is surveying the\nshelves restlessly.
+
+@@ 07184A4
 Sniff sniff, something smells good!
 
-@@ 0E1C9EC
+@@ 07184C8
 Your Pokémon is staring intently at\nthe mountain peak.
 
-@@ 0E1CA24
+@@ 0718500
 {FD 02} is staring straight at\nthe Pokémon League.
 
-@@ 0EEA91C
-{FD 02} survived the poisoning.\nThe poison faded away!\p
+@@ 0718544
+{FD 02} is vigorously breathing\nfire!
 
-@@ 0EF00C4
-Wallace
+@@ 0718568
+{FD 02} spat fire!
 
-@@ 0EF0174
-Samplecode
+@@ 0718578
+{FD 02} is vigorously producing\nfire!
 
-@@ 0EF0194
-{FD 01} scurried back home, to regroup\nand reconsider the battle strategy…\p
+@@ 071859C
+{FD 02} emitted fire and shouted.
 
-@@ 0EF01DC
-{FD 01} scurried to a Pokémon Center,\nto regroup and reconsider the battle\nstrategy…\p
+@@ 07185C8
+{FD 02} danced beautifully.
 
-@@ 0EF0318
-1 minute +
+@@ 07185E0
+{FD 02} danced happily.
 
-@@ 0EF0424
-When in danger
-
-@@ 0EF0434
-Underpowered
-
-@@ 0EF0444
-Pokémon moves
-
-@@ 0EF0454
-Pokémon nature
-
-@@ 0EF0464
-Battle basics
-
-@@ 0EF0474
-Battle trainers
-
-@@ 0EF04E0
-Exchange service
-
-@@ 0EF04F4
-Ranking hall
-
-@@ 0EF0504
-Battle Pyramid
-
-@@ 0EF0514
-Battle Pike
-
-@@ 0EF0520
-Battle Factory
-
-@@ 0EF0530
-Battle Arena
-
-@@ 0EF0540
-Battle Palace
-
-@@ 0EF0550
-Battle Dome
-
-@@ 0F00E2C
-Oh! A bite!
-
-@@ 0F2F7DC
-There is no battle record.
-
-@@ 0F2FBAC
-Select one of three paths to battle!\nYour luck will be tested.
-
-@@ 0F2FBF8
-Aim for victory using rental Pokémon!\nYour knowledge will be tested.
-
-@@ 0F2FC50
-Win battles with teamed-up Pokémon!\nYour guts will be tested.
-
-@@ 0F2FCA0
-Watch your Pokémon battle!\nYour spirit will be tested.
-
-@@ 0F2FCE8
-Keep winning at the tournament!\nYour tactics will be tested.
-
-@@ 0F2FD34
-KO opponents and aim for the top!\nYour ability will be tested.
-
-@@ 0F3028C
-Battle Pike - luck symbol
-
-@@ 0F302A8
-Battle Factory - knowledge symbol
-
-@@ 0F302CC
-Battle Arena - guts symbol
-
-@@ 0F302E8
-Battle Palace - spirits symbol
-
-@@ 0F30308
-Battle Dome - tactics symbol
-
-@@ 0F30328
-Battle Tower - ability symbol
-
-@@ 0F30348
-Your collected symbols.
-
-@@ 0F30360
-Your current battle points.
-
-@@ 0F3037C
-Put away the frontier pass.
-
-@@ 0F30398
-View recorded battle.
-
-@@ 0F303B0
-Check trainer card.
-
-@@ 0F303C4
-Check Battle Frontier map.
-
-@@ 0F4ECD4
-Win streak: {FD 02}
-
-@@ 0F4ECE4
-Kos in a row: {FD 02}
-
-@@ 0F4ECF8
-Times: {FD 02}
-
-@@ 0F4ED04
-Floors cleared: {FD 02}
-
-@@ 0F4EDE8
-Open Lv.
-
-@@ 0F4EDFC
-Prev.
-
-@@ 0F4EE0B
- {FD 01}’s single battle tourney results
-
-@@ 0F4EE2F
- {FD 01}’s double battle tourney results
-
-@@ 0F4EE68
-Championships: {FD 02}
-
-@@ 0F4EE84
-{FD 01}’s single battle hall results
-
-@@ 0F4EEA4
-{FD 01}’s double battle hall results
-
-@@ 0F4EEE0
-Rooms cleared: {FD 02}
-
-@@ 0F4EEF4
-Times cleared:{FC 11 05}{FD 02}
-
-@@ 0F4EF54
-{FD 01}’s set KO tourney results
-
-@@ 0F4EF70
-{FD 01}’s battle quest results
-
-@@ 0F4EFC0
- are inelegible
-
-@@ 0F4EFEF
-  and {FD 03} of the Pokémon species\nyou caught are inelegible
-
-@@ 0F4EFF0
- and {FD 03} of the Pokémon species\nyou caught are inelegible
-
-@@ 0F4F090
-Win streak: {FD 03}
-
-@@ 0F57D34
-Floors cleared: {FD 03}
-
-@@ 0F57D48
-Rooms cleared: {FD 03}
-
-@@ 0F57D5C
-Kos in a row: {FD 03}
-
-@@ 0F57D70
-Clear streak: {FD 03}
-
-@@ 0F57DA4
-{FD 02} multi
-
-@@ 0F605EC
+@@ 08D4B4C
 Booted up an HM.
 
-@@ 0F60600
+@@ 08D4B60
 Booted up a TM.
 
-@@ 0F60644
-But the effects of a lure\nlingered from earlier.{FC 09}
-
-@@ 0F60678
-The EXP. share has been turned off.{FC 09}
-
-@@ 0F606A0
-The EXP. share has been turned on.{FC 09}
-
-@@ 0F6086C
-Dad’s advice…\n{FD 01}, there’s a time and place for\leverything!{FC 09}
-
-@@ 0F608D4
+@@ 08D4B70
 It contained\n{FD 02}.\pTeach {FD 02}\nto a Pokémon?
 
-@@ 0F60988
+@@ 08D4C78
 Cannot throw a ball!\nThere are two Pokémon out there!\p
 
-@@ 0F609C0
+@@ 08D4CB0
 Cannot throw a ball!\nThere’s no Pokémon in sight!\p
 
-@@ 0F609F4
+@@ 08D4CE4
 Poké balls cannot be used\nright now!\p
 
-@@ 0F656C0
+@@ 08D7970
 Seen
 
-@@ 0F81EA8
+@@ 0946EF0
+The internal battery has run dry.\nThe game can be played.\pHowever, clock-based events will\nno longer occur.
+
+@@ 0946FC8
 Mystery events can’t be used while\nthe wireless adapter is attached.
 
-@@ 0F82008
+@@ 0947010
 The save file has been erased\ndue to corruption or damage.
 
-@@ 0F821D0
+@@ 09472FC
 Pyramid floor 7
 
-@@ 0F821E0
+@@ 094730C
 Pyramid floor 6
 
-@@ 0F821F0
+@@ 094731C
 Pyramid floor 5
 
-@@ 0F82200
+@@ 094732C
 Pyramid floor 4
 
-@@ 0F82210
+@@ 094733C
 Pyramid floor 3
 
-@@ 0F82220
+@@ 094734C
 Pyramid floor 2
 
-@@ 0F82230
+@@ 094735C
 Pyramid floor 1
 
-@@ 0FB8334
-Teach which {FD 04} to\n{FD 02}?
+@@ 097F9E8
+This move can’t be used.\nIts effect is in development.
 
-@@ 0FB8488
-The in-game clock adjustment system\nis now useable.
-
-@@ 0FB8618
-Teach {FD 03}?\nThis will consume one {FD 04}.
-
-@@ 0FB8668
-Stop trying to learn new\nmoves for {FD 02}?
-
-@@ 0FB86D0
-Loading error.\nEnding session.
-
-@@ 0FB86F0
-Link standby…\n… … B button: Cancel
-
-@@ 0FB8714
-Press the A button to load event.\n… … B button: Cancel
-
-@@ 0FB874C
-Loading event…
-
-@@ 0FB875C
-Don’t remove the Game link cable.\nDon’t turn off the power.
-
-@@ 0FDA3E0
-Toss item
-
-@@ 0FDA428
-Threw away {FD 03}\n{FD 02}.
-
-@@ 0FDA43C
-Withdrew {FD 03}\n{FD 02}.
-
-@@ 0FDA470
-Is it okay to\nthrow away {FD 03}\n{FD 02}?
-
-@@ 0FDA498
+@@ 09BB43C
 That’s much too\nimportant to toss\nout!
 
-@@ 0FDA4C0
-Move the\n{FD 02}\nwhere?
+@@ 09BB464
+Withdrew {FD 03}\n{FD 02}.
 
-@@ 0FDA4D4
+@@ 09BB498
 Withdraw how many\n{FD 02}?
 
-@@ 0FDA4EC
-Toss out how many\n{FD 02}?
+@@ 09BB4B8
+Toss item
 
-@@ 0FE9258
-Throw away this\n{FD 02}?
-
-@@ 0FE926C
+@@ 09BBBEC
 The {FD 02}\nwas thrown away.
 
-@@ 0FE9284
+@@ 09BBE40
 {FD 02} ate the\n{FD 03}.{FC 09}
 
-@@ 0FE9298
+@@ 09BBE54
 {FD 02} happily ate the\n{FD 03}.{FC 09}
 
-@@ 0FE92B4
+@@ 09BBE70
 {FD 02} disdainfully ate the\n{FD 03}.{FC 09}
 
-@@ 0FE9494
-????? Pokémon
-
-@@ 0FED130
+@@ 09BC7E0
 Search completed.
 
-@@ 0FED144
+@@ 09BC7F4
 No matching Pokémon were found.
 
-@@ 0FED1D4
+@@ 09BCAF8
 Searching…\nPlease wait.
 
-@@ 0FED378
-Size compared to 
-
-@@ 0FED428
+@@ 09BCC3C
 Search for Pokémon based on\nselected parameters.
 
-@@ 0FED4DC
-Cry of
+@@ 09BCD2C
+Execute search/switch.
 
-@@ 0FEDE70
-{F8 0A} Evening
-
-@@ 0FF39E0
-Select the Pokédex mode.
-
-@@ 0FF39FC
-Select the Pokédex listing mode.
-
-@@ 0FF3A20
+@@ 09BCD44
 List by type.\nOwned Pokémon only.
 
-@@ 0FF3A44
+@@ 09BCD68
 List by body color.\nSpotted Pokémon only.
 
-@@ 0FF3A70
+@@ 09BCD94
 List by the first letter in the name.\nSpotted Pokémon only.
 
-@@ 0FF3AAC
-Don’t specify.
+@@ 09BCDD0
+Select the Pokédex listing mode.
 
-@@ 0FF3AC0
+@@ 09BCDF4
+Select the Pokédex mode.
+
+@@ 09BCE10
 Return to the Pokédex.
 
-@@ 0FF3AD8
+@@ 09BCE28
 Switch Pokédex listings.
 
-@@ 104B208
-Marco
+@@ 09BE9F8
+{F8 0A} Evening
 
-@@ 104B310
-In party
+@@ 09BFF88
+{F8 0A}Evos  {F8 00}Check  {F8 04}Forms
 
-@@ 104EBE0
-Elite Four
+@@ 09C0034
+{FD 02} mega evolves with {FD 03}
 
-@@ 1050EEC
-love for Pokémon.
+@@ 09C004C
+{FD 02} evolves from {FD 03}
 
-@@ 1050F00
-Ribbon that shows
+@@ 09C08C8
+{FD 02} has no alternate forms.
 
-@@ 1050F14
-for a loved Pokémon.
+@@ 09C08E4
+{FD 02} has no evolution.
 
-@@ 1050F2C
-A commemorative ribbon
+@@ 09C0A24
+Monster
 
-@@ 1050F44
-Full of energy ribbon
+@@ 09C0A5C
+Humane
 
-@@ 1050F5C
-Lots of friends ribbon
+@@ 09C0A70
+Mineral
 
-@@ 1050F74
-Hard worker ribbon
+@@ 09C0A78
+Amorphous
 
-@@ 1050F88
-Special holiday ribbon
+@@ 0A363EC
+In this form, it draws on the power\nof stone. Its body is rock-solid,\nprotecting it from all manner of\nattacks.
 
-@@ 1050FA0
-Evergreen ribbon
+@@ 0A3645C
+This form is the most aggressive,\nbombarding enemies with the intensity\nof flames blazing within a hearth.
 
-@@ 1050FB4
-Spring holidays ribbon
+@@ 0A364C8
+This form excels in both attack\nand defense. It ceaselessly unleashes\nmoves like a spring gushes water.
 
-@@ 1050FCC
-Winter holidays ribbon
+@@ 0A36530
+This Pokémon’s type changes based on\nwhich mask it’s wearing. It confounds\nits enemies with nimble movements\nand kicks.
 
-@@ 1050FE8
-Summer holidays ribbon
+@@ 0A365A8
+Out of control after its own\npoison penetrated its brain, it tears\nacross the land in a rampage,\ncontaminating the earth with toxic sweat.
 
-@@ 1051000
-Pokémon Center ny
+@@ 0A36634
+The moment it evolved, it took on a\ncomplex flavor. This is because of\nthe way its cells spontaneously\nshifted during evolution.
 
-@@ 1051014
-Pokémon Center nagoya
+@@ 0A366B8
+The moment it evolved, it took on a\nbitter flavor. This is because of\nthe way its cells spontaneously\nshifted during evolution.
 
-@@ 105102C
-Pokémon Center osaka
+@@ 0A36738
+The moment it evolved, it took on a\nmixed flavor. This is because of the\nway its cells spontaneously shifted\nduring evolution.
 
-@@ 1051044
-Pokémon Center tokyo
+@@ 0A367B8
+The moment it evolved, it took on a\nsalty flavor. This is because of the\nway its cells spontaneously shifted\nduring evolution.
 
-@@ 105105C
-Legend-making
+@@ 0A36838
+The moment it evolved, it took on a\nsour flavor. This is because of the\nway its cells spontaneously shifted\nduring evolution.
 
-@@ 105106C
-Final Tower clear
+@@ 0A368B8
+The moment it evolved, it took on a\nrefreshing flavor. This is because\nof the way its cells spontaneously\nshifted during evolution.
 
-@@ 1051080
-Blackiron Tower clear
+@@ 0A3693C
+The moment it evolved, it took on\nan aromatic flavor. This is because\nof the way its cells spontaneously\nshifted during evolution.
 
-@@ 1051098
-Red Tower clear
+@@ 0A369C0
+The moment it evolved, it took on a\nsweet and tart flavor. This is\nbecause of the way its cells\nspontaneously shifted during evolution.
 
-@@ 10510A8
-Darkness Tower clear
+@@ 0A36A48
+If Alcremie is content, the secreted cream\nfrom its hands becomes sweeter and richer.\nWhen it trusts a trainer, it will treat\nthem to berries it’s decorated with cream.
 
-@@ 10510C0
-100-straight win
+@@ 0A36AF4
+Its rigid scales function as offense and\ndefense. In the past, its scales were\nprocessed and used to make weapons\nand other valuable commodities.
 
-@@ 10510D4
-clearing all challenges.
+@@ 0A36B88
+After going to all the effort of\ndisguising itself, its neck was\nbroken. Whatever is inside is probably\nunharmed, but it’s still feeling sad.
 
-@@ 10510F0
-Ribbon awarded for
+@@ 0A36C18
+A lonely Pokémon, it hides its terrifying\nappearance beneath an old rag so it can\nget closer to people and other Pokémon.\nIts actual appearance is unknown.
 
-@@ 1051104
-Commemorative ribbon
+@@ 0A36CB4
+The spiny fur on its back is normally\nat rest. When this Pokémon becomes\nagitated, its fur stands on end and stabs\ninto its attackers.
 
-@@ 105111C
-Difficulty-clearing
+@@ 0A36D3C
+If its core stays exposed, it will\nsoon die off. It’s possible that it\nmay survive if it’s put into a Poké ball\nquickly enough.
 
-@@ 1051130
-Pokémon festival
+@@ 0A36DBC
+Originally making its home in the ozone\nlayer, it hurtles to the ground when the\nshell encasing its body grows too heavy.\nIt was born from mutated nanoparticles.
 
-@@ 1051144
-Pokémon event
+@@ 0A36E60
+Upon awakening, its RKS system is\nactivated. By employing specific\nmemories, this Pokémon can adapt its\ntype to confound its enemies.
 
-@@ 1051154
-Participation ribbon
+@@ 0A36EE8
+Its trust in its partner awakens it.\nThis Pokémon is capable of changing its\ntype by equipping special memories, a\ntrait that is well displayed in battle.
 
-@@ 105116C
-Pokémon tournament
+@@ 0A36F84
+For some reason, only females have\nbeen found. It creates a reverse harem of\nmale Salandit to live with. Its poisonous\ngas is filled with pheromones.
 
-@@ 1051180
-Advance cup
+@@ 0A3701C
+It requires a lot of effort to maintain\nLurantis’s vivid coloring, but some\ncollectors enjoy this work and treat it\nas their hobby.
 
-@@ 10511B4
-Pokémon battle cup
+@@ 0A370A0
+Despite what its appearance suggests,\nit cares for others. If it finds vulnerable,\nweak Pokémon, it protectively brings\nthem into its water bubble.
 
-@@ 10511C8
-2005 Global cup
+@@ 0A37134
+This Pokémon has lived with people since\ntimes long ago. It can sense when its\ntrainer is in the dumps and will stick\nclose by its trainer’s side.
 
-@@ 10511D8
-2005 National tourney
+@@ 0A371C8
+Ribombee rolls up pollen into puffs.\nIt makes many different varieties, some\nused as food and others used in battle.\nThey are sometimes sold as supplements.
 
-@@ 10511F0
-2005 Regional tourney
+@@ 0A37268
+It concentrates electrical energy within\nits large jaws and uses it to zap its foes.\nIt overwhelms bird Pokémon with shocking\nbeams of electrical energy.
 
-@@ 1051208
-2004 Global cup
+@@ 0A37304
+When it finds a trace of its prey, it\npatiently stakes out the location...\nBut as it’s diurnal, it’s always snoozing\nby nightfall.
 
-@@ 1051218
-2004 National tourney
+@@ 0A37388
+This is Zygarde when about 10% of\nits pieces have been assembled. It\nleaps at its opponent’s chest and\nsinks its sharp fangs into them.
 
-@@ 105122E
-  2004 Regional tourney
+@@ 0A37410
+It’s said to be monitoring the ecosystem\nfrom deep in the caves where it lives.\nThere are rumors that even greater power\nlies hidden within its cells.
 
-@@ 1051230
-2004 Regional tourney
+@@ 0A374A8
+Legends say that when the horns on\nits head shine in seven colors, it is\nsharing everlasting life. It slept for a\nthousand years in the form of a tree
 
-@@ 1051248
-Semifinalist ribbon
+@@ 0A37540
+Trimming its fluffy fur not only makes\nit more elegant but also increases the\nswiftness of its movements. These\nPokémon were the guardians of kings.
 
-@@ 105125C
-Runner-up ribbon
+@@ 0A375D8
+It lives hidden within thicket shadows.\nWhen predators attack, it quickly bristles\nthe fur covering its body in an effort to\nthreaten them.
 
-@@ 1051270
-2003 Global cup
+@@ 0A37664
+When under attack from bird Pokémon,\nit spews a poisonous black powder that\ncauses paralysis on contact. Scatterbug\ncan live in any region or climate.
 
-@@ 1051280
-2003 National tourney
+@@ 0A376FC
+It appears and vanishes with a ninja’s\ngrace. It toys with its enemies using\nswift movements, while slicing them with\nthrowing stars made of compressed water.
 
-@@ 1051298
-Champion ribbon
+@@ 0A3779C
+Over 300 million years ago, it was\nfeared as the strongest of hunters.\nTeam Plasma altered it and attached\na cannon to its back.
 
-@@ 10512A8
-2003 Regional tourney
+@@ 0A37820
+It is told in mythology that this Pokémon\nemerged from an egg and shaped all there\nis in this world, before the universe\neven existed.
 
-@@ 10512C0
-being a hard worker.
+@@ 0A378A8
+It does not keep a nest. While it\nloves floral honey, it won’t gather\nany itself. Instead, it plots to steal\nhoney collected by Combee.
 
-@@ 10512EB
- as a super sketch model.
+@@ 0A37930
+This Pokémon is shaped like ancient text\ncharacters. Although research is ongoing,\nit is a mystery as to which came first,\nthe ancient writings or the various Unown.
 
-@@ 10512EC
-as a super sketch model.
+@@ 0A379D8
+An Eevee has an unstable genetic makeup\nthat suddenly mutates due to its\nenvironment. Radiation from various\nstones causes this Pokémon to evolve.
 
-@@ 1051308
-Ribbon for being chosen
+@@ 0A37A6C
+The cursed flames that light up the bone\ncarried by this Pokémon are said\nto cause both mental and physical\npain that will never fade.
 
-@@ 1051320
-at the battle tower.
-
-@@ 1051338
-For clearing open level
-
-@@ 1051368
-For clearing Lv50
-
-@@ 105137C
-Tough contest
-
-@@ 105138C
-Smart contest
-
-@@ 105139C
-Cute contest
-
-@@ 10513BC
-Master rank winner!
-
-@@ 10513D0
-Hyper rank winner!
-
-@@ 10513E4
-Super rank winner!
-
-@@ 10513F8
-Normal rank winner!
-
-@@ 105140C
-Cool contest
-
-@@ 105141C
-Of fame member ribbon
-
-@@ 1051434
-Champion-beating, hall
-
-@@ 105E3B0
-Mixing records…
-
-@@ 105E4A4
-Record mixing completed.\nThank you for waiting.
-
-@@ 105E5F0
-There is no save file, so the time\ncan’t be set.
-
-@@ 105E624
-Please reset the time.
-
-@@ 105E63C
-The clock has been reset.\nData will be saved. Please wait.
-
-@@ 105E678
-Save completed.
-
-@@ 105E688
-Save failed…
-
-@@ 1067EF8
-Save completed.\n{FC 01 04}“Game play cannot be continued.\nReturning to the title screen.”
-
-@@ 1067F7C
-{FC 01 04}“Game play cannot be continued.\nReturning to the title screen…”
-
-@@ 1068224
-Battle Pokémon
-
-@@ 106823C
-Swap: Notes
-
-@@ 1068248
-Swap: Number
-
-@@ 1068258
-Swap: Partner
-
-@@ 1068268
-Basic rules
-
-@@ 1068274
-Judge: Body
-
-@@ 1068280
-Judge: Skill
-
-@@ 1068290
-Judge: Mind
-
-@@ 106829C
-Battle rules
-
-@@ 10682EC
-Record corner
-
-@@ 1068330
-Ready to start
-
-@@ 10683B8
-Registry
-
-@@ 10683C4
-Pack up
-
-@@ 10699E0
-{FC 01 04}Error! {FC 01 02}Flash memory not detected!\n\nIf playing on an emulator, set your\nsave type setting to\nflash 1mb/128k and reload the rom.\n\nIf playing on hardware, your cart\ndoes not have a working flash chip.
-
-@@ 106BDA4
-The registered data was deleted.{FC 09}
-
-@@ 106BDC8
-Can I help you with anything else?
-
-@@ 106BDEC
-Is there anything else I can help\nyou with?
-
-@@ 106BEB4
-’s base
-
-@@ 106C030
-There is no registry.{FC 09}
-
-@@ 106C0E8
-Del regist.
-
-@@ 106C0F4
-Is it okay to delete {FD 02}\nfrom the registry?
-
-@@ 106C120
-Sold out
-
-@@ 106EBC4
-I’m sorry, but that item is sold out.{FC 09}
-
-@@ 106EC0C
-You wanted {FD 02}?\nThat’ll be ¥{FD 03}. Will that be okay?
-
-@@ 106EC90
-{FD 02}, is it?\nThat’ll be ¥{FD 03}. Do you want it?
-
-@@ 106ECC8
-I’ll throw in {FD 02} premier balls, too.{FC 09}
-
-@@ 106ECF0
-I’ll throw in a premier ball, too.{FC 09}
-
-@@ 106ED18
-{FD 02}? And you wanted {FD 03}?\nThat will be ¥{FD 04}.
-
-@@ 106ED44
-Thank you!\nI’ll send it to your home PC.
-
-@@ 106ED70
-Thanks!\nI’ll send it to your PC at home.
+@@ 0A37AF4
+It stores electricity in the electric sacs\non its cheeks. When it releases pent-up\nenergy in a burst, the electric power is\nequal to a lightning bolt.
 

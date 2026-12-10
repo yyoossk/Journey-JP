@@ -1,186 +1,927 @@
-@@ 11EBE50
-Strategy? Who needs it?
+@@ 0FA2278
+Contest moves
 
-@@ 11EBE68
-I seem to end up there.
+@@ 0FA2288
+Battle moves
 
-@@ 11EBE80
-I love the Safari Zone.
+@@ 0FA22BC
+Stop trying to learn new\nmoves for {FD 02}?
 
-@@ 11EBE98
-Cute, of course.
+@@ 0FA2450
+Teach which {FD 04} to\n{FD 02}?
 
-@@ 11EBEAC
-I’ll lead you astray.
+@@ 0FA248C
+Time cleared 
 
-@@ 11EBEC4
-the world on a luxury liner.
+@@ 0FA2F44
+Same {PKMN} in party already.
 
-@@ 11EBEE4
-I dream of cruising around
+@@ 0FA2F68
+Accept this Pokémon?
 
-@@ 11EBF00
-Mature water type.
+@@ 0FA2F98
+{PKMN} For swap
 
-@@ 11EBF14
-You’ll fall under my spell!
+@@ 0FA2FAC
+Quit swapping?
 
-@@ 11EBF30
-my Pokémon at home.
+@@ 0FA2FBC
+Rechoose
 
-@@ 11EBF44
-I have a pool specially for
+@@ 0FA2FD0
+Swap
 
-@@ 11EBF60
-Gorgeous type!
+@@ 0FA2FD8
+Select Pokémon to accept.
 
-@@ 11EBF70
-Anything to win.
+@@ 0FA2FF4
+Select Pokémon to swap.
 
-@@ 11EBF84
-can’t see...
+@@ 0FA300C
+Pokémon swap
 
-@@ 11EBF94
-I see things that others
+@@ 0FA301C
+Can’t select same {PKMN}.
 
-@@ 11EBFB0
-Scary to meet at night.
+@@ 0FA303C
+Are these three Pokémon OK?
 
-@@ 11EBFC8
-Slow, steady suffering.
+@@ 0FA3064
+Others
 
-@@ 11EBFE0
-Trainer’s school.
+@@ 0FA3074
+Rent
 
-@@ 11EBFF4
-I’m a top student at the
+@@ 0FA307C
+Select the third Pokémon.
 
-@@ 11EC010
-Type doesn’t matter.
+@@ 0FA3098
+Select the second Pokémon.
 
-@@ 11EC028
-Upset the opponent.
+@@ 0FA30B4
+Select the first Pokémon.
 
-@@ 11EC03C
-Pokémon champion.
+@@ 0FA30D0
+Rental Pokémon
 
-@@ 11EC050
-My goal is to become the
+@@ 0FA30E0
+Record mixing completed.\nThank you for waiting.
 
-@@ 11EC06C
-Balance is crucial.
+@@ 0FA3110
+Mixing records…
 
-@@ 11EC080
-Exploit the foe’s weakness.
+@@ 0FA31D8
+Player: {FC 11 10}{FC 01 04}{FC 03 05}{FD 01}{FC 01 02}{FC 03 03}\n\nthis document certifies\nthat you have successfully\ncompleted your\n{FD 02} Pokédex.\n\n{FC 13 42}{FC 01 04}{FC 03 05}Game freak
 
-@@ 11EC09C
-Trainer!
+@@ 0FA3278
+Loading error.\nEnding session.
 
-@@ 11EC0A8
-I aim to become the ultimate
+@@ 0FA32B8
+Don’t remove the Game link cable.\nDon’t turn off the power.
 
-@@ 11EC0C8
-A mix of different types.
+@@ 0FA32F4
+Loading event…
 
-@@ 11EC0E4
-I finish with power moves!
+@@ 0FA3304
+Press the A button to load event.\n… … B button: Cancel
 
-@@ 11EC100
-as sister and brother.
+@@ 0FA333C
+Link standby…\n… … B button: Cancel
 
-@@ 11EC118
-We enjoy Pokémon together
+@@ 0FA3360
+Peak
 
-@@ 11EC134
-We like friendly Pokémon.
+@@ 0FA3368
+Floor 7
 
-@@ 11EC150
-We split our duties.
+@@ 0FA3370
+Floor 6
 
-@@ 11EC168
-I just like my inner tube.
+@@ 0FA3378
+Floor 5
 
-@@ 11EC184
-It’s not like I can’t swim.
+@@ 0FA3380
+Floor 4
 
-@@ 11EC1A0
-Water Pokémon are buddies.
+@@ 0FA3388
+Floor 3
 
-@@ 11EC1BC
-I don’t know. I’ll try hard.
+@@ 0FA3390
+Floor 2
 
-@@ 11EC1DC
-using an inner tube.
+@@ 0FA3398
+Floor 1
 
-@@ 11EC1F4
-I wish I could swim without
+@@ 0FA33A0
+Battle Pyramid\n{FD 02}
 
-@@ 11EC210
-Good swimmer Pokémon.
+@@ 0FA33C4
+Safari balls\nstock: {FD 02}
 
-@@ 11EC228
-I’m going to try hard!
+@@ 0FA3590
+Peekaboo!
 
-@@ 11EC240
-I travel the world.
+@@ 0FA35A8
+ are inelegible
 
-@@ 11EC254
-In search of ancient lore,
+@@ 0FA35B8
+.\pThese include 
 
-@@ 11EC270
-Craggy rock Pokémon.
+@@ 0FA35CC
+ and {FD 03} of the Pokémon species\nyou caught are inelegible
 
-@@ 11EC288
-Overwhelm with power!
+@@ 0FA3614
+Floors cleared: {FD 03}
 
-@@ 11EC2A0
-ruins and relics.
+@@ 0FA3628
+Kos in a row: {FD 03}
 
-@@ 11EC2B4
-I am searching for undersea
+@@ 0FA363C
+Rooms cleared: {FD 03}
 
-@@ 11EC2D0
-Ruin-exploration partners.
+@@ 0FA3650
+Clear streak: {FD 03}
 
-@@ 11EC2EC
-I’m not very good at this.
+@@ 0FA3664
+Win streak: {FD 03}
 
-@@ 11EC308
-body and mind healthy.
+@@ 0FA3688
+Floors cleared: {FD 02}
 
-@@ 11EC320
-Soothing aromas make the
+@@ 0FA369C
+Times: {FD 02}
 
-@@ 11EC33C
-Fragrant grass Pokémon.
+@@ 0FA36A8
+Kos in a row: {FD 02}
 
-@@ 11EC354
-Becalm fighting emotions.
+@@ 0FA36BC
+Times cleared:{FC 11 05}{FD 02}
 
-@@ 11F8B30
-{F8 0A}Evos  {F8 00}Check  {F8 04}Forms
+@@ 0FA36D0
+Rooms cleared: {FD 02}
 
-@@ 11F8BDC
-{FD 02} mega evolves with {FD 03}
+@@ 0FA36E4
+Championships: {FD 02}
 
-@@ 11F8BF4
-{FD 02} evolves from {FD 03}
+@@ 0FA36F8
+Clear streak: {FD 02}
 
-@@ 11F9470
-{FD 02} has no alternate forms.
+@@ 0FA370C
+Total
 
-@@ 11F948C
-{FD 02} has no evolution.
+@@ 0FA3714
+Rental/swap
 
-@@ 11F95CC
-Monster
+@@ 0FA3720
+Prev.
 
-@@ 11F9604
-Humane
+@@ 0FA3738
+Win streak: {FD 02}
 
-@@ 11F9618
-Mineral
+@@ 0FA3748
+Open Lv.
 
-@@ 11F9620
-Amorphous
+@@ 0FA375C
+{FD 01}’s battle quest results
+
+@@ 0FA3778
+{FD 01}’s battle swap double results
+
+@@ 0FA3798
+{FD 01}’s battle swap single results
+
+@@ 0FA37B8
+{FD 01}’s set KO tourney results
+
+@@ 0FA37D4
+{FD 01}’s battle choice results
+
+@@ 0FA37F0
+{FD 01}’s double battle hall results
+
+@@ 0FA3810
+{FD 01}’s single battle hall results
+
+@@ 0FA3830
+{FD 01}’s double battle tourney results
+
+@@ 0FA3854
+{FD 01}’s single battle tourney results
+
+@@ 0FA3878
+{FD 01}’s link multi battle room results
+
+@@ 0FA389C
+{FD 01}’s multi battle room results
+
+@@ 0FA38BC
+{FD 01}’s double battle room results
+
+@@ 0FA38DC
+{FD 01}’s single battle room results
+
+@@ 0FA3AC8
+{FD 01}’s link contest results
+
+@@ 0FA3DC0
+Aim for the top with exploration!\nYour bravery will be tested.
+
+@@ 0FA3E00
+Select one of three paths to battle!\nYour luck will be tested.
+
+@@ 0FA3E40
+Aim for victory using rental Pokémon!\nYour knowledge will be tested.
+
+@@ 0FA3E88
+Win battles with teamed-up Pokémon!\nYour guts will be tested.
+
+@@ 0FA3EC8
+Watch your Pokémon battle!\nYour spirit will be tested.
+
+@@ 0FA3F00
+Keep winning at the tournament!\nYour tactics will be tested.
+
+@@ 0FA3F40
+KO opponents and aim for the top!\nYour ability will be tested.
+
+@@ 0FA3F80
+Battle Pyramid
+
+@@ 0FA3F90
+Battle Pike
+
+@@ 0FA3F9C
+Battle Factory
+
+@@ 0FA3FAC
+Battle Arena
+
+@@ 0FA3FBC
+Battle Palace
+
+@@ 0FA3FCC
+Battle Dome
+
+@@ 0FA3FE8
+There is no battle record.
+
+@@ 0FA4004
+Battle Pyramid - brave symbol
+
+@@ 0FA4024
+Battle Pike - luck symbol
+
+@@ 0FA4040
+Battle Factory - knowledge symbol
+
+@@ 0FA4064
+Battle Arena - guts symbol
+
+@@ 0FA4080
+Battle Palace - spirits symbol
+
+@@ 0FA40A0
+Battle Dome - tactics symbol
+
+@@ 0FA40C0
+Battle Tower - ability symbol
+
+@@ 0FA40E0
+Your collected symbols.
+
+@@ 0FA40F8
+Your current battle points.
+
+@@ 0FA4114
+Put away the frontier pass.
+
+@@ 0FA4130
+View recorded battle.
+
+@@ 0FA4148
+Check trainer card.
+
+@@ 0FA415C
+Check Battle Frontier map.
+
+@@ 0FA4184
+Battle points
+
+@@ 0FA4194
+Battle record
+
+@@ 0FA41A4
+Symbols earned
+
+@@ 0FA47A0
+{FD 02}’s {FD 03} won!
+
+@@ 0FA47B0
+Round 2 results!
+
+@@ 0FA47C4
+The preliminary results!
+
+@@ 0FA47E0
+Announcing the results!
+
+@@ 0FA47F8
+No need
+
+@@ 0FA4814
+{FD 02} multi
+
+@@ 0FA48A0
+W/{FC 01 04}{FC 03 05}{FD 02}{FC 01 02}{FC 03 03}  straight/{FC 01 04}{FC 03 05}{FD 03}
+
+@@ 0FA48E0
+Battle points won
+
+@@ 0FA48F4
+Won contests w/friends
+
+@@ 0FA4A5C
+Marco
+
+@@ 0FA4A64
+{FD 02} survived the poisoning.\nThe poison faded away!\p
+
+@@ 0FA4AD4
+sour
+
+@@ 0FA4ADC
+bitter
+
+@@ 0FA4AE4
+sweet
+
+@@ 0FA4AEC
+dry
+
+@@ 0FA4AF0
+spicy
+
+@@ 0FA4AF8
+The in-game clock adjustment system\nis now useable.
+
+@@ 0FA4B2C
+There is no save file, so the time\ncan’t be set.
+
+@@ 0FA4B60
+Save failed…
+
+@@ 0FA4B70
+Save completed.
+
+@@ 0FA4B80
+The clock has been reset.\nData will be saved. Please wait.
+
+@@ 0FA4BBC
+Please reset the time.
+
+@@ 0FA4BD4
+Previous time in game
+
+@@ 0FA4BEC
+Present time in game
+
+@@ 0FA4C04
+Reset RTC?\nA: Confirm, B: Cancel
+
+@@ 0FA4C28
+Hideout
+
+@@ 0FA4C3C
+Ferry
+
+@@ 0FA4C74
+Save completed.\n{FC 01 04}“Game play cannot be continued.\nReturning to the title screen.”
+
+@@ 0FA4CC8
+Check completed.\nAttempting to save again.\nPlease wait.
+
+@@ 0FA4D00
+{FC 01 04}“Game play cannot be continued.\nReturning to the title screen…”
+
+@@ 0FA4D44
+The backup memory is damaged, or\nthe internal battery has run dry.\nYou can still play, but not save.
+
+@@ 0FA4E60
+The lyrics can’t be deleted.
+
+@@ 0FA4E80
+Select the answer!
+
+@@ 0FA4E94
+Create a quiz!
+
+@@ 0FA4EA4
+Is this quiz OK?
+
+@@ 0FA4EB8
+challenge?
+
+@@ 0FA4EC4
+Would you like to quit this quiz
+
+@@ 0FA4EE8
+The quiz answer is?
+
+@@ 0FA4EFC
+question, press the A button.
+
+@@ 0FA4F1C
+After you have read the quiz
+
+@@ 0FA4F44
+{F7} ’s quiz
+
+@@ 0FA4F50
+This section must be completed.
+
+@@ 0FA4F70
+You cannot quit here.
+
+@@ 0FA4F98
+Apprentice’s phrase
+
+@@ 0FA4FB8
+Fan’s question
+
+@@ 0FA4FC8
+Good saying
+
+@@ 0FA50D0
+Combine two words or phrases.
+
+@@ 0FA5108
+The original song will be used.
+
+@@ 0FA5128
+Only one phrase may be changed.
+
+@@ 0FA520C
+Let’s reply to the interview!
+
+@@ 0FA527C
+Apprentice’s phrase:
+
+@@ 0FA52A0
+The answer:
+
+@@ 0FA52AC
+set the quiz answer.
+
+@@ 0FA52C4
+Pick a word or phrase and
+
+@@ 0FA52E0
+and create a quiz!
+
+@@ 0FA52F4
+select the answer to the quiz!
+
+@@ 0FA5314
+Out of the listed choices,
+
+@@ 0FA5330
+The image:
+
+@@ 0FA533C
+the trainer’s image.
+
+@@ 0FA5354
+Find words which fit
+
+@@ 0FA536C
+to teach her a good saying.
+
+@@ 0FA559C
+Combine six words or phrases
+
+@@ 0FA5670
+In party
+
+@@ 0FA56AC
+Exchange service
+
+@@ 0FA56C0
+Ranking hall
+
+@@ 0FA5720
+Battle trainers
+
+@@ 0FA5730
+Battle Pokémon
+
+@@ 0FA5740
+When in danger
+
+@@ 0FA5750
+Underpowered
+
+@@ 0FA5760
+Pokémon moves
+
+@@ 0FA5770
+Pokémon nature
+
+@@ 0FA5780
+Battle basics
+
+@@ 0FA5790
+Expert tag match
+
+@@ 0FA57A4
+Unique tag match
+
+@@ 0FA57B8
+Variety tag match
+
+@@ 0FA57CC
+Normal tag match
+
+@@ 0FA58A0
+Lanette’s PC
+
+@@ 0FA5940
+Toughness contest
+
+@@ 0FA5954
+Smartness contest
+
+@@ 0FA5968
+Cuteness contest
+
+@@ 0FA598C
+Coolness contest
+
+@@ 0FA5A7C
+There are no decorations in use.{FC 09}
+
+@@ 0FA5AA0
+The decoration was returned to the PC.
+
+@@ 0FA5AC8
+Return this decoration to the PC?
+
+@@ 0FA5AEC
+There is no decoration item here.
+
+@@ 0FA5B10
+Stop putting away decorations?
+
+@@ 0FA5B30
+The decoration item was thrown away.
+
+@@ 0FA5B58
+This {FD 02} will be discarded.\nIs that okay?
+
+@@ 0FA5B84
+This decoration is in use.\nIt can’t be thrown away.
+
+@@ 0FA5BB8
+This decoration can’t be placed in\nyour own room.
+
+@@ 0FA5C24
+No more decorations can be placed.\nThe most that can be placed are {FD 02}.
+
+@@ 0FA5CCC
+Cancel decorating?
+
+@@ 0FA5CE0
+It can’t be placed here.
+
+@@ 0FA5CFC
+Place it here?
+
+@@ 0FA5D1C
+Cushion
+
+@@ 0FA5D24
+Doll
+
+@@ 0FA5D2C
+Poster
+
+@@ 0FA5D34
+Mat
+
+@@ 0FA5D38
+Ornament
+
+@@ 0FA5D44
+Plant
+
+@@ 0FA5D4C
+Chair
+
+@@ 0FA5D54
+Desk
+
+@@ 0FA5D5C
+There are no decorations.{FC 09}
+
+@@ 0FA5D78
+Throw away unwanted decorations.
+
+@@ 0FA5D9C
+Store the chosen decoration in the PC.
+
+@@ 0FA5DC4
+Put out the selected decoration item.
+
+@@ 0FA5DFC
+Put away
+
+@@ 0FA5E1C
+Del regist.
+
+@@ 0FA5E28
+There is no registry.{FC 09}
+
+@@ 0FA5E40
+The registered data was deleted.{FC 09}
+
+@@ 0FA5E64
+Is it okay to delete {FD 02}\nfrom the registry?
+
+@@ 0FA5E90
+’s base
+
+@@ 0FA63D8
+That Pokémon can’t be traded.
+
+@@ 0FA64C4
+Cancel the challenge?
+
+@@ 0FA64DC
+Return to the waiting room?
+
+@@ 0FA6548
+Fourth
+
+@@ 0FA6550
+Don’t have
+
+@@ 0FA65BC
+Order which\nappliance?
+
+@@ 0FA65D4
+{FD 02} is already holding\none {FD 03}.
+
+@@ 0FA6624
+{FD 02}’s {FD 03} were swapped!{FC 09}
+
+@@ 0FA663C
+{FD 02}’s {FD 03} and\n
+
+@@ 0FA664C
+Move item to where?
+
+@@ 0FA6660
+Send which Pokémon to the PC?
+
+@@ 0FA66F0
+No identical hold items.
+
+@@ 0FA670C
+Pokémon can’t be the same.
+
+@@ 0FA6728
+{FD 02} Pokémon are needed.
+
+@@ 0FA6764
+No Pokémon for battle!
+
+@@ 0FA6794
+Boost PP of which move?
+
+@@ 0FA67F0
+You can’t surf here.
+
+@@ 0FA68BC
+The {FD 02}\nwas thrown away.{FC 09}
+
+@@ 0FA68D8
+Throw away this\n{FD 02}?
+
+@@ 0FA6944
+{FD 02} turned friendly.\nThe base {FD 03} can’t fall!{FC 09}
+
+@@ 0FA6974
+{FD 02} adores you!\nThe base {FD 03} fell!{FC 09}
+
+@@ 0FA6998
+{FD 02} turned friendly.\nThe base {FD 03} fell!{FC 09}
+
+@@ 0FA69E0
+{FD 02} gained {FD 03} EXP. points\nand was elevated to Lv. {FD 04}!
+
+@@ 0FA6AC4
+{FD 02}’s frostbite was healed.{FC 09}
+
+@@ 0FA6B90
+1, {FC 08 0F}2, and{FC 08 0F}… {FC 08 0F}… {FC 08 0F}… {FC 08 0F}{FC 10 38 00}Poof!\p{FD 02} forgot how to\nuse {FD 03}.\pAnd…{FC 09}
+
+@@ 0FA6D08
+The bag is full. The Pokémon’s\nitem could not be removed.{FC 09}
+
+@@ 0FA6F6C
+No more than {FD 02} Pokémon\nmay enter.{FC 09}
+
+@@ 0FA70B8
+Choose {PKMN} to fuse with.
+
+@@ 0FA7104
+Turned over the {FD 03}\nand received ¥{FD 02}.
+
+@@ 0FA7198
+I’ll throw in {FD 02} premier balls, too.{FC 09}
+
+@@ 0FA71C0
+I’ll throw in a premier ball, too.{FC 09}
+
+@@ 0FA71E8
+Can I help you with anything else?
+
+@@ 0FA720C
+Is there anything else I can help\nyou with?
+
+@@ 0FA7238
+The space for {FD 02} is full.{FC 09}
+
+@@ 0FA729C
+Thanks!\nI’ll send it to your PC at home.
+
+@@ 0FA72C8
+Thank you!\nI’ll send it to your home PC.
+
+@@ 0FA72F4
+Here you go!\nThank you very much.
+
+@@ 0FA7318
+You wanted {FD 02}?\nThat’ll be ¥{FD 03}. Will that be okay?
+
+@@ 0FA734C
+{FD 02}, is it?\nThat’ll be ¥{FD 03}. Do you want it?
+
+@@ 0FA7378
+{FD 02}? And you wanted {FD 03}?\nThat will be ¥{FD 04}.
+
+@@ 0FA7410
+Sold Out
+
+@@ 0FA741C
+I’m sorry, but that item is sold out.{FC 09}
+
+@@ 0FA74E0
+the shop
+
+@@ 0FA74EC
+the Pokémon list
+
+@@ 0FA7500
+the battle
+
+@@ 0FA750C
+the field
+
+@@ 0FA752C
+But the effects of a lure\nlingered from earlier.{FC 09}
+
+@@ 0FA75A8
+Dad’s advice…\n{FD 01}, there’s a time and place for\leverything!{FC 09}
+
+@@ 0FA75E8
+Is it okay to\nthrow away {FD 03}\n{FD 02}?
+
+@@ 0FA7608
+Threw away {FD 03}\n{FD 02}.
+
+@@ 0FA761C
+Toss out how many\n{FD 02}?
+
+@@ 0FA764C
+Move the\n{FD 02}\nwhere?
+
+@@ 0FA7790
+Fly to where?
+
+@@ 0FA77A8
+Do you choose this Pokémon?
+
+@@ 0FA77C4
+Prof. Birch is in trouble!\nRelease a Pokémon and rescue him!
+
+@@ 0FA7934
+Size compared to 
+
+@@ 0FA7948
+Cry of
+
+@@ 0FA7950
+????? Pokémon
+
+@@ 0FA92F4
+There’s nothing to sort!
+
+@@ 0FA9364
+Important items can’t be\nstored in the PC!
+
+@@ 0FA9390
+Deposited {FD 03}\n{FD 02}.
+
+@@ 0FA93C4
+Deposit how many\n{FD 02}?
+
+@@ 0FA942C
+{FD 02}’s ability became\n{FD 03}!{FC 09}
+
+@@ 0FA9448
+{FD 02}’s stats may have changed due\nto the effects of the {FD 03}!{FC 09}
+
+@@ 0FA948C
+Would you like to change {FD 02}’s\nability to {FD 03}?{FC 09}
+
+@@ 0FA950C
+{FD 02}’s base points\nwere all reset to zero!{FC 09}
+
+@@ 0FA9538
+{FD 02}’s Dynamax Level\nincreased by 1!{FC 09}
+
+@@ 0FAB280
+Would you like to change {FD 02}’s\nability to {FD 03}?
+
+@@ 0FAB2CC
+It might affect {FD 02}’s stats.\nAre you sure you want to use it?
+
+@@ 0FAB370
+Cannot send a mon that doesn’t\nbelong to you to the box.{FC 09}
+
+@@ 0FAB3C0
+Cannot send that mon to the box,\nbecause it knows a HM move.{FC 09}
+
+@@ 0FAFF80
+Rename
+
+@@ 0FB555C
+{FC 11 0B}A{FC 11 06}B{FC 11 06}C{FC 11 1A}D{FC 11 06}E{FC 11 06}F{FC 11 1A}others
+
+@@ 11C0870
+Dots
+
+@@ 11CB3A0
+Steps
+
+@@ 1243B5C
+Battle Tower open level
+
+@@ 1243B74
+Battle Tower Lv. 50
+
+@@ 1243BE8
+Berry blender
+
+@@ 1243D20
+Battle Tower open level!\nPlease choose the leader.
+
+@@ 1243D54
+Battle Tower level 50!\nPlease choose the leader.
+
+@@ 1243D88
+Toughness contest!\nPlease choose the leader.
+
+@@ 1243DB8
+Smartness contest!\nPlease choose the leader.
+
+@@ 1243DE8
+Cuteness contest!\nPlease choose the leader.
+
+@@ 1243E14
+Beauty contest!\nPlease choose the leader.
+
+@@ 1243E40
+Coolness contest!\nPlease choose the leader.
+
+@@ 1243E6C
+Record corner!\nPlease choose the leader.
+
+@@ 1243E98
+Berry blender!\nPlease choose the leader.
+
+@@ 12442D8
+Yeahah!\nI really wanted this Pokémon!\p
+
+@@ 1244394
+I’m just showing my trainer card\nas my way of greeting.\p
+
+@@ 12444F0
+Oh, I see!\nThis is educational!\p
+
+@@ 1244654
+Whoa!\nI can tell you’re pretty tough!\p
+
+@@ 12446CC
+Oh, sorry!\nI just can’t right this instant.\lLet’s chat another time.\p
 

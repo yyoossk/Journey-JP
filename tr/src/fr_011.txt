@@ -1,291 +1,291 @@
-@@ 040B5B3
+@@ 03A8B28
 {FD 01}, I hate to say it, but you\nwon’t be necessary for this.\pI know! I’ll borrow a town map\nfrom my sis!\pI’ll tell her not to lend you one,\n{FD 01}! Hahaha!\pDon’t bother coming around to\nmy place after this!
 
-@@ 040B67C
-Oak: {FD 06}?\nLet me think…\pOh, that’s right, I told you to\ncome! Just wait!\pHere, {FD 01}.\pThere are three Pokémon here.\pHaha!\pThe Pokémon are held inside\nthese Poké balls.\pWhen I was young, I was a serious\nPokémon trainer.\pBut now, in my old age, I have\nonly these three left.\pYou can have one.\nGo on, choose!
+@@ 03A8BF1
+Oak: {FD 06}?\nLet me think…\pOh, that’s right, I told you to\ncome! Just wait!\pHere, {FD 01}.\pThere are three Pokémon here.\pHaha!\pThe Pokémon are held inside\nthese Poké Balls.\pWhen I was young, I was a serious\nPokémon trainer.\pBut now, in my old age, I have\nonly these three left.\pYou can have one.\nGo on, choose!
 
-@@ 040B7AA
+@@ 03A8D1F
 Oak: Be patient, {FD 06}.\nYou can have one, too!
 
-@@ 040B7D6
-Oak: Now, {FD 01}.\pInside those three Poké balls are\nPokémon.\pWhich one will you choose for\nyourself?
+@@ 03A8D4B
+Oak: Now, {FD 01}.\pInside those three Poké Balls are\nPokémon.\pWhich one will you choose for\nyourself?
 
-@@ 040B837
+@@ 03A8DAC
 Oak: Hey!\nDon’t go away yet!
 
-@@ 040B854
+@@ 03A8DC9
 Ah! Charmander is your choice.\nYou should raise it patiently.\pSo, {FD 01}, you’re claiming the\nfire Pokémon Charmander?
 
-@@ 040B8C7
+@@ 03A8E3C
 Hm! Squirtle is your choice.\nIt’s one worth raising.\pSo, {FD 01}, you’ve decided on the\nwater Pokémon Squirtle?
 
-@@ 040B932
+@@ 03A8EA7
 I see! Bulbasaur is your choice.\nIt’s very easy to raise.\pSo, {FD 01}, you want to go with\nthe grass Pokémon Bulbasaur?
 
-@@ 040B9A5
+@@ 03A8F1A
 This Pokémon is really quite\nenergetic!
 
-@@ 040B9CD
+@@ 03A8F42
 {FD 01} received the {FD 02}\nfrom Prof. Oak!
 
-@@ 040B9F0
+@@ 03A8F65
 Oak: If a wild Pokémon appears,\nyour Pokémon can battle it.\pWith it at your side, you should be\nable to reach the next town.
 
-@@ 040BA6D
+@@ 03A8FE2
 Oak: {FD 01}, raise your young\nPokémon by making it battle.\pIt has to battle for it to grow.
 
-@@ 040BAC5
+@@ 03A903A
 Oak: Oh, {FD 01}!\nHow is my old Pokémon?\pWell, it seems to be growing more\nattached to you.\pYou must be talented as a Pokémon\ntrainer.\pWhat’s that?\nYou have something for me?
 
-@@ 040BB6F
+@@ 03A90E4
 {FD 01} delivered Oak’s parcel.
 
-@@ 040BB8A
-Ah! \nIt’s the custom Poké ball!\pI had it on order.\nThank you!
+@@ 03A90FF
+Ah! \nIt’s the custom Poké Ball!\pI had it on order.\nThank you!
 
-@@ 040BBC8
+@@ 03A913D
 Oak: Oh, right!\nI have a request for you two.
 
-@@ 040BBF6
+@@ 03A916B
 On the desk there is my invention,\nthe Pokédex!\pIt automatically records data on\nPokémon you’ve seen or caught.\pIt’s a high-tech encyclopedia!
 
-@@ 040BC85
+@@ 03A91FA
 Oak: {FD 01} and {FD 06}.\nTake these with you.
 
-@@ 040BCAA
+@@ 03A921F
 {FD 01} received the Pokédex\nfrom Prof. Oak.
 
-@@ 040BCD2
+@@ 03A9247
 Oak: You can’t get detailed data\non Pokémon by just seeing them.\pYou must catch them to obtain\ncomplete data.\pSo, here are some tools for\ncatching wild Pokémon.
 
-@@ 040BD73
-{FD 01} received five Poké balls.
+@@ 03A92E8
+{FD 01} received five Poké Balls.
 
-@@ 040BD90
-When a wild Pokémon appears,\nit’s fair game.\pJust throw a Poké ball at it and\ntry to catch it!\pThis won’t always work, however.\pA healthy Pokémon can escape.\nYou have to be lucky!
+@@ 03A9305
+When a wild Pokémon appears,\nit’s fair game.\pJust throw a Poké Ball at it and\ntry to catch it!\pThis won’t always work, however.\pA healthy Pokémon can escape.\nYou have to be lucky!
 
-@@ 040BE44
+@@ 03A93B9
 To make a complete guide on all\nthe Pokémon in the world…\pThat was my dream!\pBut, I’m too old.\nI can’t get the job done.\pSo, I want you two to fulfill my\ndream for me.\pGet moving, you two.\pThis is a great undertaking in\nPokémon history!
 
-@@ 040BF31
+@@ 03A94A6
 Pokémon around the world wait for\nyou, {FD 01}!
 
-@@ 040BF5C
+@@ 03A94D1
 Ah, {FD 01}!\nHow is your Pokédex shaping up?\p{FD 06} has already caught some\nPokémon and added to the data.\pSo, {FD 01}, let’s have a look at\nyour Pokédex.\p…What’s the matter?\nYou’ve added no new data at all.\pI’ll give you these, so do try a\nlittle harder.
 
-@@ 040C04E
+@@ 03A95C3
 Oak: Come see me sometime.\pAfter all, I want to know how your\nPokédex is coming along.
 
-@@ 040C0A5
+@@ 03A961A
 It’s like an encyclopedia, but the\npages are blank.
 
-@@ 040C0D9
-Those are Poké balls.\nThey contain Pokémon!
+@@ 03A964E
+Those are Poké Balls.\nThey contain Pokémon!
 
-@@ 040C105
+@@ 03A967A
 That’s Prof. Oak’s last Pokémon.
 
-@@ 040C126
+@@ 03A969B
 Press start to open the menu!
 
-@@ 040C144
+@@ 03A96B9
 The save option is on the menu.\nUse it regularly.
 
-@@ 040C176
+@@ 03A96EB
 All Pokémon types have strong and\nweak points against others.
 
-@@ 040C1B4
+@@ 03A9729
 There’s an e-mail message here.\p…\pFinally!\nThe ultimate trainers of the\lPokémon League are ready to\ltake on all comers!\pBring your best Pokémon and see\nhow you rate as a trainer!\pPokémon League hq\nIndigo Plateau\pProf. Oak, please visit us!\n…
 
-@@ 040C2A6
+@@ 03A981B
 I study Pokémon as Prof. Oak’s\naide.
 
-@@ 040C2CB
+@@ 03A9840
 Hi, {FD 01}. I bet you’ve become\ngood friends with your Pokémon.\pBy the way, did you know about\nDaisy?\pIf you show Daisy your Pokémon,\nshe can tell how much it likes you.\pOccasionally, she will even groom\na Pokémon for you.\pThis is a secret, so please don’t\ntell anyone.
 
-@@ 040C3D5
+@@ 03A994A
 Prof. Oak is going to have his own\nradio show soon.\pThe program will be called Prof.\nOak’s Pokémon seminar.
 
-@@ 040C441
+@@ 03A99B6
 Prof. Oak may not look like much,\nbut he’s the authority on Pokémon.\pMany Pokémon trainers hold him in\nhigh regard.
 
-@@ 040C4B5
+@@ 03A9A2A
 Ah, now this is excellent!\p{FD 01}, I have another important\nfavor to ask of you.\pI need you to listen closely.
 
-@@ 040C520
+@@ 03A9A95
 Recently, there have been sightings\nof many rare Pokémon species.\pI’m talking about Pokémon that\nhave never been seen in Kanto.\pI would love to go see things for\nmyself, but I’m much too old.\pSince I can’t do it, {FD 01}, I’d\nlike you to go in my place.
 
-@@ 040C619
+@@ 03A9B8E
 {FD 06}: Hey, I heard that!\pGramps, what’s with favoring\n{FD 01} over me all the time?\pI went and collected more Pokémon,\nand faster, too.\pYou should just let me handle\neverything.
 
-@@ 040C6C4
+@@ 03A9C39
 Oak: I know, I know.\nOf course I need your help, too.\pNow, I need to see both your\npokédexes.
 
-@@ 040C722
+@@ 03A9C97
 Prof. Oak took both Pokédex\nunits.
 
-@@ 040C745
+@@ 03A9CBA
 … … …  … … …\p… … …  … … …\p…And that’s done!\pNow these units can record data on\na lot more Pokémon.
 
-@@ 040C7A8
+@@ 03A9D1D
 {FD 01}’s Pokédex was upgraded!
 
-@@ 040C7C3
+@@ 03A9D38
 Now, {FD 01} and {FD 06}!\pThis time, you really must work\ntowards filling your pokédexes.\pI urge you to make them the best\nand the most complete of all time!\pTruly, this is a monumentally great\nundertaking in Pokémon history!
 
-@@ 040C89B
+@@ 03A9E10
 {FD 06}: Gramps, calm down.\nDon’t get so excited.\pI’ll get the Pokédex completed,\ndon’t you worry about a thing.\pI think I’ll try looking around\nOne Island first…\pAnyways, I’m outta here!
 
-@@ 040CB9D
+@@ 03AA112
 Spearow\nname: Speary
 
-@@ 040D29D
+@@ 03AA831
 Heh!\nYou must be running out of steam\lby now!
 
-@@ 040D2CB
+@@ 03AA85F
 I ran out of gas!
 
-@@ 040D2DD
+@@ 03AA871
 You’ll need power to keep up with\nour Gym Leader.
 
-@@ 040D49D
+@@ 03AAA31
 The truly talented win with style.
 
-@@ 040D4C0
+@@ 03AAA54
 I lost my grip!
 
-@@ 040D4D0
+@@ 03AAA64
 The leader will scold me for\nlosing this way…
 
-@@ 040D64A
+@@ 03AABDE
 I was beaten?
 
-@@ 040D658
+@@ 03AABEC
 You can go on to the Pokémon\nleague only by defeating our gym\lleader!
 
-@@ 040DD3E
+@@ 03AB2D2
 Okay!\pBe sure to read what’s on the\nblackboard carefully!
 
-@@ 040DD78
-Let’s check out the notebook.\pFirst page…\pPoké balls are used to catch\nPokémon.\pUp to six Pokémon can be carried\nin your party.\pPeople who raise and battle\nwith Pokémon are called trainers.
+@@ 03AB30C
+Let’s check out the notebook.\pFirst page…\pPoké Balls are used to catch\nPokémon.\pUp to six Pokémon can be carried\nin your party.\pPeople who raise and battle\nwith Pokémon are called trainers.
 
-@@ 040DE36
+@@ 03AB3CA
 Second page…\pA healthy Pokémon may be hard to\ncatch, so weaken it first.\pPoison, burn, or cause another\nstatus problem to weaken it.
 
-@@ 040DEBB
+@@ 03AB44F
 Third page…\pPokémon trainers seek others to\nengage in Pokémon battles.\pTo trainers, the taste of victory\nis sweet, indeed.\pBattles are constantly waged at\nPokémon gyms everywhere.
 
-@@ 040DF6F
+@@ 03AB503
 Fourth page…\pThe ultimate goal for all Pokémon\ntrainers is simple.\pIt is to defeat the top eight\nPokémon Gym leaders.\pDo so to earn the right to face…\pThe Elite Four of the Pokémon\nleague!
 
-@@ 040E02C
+@@ 03AB5C0
 Turn the page?
 
-@@ 040E03B
+@@ 03AB5CF
 Girl: Hey!\nDon’t look at my notes!
 
-@@ 040E05E
+@@ 03AB5F2
 The blackboard lists Pokémon\nstatus problems during battles.
 
-@@ 040E0BC
+@@ 03AB650
 A Pokémon can’t attack if it’s\nasleep.\pPokémon will stay asleep even\nafter battles.\pUse awakening to awaken one\nfrom sleep.
 
-@@ 040E138
+@@ 03AB6CC
 A burn reduces attack power.\nIt also causes ongoing HP loss.\pA burn remains after a battle.\nUse burn heal to cure a burn.
 
-@@ 040E1B2
+@@ 03AB746
 When poisoned, a Pokémon’s health\nsteadily drops.\pPoison lingers after battles.\nUse an antidote to cure poison!
 
-@@ 040E222
+@@ 03AB7B6
 A frozen Pokémon becomes\nhelplessly immobile.\pIt stays frozen even after the\nbattle ends.\pUse ice heal to thaw out the\nsuffering Pokémon.
 
-@@ 040E2AC
+@@ 03AB840
 Paralysis reduces speed and may\nprevent the Pokémon from moving.\pParalysis remains after battles.\nUse parlyz heal for treatment.
 
-@@ 040E45C
+@@ 03AB9F0
 You know Prof. Oak, right?\pHis order came in.\nCan I get you to take it to him?
 
-@@ 040E4AB
+@@ 03ABA3F
 {FD 01} received Oak’s parcel\nfrom the Pokémon mart clerk.
 
-@@ 040E4E1
+@@ 03ABA75
 Okay, thanks! Please say hi to\nProf. Oak for me, too.
 
-@@ 040E517
+@@ 03ABAAB
 This shop does good business in\nantidotes, I’ve heard.
 
-@@ 040E54E
+@@ 03ABAE2
 I’ve got to buy some potions.\pYou never know when your Pokémon\nwill need quick healing.
 
-@@ 040E63A
+@@ 03ABBCE
 There’s a Pokémon Center in every\ntown ahead.\pThey charge no money, so don’t\nbe shy about healing Pokémon.
 
-@@ 040E6A5
+@@ 03ABC39
 Pokémon centers heal your tired,\nhurt, or fainted Pokémon.\pThey make all Pokémon completely\nhealthy.
 
-@@ 040E9CB
+@@ 03ABF5F
 Come again!
 
-@@ 040E9D7
+@@ 03ABF6B
 Right, ¥50!\nThank you!
 
-@@ 040E9EE
+@@ 03ABF82
 You don’t have enough money.
 
-@@ 040EA22
+@@ 03ABFB6
 You can’t sneak in the back way!\nNice try, kid, but No.\pOh, whatever!\nDo you know what amber is?
 
-@@ 040EA83
+@@ 03AC017
 Amber contains the genetic matter\nof ancient Pokémon.\pThere’s a lab somewhere trying to\nresurrect Pokémon from amber.
 
-@@ 040EAF9
+@@ 03AC08D
 Amber is actually sap, that gooey\nstuff that oozes from trees.\pThe ancient sap fossilized over\ntime to become rock-hard amber.
 
-@@ 040EB86
+@@ 03AC11A
 I should be grateful for my long\nlife.\pNever did I think I would get to\nsee the bones of a dragon!
 
-@@ 040ED41
+@@ 03AC2D5
 We have two fossils of rare,\nprehistoric Pokémon on exhibit.
 
-@@ 040ED7E
+@@ 03AC312
 There is a beautiful piece of\namber in a clear gold color.
 
-@@ 040EDB9
+@@ 03AC34D
 Aerodactyl fossil\na primitive and rare Pokémon.
 
-@@ 040EDE9
+@@ 03AC37D
 Kabutops fossil\na primitive and rare Pokémon.
 
-@@ 040F010
+@@ 03AC5A4
 Is that so?\nI’m sure you’ll be back for it.
 
-@@ 040F03C
+@@ 03AC5D0
 Which Pokémon wants to learn\nseismic toss?
 
-@@ 040F067
+@@ 03AC5FB
 I hope you won’t toss in the towel.\nKeep it up.
 
-@@ 040F097
-Moon stone, huh?\pWhat’s so special about it?\nLooks like an ordinary rock to me.
+@@ 03AC62B
+Moon Stone, huh?\pWhat’s so special about it?\nLooks like an ordinary rock to me.
 
-@@ 040F0E7
+@@ 03AC67B
 July 20, 1969!\pHumankind first set foot on the\nmoon that day.\pI bought a color TV just so I\ncould watch that news.
 
-@@ 040F15A
+@@ 03AC6EE
 This month, we’re running a space\nexhibit.
 
-@@ 040F185
+@@ 03AC719
 I want a Pikachu!\nIt’s so cute!\pI asked my daddy to catch me one!
 
-@@ 040F1C7
+@@ 03AC75B
 Yeah, a Pikachu soon, I promise!
 
-@@ 040F1E8
+@@ 03AC77C
 Space shuttle
 
-@@ 040F1F6
+@@ 03AC78A
 A meteorite that fell on Mt. Moon.\nIt is thought to be a moon stone.
 
-@@ 040F678
+@@ 03ACC2B
 Wait!\nTake this with you.
 

@@ -1,414 +1,414 @@
-@@ 041539D
+@@ 03B2988
 Yo!\nChamp in the making!\pLt. Surge has a nickname.\pPeople refer to him as the\nlightning american!\pHe’s an expert on electric\nPokémon.\pBird/water-type Pokémon match\npoorly against the electric type.\pBeware of paralysis, too.\pLt. Surge is very cautious.\pHe’s locked himself in, so it won’t\nbe easy getting to him.
 
-@@ 04154D5
+@@ 03B2AC0
 Whew!\nThat match was electric!
 
-@@ 04154F4
+@@ 03B2ADF
 Vermilion Pokémon Gym\nleader: Lt. Surge\pWinning trainers:\n{FD 06}
 
-@@ 0415531
+@@ 03B2B1C
 Vermilion Pokémon Gym\nleader: Lt. Surge\pWinning trainers:\n{FD 06}, {FD 01}
 
-@@ 0415572
+@@ 03B2B5D
 Nope!\nThere’s only trash here.
 
-@@ 0415591
+@@ 03B2B7C
 Hey! There’s a switch under the\ntrash! Turn it on!\pThe first electric lock opened!
 
-@@ 04155E4
+@@ 03B2BCF
 The second electric lock opened!\nThe motorized door opened!
 
-@@ 0415620
+@@ 03B2C0B
 Nope!\nThere’s only trash here.\pHey!\nThe electric locks were reset!
 
-@@ 04159CF
+@@ 03B2FBA
 Dear pippi,\nI hope to see you soon.\pI heard Saffron has problems with\nTeam Rocket.\pVermilion appears to be safe.
 
-@@ 0415A40
+@@ 03B302B
 I want to exchange mail with all\nsorts of people.\pI send my Pidgey to a union room\nto exchange mail for me.
 
-@@ 0415CB8
+@@ 03B32A0
 For long outings, you should buy\nrevive.
 
-@@ 0415D64
+@@ 03B334C
 We have a customer, Lance, who\noccasionally comes.\pHe always buys capes.\pI wonder… Does he have many\nidentical capes at home?
 
-@@ 0415F71
+@@ 03B3559
 All right!\pMy buddy’s going to trade me his\nKangaskhan for my Haunter!
 
-@@ 0415FB8
+@@ 03B35A0
 Come on, Haunter!\pI love Haunter!\nI collect them!\pHuh?\pHaunter turned into a different\nPokémon while being traded!
 
-@@ 041602B
+@@ 03B3613
 You can identify Pokémon you get\nin trades by their ID numbers.
 
-@@ 041606B
+@@ 03B3653
 It’s a super nes.
 
-@@ 041607D
+@@ 03B3665
 An rpg!\nThere’s no time for that!
 
-@@ 041609F
+@@ 03B3687
 A sports game!\nDad’ll like that!
 
-@@ 04160C0
+@@ 03B36A8
 A puzzle game!\nLooks addictive!
 
-@@ 04160E0
+@@ 03B36C8
 A fighting game!\nLooks tough!
 
-@@ 04161C5
+@@ 03B37AD
 Red and green!\nBoth are Pokémon!
 
-@@ 04161E6
+@@ 03B37CE
 Oh, hi!\nI finally finished Pokémon.\pNot done yet? How about I teach\nyou a good move?\pThe move I have in mind is\ncounter.\pNot like the one I’m leaning on,\nmind you!
 
-@@ 041628A
+@@ 03B3872
 You’re not interested? Come see\nme if you change your mind.
 
-@@ 04162C6
+@@ 03B38AE
 Which Pokémon should I teach\ncounter to?
 
-@@ 04162EF
+@@ 03B38D7
 Are you using that counter move\nI taught your Pokémon?
 
-@@ 0416517
+@@ 03B3AFF
 Status
 
-@@ 0416737
+@@ 03B3D2F
 I heard something useful.\pIf a wild Pokémon appears, you can\ndistract it with a Poké doll.\pYou can run away while the wild\nPokémon is distracted.
 
-@@ 0416A60
+@@ 03B4058
 Pokémon stat enhancers can be\nbought only here.\pHP up increases the base HP of a\nPokémon.\pCalcium raises the base Sp. Atk\nstat of one Pokémon.\pZinc boosts the base Sp. Def stat\nof one Pokémon.\pCarbos enhances the base speed\nstat.
 
-@@ 0416B46
+@@ 03B413E
 I’m here for Pokémon stat\nenhancers.\pProtein increases the base attack\npower.\pIron increases the base defense\nstat.
 
-@@ 0417053
+@@ 03B464B
 Give her which drink?
 
-@@ 0417069
-Yay!\pFresh water!\pThank you!\nYou can have this from me!
+@@ 03B4661
+Yay!\pFresh Water!\pThank you!\nYou can have this from me!
 
-@@ 04170A1
+@@ 03B4699
 {FD 01} received a {FD 03}\nfrom the little girl.
 
-@@ 04170C8
+@@ 03B46C0
 TM16 contains light screen.\pIt’s a move that weakens the power\nof special attacks by your foe.
 
-@@ 0417127
-Yay!\pSoda pop!\pThank you!\nYou can have this from me!
+@@ 03B471F
+Yay!\pSoda Pop!\pThank you!\nYou can have this from me!
 
-@@ 041715C
+@@ 03B4754
 TM20 contains safeguard.\pIt’s a move that prevents status\nproblems among your Pokémon.
 
-@@ 04171B3
+@@ 03B47AB
 Yay!\pLemonade!\pThank you!\nYou can have this from me!
 
-@@ 04171E8
+@@ 03B47E0
 TM33 contains reflect.\pIt’s a move that weakens the power\nof physical attacks by your foe.
 
-@@ 0417243
+@@ 03B483B
 You don’t have space for this!
 
-@@ 0417262
+@@ 03B485A
 No, thank you!\nI’m not thirsty after all!
 
-@@ 041728C
+@@ 03B4884
 My sister is a trainer, believe it\nor not.\pBut, she’s so immature, she drives\nme nuts!
 
-@@ 04172E3
+@@ 03B48DB
 I’m thirsty!\nI want {FC 01 04}{FC 03 05}something to drink{FC 1D}!
 
-@@ 0417313
+@@ 03B490B
 Rooftop square:\nVending machines
 
-@@ 0417334
+@@ 03B492C
 A vending machine!\nWhat does it have?
 
-@@ 041735A
+@@ 03B4952
 Oops, not enough money!
 
-@@ 0417372
+@@ 03B496A
 A can of {FD 02} popped out!
 
-@@ 041738A
+@@ 03B4982
 There’s no more room for stuff!
 
-@@ 04173AA
+@@ 03B49A2
 Not thirsty!
 
-@@ 041763F
+@@ 03B4C37
 My dear Pokémon keep me company.\nMeowth even brings money home!
 
-@@ 041767F
+@@ 03B4C77
 Oh, hello, dearie.\nDid you enjoy my tea?\pBy the way, dear. Are you, by any\nchance, from Pallet Town?\pA girl from Pallet Town, Daisy,\nshe enjoys tea every day.\pShe visits the Celadon dept. Store\nto buy some tea.
 
-@@ 041777E
+@@ 03B4D76
 Celadon Mansion\nmanager’s suite
 
-@@ 0417960
+@@ 03B4F58
 I’m the graphic artist!\nI drew you!
 
-@@ 0417984
+@@ 03B4F7C
 I wrote the story!\nIsn’t Erika cute?\pI like Misty a lot, too!\nOh, and Sabrina, I like her!
 
-@@ 04179DF
+@@ 03B4FD7
 Is that right?\pI’m the game designer!\pFilling up your Pokédex is tough,\nbut don’t quit!\pWhen you finish, come tell me!
 
-@@ 0417A56
+@@ 03B504E
 Wow! Excellent!\nYou completed your Pokédex!\lCongratulations!\l…
 
-@@ 0417A95
+@@ 03B508D
 It’s the game program! Messing with\nit could bug out the game!
 
-@@ 0417AD4
+@@ 03B50CC
 Someone’s playing a game instead of\nworking!
 
-@@ 0417B01
+@@ 03B50F9
 It’s the script!\nBetter not look at the ending!
 
-@@ 0417B31
+@@ 03B5129
 Game freak development room
 
-@@ 0417DB1
+@@ 03B53AE
 {FD 01} obtained an Eevee!
 
-@@ 0417DE2
+@@ 03B53DF
 Pokémon lecture\pPlaying with the wireless adapter
 
-@@ 0417E37
+@@ 03B5434
 The Pokémon wireless club is\nupstairs at any Pokémon Center.\pVisit one to link up with friend(s)\nusing your wireless adapter.
 
-@@ 0417EB5
+@@ 03B54B2
 To link only with a friend, go to\nthe direct corner.\pIt is the right counter at the\nPokémon wireless club.\pGo into the trade corner or the\ncolosseum with your friend.
 
-@@ 0417F5C
+@@ 03B5559
 To link and communicate with\nanyone, go to the union room.\pIt is the left counter at the\nPokémon wireless club.\pGo to the union room and enjoy\nmeeting other trainers.
 
-@@ 0418003
+@@ 03B5600
 It’s a pamphlet on TMs.\p… …\pThere are fifty TMs in all.\pThere are also seven HMs that\ncan be used repeatedly.\pSilph Co.
 
-@@ 0418115
+@@ 03B5712
 I rode here from Fuchsia.\pIt’s an uphill ride on cycling\nroad, so I’m exhausted.
 
-@@ 0418166
+@@ 03B5763
 If I had a bike, I would go to\ncycling road!
 
-@@ 0418524
+@@ 03B5B21
 Welcome to Rocket Game Corner!\pDo you need some game coins?\nWould you like to buy some?
 
-@@ 041857C
+@@ 03B5B79
 No?\nPlease come play sometime!
 
-@@ 041859B
+@@ 03B5B98
 Oh, I’m sorry.\nYou don’t have a coin case.
 
-@@ 04185C6
+@@ 03B5BC3
 Whoops!\nYour coin case is full.
 
-@@ 04185E6
+@@ 03B5BE3
 You can’t afford the coins.
 
-@@ 0418602
+@@ 03B5BFF
 Thank you.\nHere are your coins!
 
-@@ 0418622
+@@ 03B5C1F
 Keep this quiet.\pIt’s rumored that this place is run\nby Team Rocket.
 
-@@ 0418667
+@@ 03B5C64
 I think these machines have\ndifferent odds.
 
-@@ 041882F
+@@ 03B5E2C
 These slot games…\nWin or lose, it’s only by luck.
 
-@@ 0418861
+@@ 03B5E5E
 Hey!\pYou have better things to do,\nchamp in the making!\pCeladon gym’s leader is Erika.\pShe is a user of grass-type\nPokémon, and at one with nature.\pShe might appear docile because of\nher flower arranging…\pBut she’s not one to be taken\nlightly!
 
-@@ 0418955
+@@ 03B5F52
 They offer rare Pokémon that can\nbe exchanged for your coins.\pBut, I just can’t seem to win!
 
-@@ 04189B2
+@@ 03B5FAF
 Games are scary!\nIt’s so easy to get hooked!
 
-@@ 0418A83
+@@ 03B6080
 A coin case is required…
 
-@@ 0418A9C
+@@ 03B6099
 A slot machine!\nWant to play?
 
-@@ 0418ABA
+@@ 03B60B7
 Out of order\nthis is broken.
 
-@@ 0418AD7
+@@ 03B60D4
 Out to lunch\nthis is reserved.
 
-@@ 0418AF6
+@@ 03B60F3
 Someone’s keys!\nThey’ll be back.
 
-@@ 041C1A1
+@@ 03B979E
 Exit
 
-@@ 041C6C3
+@@ 03B9CC0
 Gahaha! I raked it in today!\nIf only every day were like this…
 
-@@ 041C71B
+@@ 03B9D18
 We exchange your coins for prizes.
 
-@@ 041C761
+@@ 03B9D5E
 So, you want the {FD 02}?
 
-@@ 041C776
+@@ 03B9D73
 Okay, a TM of {FD 03}\nis what you want?
 
-@@ 041C799
+@@ 03B9D96
 Sorry, you’ll need more coins\nthan that.
 
-@@ 041CC60
+@@ 03BA27C
 You are cataloging Pokémon?\nI must say I’m impressed.\pI would never collect Pokémon if\nthey were unattractive.
 
-@@ 041CDAE
+@@ 03BA3CA
 You should make room for this.
 
-@@ 041CDCD
+@@ 03BA3E9
 I should tell you about this gym.\pOnly real ladies are allowed in\nhere!
 
-@@ 041CE15
+@@ 03BA431
 You’re too rough!
 
-@@ 041CE27
+@@ 03BA443
 Bleaah!\nI hope Erika wipes you out!
 
-@@ 041CE4B
+@@ 03BA467
 Oh, welcome.\nI was getting bored.
 
-@@ 041CE6D
+@@ 03BA489
 My makeup!
 
-@@ 041CE78
+@@ 03BA494
 Grass-type Pokémon are tough\nagainst the water type.\pThey also have an edge on rock-\nand ground-type Pokémon.
 
-@@ 041CEE6
+@@ 03BA502
 …Weren’t you peeking in here\nearlier?
 
-@@ 041CF0C
+@@ 03BA528
 You’re an eye-opener!
 
-@@ 041CF22
+@@ 03BA53E
 Oh, you were looking at Erika…\nYou weren’t looking at me…
 
-@@ 041CF5C
+@@ 03BA578
 Look, look!\nSee my Pokémon!\pI like the grass type.\nI like how they’re easy to raise.
 
-@@ 041CFB1
+@@ 03BA5CD
 No!
 
-@@ 041CFB5
+@@ 03BA5D1
 We only use grass-type Pokémon at\nour gym.\pWhy? We also use them for making\nflower arrangements!
 
-@@ 041D016
+@@ 03BA632
 Oh, hey!\pWe don’t like bug- or fire-type\nPokémon in here!
 
-@@ 041D050
+@@ 03BA66C
 Oh!\nYou!
 
-@@ 041D059
+@@ 03BA675
 Our leader Erika might be quiet,\nbut she’s famous around here.
 
-@@ 041D098
+@@ 03BA6B4
 Pleased to meet you.\nMy hobby is Pokémon training.
 
-@@ 041D0CB
+@@ 03BA6E7
 Oh!\nSplendid!
 
-@@ 041D0D9
+@@ 03BA6F5
 I have a blind date coming up.\nI have to learn to be polite,\lespecially if I have to battle.
 
-@@ 041D136
+@@ 03BA752
 Welcome to Celadon gym!\pYou’d better not underestimate\nthe nice ladies here.
 
-@@ 041D183
+@@ 03BA79F
 Oh!\nBeaten!
 
-@@ 041D18F
+@@ 03BA7AB
 I didn’t bring my best Pokémon.\nWait until next time!
 
-@@ 041D1C5
+@@ 03BA7E1
 Celadon Pokémon Gym\nleader: Erika\pWinning trainers:\n{FD 06}
 
-@@ 041D1FC
+@@ 03BA818
 Celadon Pokémon Gym\nleader: Erika\pWinning trainers:\n{FD 06}, {FD 01}
 
-@@ 041D7EE
+@@ 03BAE0A
 My Pokémon are weak, so I often\nhave to go to the drugstore.
 
-@@ 041D82B
+@@ 03BAE47
 Psst! There’s a basement under the\nGame Corner, I hear.
 
-@@ 041D863
+@@ 03BAE7F
 Munch…\pThe man at that table lost it all\nat the slots.
 
-@@ 041D89A
+@@ 03BAEB6
 Go ahead! Laugh!\nI’m flat-out busted!\pNo more slots for me!\nI’m going straight!\pHere!\nI won’t be needing this anymore!
 
-@@ 041D911
+@@ 03BAF2D
 {FD 01} received a coin case\nfrom the man.
 
-@@ 041D94B
+@@ 03BAF67
 I always thought I was going to\nwin it back…
 
-@@ 041E048
+@@ 03BB664
 I’m on vacation with my brother and\nboyfriend.\pCeladon is such a pretty city!
 
-@@ 041E096
+@@ 03BB6B2
 Why?\nWhy did she bring her brother?
 
-@@ 041E0BA
+@@ 03BB6D6
 Yippee! I’m on vacation!\nMy sis brought me along! Awesome!
 
-@@ 041E33F
+@@ 03BB95B
 For just ¥500, you can play the\nsafari Game.\pYou can roam the wide-open safari\nand catch what you like.\pWould you like to play?
 
-@@ 041E3BF
-That’ll be ¥500, please!\pWe only use a special kind of \nPoké balls here.
+@@ 03BB9DB
+That’ll be ¥500, please!\pWe only use a special kind of \nPoké Balls here.
 
-@@ 041E408
+@@ 03BBA24
 {FD 01} received 30 safari balls\nfrom the attendant.
 
-@@ 041E499
+@@ 03BBAB5
 Okay.\nPlease come again!
 
-@@ 041E4B2
+@@ 03BBACE
 Oops!\nNot enough money!
 
-@@ 041E4CA
+@@ 03BBAE6
 Are you going to leave the\nSafari Zone early?
 
-@@ 041E4F8
+@@ 03BBB14
 Please return any safari balls\nyou may have left.
 
-@@ 041E52A
+@@ 03BBB46
 Good luck!
 
-@@ 041E535
+@@ 03BBB51
 Did you catch your fair share?\nCome again!
 
-@@ 041E560
+@@ 03BBB7C
 Hi! Is it your first time here at\nthe Safari Zone?
 
-@@ 041E746
+@@ 03BBD62
 Sorry, you’re a regular here!
 
-@@ 041E834
+@@ 03BBE50
 Did you try X speed?\nIt speeds up a Pokémon in battle.
 
-@@ 041E8E7
+@@ 03BBF03
 Warden Slowpoke is very\nknowledgeable about Pokémon.\pHe even has some fossils of rare,\nextinct Pokémon.
 
-@@ 041E94F
+@@ 03BBF6B
 Warden Slowpoke came in, but\nI couldn’t understand him.\pI think he’s got a speech problem!
 
-@@ 041E9AA
+@@ 03BBFC6
 Warden Slowpoke is running a\npromotion campaign right now.\pTry to get to the farthest corner\nof the Safari Zone.\pIf you can make it, you’ll win a\nvery convenient prize.
 

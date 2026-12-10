@@ -1,2784 +1,2427 @@
-@@ 04F8CAF
-There’s no PP left for this move!\p
-
-@@ 04F8D47
-{FD 00} grew to Lv. {FD 01}!{FC 0A}\p
-
-@@ 04F8E0F
-It’s not very effective…
-
-@@ 04F8E7A
-{FD 10} fell for the taunt!
-
-@@ 04F8F34
-Aargh! Almost had it!
-
-@@ 04F8FBD
-{FD 13}’s {FD 1A} cured its {FD 00} problem!
-
-@@ 04F90E0
-Ghost: Get out…… Get out……
-
-@@ 04F9190
-{FD 10}’s HP is full!
-
-@@ 04F91BB
-{FD 23} played the {FD 16}.
-
-@@ 04F91F8
-{FD 0F} began to nap!
-
-@@ 04F9227
-{FD 00} learned {FD 01}!{FC 0A}\p
-
-@@ 04F9239
-{FD 23} threw a rock\nat the {FD 06}!
-
-@@ 04F935B
-was too sour!
-
-@@ 04F94FE
-Gotcha! {FD 39} was caught!{FC 0A}{FC 0B 60 01}\p
-
-@@ 04F9661
-{FD 0F} absorbed nutrients with its roots!
-
-@@ 04F9687
-It doesn’t affect {FD 41}…
-
-@@ 04F969D
-{FD 10} became the center of attention!
-
-@@ 04F96C0
-{FD 13} is already paralyzed!
-
-@@ 04F96D9
-{FD 13} had its energy drained!
-
-@@ 04F975A
-{FD 0F} is afflicted by the curse!
-
-@@ 04F9BF0
-{FD 0F} can’t use {FD 14} after the taunt!\p
-
-@@ 04F9C12
-{FD 13} fainted!\p
-
-@@ 04F9C8D
-{FD 0F} protected itself!
-
-@@ 04F9CD7
-{FD 0F} foresaw an attack!
-
-@@ 04F9CED
-It doesn’t affect {FD 3F}…
-
-@@ 04F9ECD
-{FC 10 11 00}{FD 0F} fled using its {FD 16}!\p
-
-@@ 04F9F1A
-{FD 0F} is too scared to move!
-
-@@ 04F9F34
-{FD 0F} fled from battle!
-
-@@ 04F9FF1
-{FD 0F} flew up high!
-
-@@ 04FA1EE
-{FD 11} was frozen solid!
-
-@@ 04FA203
-{FD 0F} took aim at {FD 3F}!
-
-@@ 04FA240
-{FD 13}’s {FD 00} burned {FD 40}!
-
-@@ 04FA2DE
-{FD 0F} is loafing around!
-
-@@ 04FA51A
-{FD 0F} is in love with {FD 41}!
-
-@@ 04FA593
-{FD 13} is already asleep!
-
-@@ 04FA5A9
-{FD 0F} is immobilized by love!
-
-@@ 04FA5C4
-Don’t be a thief!
-
-@@ 04FA5FE
-{FD 0F} already has a substitute!
-
-@@ 04FA683
-All stat changes were eliminated!
-
-@@ 04FA6A5
-Magnitude {FD 00}!
-
-@@ 04FA6C9
-It’s super effective!
-
-@@ 04FA75C
-{FD 0F} sprang up!
-
-@@ 04FA844
-{FD 13} protected itself!
-
-@@ 04FA876
-{FD 13}’s {FD 1A} made it rain!
-
-@@ 04FA906
-{FD 13} was poisoned!
-
-@@ 04FAA74
-{FD 10} avoided the attack!
-
-@@ 04FAAEA
-{FD 0F} went to sleep!
-
-@@ 04FAB57
-{FD 0F} found one {FD 16}!
-
-@@ 04FAB68
-{FD 0F} braced itself!
-
-@@ 04FAB97
-{FD 10} was seeded!
-
-@@ 04FABA6
-{FD 10}’s {FD 00} was disabled!
-
-@@ 04FAC44
+@@ 0456133
 {FD 13}’s {FD 16} normalized its status!
 
-@@ 04FAC63
+@@ 0456152
 It’s a one-hit KO!
 
-@@ 04FAC76
+@@ 0456165
 Aww! It appeared to be caught!
 
-@@ 04FACFD
+@@ 04561EC
 {FD 00} did not learn {FD 01}.\p
 
-@@ 04FAD13
+@@ 0456237
 {FD 0F} planted its roots!
 
-@@ 04FAE15
+@@ 0456339
 {FD 13} prevents escape with {FD 1A}!\p
 
-@@ 04FAE50
+@@ 0456374
 {FD 0F} began charging power!
 
-@@ 04FAE69
+@@ 045638D
 {FD 0F} blew away spikes!
 
-@@ 04FAEB3
+@@ 04563D7
 It hurt itself in its confusion!
 
-@@ 04FAEF3
+@@ 0456417
 {FD 11} caused an uproar!
 
-@@ 04FAF3A
+@@ 045645E
 {FD 0F} is buffeted by the sandstorm!
 
-@@ 04FAF5B
+@@ 045647F
 A bell chimed!
 
-@@ 04FAFCB
+@@ 04564EF
 {FC 10 11 00}{FD 0F} fled using {FD 18}!\p
 
-@@ 04FB052
+@@ 0456576
 But there was no PP left for the move!
 
-@@ 04FB09F
+@@ 04565C3
 {FD 0F} is fast asleep.
 
-@@ 04FB0B2
+@@ 04565D6
 {FD 06} is watching carefully!
 
-@@ 04FB114
+@@ 0456689
 was too dry!
 
-@@ 04FB160
+@@ 04566D5
 {FD 13}’s {FD 1A} blocks {FD 14}!
 
-@@ 04FB1A4
+@@ 0456719
 {FD 13}’s {FD 1A} made {FD 14} useless!
 
-@@ 04FB1F1
+@@ 04567A8
 The hail stopped.
 
-@@ 04FB203
+@@ 04567BA
 {FD 23} played the {FD 16}.\pNow, that’s a catchy tune!
 
-@@ 04FB26F
+@@ 0456826
 {FD 0F} can’t escape!
 
-@@ 04FB29B
+@@ 045684C
 {FD 0F} won’t obey!
 
-@@ 04FB2E2
+@@ 0456893
 {FD 0F} is locked in a nightmare!
 
-@@ 04FB330
+@@ 04568E1
 {FD 11} was poisoned!
 
-@@ 04FB395
+@@ 045698D
 {FD 06} is eating!
 
-@@ 04FB487
+@@ 0456A7F
 {FD 0F} was freed from {FD 00}!
 
-@@ 04FB51A
+@@ 0456B12
 {FD 23} threw some bait\nat the {FD 06}!
 
-@@ 04FB5AC
+@@ 0456BA4
 {FD 1D}: {FD 06}, come back!
 
-@@ 04FB5BF
+@@ 0456BB7
 {FD 0F} is hurt by {FD 00}!
 
-@@ 04FB61F
+@@ 0456C17
 Silph scope unveiled the ghost’s\nidentity!
 
-@@ 04FB6EB
+@@ 0456CE3
 {FD 0F} is already asleep!
 
-@@ 04FB701
+@@ 0456CF9
 harshly 
 
-@@ 04FB787
+@@ 0456D7F
 {FD 0F} hid underwater!
 
-@@ 04FB806
+@@ 0456DFE
 {FD 13} avoided the attack!
 
-@@ 04FB838
+@@ 0456E30
 Electricity’s power was weakened!
 
-@@ 04FB85A
+@@ 0456E52
 {FD 10} hung on using its {FD 16}!
 
-@@ 04FB873
+@@ 0456E6B
 The rain stopped.
 
-@@ 04FB89E
+@@ 0456E96
 But {FD 3F} can’t sleep in an uproar!
 
-@@ 04FBD28
+@@ 0457B1E
 Master
 
-@@ 04FBD36
+@@ 0457B2C
 Dude
 
-@@ 04FBD42
+@@ 0457B38
 Miss
 
-@@ 04FC039
+@@ 0457C2A
 Girl
 
-@@ 04FC062
-Lt. Surge
-
-@@ 04FC06C
-EVOLVE
-
-@@ 04FC176
-Erika
-
-@@ 04FC29B
-Brock
-
-@@ 04FC469
-MONEY
-
-@@ 04FC686
+@@ 0457D1B
 No
 
-@@ 04FC6FF
+@@ 0457D1E
 Gold
 
-@@ 04FC7F5
-Misty
+@@ 0457DD2
+EVOLVE
 
-@@ 04FC8E9
-Koga
+@@ 0457E14
+MONEY
 
-@@ 04FC8EE
-Blaine
-
-@@ 04FCE4D
+@@ 04580B0
 Beauty
 
-@@ 04FCE54
+@@ 04580B7
 smartness
 
-@@ 04FCE5E
+@@ 04580C1
 cuteness
 
-@@ 04FCEC0
+@@ 0458123
 toughness
 
-@@ 04FCF2C
+@@ 045818F
 Smart
 
-@@ 04FD234
+@@ 04582EF
 Cool
 
-@@ 04FD239
+@@ 04582F4
 Cute
 
-@@ 04FD3E0
+@@ 04583E8
 beauty
 
-@@ 04FD414
+@@ 045841C
 coolness
 
-@@ 04FD543
+@@ 0458481
 fear
 
-@@ 04FD68F
+@@ 0458547
 Tough
 
-@@ 04FDC6D
+@@ 0458F80
 Link
 
-@@ 04FDD55
-Key items
-
-@@ 04FDD5F
-TMs & HMs
-
-@@ 04FDD69
+@@ 0459061
 Poké Balls
 
-@@ 04FDD86
-Poké balls
-
-@@ 04FDD91
-Items
-
-@@ 04FDD97
+@@ 0459088
 Thursday
 
-@@ 04FDE69
-Monday
-
-@@ 04FE02C
-Sunday
-
-@@ 04FE0B5
-Night
-
-@@ 04FE0C5
-Friday
-
-@@ 04FE1CA
-Wednesday
-
-@@ 04FE1D4
-Saturday
-
-@@ 04FE38C
+@@ 04591D7
  None
 
-@@ 04FF8F5
+@@ 04595F5
+Monday
+
+@@ 0459F8E
+Sunday
+
+@@ 045A30B
+Night
+
+@@ 045A360
+Friday
+
+@@ 045AA92
+Wednesday
+
+@@ 045AAAA
+Saturday
+
+@@ 045AE3B
+A pot of cute\nflowers.
+
+@@ 045AE52
+A small fence that\nblocks passage.
+
+@@ 045AE75
+A small, gray-\ncolored toy TV.
+
+@@ 045AE94
+An Azurill doll.\nPlace it on a mat\nor a desk.
+
+@@ 045AEC2
+A Pikachu doll.\nPlace it on a mat\nor a desk.
+
+@@ 045AEEF
+An ornament made\nof sand. Crumbles if\ntouched.
+
+@@ 045AF1E
+A Pichu doll.\nPlace it on a mat\nor a desk.
+
+@@ 045AF49
+Awarded for 50\nstraight wins at\nthe battle tower.
+
+@@ 045AF7B
+A ball cushion.\nPlace it on a mat\nor a desk.
+
+@@ 045AFA8
+A small chair made\nof steel.
+
+@@ 045AFC5
+A large poster with\na Seviper print.
+
+@@ 045AFEA
+A red balloon filled\nwith water. Bursts\nif stepped on.
+
+@@ 045B021
+A mat that plays\na d note when\nstepped on.
+
+@@ 045B04C
+A large doll.\nPlace it on a mat\nor a desk.
+
+@@ 045B077
+A small chair built\nin the shape of a\nPoké ball.
+
+@@ 045B0A8
+A large poster with\na Wingull print.
+
+@@ 045B0CD
+A Torchic doll.\nPlace it on a mat\nor a desk.
+
+@@ 045B0FA
+A large blue tent.\nYou can hide inside\nit.
+
+@@ 045B125
+A large red tent.\nYou can hide inside\nit.
+
+@@ 045B14F
+A flowering tropical\nplant in a pot.
+
+@@ 045B174
+A trick mat that\nspins around when\nstepped on.
+
+@@ 045B1A3
+A large poster with\na Smoochum print.
+
+@@ 045B1C9
+A large poster with\na Relicanth print.
+
+@@ 045B1F0
+A mat that plays\na low c note when\nstepped on.
+
+@@ 045B21F
+A Smoochum doll.\nPlace it on a mat\nor a desk.
+
+@@ 045B24D
+A mat designed with\na spikes image.\nPut items on top.
+
+@@ 045B283
+A huge desk made\nof brick. Holds lots\nof decorations.
+
+@@ 045B2B9
+A large poster with\na Pikachu and\nPichu print.
+
+@@ 045B2E8
+Use to slide down\nfrom the platform.
+
+@@ 045B30D
+A mat that plays\na B note when\nstepped on.
+
+@@ 045B338
+A Treecko doll.\nPlace it on a mat\nor a desk.
+
+@@ 045B365
+A small poster with\na Treecko print.
+
+@@ 045B38A
+A mat designed with\na fire blast image.\nPut items on top.
+
+@@ 045B3C4
+Place over a hole to\ncross to the other\nside.
+
+@@ 045B3F2
+A Cyndaquil doll.\nPlace it on a mat\nor a desk.
+
+@@ 045B421
+A huge desk made\nof logs. Put lots of\ndecorations on it.
+
+@@ 045B45A
+A large desk made\nof wood. Put some\ndecorations on it.
+
+@@ 045B491
+A grass-mark\ncushion. Place it on\na mat or a desk.
+
+@@ 045B4C4
+A Ditto doll.\nPlace it on a mat\nor a desk.
+
+@@ 045B4EF
+A Clefairy doll.\nPlace it on a mat\nor a desk.
+
+@@ 045B51D
+A small poster with\na Torchic print.
+
+@@ 045B542
+A yellow-colored\nbrick. Put some\ndecorations on top.
+
+@@ 045B577
+A Totodile doll.\nPlace it on a mat\nor a desk.
+
+@@ 045B5A5
+A fire-mark\ncushion. Place it on\na mat or a desk.
+
+@@ 045B5D7
+A mat designed with\na thunder image.\nPut items on top.
+
+@@ 045B60E
+A water-mark\ncushion. Place it on\na mat or a desk.
+
+@@ 045B641
+A large, umbrella-\nshaped plant in a\nbig pot.
+
+@@ 045B66F
+A Zigzagoon\ncushion. Place it on\na mat or a desk.
+
+@@ 045B6A1
+A small poster with\nan Azurill print.
+
+@@ 045B6C7
+A mat with a powder\nsnow image design.\nPut items on top.
+
+@@ 045B700
+A large desk made\nof leaves. Put some\ndecorations on it.
+
+@@ 045B739
+A mat that plays\na g note when\nstepped on.
+
+@@ 045B764
+A Duskull doll.\nPlace it on a mat\nor a desk.
+
+@@ 045B791
+A vivid red potted\nplant.
+
+@@ 045B7AB
+A blue-colored\nbrick. Put some\ndecorations on top.
+
+@@ 045B7DE
+A glass replica of\na famous sculpture\nat the art museum.
+
+@@ 045B817
+A large ball of mud.\nCrumbles if stepped\non.
+
+@@ 045B844
+A Lotad doll.\nPlace it on a mat\nor a desk.
+
+@@ 045B86F
+A Marill cushion.\nPlace it on a mat\nor a desk.
+
+@@ 045B89E
+A mat designed with\na fissure image.\nPut items on top.
+
+@@ 045B8D5
+A Kecleon doll.\nPlace it on a mat\nor a desk.
+
+@@ 045B902
+A small chair made\nof glass.
+
+@@ 045B91F
+A red-colored brick.\nDecorations can be\nplaced on top.
+
+@@ 045B956
+An old large tire.\nDecorations can be\nplaced on top.
+
+@@ 045B98B
+Awarded for 100\nstraight wins at\nthe battle tower.
+
+@@ 045B9BE
+A huge desk made\nof glass. Holds lots\nof decorations.
+
+@@ 045B9F4
+A small chair made\nof brick.
+
+@@ 045BA11
+A toy TV modeled\nin the image of a\nSeedot.
+
+@@ 045BA3C
+A Chikorita doll.\nPlace it on a mat\nor a desk.
+
+@@ 045BA6B
+A weird door that\npeople can walk\nright through.
+
+@@ 045BA9C
+A Smoochum\ncushion. Place it on\na mat or a desk.
+
+@@ 045BACD
+A trick mat that\njumps when it is\nstepped on.
+
+@@ 045BAFB
+A large pedestal\nwith steps.
+
+@@ 045BB18
+A huge desk made\nof rocks. Holds\nmany decorations.
+
+@@ 045BB4B
+A small chair made\nof leaves.
+
+@@ 045BB69
+A toy TV modeled\nin the image of a\nSkitty.
+
+@@ 045BB94
+A Spinda cushion.\nPlace it on a mat\nor a desk.
+
+@@ 045BBE3
 Using
 
-@@ 04FF8FB
+@@ 045BBE9
 Hyper
 
-@@ 04FF901
+@@ 045BBEF
 Class
 
-@@ 04FF907
+@@ 045BBF5
 When
 
-@@ 04FF90C
+@@ 045BBFA
 Excite
 
-@@ 04FF913
+@@ 045BC01
 Wowee
 
-@@ 04FF91F
+@@ 045BC0D
 Hard
 
-@@ 04FF924
+@@ 045BC12
 Entertaining
 
-@@ 04FF931
+@@ 045BC1F
 Runs
 
-@@ 04FF936
+@@ 045BC24
 Adventure
 
-@@ 04FF947
+@@ 045BC35
 Apologize
 
-@@ 04FF951
+@@ 045BC3F
 Isn’t
 
-@@ 04FF963
+@@ 045BC51
 That was
 
-@@ 04FF96C
+@@ 045BC5A
 Hiyah
 
-@@ 04FF972
+@@ 045BC60
 Accept
 
-@@ 04FF979
+@@ 045BC67
 Better
 
-@@ 04FF980
+@@ 045BC6E
 Music
 
-@@ 04FF986
+@@ 045BC74
 Sees
 
-@@ 04FF98B
+@@ 045BC79
 Seek
 
-@@ 04FF990
+@@ 045BC7E
 While
 
-@@ 04FF99D
+@@ 045BC8B
 Noisy
 
-@@ 04FF9A3
+@@ 045BC91
 Time
 
-@@ 04FF9A8
+@@ 045BC96
 Down
 
-@@ 04FF9B3
+@@ 045BCA1
 Ripped
 
-@@ 04FF9BA
+@@ 045BCA8
 Appreciate
 
-@@ 04FF9C5
+@@ 045BCB3
 Union
 
-@@ 04FF9CB
+@@ 045BCB9
 Sorry
 
-@@ 04FF9D1
+@@ 045BCBF
 Winner
 
-@@ 04FF9D8
+@@ 045BCC6
 Badly
 
-@@ 04FF9DE
+@@ 045BCCC
 Agree
 
-@@ 04FF9E4
+@@ 045BCD2
 How do
 
-@@ 04FF9EB
+@@ 045BCD9
 Television
 
-@@ 04FF9FE
+@@ 045BCEC
 Shine
 
-@@ 04FFA06
+@@ 045BCF4
 Living
 
-@@ 04FFA16
+@@ 045BD04
 Rather
 
-@@ 04FFA1D
+@@ 045BD0B
 Oh, yeah
 
-@@ 04FFA26
+@@ 045BD14
 Travel
 
-@@ 04FFA2D
+@@ 045BD1B
 Very
 
-@@ 04FFA32
+@@ 045BD20
 Store
 
-@@ 04FFA38
+@@ 045BD26
 Once
 
-@@ 04FFA3D
+@@ 045BD2B
 Event
 
-@@ 04FFA43
+@@ 045BD31
 Locomotive
 
-@@ 04FFA4E
+@@ 045BD3C
 Tomorrow
 
-@@ 04FFA57
+@@ 045BD45
 Story
 
-@@ 04FFA5D
+@@ 045BD4B
 Cause
 
-@@ 04FFA63
+@@ 045BD51
 Received
 
-@@ 04FFA6C
+@@ 045BD5A
 Treasure
 
-@@ 04FFA75
+@@ 045BD63
 Wahahaha
 
-@@ 04FFA87
+@@ 045BD75
 Absent
 
-@@ 04FFA8E
+@@ 045BD7C
 Knows
 
-@@ 04FFA94
+@@ 045BD82
 Lacks
 
-@@ 04FFA9A
+@@ 045BD88
 Left
 
-@@ 04FFA9F
+@@ 045BD8D
 Lows
 
-@@ 04FFAA4
+@@ 045BD92
 Ready
 
-@@ 04FFAAA
+@@ 045BD98
 Too weak
 
-@@ 04FFAB8
+@@ 045BDA6
 After
 
-@@ 04FFACB
+@@ 045BDB9
 Hers
 
-@@ 04FFADC
+@@ 045BDCA
 Here
 
-@@ 04FFAE1
+@@ 045BDCF
 Wobbly
 
-@@ 04FFAE8
+@@ 045BDD6
 Said
 
-@@ 04FFAED
+@@ 045BDDB
 Don’t
 
-@@ 04FFAF3
+@@ 045BDE1
 Their
 
-@@ 04FFAF9
+@@ 045BDE7
 Away
 
-@@ 04FFAFE
+@@ 045BDEC
 Gwahahaha
 
-@@ 04FFB08
+@@ 045BDF6
 Water
 
-@@ 04FFB0E
+@@ 045BDFC
 Rule
 
-@@ 04FFB13
+@@ 045BE01
 All right
 
-@@ 04FFB1D
+@@ 045BE0B
 Last
 
-@@ 04FFB22
+@@ 045BE10
 Who is
 
-@@ 04FFB30
+@@ 045BE1E
 Drink
 
-@@ 04FFB36
+@@ 045BE24
 Collection
 
-@@ 04FFB41
+@@ 045BE2F
 Really
 
-@@ 04FFB48
+@@ 045BE36
 Oh, dear
 
-@@ 04FFB51
+@@ 045BE3F
 Waaah
 
-@@ 04FFB62
+@@ 045BE50
 As much as
 
-@@ 04FFB6D
+@@ 045BE5B
 Enjoy
 
-@@ 04FFB73
+@@ 045BE61
 Woman
 
-@@ 04FFB86
+@@ 045BE74
 Likely to
 
-@@ 04FFB90
+@@ 045BE7E
 Misc.
 
-@@ 04FFB96
+@@ 045BE84
 Here goes
 
-@@ 04FFBA0
+@@ 045BE8E
 Those
 
-@@ 04FFBA6
+@@ 045BE94
 Hassle
 
-@@ 04FFBAD
+@@ 045BE9B
 Aren’t
 
-@@ 04FFBB4
+@@ 045BEA2
 Drooling
 
-@@ 04FFBBD
+@@ 045BEAB
 Anime
 
-@@ 04FFBC3
+@@ 045BEB1
 Your
 
-@@ 04FFBC8
+@@ 045BEB6
 Mood
 
-@@ 04FFBCD
+@@ 045BEBB
 Care
 
-@@ 04FFBD2
+@@ 045BEC0
 Other
 
-@@ 04FFBD8
+@@ 045BEC6
 Level
 
-@@ 04FFBDE
+@@ 045BECC
 Bored
 
-@@ 04FFBE4
+@@ 045BED2
 Pretty
 
-@@ 04FFBEB
+@@ 045BED9
 Won’t
 
-@@ 04FFBF1
+@@ 045BEDF
 World
 
-@@ 04FFBF7
+@@ 045BEE5
 Group
 
-@@ 04FFBFD
+@@ 045BEEB
 Party
 
-@@ 04FFC03
+@@ 045BEF1
 Grass
 
-@@ 04FFC09
+@@ 045BEF7
 What’s up?
 
-@@ 04FFC14
+@@ 045BF02
 Recommend
 
-@@ 04FFC1E
+@@ 045BF0C
 Probably
 
-@@ 04FFC27
+@@ 045BF15
 From
 
-@@ 04FFC36
+@@ 045BF24
 She is
 
-@@ 04FFC42
+@@ 045BF30
 Absolutely
 
-@@ 04FFC52
+@@ 045BF40
 Darn
 
-@@ 04FFC57
+@@ 045BF45
 Went
 
-@@ 04FFC5C
+@@ 045BF4A
 Lonesome
 
-@@ 04FFC65
+@@ 045BF53
 Direct
 
-@@ 04FFC6C
+@@ 045BF5A
 Voices
 
-@@ 04FFC73
+@@ 045BF61
 Ticklish
 
-@@ 04FFC7C
+@@ 045BF6A
 Olden
 
-@@ 04FFC82
+@@ 045BF70
 Weird
 
-@@ 04FFC88
+@@ 045BF76
 Small
 
-@@ 04FFC8E
+@@ 045BF7C
 Tries
 
-@@ 04FFC94
+@@ 045BF82
 Cuteness
 
-@@ 04FFCAC
+@@ 045BF9A
 Wait
 
-@@ 04FFCB1
+@@ 045BF9F
 Walks
 
-@@ 04FFCB7
+@@ 045BFA5
 Smell
 
-@@ 04FFCC8
+@@ 045BFB6
 Throw
 
-@@ 04FFCDB
+@@ 045BFC9
 Have
 
-@@ 04FFCE0
+@@ 045BFCE
 Tired
 
-@@ 04FFCEC
+@@ 045BFDA
 Hey, there
 
-@@ 04FFCF7
+@@ 045BFE5
 Evolve
 
-@@ 04FFCFE
+@@ 045BFEC
 Loser
 
-@@ 04FFD04
+@@ 045BFF2
 Giddy
 
-@@ 04FFD0A
+@@ 045BFF8
 Beginning
 
-@@ 04FFD14
+@@ 045C002
 Gutsy
 
-@@ 04FFD1A
+@@ 045C008
 Pushover
 
-@@ 04FFD23
+@@ 045C011
 Sink
 
-@@ 04FFD28
+@@ 045C016
 Month
 
-@@ 04FFD2E
+@@ 045C01C
 Fighting
 
-@@ 04FFD3E
+@@ 045C02C
 Happy
 
-@@ 04FFD44
+@@ 045C032
 Aunt
 
-@@ 04FFD49
+@@ 045C037
 Versus
 
-@@ 04FFD50
+@@ 045C03E
 Well, then
 
-@@ 04FFD5B
+@@ 045C049
 Myself
 
-@@ 04FFD62
+@@ 045C050
 Well
 
-@@ 04FFD67
+@@ 045C055
 Offensive
 
-@@ 04FFD81
+@@ 045C06F
 Humph
 
-@@ 04FFD87
+@@ 045C075
 Going
 
-@@ 04FFDA5
+@@ 045C093
 Trendy saying
 
-@@ 04FFDB3
+@@ 045C0A1
 Lose
 
-@@ 04FFDB8
+@@ 045C0A6
 Allowance
 
-@@ 04FFDC2
+@@ 045C0B0
 Lost
 
-@@ 04FFDC7
+@@ 045C0B5
 Loss
 
-@@ 04FFDD3
+@@ 045C0C1
 Hall of Fame
 
-@@ 04FFDE0
+@@ 045C0CE
 Points
 
-@@ 04FFDE7
+@@ 045C0D5
 Nitwit
 
-@@ 04FFDEE
+@@ 045C0DC
 Hidden
 
-@@ 04FFDF5
+@@ 045C0E3
 Ehehe
 
-@@ 04FFDFB
+@@ 045C0E9
 Yesterday
 
-@@ 04FFE05
+@@ 045C0F3
 Anger
 
-@@ 04FFE0B
+@@ 045C0F9
 Show
 
-@@ 04FFE10
+@@ 045C0FE
 Appear
 
-@@ 04FFE1E
+@@ 045C10C
 Hehehe
 
-@@ 04FFE38
+@@ 045C126
 Satisfied
 
-@@ 04FFE42
+@@ 045C130
 Super
 
-@@ 04FFE4E
+@@ 045C13C
 Go ahead
 
-@@ 04FFE57
+@@ 045C145
 Hahaha
 
-@@ 04FFE63
+@@ 045C151
 Nearly
 
-@@ 04FFE6A
+@@ 045C158
 Fights
 
-@@ 04FFE7B
+@@ 045C169
 Looks
 
-@@ 04FFE81
+@@ 045C16F
 Ghost
 
-@@ 04FFE87
+@@ 045C175
 Plans
 
-@@ 04FFE8D
+@@ 045C17B
 Wasn’t
 
-@@ 04FFE94
+@@ 045C182
 To her
 
-@@ 04FFE9B
+@@ 045C189
 Fantastic
 
-@@ 04FFEA5
+@@ 045C193
 Exciting
 
-@@ 04FFEAE
+@@ 045C19C
 School
 
-@@ 04FFEBE
+@@ 045C1AC
 Angry
 
-@@ 04FFED1
+@@ 045C1BF
 Not very
 
-@@ 04FFEDA
+@@ 045C1C8
 Listening
 
-@@ 04FFEE4
+@@ 045C1D2
 Okay
 
-@@ 04FFEF2
+@@ 045C1E0
 These were
 
-@@ 04FFF04
+@@ 045C1F2
 Mc
 
-@@ 04FFF07
+@@ 045C1F5
 Me
 
-@@ 04FFF0A
+@@ 045C1F8
 My
 
-@@ 04FFF0D
+@@ 045C1FB
 Which
 
-@@ 04FFF13
+@@ 045C201
 Smite
 
-@@ 04FFF19
+@@ 045C207
 Came
 
-@@ 04FFF1E
+@@ 045C20C
 Please
 
-@@ 04FFF25
+@@ 045C213
 Deep
 
-@@ 04FFF2A
+@@ 045C218
 Sigh
 
-@@ 04FFF2F
+@@ 045C21D
 Festival
 
-@@ 04FFF43
+@@ 045C231
 Give
 
-@@ 04FFF55
+@@ 045C243
 About
 
-@@ 04FFF5B
+@@ 045C249
 Pardon
 
-@@ 04FFF62
+@@ 045C250
 Whoah
 
-@@ 04FFF68
+@@ 045C256
 Secret
 
-@@ 04FFF7A
+@@ 045C268
 Sister
 
-@@ 04FFF81
+@@ 045C26F
 Although
 
-@@ 04FFF8A
+@@ 045C278
 Move 1
 
-@@ 04FFF91
+@@ 045C27F
 Move 2
 
-@@ 04FFF98
+@@ 045C286
 Excess
 
-@@ 04FFF9F
+@@ 045C28D
 Slimy
 
-@@ 04FFFA5
+@@ 045C293
 Excellent
 
-@@ 04FFFAF
+@@ 045C29D
 Camera
 
-@@ 04FFFB6
+@@ 045C2A4
 Knockout
 
-@@ 04FFFC4
+@@ 045C2B2
 Kind
 
-@@ 04FFFC9
+@@ 045C2B7
 Dream
 
-@@ 04FFFCF
+@@ 045C2BD
 Winter
 
-@@ 04FFFD6
+@@ 045C2C4
 News
 
-@@ 04FFFDB
+@@ 045C2C9
 Wins
 
-@@ 04FFFE0
+@@ 045C2CE
 That’s it!
 
-@@ 04FFFEB
+@@ 045C2D9
 Angers
 
-@@ 04FFFFC
+@@ 045C2EA
 Software
 
-@@ 0500010
+@@ 045C2FE
 Hey?
 
-@@ 0500015
+@@ 045C303
 Mode
 
-@@ 050001A
+@@ 045C308
 Forget
 
-@@ 0500021
+@@ 045C30F
 Learn
 
-@@ 0500030
+@@ 045C31E
 Worry
 
-@@ 0500036
+@@ 045C324
 Go
 
-@@ 0500046
+@@ 045C334
 Leader
 
-@@ 050004D
+@@ 045C33B
 Color
 
-@@ 0500053
+@@ 045C341
 Modern
 
-@@ 050005A
+@@ 045C348
 Smooth
 
-@@ 0500061
+@@ 045C34F
 Hopeless
 
-@@ 050006A
+@@ 045C358
 Cries
 
-@@ 0500080
+@@ 045C36E
 Skill
 
-@@ 0500086
+@@ 045C374
 Than
 
-@@ 050008B
+@@ 045C379
 Increasing
 
-@@ 0500096
+@@ 045C384
 That
 
-@@ 05000A1
+@@ 045C38F
 Joking
 
-@@ 05000A8
+@@ 045C396
 Look
 
-@@ 05000B4
+@@ 045C3A2
 Beside
 
-@@ 05000BB
+@@ 045C3A9
 Front
 
-@@ 05000CA
+@@ 045C3B8
 Come
 
-@@ 05000DA
+@@ 045C3C8
 Whom
 
-@@ 05000DF
+@@ 045C3CD
 Less
 
-@@ 05000E4
+@@ 045C3D2
 Isn’t it?
 
-@@ 05000EE
+@@ 045C3DC
 Hobby
 
-@@ 05000F4
+@@ 045C3E2
 Times
 
-@@ 05000FA
+@@ 045C3E8
 Encyclopedia
 
-@@ 0500107
+@@ 045C3F5
 Together
 
-@@ 0500110
+@@ 045C3FE
 Full
 
-@@ 0500115
+@@ 045C403
 Wild
 
-@@ 050011F
+@@ 045C40D
 Disappointed
 
-@@ 050012C
+@@ 045C41A
 Let me win
 
-@@ 0500137
+@@ 045C425
 Will be here
 
-@@ 0500144
+@@ 045C432
 Above
 
-@@ 050014A
+@@ 045C438
 Excuse me
 
-@@ 0500154
+@@ 045C442
 If
 
-@@ 0500157
+@@ 045C445
 In
 
-@@ 050015A
+@@ 045C448
 People
 
-@@ 0500161
+@@ 045C44F
 Is
 
-@@ 0500164
+@@ 045C452
 It
 
-@@ 0500179
+@@ 045C467
 Late
 
-@@ 050017E
+@@ 045C46C
 Trade
 
-@@ 0500184
+@@ 045C472
 Enjoys
 
-@@ 050018B
+@@ 045C479
 Radio
 
-@@ 0500191
+@@ 045C47F
 Stay-at-home
 
-@@ 050019E
+@@ 045C48C
 Been
 
-@@ 05001A3
+@@ 045C491
 Choice
 
-@@ 05001AA
+@@ 045C498
 Drinks
 
-@@ 05001BE
+@@ 045C4AC
 Crush
 
-@@ 05001C4
+@@ 045C4B2
 Enough
 
-@@ 05001CB
+@@ 045C4B9
 Sports
 
-@@ 05001D2
+@@ 045C4C0
 Oops
 
-@@ 05001D7
+@@ 045C4C5
 Friend
 
-@@ 05001DE
+@@ 045C4CC
 Coolness
 
-@@ 05001E7
+@@ 045C4D5
 Cold
 
-@@ 05001F1
+@@ 045C4DF
 Upbeat
 
-@@ 050020E
+@@ 045C4FC
 Near
 
-@@ 0500216
+@@ 045C504
 Hi
 
-@@ 0500219
+@@ 045C507
 Preposterous
 
-@@ 0500226
+@@ 045C514
 He
 
-@@ 050022E
+@@ 045C51C
 Hear
 
-@@ 050023D
+@@ 045C52B
 Great
 
-@@ 0500243
+@@ 045C531
 Flying
 
-@@ 0500251
+@@ 045C53F
 Voracious
 
-@@ 050025B
+@@ 045C549
 Pokémon2
 
-@@ 0500264
+@@ 045C552
 Nighttime
 
-@@ 050026E
+@@ 045C55C
 Week
 
-@@ 0500273
+@@ 045C561
 Ignorant
 
-@@ 050027C
+@@ 045C56A
 Dislikes
 
-@@ 0500285
+@@ 045C573
 Mufufu
 
-@@ 050028C
+@@ 045C57A
 Home
 
-@@ 0500291
+@@ 045C57F
 Yes, sir!
 
-@@ 050029B
+@@ 045C589
 Search
 
-@@ 05002A2
+@@ 045C590
 Where
 
-@@ 05002A8
+@@ 045C596
 Thick
 
-@@ 05002AE
+@@ 045C59C
 Ugly
 
-@@ 05002BA
+@@ 045C5A8
 Later
 
-@@ 05002C0
+@@ 045C5AE
 Excuse
 
-@@ 05002D6
+@@ 045C5C4
 Daughter
 
-@@ 05002DF
+@@ 045C5CD
 Legend
 
-@@ 05002E6
+@@ 045C5D4
 Yahoo
 
-@@ 05002EC
+@@ 045C5DA
 Genius
 
-@@ 05002F3
+@@ 045C5E1
 So
 
-@@ 05002F6
+@@ 045C5E4
 Brag
 
-@@ 05002FB
+@@ 045C5E9
 Silver
 
-@@ 0500302
+@@ 045C5F0
 Best
 
-@@ 0500307
+@@ 045C5F5
 Over
 
-@@ 050030C
+@@ 045C5FA
 Nice
 
-@@ 0500311
+@@ 045C5FF
 Plays
 
-@@ 0500317
+@@ 045C605
 Negative
 
-@@ 0500320
+@@ 045C60E
 Mrs.
 
-@@ 050032B
+@@ 045C619
 Next
 
-@@ 0500330
+@@ 045C61E
 Decide
 
-@@ 050033E
+@@ 045C62C
 Also
 
-@@ 0500343
+@@ 045C631
 Book
 
-@@ 0500348
+@@ 045C636
 Let’s
 
-@@ 050034E
+@@ 045C63C
 Surprise
 
-@@ 0500364
+@@ 045C652
 Feelings
 
-@@ 050036D
+@@ 045C65B
 Vacation
 
-@@ 0500380
+@@ 045C66E
 Those are
 
-@@ 050038A
+@@ 045C678
 Funny
 
-@@ 0500390
+@@ 045C67E
 Question
 
-@@ 05003A4
+@@ 045C692
 Plush doll
 
-@@ 05003BC
+@@ 045C6AA
 Adore
 
-@@ 05003C9
+@@ 045C6B7
 Says
 
-@@ 05003CE
+@@ 045C6BC
 Fast
 
-@@ 05003D3
+@@ 045C6C1
 Rock-solid
 
-@@ 05003EB
+@@ 045C6D9
 Always
 
-@@ 05003F2
+@@ 045C6E0
 A tiny bit
 
-@@ 05003FD
+@@ 045C6EB
 Up
 
-@@ 0500400
+@@ 045C6EE
 Conversation
 
-@@ 050040D
+@@ 045C6FB
 Um
 
-@@ 050041A
+@@ 045C708
 Lukewarm
 
-@@ 0500423
+@@ 045C711
 Events
 
-@@ 050042A
+@@ 045C718
 Too late
 
-@@ 050043A
+@@ 045C728
 Fiery
 
-@@ 050044B
+@@ 045C739
 Good-bye
 
-@@ 0500454
+@@ 045C742
 Should
 
-@@ 050045B
+@@ 045C749
 Diet
 
-@@ 0500460
+@@ 045C74E
 Wimpy
 
-@@ 0500466
+@@ 045C754
 Hohoho
 
-@@ 050046D
+@@ 045C75B
 Uses
 
-@@ 050047C
+@@ 045C76A
 Judge
 
-@@ 0500482
+@@ 045C770
 System
 
-@@ 050048E
+@@ 045C77C
 Tasty
 
-@@ 050049D
+@@ 045C78B
 Daily
 
-@@ 05004A3
+@@ 045C791
 Hello
 
-@@ 05004BE
+@@ 045C7AC
 You’ve
 
-@@ 05004C5
+@@ 045C7B3
 Nope
 
-@@ 05004D3
+@@ 045C7C1
 Destroyed
 
-@@ 05004DD
+@@ 045C7CB
 Fear
 
-@@ 05004E2
+@@ 045C7D0
 Wonder
 
-@@ 05004E9
+@@ 045C7D7
 To
 
-@@ 05004EC
+@@ 045C7DA
 Happening
 
-@@ 05004F6
+@@ 045C7E4
 Word
 
-@@ 05004FB
+@@ 045C7E9
 Train
 
-@@ 0500501
+@@ 045C7EF
 Change
 
-@@ 0500508
+@@ 045C7F6
 Work
 
-@@ 050050D
+@@ 045C7FB
 Songs
 
-@@ 0500513
+@@ 045C801
 Misheard
 
-@@ 050051C
+@@ 045C80A
 Only
 
-@@ 0500521
+@@ 045C80F
 Easy
 
-@@ 0500533
+@@ 045C821
 Father
 
-@@ 050053F
+@@ 045C82D
 Normal
 
-@@ 0500546
+@@ 045C834
 Strategy
 
-@@ 0500560
+@@ 045C84E
 Heart
 
-@@ 0500566
+@@ 045C854
 Hears
 
-@@ 050056C
+@@ 045C85A
 Boring
 
-@@ 0500573
+@@ 045C861
 Mail
 
-@@ 0500578
+@@ 045C866
 Reject
 
-@@ 050057F
+@@ 045C86D
 Start
 
-@@ 0500585
+@@ 045C873
 Fight
 
-@@ 050058B
+@@ 045C879
 Aiyeeh
 
-@@ 0500592
+@@ 045C880
 Would
 
-@@ 05005A3
+@@ 045C891
 Toys
 
-@@ 05005A8
+@@ 045C896
 Ahaha
 
-@@ 05005AE
+@@ 045C89C
 Blend
 
-@@ 05005B4
+@@ 045C8A2
 Alt. Color
 
-@@ 05005BF
+@@ 045C8AD
 Disappoint
 
-@@ 05005CA
+@@ 045C8B8
 Here it is
 
-@@ 05005D5
+@@ 045C8C3
 Allow
 
-@@ 05005DB
+@@ 045C8C9
 Magazine
 
-@@ 05005E4
+@@ 045C8D2
 Expensive
 
-@@ 05005EE
+@@ 045C8DC
 This
 
-@@ 05005F3
+@@ 045C8E1
 Thin
 
-@@ 05005F8
+@@ 045C8E6
 Ever
 
-@@ 05005FD
+@@ 045C8EB
 Scary
 
-@@ 0500603
+@@ 045C8F1
 Berry
 
-@@ 0500609
+@@ 045C8F7
 See ya
 
-@@ 0500619
+@@ 045C907
 Oh
 
-@@ 050061C
+@@ 045C90A
 Oi
 
-@@ 050061F
+@@ 045C90D
 Of
 
-@@ 0500622
+@@ 045C910
 Or
 
-@@ 0500625
+@@ 045C913
 On
 
-@@ 050062F
+@@ 045C91D
 Guard
 
-@@ 0500635
+@@ 045C923
 Thinks
 
-@@ 050063C
+@@ 045C92A
 Design
 
-@@ 0500648
+@@ 045C936
 High
 
-@@ 050064D
+@@ 045C93B
 Alone
 
-@@ 0500653
+@@ 045C941
 Disappear
 
-@@ 050065D
+@@ 045C94B
 Siblings
 
-@@ 0500666
+@@ 045C954
 Refuse
 
-@@ 0500676
+@@ 045C964
 Smell ya
 
-@@ 050067F
+@@ 045C96D
 Lavish
 
-@@ 0500691
+@@ 045C97F
 Cares
 
-@@ 050069A
+@@ 045C988
 Defeated
 
-@@ 05006A3
+@@ 045C991
 Non-stop
 
-@@ 05006AC
+@@ 045C99A
 Sense
 
-@@ 05006B2
+@@ 045C9A0
 Chat
 
-@@ 05006B7
+@@ 045C9A5
 Kindergarten
 
-@@ 05006D6
+@@ 045C9C4
 Dance
 
-@@ 05006DC
+@@ 045C9CA
 Choose
 
-@@ 05006E9
+@@ 045C9D7
 Sweets
 
-@@ 05006FC
+@@ 045C9EA
 Cards
 
-@@ 0500709
+@@ 045C9F7
 Overwhelming
 
-@@ 0500716
+@@ 045CA04
 Can’t win
 
-@@ 0500720
+@@ 045CA0E
 Right
 
-@@ 0500726
+@@ 045CA14
 Could
 
-@@ 050072C
+@@ 045CA1A
 Gets
 
-@@ 0500731
+@@ 045CA1F
 Ally
 
-@@ 0500736
+@@ 045CA24
 With
 
-@@ 050073B
+@@ 045CA29
 Sometime
 
-@@ 0500744
+@@ 045CA32
 Phone
 
-@@ 050074A
+@@ 045CA38
 That’s
 
-@@ 0500759
+@@ 045CA47
 Name
 
-@@ 050075E
+@@ 045CA4C
 Babe
 
-@@ 0500763
+@@ 045CA51
 Played
 
-@@ 0500774
+@@ 045CA62
 Make
 
-@@ 0500779
+@@ 045CA67
 Hehe
 
-@@ 0500783
+@@ 045CA71
 Eats
 
-@@ 0500788
+@@ 045CA76
 Rival
 
-@@ 050078E
+@@ 045CA7C
 Oh-kay
 
-@@ 050079A
+@@ 045CA88
 Mega
 
-@@ 050079F
+@@ 045CA8D
 Lifestyle
 
-@@ 05007A9
+@@ 045CA97
 Never
 
-@@ 05007B4
+@@ 045CAA2
 Gives
 
-@@ 05007BA
+@@ 045CAA8
 Anywhere
 
-@@ 05007D2
+@@ 045CAC0
 Rank
 
-@@ 05007D7
+@@ 045CAC5
 Good
 
-@@ 05007DC
+@@ 045CACA
 Danger
 
-@@ 05007E3
+@@ 045CAD1
 Bath
 
-@@ 05007E8
+@@ 045CAD6
 Teach
 
-@@ 05007EE
+@@ 045CADC
 Take that
 
-@@ 05007F8
+@@ 045CAE6
 Slide
 
-@@ 05007FE
+@@ 045CAEC
 Being
 
-@@ 0500804
+@@ 045CAF2
 Faint
 
-@@ 050080A
+@@ 045CAF8
 Toughness
 
-@@ 0500814
+@@ 045CB02
 Making
 
-@@ 050081B
+@@ 045CB09
 You’re
 
-@@ 050082A
+@@ 045CB18
 Place
 
-@@ 0500836
+@@ 045CB24
 Before
 
-@@ 050083D
+@@ 045CB2B
 1-Hit KO!
 
-@@ 0500847
+@@ 045CB35
 Uncle
 
-@@ 050084D
+@@ 045CB3B
 Game
 
-@@ 0500852
+@@ 045CB40
 Until
 
-@@ 0500858
+@@ 045CB46
 Battle
 
-@@ 050085F
+@@ 045CB4D
 Power
 
-@@ 0500865
+@@ 045CB53
 Strong
 
-@@ 050086C
+@@ 045CB5A
 I’ve arrived
 
-@@ 0500886
+@@ 045CB74
 Refreshing
 
-@@ 0500891
+@@ 045CB7F
 Done
 
-@@ 0500896
+@@ 045CB84
 Maybe
 
-@@ 050089C
+@@ 045CB8A
 Arrgh
 
-@@ 05008A2
+@@ 045CB90
 Things
 
-@@ 05008A9
+@@ 045CB97
 Lalala
 
-@@ 05008B0
+@@ 045CB9E
 Study
 
-@@ 05008B6
+@@ 045CBA4
 Yeah, yeah
 
-@@ 05008C1
+@@ 045CBAF
 Stop
 
-@@ 05008CD
+@@ 045CBBB
 Does
 
-@@ 05008D2
+@@ 045CBC0
 Speech
 
-@@ 05008D9
+@@ 045CBC7
 Summer
 
-@@ 05008ED
+@@ 045CBDB
 Almost
 
-@@ 05008F4
+@@ 045CBE2
 Much
 
-@@ 05008F9
+@@ 045CBE7
 Else
 
-@@ 05008FE
+@@ 045CBEC
 They
 
-@@ 0500903
+@@ 045CBF1
 Board
 
-@@ 0500909
+@@ 045CBF7
 Uh-huh
 
-@@ 0500910
+@@ 045CBFE
 Yours
 
-@@ 0500916
+@@ 045CC04
 I was
 
-@@ 050091C
+@@ 045CC0A
 Spiraling
 
-@@ 0500926
+@@ 045CC14
 Seems
 
-@@ 050092C
+@@ 045CC1A
 Much obliged
 
-@@ 0500939
+@@ 045CC27
 Naturally
 
-@@ 0500943
+@@ 045CC31
 Come over
 
-@@ 0500956
+@@ 045CC44
 Fufufu
 
-@@ 050095D
+@@ 045CC4B
 Person
 
-@@ 0500964
+@@ 045CC52
 Play
 
-@@ 0500969
+@@ 045CC57
 Mean
 
-@@ 0500973
+@@ 045CC61
 Even so,
 
-@@ 050097C
+@@ 045CC6A
 Understand
 
-@@ 0500987
+@@ 045CC75
 Movie
 
-@@ 050098D
+@@ 045CC7B
 Children
 
-@@ 0500996
+@@ 045CC84
 Center
 
-@@ 05009A8
+@@ 045CC96
 Sadly
 
-@@ 05009AE
+@@ 045CC9C
 Steel
 
-@@ 05009B4
+@@ 045CCA2
 Be
 
-@@ 05009B7
+@@ 045CCA5
 Money
 
-@@ 05009BD
+@@ 045CCAB
 Silky
 
-@@ 05009C3
+@@ 045CCB1
 Battle Tower
 
-@@ 05009D0
+@@ 045CCBE
 Stage
 
-@@ 05009D6
+@@ 045CCC4
 Fever
 
-@@ 05009DC
+@@ 045CCCA
 Gwah
 
-@@ 05009E1
+@@ 045CCCF
 Wireless
 
-@@ 05009EA
+@@ 045CCD8
 Room
 
-@@ 05009EF
+@@ 045CCDD
 Romantic
 
-@@ 05009FF
+@@ 045CCED
 Urgh
 
-@@ 0500A04
+@@ 045CCF2
 Thank you
 
-@@ 0500A0E
+@@ 045CCFC
 Want
 
-@@ 0500A13
+@@ 045CD01
 Trust
 
-@@ 0500A19
+@@ 045CD07
 Know
 
-@@ 0500A1E
+@@ 045CD0C
 There
 
-@@ 0500A24
+@@ 045CD12
 Today
 
-@@ 0500A2A
+@@ 045CD18
 Whose
 
-@@ 0500A3B
+@@ 045CD29
 Busy
 
-@@ 0500A40
+@@ 045CD2E
 Ground
 
-@@ 0500A47
+@@ 045CD35
 Quite
 
-@@ 0500A58
+@@ 045CD46
 Exists
 
-@@ 0500A71
+@@ 045CD5F
 Some
 
-@@ 0500A76
+@@ 045CD64
 Shopping
 
-@@ 0500A7F
+@@ 045CD6D
 Greetings
 
-@@ 0500AA7
+@@ 045CD95
 Beautiful
 
-@@ 0500AB1
+@@ 045CD9F
 Rental
 
-@@ 0500ABE
+@@ 045CDAC
 Rare
 
-@@ 0500AC3
+@@ 045CDB1
 Likes
 
-@@ 0500AD2
+@@ 045CDC0
 Lousy
 
-@@ 0500AD8
+@@ 045CDC6
 Giggle
 
-@@ 0500AEA
+@@ 045CDD8
 Tournament
 
-@@ 0500AF5
+@@ 045CDE3
 A lot
 
-@@ 0500AFB
+@@ 045CDE9
 Talk
 
-@@ 0500B00
+@@ 045CDEE
 Days
 
-@@ 0500B05
+@@ 045CDF3
 Unbelievable
 
-@@ 0500B12
+@@ 045CE00
 Truly
 
-@@ 0500B18
+@@ 045CE06
 Impossible
 
-@@ 0500B23
+@@ 045CE11
 Those were
 
-@@ 0500B2E
+@@ 045CE1C
 Different
 
-@@ 0500B3F
+@@ 045CE2D
 These
 
-@@ 0500B45
+@@ 045CE33
 Trendy
 
-@@ 0500B4C
+@@ 045CE3A
 Spring
 
-@@ 0500B53
+@@ 045CE41
 Lady
 
-@@ 0500B58
+@@ 045CE46
 Do
 
-@@ 0500B5B
+@@ 045CE49
 Child’s play
 
-@@ 0500B68
+@@ 045CE56
 Match
 
-@@ 0500B6E
+@@ 045CE5C
 Spectator
 
-@@ 0500B78
+@@ 045CE66
 We
 
-@@ 0500B7B
+@@ 045CE69
 Shredded
 
-@@ 0500B84
+@@ 045CE72
 Gimme
 
-@@ 0500B8A
+@@ 045CE78
 Meet you
 
-@@ 0500B93
+@@ 045CE81
 Rear
 
-@@ 0500B98
+@@ 045CE86
 Overdo
 
-@@ 0500BA4
+@@ 045CE92
 Soon
 
-@@ 0500BA9
+@@ 045CE97
 Shady
 
-@@ 0500BAF
+@@ 045CE9D
 Walk
 
-@@ 0500BB9
+@@ 045CEA7
 What
 
-@@ 0500BBE
+@@ 045CEAC
 Wakes up
 
-@@ 0500BD0
+@@ 045CEBE
 Bang
 
-@@ 0500BE0
+@@ 045CECE
 Didn’t
 
-@@ 0500BE7
+@@ 045CED5
 Twirling
 
-@@ 0500BF0
+@@ 045CEDE
 Young
 
-@@ 0500BF6
+@@ 045CEE4
 Smack
 
-@@ 0500C05
+@@ 045CEF3
 Approved
 
-@@ 0500C18
+@@ 045CF06
 A little
 
-@@ 0500C21
+@@ 045CF0F
 Couldn’t
 
-@@ 0500C35
+@@ 045CF23
 For now,
 
-@@ 0500C47
+@@ 045CF35
 Trains
 
-@@ 0500C55
+@@ 045CF43
 Perfection
 
-@@ 0500C60
+@@ 045CF4E
 Habit
 
-@@ 0500C66
+@@ 045CF54
 Stores
 
-@@ 0500C6D
+@@ 045CF5B
 Surrender
 
-@@ 0500C77
+@@ 045CF65
 Gotcha
 
-@@ 0500C7E
+@@ 045CF6C
 Goes
 
-@@ 0500C83
+@@ 045CF71
 Test
 
-@@ 0500C88
+@@ 045CF76
 Incredible
 
-@@ 0500C98
+@@ 045CF86
 Song
 
-@@ 0500C9D
+@@ 045CF8B
 Shake
 
-@@ 0500CA3
+@@ 045CF91
 Shaky
 
-@@ 0500CA9
+@@ 045CF97
 Tower
 
-@@ 0500CAF
+@@ 045CF9D
 Tight
 
-@@ 0500CB5
+@@ 045CFA3
 Momentum
 
-@@ 0500CBE
+@@ 045CFAC
 Every
 
-@@ 0500CC4
+@@ 045CFB2
 Fabulous
 
-@@ 0500CCD
+@@ 045CFBB
 Complete
 
-@@ 0500CD6
+@@ 045CFC4
 Mother
 
-@@ 0500CDD
+@@ 045CFCB
 Talent
 
-@@ 0500CE4
+@@ 045CFD2
 They were
 
-@@ 0500CEE
+@@ 045CFDC
 Opposite
 
-@@ 0500CF7
+@@ 045CFE5
 Understood
 
-@@ 0500D02
+@@ 045CFF0
 Date
 
-@@ 0500D07
+@@ 045CFF5
 Like
 
-@@ 0500D0C
+@@ 045CFFA
 Wroooaar!
 
-@@ 0500D16
+@@ 045D004
 Count on
 
-@@ 0500D1F
+@@ 045D00D
 Graaah
 
-@@ 0500D26
+@@ 045D014
 Yo
 
-@@ 0500D29
+@@ 045D017
 Awful
 
-@@ 0500D2F
+@@ 045D01D
 Belongs to
 
-@@ 0500D3A
+@@ 045D028
 Works
 
-@@ 0500D40
+@@ 045D02E
 Inside
 
-@@ 0500D47
+@@ 045D035
 At
 
-@@ 0500D4A
+@@ 045D038
 An
 
-@@ 0500D4D
+@@ 045D03B
 Am
 
-@@ 0500D50
+@@ 045D03E
 As
 
-@@ 0500D53
+@@ 045D041
 Losing
 
-@@ 0500D5A
+@@ 045D048
 Comics
 
-@@ 0500D61
+@@ 045D04F
 Adjectives
 
-@@ 0500D6C
+@@ 045D05A
 Ribbon
 
-@@ 0500D78
+@@ 045D066
 Too strong
 
-@@ 0500D83
+@@ 045D071
 Congrats
 
-@@ 0500D8C
+@@ 045D07A
 Seriously
 
-@@ 0500DA5
+@@ 045D093
 Below
 
-@@ 0500DAB
+@@ 045D099
 Terrible
 
-@@ 0500DBA
+@@ 045D0A8
 Downcast
 
-@@ 0500DC3
+@@ 045D0B1
 If I lose
 
-@@ 0500DD4
+@@ 045D0C2
 Adult
 
-@@ 0500DDA
+@@ 045D0C8
 Break
 
-@@ 0500DE0
+@@ 045D0CE
 Something
 
-@@ 0500DF0
+@@ 045D0DE
 Slept
 
-@@ 0500DF6
+@@ 045D0E4
 Smartness
 
-@@ 0500E00
+@@ 045D0EE
 Take
 
-@@ 0500E05
+@@ 045D0F3
 If I win
 
-@@ 0500E0E
+@@ 045D0FC
 Finish
 
-@@ 0500E15
+@@ 045D103
 Conditions
 
-@@ 0500E20
+@@ 045D10E
 Just
 
-@@ 0500E25
+@@ 045D113
 Invincible
 
-@@ 0500E30
+@@ 045D11E
 Since
 
-@@ 0500E36
+@@ 045D124
 Can’t
 
-@@ 0500E3C
+@@ 045D12A
 Around
 
-@@ 0500E43
+@@ 045D131
 Important
 
-@@ 0500E52
+@@ 045D140
 Praise
 
-@@ 0500E5F
+@@ 045D14D
 Were
 
-@@ 0500E64
+@@ 045D152
 Need
 
-@@ 0500E69
+@@ 045D157
 Yeah
 
-@@ 0500E6E
+@@ 045D15C
 Wants
 
-@@ 0500E74
+@@ 045D162
 When I win
 
-@@ 0500E7F
+@@ 045D16D
 Snort
 
-@@ 0500E85
+@@ 045D173
 Escape
 
-@@ 0500E8C
+@@ 045D17A
 Think
 
-@@ 0500E9C
+@@ 045D18A
 Thing
 
-@@ 0500EA2
+@@ 045D190
 No match
 
-@@ 0500EAB
+@@ 045D199
 Weakened
 
-@@ 0500EB4
+@@ 045D1A2
 Hungry
 
-@@ 0500EBB
+@@ 045D1A9
 More
 
-@@ 0500ECE
-Pokémon Tower
-
-@@ 0500EDC
+@@ 045D1AE
 Mr. Fuji
 
-@@ 0500EF4
-Berry Forest
-
-@@ 0500F01
-Altering Cave
-
-@@ 0500F0F
-Liptoo Chamber
-
-@@ 0500F1E
-Two Island
-
-@@ 0500F29
-Pattern Bush
-
-@@ 0500F66
-Trainer Tower
-
-@@ 0500F74
-Celadon City
-
-@@ 0500F81
-Five Isle Meadow
-
-@@ 0500F92
-Mt. Moon
-
-@@ 0500FD4
+@@ 045D1B7
 Agatha
 
-@@ 0500FDB
-Rocket Warehouse
-
-@@ 0500FEC
-Seven Island
-
-@@ 0501017
-Vermilion City
-
-@@ 0501026
-Viridian City
-
-@@ 0501034
-Icefall Cave
-
-@@ 0501041
+@@ 045D1BE
 Prof. Oak
 
-@@ 050104B
-Fuchsia City
-
-@@ 0501058
-Ember Spa
-
-@@ 0501062
-Navel Rock
-
-@@ 05010D2
-Three Island
-
-@@ 05010DF
+@@ 045D1D8
 Bill
 
-@@ 05010EF
-Outcast Island
-
-@@ 05010FE
-S.S. Anne
-
-@@ 050111A
-Cape Brink
-
-@@ 0501125
-Six Island
-
-@@ 0501130
-Victory Road
-
-@@ 0501150
-One Island
-
-@@ 050115B
+@@ 045D1E8
 Daisy
 
-@@ 0501161
-Monean Chamber
-
-@@ 050119B
-Sevault Canyon
-
-@@ 05011E9
-Pokémon League
-
-@@ 050120F
-Sevii Isle 22
-
-@@ 050121D
-Sevii Isle 24
-
-@@ 050122B
-Sevii Isle 23
-
-@@ 0501239
-Cerulean City
-
-@@ 0501247
-Saffron City
-
-@@ 0501254
-Underground Path
-
-@@ 0501265
-Scufib Chamber
-
-@@ 05012C4
-Green Path
-
-@@ 05012E3
+@@ 045D1EE
 Celio
 
-@@ 05012FE
-Route 19
-
-@@ 0501307
-Route 17
-
-@@ 0501310
-Route 18
-
-@@ 0501319
-Route 15
-
-@@ 0501322
-Route 16
-
-@@ 050132B
-Route 13
-
-@@ 0501334
-Route 14
-
-@@ 050133D
-Route 11
-
-@@ 0501346
-Route 12
-
-@@ 050134F
-Route 10
-
-@@ 0501367
-Lavender Town
-
-@@ 05013D9
-Tanoby Ruins
-
-@@ 05013E6
+@@ 045D1FB
 Lance
 
-@@ 05013EC
-Route 20
+@@ 045D208
+Koga
 
-@@ 05013F5
-Route 22
-
-@@ 05013FE
-Route 21
-
-@@ 0501407
-Route 24
-
-@@ 0501410
-Route 23
-
-@@ 0501419
-Route 25
-
-@@ 050142B
-Indigo Plateau
-
-@@ 0501456
-Cerulean Cave
-
-@@ 0501473
-Rixy Chamber
-
-@@ 05014FC
-Weepth Chamber
-
-@@ 0501518
-Tanoby Key
-
-@@ 0501531
+@@ 045D20D
 Bruno
 
-@@ 0501537
-Lost Cave
-
-@@ 0501541
-Birth Island
-
-@@ 050154E
-Silph Co.
-
-@@ 0501576
-Water Path
-
-@@ 0501581
-Rocket Hideout
-
-@@ 0501590
-Treasure Beach
-
-@@ 05015AC
-Mt. Ember
-
-@@ 05015F3
+@@ 045D24E
 Kanto
 
-@@ 050168C
+@@ 045D2E0
 Energypowder{FC 13 72}{FC 06 00}50
 
-@@ 05016B3
+@@ 045D307
 Carbos{FC 13 63}{FC 06 00}1,000
 
-@@ 05017EC
+@@ 045D436
 Calcium{FC 13 63}{FC 06 00}1,000
 
-@@ 0501885
+@@ 045D4CF
 Revival herb{FC 13 6C}{FC 06 00}300
 
-@@ 0501968
+@@ 045D5B3
 Protein{FC 13 63}{FC 06 00}1,000
 
-@@ 0503F36
+@@ 0467BF8
+Pokémon Tower
+
+@@ 0468672
+Celadon City
+
+@@ 04686B1
+Mt. Moon
+
+@@ 046A1A0
+Vermilion City
+
+@@ 046A1AF
+Viridian City
+
+@@ 046A2F3
+Fuchsia City
+
+@@ 046B309
+Cerulean City
+
+@@ 046B65D
+Route 18
+
+@@ 046B666
+Route 16
+
+@@ 046B66F
+Route 13
+
+@@ 046B678
+Route 11
+
+@@ 046B681
+Route 10
+
+@@ 046B68A
+Lavender Town
+
+@@ 046B724
+Route 20
+
+@@ 046B72D
+Route 24
+
+@@ 046C678
 {PKMN}center
 
-@@ 05043CF
+@@ 046CBCC
 First
 
-@@ 0504E67
+@@ 046D2BD
+Items
+
+@@ 046D705
 Static {PKMN}
 
-@@ 0504F48
-Celadon dept.
+@@ 046D7EF
+Altering Cave
 
-@@ 0504FAD
-Read
-
-@@ 0505091
-Battle scene
-
-@@ 05050B2
-Pink
-
-@@ 050510B
-Mono
-
-@@ 05052E1
-Slow
-
-@@ 0505541
-Text speed
-
-@@ 050559C
-Your name?
-
-@@ 0505725
-Save
-
-@@ 0505736
-Stereo
-
-@@ 050575F
-Box name?
-
-@@ 05058A5
-Shift
-
-@@ 0505937
-{FD 02}’s nickname?
-
-@@ 0505B40
-Sound
-
-@@ 0505B7D
-Battle style
-
-@@ 0505BD8
-Item storage
-
-@@ 0505BE5
-Store items in the PC.
-
-@@ 0505BFC
-Turn off
-
-@@ 0505C86
-Lightest mode
-
-@@ 0505C94
-Smallest mode
-
-@@ 0505D45
-Black
-
-@@ 0505D9E
-Numerical mode
-
-@@ 0505F27
-{F8 01}Cancel
-
-@@ 0505F30
-Check
-
-@@ 0506087
+@@ 046D896
 Desert
 
-@@ 05062AB
-TM24{FC 13 48}{FC 06 00}4,000 coins
+@@ 046DB41
+Celadon dept.
 
-@@ 050632C
-TM35{FC 13 48}{FC 06 00}4,000 coins
+@@ 0477D82
+Your name?
 
-@@ 0506342
-Battle {PKMN}
-
-@@ 050635A
-Clefairy{FC 13 55}{FC 06 00} 500 coins
-
-@@ 0506395
-TM13{FC 13 48}4,000 coins
-
-@@ 05063C0
-TM30{FC 13 48}{FC 06 00}4,500 coins
-
-@@ 05063D9
-Pokémon jump
-
-@@ 05063F7
-Linked Game play
-
-@@ 0506408
-Abra{FC 13 55}{FC 06 00} 180 coins
-
-@@ 050641D
-Dodrio berry-picking
-
-@@ 050645D
-Jump
-
-@@ 0506479
-Scyther{FC 13 4B}{FC 06 00} 5,500 coins
-
-@@ 05064C7
-Single battle
-
-@@ 050654C
-1 Big mushroom
-
-@@ 050655B
-Dratini{FC 13 4B}{FC 06 00} 2,800 coins
-
-@@ 05065AA
-Multi battle
-
-@@ 05065B7
-Smoke ball{FC 13 5A}{FC 06 00}800 coins
-
-@@ 05065EF
-Enter
-
-@@ 05065F5
-Yellow flute{FC 13 50}{FC 06 00}1,600 coins
-
-@@ 050662F
-TM35{FC 13 48}4,000 coins
-
-@@ 050664C
-TM13{FC 13 48}{FC 06 00}4,000 coins
-
-@@ 0506684
-Union room
-
-@@ 050668F
-TM24{FC 13 48}4,000 coins
-
-@@ 050675E
-TM23{FC 13 48}{FC 06 00}3,500 coins
-
-@@ 05067DD
-Miracle seed{FC 13 50}{FC 06 00}1,000 coins
-
-@@ 0506801
-Mystic water{FC 13 50}{FC 06 00}1,000 coins
-
-@@ 050681F
-Join group
-
-@@ 050682A
-Sepia
-
-@@ 0506830
-  50 Coins    ¥1,000
-
-@@ 050685D
-Become leader
-
-@@ 0506960
-Charcoal{FC 13 50}{FC 06 00}1,000 coins
-
-@@ 0506996
-Porygon{FC 13 4B}{FC 06 00} 9,999 coins
-
-@@ 05069B0
-Direct corner
-
-@@ 0506DFA
-Wait! You’re supposed to wait!
-
-@@ 0507F39
-Oops! Outmuscled!
-
-@@ 0508443
-Good going! You totally won!
-
-@@ 050869D
-Coins
-
-@@ 05089EB
-Drat! Came up short!
-
-@@ 0509EA3
- Coins
-
-@@ 0509EEF
-Whew… I’m exhausted…
-
-@@ 050A12E
-Oh! You little beast!
-
-@@ 050A32E
-Single
-
-@@ 050AD6F
-Why? Why’d I lose?
-
-@@ 050B645
-Ohhh! I did my best!
-
-@@ 050DC48
-Oh! I lost it!
-
-@@ 050EA32
-Double
-
-@@ 050F2CE
-Whew! I’m all sweaty now.
-
-@@ 050F7A2
-Ouch! Torpedoed!
-
-@@ 0510416
-SHOW
-
-@@ 051041B
-WALK
-
-@@ 051042D
-DESELECT
-
-@@ 0510451
-CHECK
-
-@@ 0510457
-Key Items
-
-@@ 0510509
-name
-
-@@ 051050E
-type
-
-@@ 05107CC
-No Entry
-
-@@ 0510832
-Send Out
-
-@@ 051083B
-Toss
-
-@@ 0510848
-Register
-
-@@ 0510907
-Switch
-
-@@ 0510913
-Move Pokémon
-
-@@ 0510974
-Withdraw Pokémon
-
-@@ 05109DC
-Move Items
-
-@@ 05109E7
-The box is full.
-
-@@ 0510A0E
-That’s your last Pokémon!
-
-@@ 0510A5E
-Which one will you take?
+@@ 0477D8D
+Box name?
 

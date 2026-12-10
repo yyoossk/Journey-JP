@@ -1,621 +1,1320 @@
-@@ 04A5C50
-I’ll keep getting up early.\nOne day, it’ll pay off!
-
-@@ 04A5C84
-My friend’s Pokémon are cute,\nbut yours are strong!
-
-@@ 04A5CB8
-Maybe I’ll try riding a Pokémon.\nSwimming’s tiring!
-
-@@ 04A5CEC
-Did you see the cavern under the\nisland? It’s huge!
-
-@@ 04A5D20
-Then don’t sneak around in the\ndark like that! Eek!
-
-@@ 04A5D54
-{FD 02} ate the Curry!\nClear Body active for 24 hours!{FC 09}
-
-@@ 04A5E06
-Shoots boiling\nwater. May burn the\nfoe.
-
-@@ 04A5E2E
-Get every Poké Ball\nexcept Master Ball.
-
-@@ 04A5F46
-Catch 100 different\nspecies of Pokémon.
-
-@@ 04A5FE6
-Lashes the foe with\nvines or tentacles.
-
-@@ 04A60D6
-Flings the user’s\nheld item at the\nfoe.
-
-@@ 04A6126
-Small logs gathered\nfrom a felled tree.
-
-@@ 04A623E
-Hit a jackpot on the\nGame Corner slots.
-
-@@ 04A6266
-Fires star-shaped\nrays that never\nmiss.
-
-@@ 04A62B6
-Hurls filthy trash.\nMay poison the foe.
-
-@@ 04A6306
-Can’t use the same move twice\nin a row.
-
-@@ 04A632E
-Normal moves become Electric\nthis turn.
-
-@@ 04A6356
-Its next attack is a sure\ncritical hit.
-
-@@ 04A637E
-50% chance to be too in love\nto attack.
-
-@@ 04A678E
-Tell the chef who took\nthe recipe card.
-
-@@ 04A67B6
-He loved the nickname\nyou came up with!
-
-@@ 04A67DE
-Duplicate families count as\nencounters.
-
-@@ 04A6806
-Restore your team after\nMirror battles.
-
-@@ 04A682E
-Ignore encounters from\ncaught families.
-
-@@ 04A6856
-One-on-one, no Pokémon…\nNah, forget it.
-
-@@ 04A687E
-Then leave me alone!\nI’m busy training!
-
-@@ 04A68A6
-Huh? But they’re ready!\nCome back soon!
-
-@@ 04A68CE
+@@ 0441068
 Okay. I’ll keep staring at the\nhorizon.
 
-@@ 04A68F6
+@@ 0441090
 Bye-bye!\nThank you again, and good-bye!
 
-@@ 04A691E
+@@ 04410B8
 I’ll fly back home and train\nsome more.
 
-@@ 04A6946
+@@ 04410E0
 Aww… We’re still friends,\nright? Right?
 
-@@ 04A696E
+@@ 0441108
 Don’t tell anyone about my\nsecret spot!
 
-@@ 04A6996
+@@ 0441130
 Then hand over the bike!\n…No? Get lost!
 
-@@ 04A69BE
+@@ 0441158
 Okay. Maybe it wasn’t just luck.\nMaybe.
 
-@@ 04A69E6
+@@ 0441180
 Okay. I’ll keep looking for my\npartner.
 
-@@ 04A6A0E
+@@ 04411A8
 Passing me again, are you?\nGo on, then.
 
-@@ 04A6A36
+@@ 04411D0
 You’ve still got guts, eh?\nI like that!
 
-@@ 04A6A5E
+@@ 04411F8
 Whew… So hot!\nSweat’s erupting from me!
 
-@@ 04A6A86
+@@ 0441220
 Not informed enough?\nGo study up, then!
 
-@@ 04A6AAE
+@@ 0441248
 This stinks…\nI still couldn’t beat you…
 
-@@ 04A6AD6
+@@ 0441270
 Hahaha!\nMy offer stands. Join the crew!
 
-@@ 04A6B15
-An electric hit that\nswaps the user out.
+@@ 0441298
+Kanto Fisher
 
-@@ 04A6CEE
-Bone Curry
+@@ 04412A5
+Raise a party\nPokémon to Lv. 50.
 
-@@ 04A8DC8
-Smoked-tail curry.\nSets Ability to\nRegenerator for a day.
+@@ 04412C6
+Trophy unlocked!
 
-@@ 04A8EBD
-Draws power from\nnature. May lower\nSp. Def.
+@@ 04412D7
+Rookie Trainer
 
-@@ 04A901D
-A psychic wave that\nhits the foe’s\nDefense.
+@@ 04412E6
+Itemfinder Ace
 
-@@ 04A90A1
-Evades damage and\nlowers attack on contact.
+@@ 04412F5
+Have six Pokémon\nin your party.
 
-@@ 04A938D
-Restores the HP of\na Pokémon by\n120 points.
+@@ 0441315
+Cut down 25 trees\nin the field.
 
-@@ 04A9495
-Slams the foe with\na barrage of hard\nseeds.
+@@ 0441335
+Take part in your\nfirst battle.
 
-@@ 04A959D
-Blasts the foe with\na huge volume of\nwater.
+@@ 04413F5
+Attack and Defense are\nswapped.
 
-@@ 04A9621
-Water weakens fire-\ntype moves for 5 turns.
+@@ 0441815
+Slaps away the foe’s\nheld item.
 
-@@ 04A9755
-A tough horn rams\nthe foe with great\npower.
+@@ 0441835
+Fires a ray of\nglittering gems.
 
-@@ 04A9781
-A reckless charge\nthat also hurts the\nuser.
+@@ 0441855
+Evolve Eevee with an\nIce Stone.
 
-@@ 04A9805
-G-max Urshifu attack.\nCan ignore max guard.
+@@ 0441875
+Evolve Eevee with a\nFire Stone.
 
-@@ 04A985D
-Charms the foe to\nharshly lower its\nAttack.
+@@ 0441895
+Evolve Eevee with a\nLeaf Stone.
 
-@@ 04A9A6D
-Doubles in power if\nthe user was hit\nfirst.
+@@ 04418B5
+Press {F8 00} to go to the next tab.
 
-@@ 04A9D59
-Added effects of moves are\ntwice as likely.
+@@ 04418D5
+Use the standard button layout.
 
-@@ 04A9D85
-Foes can’t land critical\nhits on this side.
+@@ 04418F5
+Play the normal battle opening.
 
-@@ 04A9FED
-{FD 03} contains\n{FD 02}.\pTurn up the heat in battle!
+@@ 0441915
+Not bad at all.\nNot bad at all.
 
-@@ 04AA09D
-Revive a Mt. Moon fossil\nand the old amber.
+@@ 0441935
+That tempo was\ntoo fast for me!
 
-@@ 04AA0C9
-Another one roams the\n2nd floor after dark.
+@@ 0441955
+Fascinating…\nTruly fascinating.
 
-@@ 04AA0F5
-The fish are back!\nI simply looove fishing!
+@@ 0441975
+Where is the dream?\nWhere am I?
 
-@@ 04AA121
-Type matchups are reversed in\nevery battle.
+@@ 0441995
+Argh!\nBeaten by that kid again!
 
-@@ 04AA14D
-Chinchou’s light is even\nprettier at night.
+@@ 04419B5
+Guess I still can’t measure up…
 
-@@ 04AA179
-No? Too bad.\nI’ll be here, comfy as always!
+@@ 04419D5
+Ha-haha!\nHa-ha-choo! It’s back!
 
-@@ 04AA1A5
-Good. I came here for some\npeace and quiet.
+@@ 04419F5
+Okay, okay!\nYou’re not a crook!
 
-@@ 04AA1D1
-That’s okay. We needed a quick\nrest anyway.
+@@ 0441A15
+Oh, fine. Keep your ride,\nthen!
 
-@@ 04AA1FD
-Hmm… Suspicious.\nI’m keeping an eye on you!
+@@ 0441A35
+Ke… Ke…\nVery well. Go in peace.
 
-@@ 04AA229
-Whoa! Then quit shocking me\nlike that, kid!
+@@ 0441A55
+Good! My pearls are safe today.
 
-@@ 04AA255
-I did my best again.\nNo regrets… maybe one.
+@@ 0441A75
+The rumors are true, all right!
 
-@@ 04AA281
-Stretching won’t help me beat\nyou, will it?
+@@ 0441A95
+Aww… Chinchou wanted to battle.
 
-@@ 04AA2AD
-Oh, okay. I’ll draw them from\nmemory, then.
+@@ 0441AB5
+Then what do you want?\nBeat it!
 
-@@ 04AA2D9
-I’ll raise them even more.\nYou’ll see, kid.
+@@ 0441AD5
+Oh, goodness! Dropped the ball!
 
-@@ 04AA305
-Then leave! There shouldn’t be\nanyone here.
+@@ 0441AF5
+See? You are gentle!\nI knew it!
 
-@@ 04AA331
-Then why did you barge in?\nOut! Out, I say!
+@@ 0441B15
+Check Pokémon data and habitats
 
-@@ 04AA35D
-Not looking for adventure today?\nLame, man.
+@@ 0441B35
+View the Kanto region map & fly
 
-@@ 04AA389
-I’ll let them rest before\nwe fly off again.
+@@ 0441B55
+Ace Trainer
 
-@@ 04AA3B5
-No? More time for just the\ntwo of us, then!
+@@ 0441B6D
+Tree Cutter
 
-@@ 04AA3E1
-Afraid of a little chemistry?\nI understand.
+@@ 0441B79
+Elite Ready
 
-@@ 04AA40D
-Okay. I’ll go look for more\nelement stones.
+@@ 0441B85
+Link Trader
 
-@@ 04AA439
-Next time, I’ll eat first and\nbattle later.
+@@ 0441B91
+Kanto Hiker
 
-@@ 04AA465
-Great! Now we can finally go\nhome and rest!
+@@ 0441B9D
+Celadon 777
 
-@@ 04AA491
-Fine. My studies will continue\nwithout you.
+@@ 0441BA9
+Oh? An Egg!
 
-@@ 04AA4BD
-No? I’ll get back to my\ntriathlon training.
+@@ 0441BC1
+Silph Mogul
 
-@@ 04AA4E9
-Then I’ll whistle for my birds\nand go home.
+@@ 0441DA1
+Transformed
 
-@@ 04AA515
-Still nothing…\nThis has to be a giant pool.
+@@ 0441DB9
+Extreme sun
 
-@@ 04AA56D
-Herb Curries
+@@ 0441E01
+Sharp Steel
 
-@@ 04ACA30
-Carry ¥500,000\nat once.
+@@ 0441E85
+New Trainer
 
-@@ 04ACA48
-Use Splash in\na battle.
+@@ 0441E91
+COMING SOON
 
-@@ 04ACA60
-Carry ¥100,000\nat once.
+@@ 0441EC1
+MUS-VS-WILD
 
-@@ 04AD0D8
-SE-CONTEST-CURTAIN-FALL
+@@ 0441EE5
+MUS-CREDITS
 
-@@ 04AD0F0
-SE-CONTEST-CURTAIN-RISE
+@@ 0441EF1
+MUS-CYCLING
 
-@@ 04AD108
-MUS-REGISTER-MATCH-CALL
+@@ 0441EFD
+SE-M-ABSORB
 
-@@ 04AD120
-SE-RG-POKE-JUMP-SUCCESS
+@@ 0441F09
+SE-M-BUBBLE
 
-@@ 04AD138
-SE-RG-POKE-JUMP-FAILURE
+@@ 0441F15
+MUS-DEWFORD
 
-@@ 04AD150
-MUS-RG-ENCOUNTER-DEOXYS
+@@ 0441F2D
+MUS-MT-PYRE
 
-@@ 04AD168
-MUS-RG-ENCOUNTER-ROCKET
+@@ 0441F39
+SE-THUNDER2
 
-@@ 04AD180
-the old man at the gate
+@@ 0441F51
+SE-WIN-OPEN
 
-@@ 04AD198
-Give every stat 31 IVs.
+@@ 0441F5D
+MUS-RG-HEAL
 
-@@ 04AD1B0
-Allow healing services.
+@@ 0441F69
+SE-DEX-PAGE
 
-@@ 04AD1C8
-The usual wild species.
+@@ 0441F81
+MUS-EVOLVED
 
-@@ 04AD228
-Whoa! Blown right away!
+@@ 0441F8D
+SE-M-SKETCH
 
-@@ 04AD240
-It’s still\nnot logical!
+@@ 0441FA5
+MUS-RG-SURF
 
-@@ 04AD258
-Huh? You really did it!
+@@ 0441FB1
+MUS-FORTREE
 
-@@ 04AD288
-I saw this coming,\ntoo…
+@@ 0441FBD
+SE-BIKE-HOP
 
-@@ 04AD2A0
-Hey! Don’t be so rough!
+@@ 0441FC9
+SE-DOWNPOUR
 
-@@ 04AD2B8
-Tch! Still a small fry…
+@@ 0441FD5
+SE-M-CHARGE
 
-@@ 04AD2D0
-Now I’m jealous\nof you!
+@@ 0441FE1
+MUS-B-TOWER
 
-@@ 04AD2E8
-Yow! Too hot to handle!
+@@ 0441FED
+SE-MUD-BALL
 
-@@ 04AD318
-I had a chance…\nreally!
+@@ 0442005
+SE-ELEVATOR
 
-@@ 04AD330
-Whoa! Out like a light!
+@@ 0442011
+MUS-B-ARENA
 
-@@ 04AD348
-Atcho! What discipline!
+@@ 044201D
+SE-WALL-HIT
 
-@@ 04AD360
-Good. Go on home, then!
+@@ 0442029
+MUS-SAILING
 
-@@ 04AD378
-Oh! They still beat me!
+@@ 0442035
+SE-M-UPROAR
 
-@@ 04AD390
-Whoa! Swept right away!
+@@ 0442041
+MUS-CONTEST
 
-@@ 04AD3A8
-Whoa! A touch too much!
+@@ 044204D
+MUS-TOO-BAD
 
-@@ 04AD3C0
-Tch! No continues left!
+@@ 0442059
+SE-WARP-OUT
 
-@@ 04AD3D8
-Rats! Lost the big one!
+@@ 0442065
+SE-M-ENCORE
 
-@@ 04AD3F0
-Dang! Nothing’s biting!
+@@ 044207D
+SE-APPLAUSE
 
-@@ 04AD408
-Ooh! Way too dangerous!
+@@ 0442089
+SE-PC-LOGIN
 
-@@ 04AD420
-You read my\nevery move!
+@@ 04420A1
+SE-M-HARDEN
 
-@@ 04AD438
-I can’t believe\nI lost!
+@@ 04420AD
+MUS-VS-REGI
 
-@@ 04AD450
-I bow to your\nstrength!
+@@ 04420DD
+SE-USE-ITEM
 
-@@ 04AD468
-Give how many {FD 02}\nto {FD 03}?
+@@ 04420F5
+SE-M-DETECT
 
-@@ 04AD4B0
-{F8 02} Poké Radar  {F8 03} Move 
+@@ 0442305
+Toast Curry
 
-@@ 04ADF2C
-Deals more damage to a foe\nwith an item and removes it.
+@@ 0442455
+Apple Curry
 
-@@ 04AE194
-Bad joke summons snowstorm.\nThe user also switches out.
+@@ 04426C5
+Sweet Curry
 
-@@ 04AE204
-A held item that\nboosts the Atk and\nSp. Atk of Pikachu.
+@@ 04426E9
+Spicy Curry
 
-@@ 04AE62C
-Slashes with a claw\nof shadow. High\ncritical-hit ratio.
+@@ 0442899
+Fancy Apple
 
-@@ 04AE93C
-Savory soup bones.\nGreat for making\nBone Curry at camp.
+@@ 0442AB5
+{PKMN} Box Link
 
-@@ 04AE974
-Spicy camp curry.\nSets Ability to Super\nLuck for a day.
+@@ 0442B09
+Golden hour
 
-@@ 04AEA54
-A brutal snow-and-\nwind attack that\nmay freeze the foe.
+@@ 0442B21
+Soda pop x2
 
-@@ 04AEC84
-Shoots psychic power from\nthe eyes. May freeze the foe.
+@@ 0442B2D
+Lemonade x1
 
-@@ 04AEDD4
-A whirlwind that\ndoubles the party’s\nSpeed for 4 turns.
+@@ 0442B51
+Stat editor
 
-@@ 04AEEB4
-Savory bone curry.\nSets Ability to Rock\nHead for a day.
+@@ 0442B5D
+Bad weather
 
-@@ 04AF11C
-Sets floating rocks\nthat hurt foes when\nthey switch in.
+@@ 0442B69
+Trainer IVs
 
-@@ 04AF234
-Loses 1/8 HP every turn and\nthe seeder heals that much.
+@@ 0442B75
+Legendaries
 
-@@ 04AF26C
-Grounded Pokémon can’t get a\nstatus. Dragon moves x0.5.
+@@ 0442B81
+Trainer EVs
 
-@@ 04AF2A4
-Grounded Pokémon get poisoned\non switch-in (x2: badly).
+@@ 0442B8D
+Mirror mode
 
-@@ 04AF2DC
-Critical hit chance raised:\n1 in 2 (normal is 1 in 24).
+@@ 0442B99
+Catch combo
 
-@@ 04AF314
-Critical hit chance raised:\n1 in 8 (normal is 1 in 24).
+@@ 0442BA5
+Party limit
 
-@@ 04AF49C
-Hah! Getting cold feet?\nCome back when you’re fired up!
+@@ 0442D3D
+Tidal Crash
 
-@@ 04AF4D4
-{FD 03} contains\n{FD 02}.\pI foresaw you would put it to\ngood use.
+@@ 0442DCD
+Tide Shroud
 
-@@ 04AF50C
-{FD 03} contains\n{FD 02}.\pWield it with discipline and\nprecision!
+@@ 0442F95
+Ripple Shot
 
-@@ 04AF5EC
-Fishing is a way of life!\nIt is like the finest poetry.
+@@ 0442FA1
+Seed Volley
 
-@@ 04AF624
-{FD 02} bites out of {FD 03} so far!\nKeep your line in the water!
+@@ 0443289
+Battle info
 
-@@ 04AF65C
-Cubone sleeps every night now.\nThe tower is quiet, too.
+@@ 0443295
+Ball prompt
 
-@@ 04AF694
-Business is booming again!\nCome back for lunch anytime!
+@@ 04432A1
+Frame color
 
-@@ 04AF6CC
-A spirit drifts on the 1st\nfloor of the tower at night.
+@@ 04432AD
+Unit system
 
-@@ 04AF704
-NPCs and recipes ignore badges.\nMarts still check them.
+@@ 04432B9
+Wild spawns
 
-@@ 04AF73C
-Copy trainer/double teams;\nrestore your team afterward.
+@@ 04433CD
+Marine Cave
 
-@@ 04AF774
-Run without holding {F8 01} once you\nhave the Running Shoes.
+@@ 04433D9
+Oldale Town
 
-@@ 04AF7AC
-I’m not possessed anymore.\nJust a little scared of you.
+@@ 04433FD
+Mt. Chimney
 
-@@ 04AF7E4
-I still wish I had a bike!\nMy birds fly for me, though.
+@@ 04434A5
+Mega Stones
 
-@@ 04AF81C
-Raising Pokémon is still a drag,\nman. But I kept at it.
+@@ 04434BD
+Glub! Glub!
 
-@@ 04AF854
-Haha-ha-choo!\nSnort! Snivel!\pIt’s the mountain flowers…
+@@ 04434C9
+Jump down ledges\n50 times.
 
-@@ 04AF88C
-Hey, there!\nThe fun guy is back!\pReady for a good time?
+@@ 04434E4
+Catch a Pokémon at\nunder 5% odds.
 
-@@ 04AF8C4
-Still conducive to my studies.\nYou were good data, too.
+@@ 0443506
+Battle Legend
 
-@@ 04AF8FC
-My Corsola’s branches grew\nback!\pDo you want to battle?
+@@ 0443514
+Cook all 10 Curries\nat a campfire.
 
-@@ 04AF934
-My hair is fine, thank you.\nIt was a malevolent spirit!
+@@ 0443537
+League Bound
 
-@@ 04AF96C
-We caught new Pokémon together!\nTwin power never quits!
+@@ 0443544
+Hatch a Pokémon\nfrom an Egg.
 
-@@ 04AF9A4
-Magikarp, Magikarp, Magikarp…\nOne day, one will evolve!
+@@ 0443561
+Pokémon Master
 
-@@ 04AF9DC
-Want to float with me now?\nThe waves are perfect today.
+@@ 0443570
+Oak’s Aide
 
-@@ 04AFA14
-Oh, okay. I’ll keep trying to\nget stronger without you.
+@@ 044357B
+Take part in\n500 battles.
 
-@@ 04AFA4C
-Take the trail below if you’re in\na hurry for Cerulean.
+@@ 0443595
+Gotcha!
 
-@@ 04AFA84
-Aww… My bugs wanted to show you\nhow much they’ve grown.
+@@ 0443635
+Rampage
 
-@@ 04AFABC
-Someday I’ll find a rock big\nenough for my biggest bug.
+@@ 044363D
+Charged
 
-@@ 04AFAF4
-Still watching out for Onix?\nThe big ones squeeze hard!
+@@ 0443645
+Evasion
 
-@@ 04AFB2C
-{FD 02} ate the Bone Curry!\nRock Head active for 24 hours!{FC 09}
+@@ 04436AD
+Style: 
 
-@@ 04AFB64
-Slams with water.\nMay lower Defense.
+@@ 04436BD
+Hilbert
 
-@@ 04B001E
-A warm, gentle flame that\nrestores half its HP.
+@@ 04436C5
+Classic
 
-@@ 04B007E
-Fires an icy cold\nbeam that may\nfreeze the foe.
+@@ 04436E5
+Curries
 
-@@ 04B00DE
-Snaps Pokémon out\nof move-binding\neffects once.
+@@ 04436ED
+Healing
 
-@@ 04B025E
-Raises Attack and\nSp. Atk by getting\npumped up.
+@@ 04436F5
+SE-FALL
 
-@@ 04B03AE
-Plays rough with the\nfoe. May lower its\nAttack.
+@@ 0443715
+SE-SHOP
 
-@@ 04B079E
-Stokes its inner flame.\nUps attack and Sp. Atk.
+@@ 0443725
+SE-BANG
 
-@@ 04B08EE
-A bitter powder\nthat restores HP\nby 120 points.
+@@ 044372D
+SE-RAIN
 
-@@ 04B0A9E
-Rampages for 2-3\nturns, then confuses\nthe user.
+@@ 0443735
+SE-FLEE
 
-@@ 04B0D3E
-Erupts the ground.\nMay lower the foe’s\nSp. Def.
+@@ 0443745
+MUS-GYM
 
-@@ 04B109E
-Confuses the foe but\nsharply raises its\nAttack.
+@@ 0443755
+SE-EXIT
 
-@@ 04B118E
-Type immunities and evasion\nboosts are ignored.
+@@ 044376D
+MUS-END
 
-@@ 04B11BE
-Protected from status\nconditions and confusion.
+@@ 0443775
+SE-VEND
 
-@@ 04B11EE
-33% chance to hurt itself\ninstead of attacking.
+@@ 044378D
+SE-SHIP
 
-@@ 04B130E
-{FD 02} activated!\nEvery POKé BALL catches for sure!
+@@ 0443795
+SE-BALL
 
-@@ 04B14EE
-Hook 15 Pokémon for the\nfishing guru’s brother.
+@@ 044379D
+SE-CARD
 
-@@ 04B151E
-The restaurant reopened\nwith a full drink menu!
+@@ 04437AD
+SE-SAVE
 
-@@ 04B154E
-The quiet town under\nthe night sky, after 7 PM.
+@@ 04437C5
+SE-DOOR
 
-@@ 04B157E
-Find the Clefairy that ran\noff toward Mt. Moon.
+@@ 0443B6D
+Captain
 
-@@ 04B15AE
-Register all 8 of Eevee’s\nevolutions as caught.
+@@ 0443B95
+Lantern
 
-@@ 04B15DE
-Busy, eh? Stop and chat another\ntime, stranger.
+@@ 0443C35
+Instant
 
-@@ 04B160E
-Carbos made them fast,\nbut you’re still faster!
+@@ 0443DAD
+Coins: 
 
-@@ 04B163E
-Oh… Just looking, then?\nThat’s intriguing, too.
+@@ 0443DCD
+Autorun
 
-@@ 04B166E
-Okay. I’ll keep looking for wild\nPokémon, then.
+@@ 0443DD5
+Options
 
-@@ 04B169E
-Just leave me alone for now.\nI’ll train harder.
+@@ 0443EE5
+Natsumi
 
-@@ 04B16CE
-That’s fine. We’re both on\nvacation, after all.
+@@ 0443EED
+Takeshi
 
-@@ 04B16FE
-Relax, I’m not after your cash!\nWhatever, then.
+@@ 0443EF5
+Daisuke
 
-@@ 04B172E
-My pride can wait.\nIt’s had plenty of practice.
+@@ 0443EFD
+Hiroshi
 
-@@ 04B175E
-Aww… Then at least let me look\nat your Pokédex!
+@@ 0443F0D
+Chihiro
 
-@@ 04B178E
-No girls came to see that.\nGood thing, I guess…
+@@ 0443F35
+invigor
 
-@@ 04B17BE
-Keep walking!\nAnd keep training those beauties!
+@@ 0443F5D
+Encounter a shiny\nPokémon in the wild.
 
-@@ 04B17EE
-Silph’s maze still confuses me.\nWhat about you?
+@@ 0443F84
+Route Walker
 
-@@ 04B181E
-No? Then I’ll ramble off and\nfind another game!
+@@ 0443F91
+Poké Rider
 
-@@ 04B184E
-The Tentacool still sting.\nWatch out out there.
+@@ 0443F9C
+Shiny Hunter
 
-@@ 04B187E
-Sorry about last time!\nKekeke… Oops. Old habit.
+@@ 0443FA9
+Curry Master
 
-@@ 04B18AE
-Okay… Can I at least look at your\nBadges again?
+@@ 0443FB6
+Hook 10 Pokémon\nwith a fishing rod.
 
-@@ 04B18DE
-Whisper…\nWhisper…\pYes, it’s the same kid again.
+@@ 0443FDA
+Ride a Pokémon with\nthe Ride Pager.
 
-@@ 04B190E
-No? Then our big celebration\nwill have to wait!
+@@ 0443FFE
+Unlock every other\ntrophy in Kanto.
+
+@@ 04440D6
+Flying types lose their\nweaknesses.
+
+@@ 04440FA
+Loses 1/4 of its max HP\nevery turn.
+
+@@ 044474E
+Every TM was added to your\nTM CASE!
+
+@@ 04447BA
+A damaging buzz.\nMay lower Sp. Def.
+
+@@ 044484A
+Level up a friendly\nEevee at night.
+
+@@ 044486E
+Ask the worker by the\nkitchen door.
+
+@@ 0444892
+Scale IVs from 7 to 31 with badges.
+
+@@ 04448B6
+Megas revert after battle as usual.
+
+@@ 04448DA
+Fainted Pokémon go to the\ncemetery.
+
+@@ 04448FE
+Start the journey\nwith these rules?
+
+@@ 0444922
+Trainers pay the usual prize\nmoney.
+
+@@ 0444946
+Give 30 or 31 IVs for Hidden Power.
+
+@@ 044496A
+Give trainers 31 IVs in every stat.
+
+@@ 0444A42
+Travel without a following Pokémon.
+
+@@ 0444AAE
+My strategy fell\napart. Impressive.
+
+@@ 0444AD2
+Only true masters\nsurvive this far.
+
+@@ 0444AF6
+Don’t like bug Pokémon?\nYou bug me!
+
+@@ 0444B1A
+I’m going to swim somewhere\nwarmer.
+
+@@ 0444B3E
+Good. One less bad thing\nto forget.
+
+@@ 0444B62
+No workout? I’ll do push-ups,\nthen!
+
+@@ 0444B86
+Then go home!\nIt’s off-limits here!
+
+@@ 0444BAA
+Smart. The wind’s on my side\ntoday.
+
+@@ 0444BCE
+Still don’t trust me?\nI understand…
+
+@@ 0444BF2
+Afraid of the plank, matey?\nHarhar!
+
+@@ 0444C16
+Okay. I’ll go fish for sea\nPokémon.
+
+@@ 0444C3A
+Still in a hurry, huh?\nGo on, then!
+
+@@ 0444C5E
+Stop! You were mean to my\nClefairy!
+
+@@ 0444C82
+No spark today?\nBack to work, then.
+
+@@ 0444CA6
+Tch!\nYou’re still better than I am.
+
+@@ 0444CCA
+Find a hidden item\nvia Itemfinder.
+
+@@ 0444CED
+Kanto Diploma
+
+@@ 0444CFB
+Level 100 Club
+
+@@ 0444D0A
+Cinnabar Relic
+
+@@ 0444D19
+Tall Grass Pro
+
+@@ 0444D28
+Catch 50 different\nspecies of Pokémon.
+
+@@ 0444D4F
+Kanto Explorer
+
+@@ 0444D5E
+Reel in a treasure\nwhile fishing.
+
+@@ 0444D80
+Walk 100,000 steps.
+
+@@ 0444DBC
+Super effective on 
+
+@@ 0444F88
+Infinite Rare Candy
+
+@@ 0444FB0
+MUS-LITTLEROOT-TEST
+
+@@ 0444FEC
+MUS-VICTORY-TRAINER
+
+@@ 0445014
+MUS-OBTAIN-B-POINTS
+
+@@ 0445028
+MUS-EVOLUTION-INTRO
+
+@@ 044503C
+MUS-ENCOUNTER-MAGMA
+
+@@ 0445050
+MUS-RG-MYSTERY-GIFT
+
+@@ 0445078
+MUS-WEATHER-GROUDON
+
+@@ 044508C
+MUS-RG-VICTORY-WILD
+
+@@ 04450A0
+MUS-PETALBURG-WOODS
+
+@@ 04450B4
+MUS-ENCOUNTER-HIKER
+
+@@ 04450DC
+MUS-RG-POKE-MANSION
+
+@@ 04450F0
+MUS-RG-CAUGHT-INTRO
+
+@@ 0445104
+MUS-ENCOUNTER-TWINS
+
+@@ 0445118
+MUS-CONTEST-RESULTS
+
+@@ 044512C
+MUS-LILYCOVE-MUSEUM
+
+@@ 0445140
+MUS-RG-VICTORY-ROAD
+
+@@ 0445168
+MUS-RG-HALL-OF-FAME
+
+@@ 044517C
+SE-RG-CARD-FLIPPING
+
+@@ 0445190
+MUS-LINK-CONTEST-P3
+
+@@ 04451A4
+MUS-LINK-CONTEST-P4
+
+@@ 04451B8
+MUS-LINK-CONTEST-P1
+
+@@ 04451CC
+MUS-LINK-CONTEST-P2
+
+@@ 0445348
+Smoked-Tail Curries
+
+@@ 044535C
+the fan club worker
+
+@@ 0445370
+the chef in Celadon
+
+@@ 0445384
+the old storyteller
+
+@@ 0445398
+the man in Viridian
+
+@@ 04453AC
+The wall collapsed!
+
+@@ 0445410
+Play audio in mono.
+
+@@ 04454D8
+Kaboom! What a hit!
+
+@@ 04454EC
+Ayah! Knocked flat!
+
+@@ 0445500
+Ack! Wings clipped!
+
+@@ 0445514
+What! Unbelievable!
+
+@@ 0445528
+Meeeeyow!\nMeeeeyow!
+
+@@ 044553C
+Wimpy! Still wimpy!
+
+@@ 0445550
+Dang! Blast it all!
+
+@@ 0445564
+Gah! I got whipped!
+
+@@ 0445578
+Ooh! How traumatic!
+
+@@ 044558C
+That’s it? Already?
+
+@@ 04455A0
+Hey! Go easy on us!
+
+@@ 04455B4
+Tch! Still no wins!
+
+@@ 04455C8
+Take part in\n100 battles.
+
+@@ 04455E2
+Buy items at\nshops 25 times.
+
+@@ 04455FF
+Six-Ball Belt
+
+@@ 044560D
+Kanto Traveler
+
+@@ 044561C
+Light every\ncampfire in Kanto.
+
+@@ 044563B
+Walk 20,000 steps.
+
+@@ 0445657
+Battle 250\nwild Pokémon.
+
+@@ 0445670
+Catch 10 different\nspecies of Pokémon.
+
+@@ 0445697
+Pokédex Scout
+
+@@ 04456A5
+Beat the Elite Four\nand the Champion.
+
+@@ 04456CB
+But Nothing...
+
+@@ 04456DA
+Oh? Evolving!
+
+@@ 04456E8
+Indigo Champ
+
+@@ 04456F5
+Earn your first\nGym Badge.
+
+@@ 0445710
+Defeat the\nPokémon Master.
+
+@@ 044572B
+Nurse Joy Fan
+
+@@ 0445739
+Trade a Pokémon\nwith someone.
+
+@@ 0445757
+First Gym Win
+
+@@ 0445765
+One-Way Ledge
+
+@@ 0445773
+Miracle Catch
+
+@@ 0445781
+Evolve 50 Pokémon.
+
+@@ 0445794
+Eyes Met!
+
+@@ 044579E
+Search 100 times\nwith Poké Radar.
+
+@@ 04457C0
+Evolve a Pokémon\nfor the first time.
+
+@@ 04457E5
+Raise a party\nPokémon to Lv. 100.
+
+@@ 0445807
+Kanto Camper
+
+@@ 0445814
+Poké Mart VIP
+
+@@ 0445822
+Poké Radar Pro
+
+@@ 0445831
+Battle 100\nPokémon Trainers.
+
+@@ 044584E
+Walk 1,000 steps.
+
+@@ 0445860
+Heal at a Pokémon\nCenter 10 times.
+
+@@ 0445883
+Poké Ball Ace
+
+@@ 0445891
+Evolution Pro
+
+@@ 044589F
+Platinum trophy!
+
+@@ 04458B0
+Visit every Fly spot\nin Kanto.
+
+@@ 04458CF
+Kanto Legend
+
+@@ 04458DC
+See 100 different\nspecies of Pokémon.
+
+@@ 0445902
+Kanto Rising
+
+@@ 044590F
+Battle 10\nPokémon Trainers.
+
+@@ 04459D3
+Ice types get Defense x1.5.
+
+@@ 04459EF
+Thick fog covers the field.
+
+@@ 0445C8F
+Now tell me. Are you a boy?
+
+@@ 0445CAB
+MUS-RG-ENCOUNTER-GYM-LEADER
+
+@@ 0445D8B
+A team restricted to Steel.
+
+@@ 0445DA7
+A team restricted to Water.
+
+@@ 0445DC3
+Randomized starter species.
+
+@@ 0445DDF
+A party limit of 4 Pokémon.
+
+@@ 0445DFB
+Prices multiplied by fifty.
+
+@@ 0445E17
+A team restricted to Grass.
+
+@@ 0445E33
+A party limit of 2 Pokémon.
+
+@@ 0445E4F
+Generate normal random IVs.
+
+@@ 0445E6B
+A party limit of 3 Pokémon.
+
+@@ 0445E87
+Keep the normal base stats.
+
+@@ 0445EA3
+Optional Pokémon nicknames.
+
+@@ 0445EBF
+Real-time clock speed (1x).
+
+@@ 0445EDB
+Randomized trainer parties.
+
+@@ 0445EF7
+A team restricted to Fairy.
+
+@@ 0445F13
+A team restricted to Ghost.
+
+@@ 0445F2F
+Randomized evolution lines.
+
+@@ 0445F4B
+A party limit of 5 Pokémon.
+
+@@ 0445F67
+Trainers battle one on one.
+
+@@ 0445F83
+A party limit of 1 Pokémon.
+
+@@ 044633B
+Hail & snow renew free hit.
+
+@@ 044662F
+Your team ran out\nof steam.
+
+@@ 044664B
+That is the gap\nbetween us!
+
+@@ 0446667
+Running away, little mouse?
+
+@@ 0446683
+Okay… I’ll just float here.
+
+@@ 044669F
+Pant… Pant… What a workout!
+
+@@ 04466BB
+Oh, no! My precious pearls!
+
+@@ 04466D7
+No way! That can’t be true!
+
+@@ 04466F3
+Oh, no! I’m out of Pokémon!
+
+@@ 044670F
+Okay. My birds need a rest.
+
+@@ 044672B
+Whoa! That cleared my head!
+
+@@ 0446763
+You beat me twice in a row!
+
+@@ 044677F
+Guess we weren’t ready yet!
+
+@@ 044679B
+My loyal servant will wait.
+
+@@ 04467B7
+Then quit scaring the fish!
+
+@@ 04467D3
+Oh, no! My lights went out!
+
+@@ 04467EF
+Whoa… I think I overdid it…
+
+@@ 044680B
+Ugh… I’m totally exhausted…
+
+@@ 0446827
+What’s that?! Unbelievable!
+
+@@ 0446843
+Whew! What a great workout!
+
+@@ 044685F
+I knew I’d lose\nagain, too!
+
+@@ 044687B
+Humph. I’m still not angry!
+
+@@ 0446897
+Aw, that one got away, too!
+
+@@ 04468B3
+No way! My bird combo lost!
+
+@@ 04468CF
+Okay. I’ll keep stretching.
+
+@@ 04468EB
+Catch all 151 Kanto\nPokédex species.
+
+@@ 0446910
+Restore a Pokémon\nfrom a fossil.
+
+@@ 0446931
+Earn all eight\nKanto Gym Badges.
+
+@@ 0446952
+Seafloor Find
+
+@@ 0446960
+Earn four\nGym Badges.
+
+@@ 0446976
+Trophies
+
+@@ 0446987
+Locked
+
+@@ 044698E
+Unlocked!
+
+@@ 0446998
+Disabled (Cheats)
+
+@@ 0446BAC
+Super effective
+
+@@ 0446CDC
+100% Catch Rate
+
+@@ 0446CEC
+Full Poké Radar
+
+@@ 0446CFC
+All Mega Stones
+
+@@ 0446D0C
+Auto-Heal Party
+
+@@ 0446D1C
+SE-SLIDING-DOOR
+
+@@ 0446D2C
+MUS-GAME-CORNER
+
+@@ 0446D4C
+SE-RG-CARD-OPEN
+
+@@ 0446D6C
+MUS-GSC-ROUTE38
+
+@@ 0446D7C
+SE-POKENAV-CALL
+
+@@ 0446D8C
+MUS-OBTAIN-TMHM
+
+@@ 0446D9C
+SE-RG-CARD-FLIP
+
+@@ 0446DBC
+SE-M-BONEMERANG
+
+@@ 0446DCC
+SE-M-MILK-DRINK
+
+@@ 0446DDC
+SE-M-BATON-PASS
+
+@@ 0446DEC
+SE-THUNDERSTORM
+
+@@ 0446DFC
+SE-M-GIGA-DRAIN
+
+@@ 0446E0C
+SE-M-TRI-ATTACK
+
+@@ 0446E1C
+SE-M-ROCK-THROW
+
+@@ 0446E2C
+SE-M-RAIN-DANCE
+
+@@ 0446E3C
+MUS-SAFARI-ZONE
+
+@@ 0446E4C
+SE-M-EARTHQUAKE
+
+@@ 0446E5C
+MUS-RG-CINNABAR
+
+@@ 0446E6C
+SE-FIELD-POISON
+
+@@ 0446E7C
+MUS-EVER-GRANDE
+
+@@ 0446E9C
+SE-TRUCK-UNLOAD
+
+@@ 0446EAC
+MUS-VS-CHAMPION
+
+@@ 0446EDC
+SE-M-ACID-ARMOR
+
+@@ 0446EFC
+MUS-RG-SEVII-67
+
+@@ 0446F0C
+MUS-RG-SEVII-45
+
+@@ 0446F1C
+SE-M-CRABHAMMER
+
+@@ 0446F2C
+MUS-TRICK-HOUSE
+
+@@ 0446F4C
+SE-M-SUPERSONIC
+
+@@ 0446F5C
+SE-BALLOON-BLUE
+
+@@ 0446F6C
+SE-RG-HELP-OPEN
+
+@@ 0446F7C
+MUS-POKE-CENTER
+
+@@ 0446F8C
+MUS-VS-RAYQUAZA
+
+@@ 0446F9C
+SE-M-HYPER-BEAM
+
+@@ 0446FAC
+SE-M-MEGA-KICK2
+
+@@ 0446FBC
+SE-M-FIRE-PUNCH
+
+@@ 0446FCC
+MUS-OBTAIN-ITEM
+
+@@ 0446FDC
+MUS-RG-LAVENDER
+
+@@ 0446FEC
+SE-M-BELLY-DRUM
+
+@@ 044700C
+SE-M-RAZOR-WIND
+
+@@ 044701C
+SE-M-SOLAR-BEAM
+
+@@ 044702C
+SE-M-HYDRO-PUMP
+
+@@ 044721C
+Coconut Curries
+
+@@ 04472CC
+Mt. Moon fossil
+
+@@ 04472DC
+Little explorer
+
+@@ 044730C
+Song of the sea
+
+@@ 044731C
+Journey summary
+
+@@ 044732C
+EXP. multiplier
+
+@@ 044733C
+Permanent items
+
+@@ 044734C
+Start adventure
+
+@@ 044735C
+Trainer scaling
+
+@@ 044736C
+Permanent megas
+
+@@ 044737C
+Inverse battles
+
+@@ 044738C
+Esc. Rope / Dig
+
+@@ 044760C
+Partner Pikachu
+
+@@ 044761C
+Manual trainers
+
+@@ 04476BC
+Pacifidlog Town
+
+@@ 04476DC
+Littleroot Town
+
+@@ 04476EC
+Verdanturf Town
+
+@@ 04476FC
+Inside of Truck
+
+@@ 044775C
+Sootopolis City
+
+@@ 044782C
+What a shocker!
+
+@@ 044783C
+Argh! I’m done!
+
+@@ 044784C
+Arrg! Get lost!
+
+@@ 044785C
+No… I lost out!
+
+@@ 04488DC
+Falls asleep at the end of\nthe next turn.
+
+@@ 0448906
+All stats raised, but it\ncan’t switch out or flee.
+
+@@ 0448939
+Can’t switch out or flee.
+
+@@ 0448953
+Crit stage
+
+@@ 044896A
+Turn
+
+@@ 044896F
+Resist
+
+@@ 0448983
+Forced to keep using\n{FD 02}.
+
+@@ 044899C
+Confused until it switches out:\n33% chance to hurt itself.
+
+@@ 04489D7
+Fire moves deal less damage.
+
+@@ 04489F4
+Held items have no effect.
+
+@@ 0448A16
+{FD 02} {FD 03}: the stat is {FD 04}.\nGone when it switches out.
+
+@@ 0448A48
+Fire moves are super effective\nagainst it.
+
+@@ 0448A82
+Poisoned
+
+@@ 0448A8B
+Loses 1/4 of its max HP every\nturn while asleep.
 

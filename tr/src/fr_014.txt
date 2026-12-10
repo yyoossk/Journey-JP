@@ -1,393 +1,399 @@
-@@ 041EE55
+@@ 03BC490
 When afflicted by Toxic, a Pokémon\nsuffers more and more.\pIt suffers worsening damage as the\nbattle wears on!\pIt will surely terrorize foes!
 
-@@ 041EFBB
+@@ 03BC5F6
 Make space for this, child!
 
-@@ 041EFD7
+@@ 03BC612
 Strength isn’t the key for Pokémon.\nDo you understand this?\pPokémon is about strategy!\pI’ll show you how strategy can\nbeat brute strength.
 
-@@ 041F062
+@@ 03BC69D
 What?\nExtraordinary!
 
-@@ 041F077
+@@ 03BC6B2
 So, you mix brawn with brains?\nGood strategy!\pThat’s remarkable for a child\ntrainer.
 
-@@ 041F0CC
+@@ 03BC707
 I was a magician once upon a time.\pBut I dreamt of becoming a ninja,\nso I joined this gym.
 
-@@ 041F127
+@@ 03BC762
 I’m done for!
 
-@@ 041F135
+@@ 03BC770
 Even though I’ve lost, I will keep\ntraining according to the teachings\lof Koga, my ninja master.
 
-@@ 041F196
+@@ 03BC7D1
 Let’s see you beat my special\ntechniques!
 
-@@ 041F1C0
+@@ 03BC7FB
 You had me fooled!
 
-@@ 041F1D3
+@@ 03BC80E
 I like poison and sleep techniques,\nas they linger after battle!
 
-@@ 041F214
+@@ 03BC84F
 Stop right there!\pThe famed invisible walls of\nFuchsia gym have you frustrated?
 
-@@ 041F264
+@@ 03BC89F
 Whoa!\nYou’ve got it!
 
-@@ 041F279
+@@ 03BC8B4
 You impressed me!\nHere’s a hint!\pLook very closely for gaps in the\ninvisible walls!
 
-@@ 041F2CD
+@@ 03BC908
 I also study the way of the ninja\nwith master Koga!\pNinja have a long history of using\nanimals!
 
-@@ 041F32D
+@@ 03BC968
 Awoo!
 
-@@ 041F333
+@@ 03BC96E
 I still have much to learn.
 
-@@ 041F34F
+@@ 03BC98A
 Master Koga comes from a long line\nof ninjas.\pWhat did you descend from?
 
-@@ 041F398
+@@ 03BC9D3
 You’re more skilled than I’d\nthought!
 
-@@ 041F3BE
+@@ 03BC9F9
 Where there is light, there is\nshadow!\pLight and shadow!\nWhich do you choose?
 
-@@ 041F40C
+@@ 03BCA47
 Yo!\nChamp in the making!\pFuchsia gym is a tricked-up place.\nIt’s riddled with invisible walls!\pKoga might appear close, but he’s\nblocked off.\pYou have to find gaps in the walls\nto reach him.
 
-@@ 041F4CB
+@@ 03BCB06
 It’s amazing how ninja can terrify,\neven now!
 
-@@ 041F4F9
+@@ 03BCB34
 Fuchsia Pokémon Gym\nleader: Koga\pWinning trainers:\n{FD 06}
 
-@@ 041F52F
+@@ 03BCB6A
 Fuchsia Pokémon Gym\nleader: Koga\pWinning trainers:\n{FD 06}, {FD 01}
 
-@@ 041F926
+@@ 03BCF61
 Hmm?\nYou’ve met Bill?\pHe’s my grandson!\pHe always liked collecting things,\neven as a child!
 
-@@ 041F982
+@@ 03BCFBD
 Bill files his own Pokémon data on\nhis PC.\pDid he show you?
 
-@@ 041FA6A
+@@ 03BD0A5
 There’s a narrow trail west of\nViridian City.\pIt goes to the Pokémon League hq.\nThe hq governs all trainers.
 
-@@ 041FAD7
+@@ 03BD112
 If you’re working on a Pokédex,\nvisit the Safari Zone.\pAll sorts of rare Pokémon breed\nthere.
 
-@@ 041FCAA
+@@ 03BD2E5
 Ah howhee ho hoo!\nEef ee hafahi ho!
 
-@@ 041FCCE
+@@ 03BD309
 Ha?\nHe ohay heh ha hoo ee haheh!
 
-@@ 041FCEF
-{FD 01} gave the Gold teeth\nto the warden.
+@@ 03BD32A
+{FD 01} gave the Gold Teeth\nto the warden.
 
-@@ 041FD15
+@@ 03BD350
 The warden popped in his teeth!
 
-@@ 041FD35
+@@ 03BD370
 Warden: Thanks, son!\nYou’re a real lifesaver!\pNo one could understand a word\nthat I said, not a one!\pI was too ashamed to show my face\naround the office, even.\pLet me give you something for your\ntrouble.
 
-@@ 041FE01
+@@ 03BD43C
 Warden: Thank you, lassie!\nYou’re a real lifesaver!\pNo one could understand a word\nthat I said, not a one!\pI was too ashamed to show my face\naround the office, even.\pLet me give you something for your\ntrouble.
 
-@@ 041FFB4
+@@ 03BD5EF
 Pokémon photos and fossils are on\ndisplay.
 
-@@ 041FFDF
+@@ 03BD61A
 Old Pokémon merchandise is on\ndisplay.
 
-@@ 0420186
+@@ 03BD7C1
 I’m the fishing guru’s older\nbrother.\pI simply looove fishing!\nI can’t bear to go without.\pTell me, do you like to fish?
 
-@@ 0420256
+@@ 03BD891
 {FD 01} received a good rod from\nthe fishing guru’s brother.
 
-@@ 042028E
+@@ 03BD8C9
 Fishing is a way of life!\nIt is like the finest poetry.\pA crummy old rod could only catch\nMagikarp, yes?\pBut with a good rod, you can\ncatch much better Pokémon.
 
-@@ 0420376
+@@ 03BD9B1
 Oh, no!\pI had a gift for you, but you have\nno room for it!
 
-@@ 042074F
+@@ 03BDD8A
 Then, I’ll need a mushroom or two.\nWhat are you going to give me?
 
-@@ 0420791
+@@ 03BDDCC
 {FD 01} handed over two\ntinymushrooms in exchange.
 
-@@ 04207BF
+@@ 03BDDFA
 {FD 01} handed over one\nbig mushroom in exchange.
 
-@@ 04208FA
+@@ 03BDF35
 Hunh? There isn’t a single move\nthat I can teach an egg.
 
-@@ 0421636
+@@ 03BEC90
 TM38 contains Fire Blast.\nTeach it to fire-type Pokémon.\pVulpix or Charmeleon would be\nideal for that move.
 
-@@ 04216BE
+@@ 03BED18
 Do you know how hot Pokémon fire\nbreath can get?
 
-@@ 04216EF
+@@ 03BED49
 Yow!\nHot, hot, hot!
 
-@@ 0421703
+@@ 03BED5D
 Fire, or to be more precise,\ncombustion…\p…Oxygen in the air…\nBlah, blah, blah, blah…
 
-@@ 0421758
+@@ 03BEDB2
 I was a thief, but I went straight\nas a trainer.
 
-@@ 0421796
+@@ 03BEDF0
 I get this uncontrollable urge to\nsteal other people’s Pokémon.
 
-@@ 04217D6
+@@ 03BEE30
 I’ve studied Pokémon thoroughly.\nYou can’t win!
 
-@@ 0421806
+@@ 03BEE60
 Waah!\nMy studies were insufficient!
 
-@@ 042182A
+@@ 03BEE84
 My theories are too complicated\nfor you to understand.
 
-@@ 0421861
+@@ 03BEEBB
 I like using fire-type Pokémon.\nI just do.
 
-@@ 042188C
+@@ 03BEEE6
 Too hot to handle!
 
-@@ 042189F
+@@ 03BEEF9
 I wish there were a thief Pokémon.\nI’d use that!
 
-@@ 04218D0
+@@ 03BEF2A
 I know why Blaine became a\ntrainer.
 
-@@ 04218F4
+@@ 03BEF4E
 Ow!
 
-@@ 04218F8
+@@ 03BEF52
 Our leader, Blaine, became lost\nin the mountains but good.\pNight fell when a fiery bird\nPokémon appeared.\pIts light allowed Blaine to find\nhis way down safely.
 
-@@ 0421998
+@@ 03BEFF2
 I’ve been to many gyms, but this\none best suits my style.
 
-@@ 04219D2
+@@ 03BF02C
 Yowza!\nToo hot!
 
-@@ 04219E2
+@@ 03BF03C
 Ponyta, Ninetales…\nThose are popular fire Pokémon.
 
-@@ 0421A15
+@@ 03BF06F
 Fire is weak against h2o.
 
-@@ 0421A2F
+@@ 03BF089
 Oh!\nSnuffed out!
 
-@@ 0421A40
+@@ 03BF09A
 Water beats fire, of course.\pBut fire melts ice, so the fire\ntype beats ice-type Pokémon.
 
-@@ 0421A9A
+@@ 03BF0F4
 Yo!\nChamp in the making!\pThe hotheaded Blaine is a fire\nPokémon pro.\pDouse his spirits with water!\pYou’d better take some\nburn heals, too.
 
-@@ 0421B25
+@@ 03BF17F
 {FD 01}!\nYou beat that firebrand!
 
-@@ 0421B42
+@@ 03BF19C
 Cinnabar Pokémon Gym\nleader: Blaine\pWinning trainers:\n{FD 06}
 
-@@ 0421B7B
+@@ 03BF1D5
 Cinnabar Pokémon Gym\nleader: Blaine\pWinning trainers:\n{FD 06}, {FD 01}
 
-@@ 0421BB8
+@@ 03BF212
 Pokémon quiz!\pGet it right, and the door opens to\nthe next room.\pGet it wrong, and face a trainer!\pIf you want to conserve your\nPokémon for the Gym Leader…\pThen get it right!\nHere we go!
 
-@@ 0421C73
+@@ 03BF2CD
 Caterpie evolves into Metapod?
 
-@@ 0421C92
+@@ 03BF2EC
 There are nine certified Pokémon\nleague badges?
 
-@@ 0421CC2
+@@ 03BF31C
 Poliwag evolves three times?
 
-@@ 0421CDF
+@@ 03BF339
 Are electric moves effective\nagainst ground-type Pokémon?
 
-@@ 0421D19
+@@ 03BF373
 Pokémon of the same kind and level\nare not identical?
 
-@@ 0421D4F
+@@ 03BF3A9
 TM28 contains tombstony?
 
-@@ 0421D68
+@@ 03BF3C2
 You’re absolutely correct!\pGo on through!
 
-@@ 0421D92
+@@ 03BF3EC
 Sorry!\nBad call!
 
-@@ 0422146
+@@ 03BF7A0
 We study Pokémon extensively\nevery day.\pPeople often bring us rare Pokémon\nfor examination.
 
-@@ 04221A2
+@@ 03BF7FC
 A photo of the lab’s founder…\nDr. Fuji?!
 
-@@ 04221CB
+@@ 03BF825
 Pokémon lab\nmeeting room
 
-@@ 04221E4
+@@ 03BF83E
 Pokémon lab\nR & d room
 
-@@ 04221FB
+@@ 03BF855
 Pokémon lab\ntesting room
 
-@@ 0422349
+@@ 03BF9A3
 There’s an e-mail message.\p… … …\pThere are three legendary bird\nPokémon.\pThey are Articuno, Zapdos, and\nMoltres.\pTheir whereabouts are unknown.\pWe plan to explore the cavern\nclose to Cerulean.\pFrom: Pokémon research team…
 
-@@ 0422427
+@@ 03BFA81
 An amber pipe!
 
-@@ 0422612
+@@ 03BFC6C
 I tell you, it’s a lot of fun!
 
-@@ 0422631
+@@ 03BFC8B
 Okay!\nWhich Pokémon should I teach?
 
-@@ 0422655
+@@ 03BFCAF
 Tch-tch-tch!\nThat’s the sound of a metronome.\pIt tweaks your Pokémon’s brain into\nusing moves it doesn’t even know.
 
-@@ 042275B
+@@ 03BFDB5
 {FD 01} received the {FD 02}\nfrom the doctor.
 
-@@ 0422AC0
+@@ 03C011A
 Do you have lots of friends?\pLinking up with the usual friends\nis fun, of course.\pBut how about visiting the\nunion room every so often?\pWho knows, you may end up making\nnew friends.\pI think it would be worth your time\nto check the union room.
 
-@@ 0422BB3
+@@ 03C020D
 Pokémon can still learn techniques\nafter canceling evolution.\pEvolution can wait until new moves\nhave been learned.
 
-@@ 0422C27
+@@ 03C0281
 Bill: Hey, you kept me waiting!\nReady to set sail to One Island?
 
-@@ 0422C68
+@@ 03C02C2
 Oh, you’re still not done yet?
 
-@@ 0422C87
+@@ 03C02E1
 Well, that’s it.\nLet’s go!
 
-@@ 0422D71
+@@ 03C03CD
 It never hurts to have extra items.\nYou never know what might happen.
 
-@@ 0422F16
+@@ 03C052A
 From here on, you face the\nElite Four one by one.\pIf you win, a door opens to the\nnext trainer. Good luck!
 
-@@ 0422F81
-I am so sorry, but you’ve wasted\nyour time coming here.\pLorelei of the Elite Four is\nabsent, you see.\pAs a result, the Pokémon League is\nclosed for the time being.
-
-@@ 0423025
+@@ 03C0639
 Agatha’s ghost-type Pokémon are\nhorrifically terrifying in toughness.\pI took my fighting-type Pokémon\nand raised them to the max.\pI went at Agatha feeling pretty\nconfident, but she whupped us.\pThat old lady’s also got a really\nshort fuse, too.\pIt doesn’t take anything to get\nthat scary lady hollering.
 
-@@ 0423154
+@@ 03C0768
 Maybe becoming an Elite Four\nmember is in the blood.\pFrom what I’ve heard, Lance has\na cousin who’s a Gym Leader\lsomewhere far away.
 
-@@ 042325A
+@@ 03C086E
 My daughter likes to mimic people.\nIt’s rather vexing.\pHer mimicry has earned her the\nnickname copycat around here.
 
-@@ 04233CA
+@@ 03C09DE
 {FD 01}: Hi.\nYou must like Pokémon.\p{FD 01}: No, not me.\nI asked you.\p{FD 01}: Pardon?\nYou’re weird!\l \lCopycat: Hmm? Quit mimicking?\lBut that’s my favorite hobby!
 
-@@ 042345E
+@@ 03C0A72
 Oh wow!\nA {FC 01 04}{FC 03 05}Poké doll{FC 1D}!\pFor me?\nThank you!\pYou know what?\nI can teach the move mimic.
 
-@@ 04234B9
+@@ 03C0ACD
 Don’t you like mimic?
 
-@@ 04234CF
+@@ 03C0AE3
 I really love mimic!\nWho’s going to learn it?
 
-@@ 04234FD
+@@ 03C0B11
 {FD 01}: Hi!\nThanks for earlier!\p{FD 01}: Pardon?\p{FD 01}: Is it that fun to mimic my\nevery move?\pCopycat: You bet!\nIt’s a scream!
 
-@@ 0423571
+@@ 03C0B85
 {FD 01}: Hi!\nThanks for what you did for us.\p{FD 01}: Pardon?\p{FD 01}: Is it really that fun to\ncopy what I say and do?\pCopycat: You bet!\nIt’s a scream!
 
-@@ 04235FB
-Doduo: Giiih!\pPretty mirror look at me,\nsee how pretty I can be?
-
-@@ 042363C
+@@ 03C0C50
 This is a rare Pokémon!\nHuh? It’s only a doll!
 
-@@ 042366B
+@@ 03C0C7F
 A game with mario wearing a bucket\non his head!
 
-@@ 042369B
+@@ 03C0CAF
 …\pMy secrets!\pSkill: Mimicry!\nHobby: Collecting dolls!\lFavorite Pokémon: Clefairy!
 
-@@ 0423957
+@@ 03C0F6B
 Hwa!\nArrgh! Beaten!
 
-@@ 0423ABD
+@@ 03C10D1
 Hoargh!\nTake your shoes off!
 
-@@ 0423AE5
+@@ 03C10F9
 You wait ’til you see our master!\nI’m a small fry compared to him!
 
-@@ 0423B28
+@@ 03C113C
 I hear you’re good!\nShow me!
 
-@@ 0423B45
+@@ 03C1159
 Judge!\nOne point!
 
-@@ 0423B57
+@@ 03C116B
 Our master is a pro fighter.\nBe prepared to lose!
 
-@@ 0423B89
+@@ 03C119D
 Hiyah!\nI have no fear for anything tough!\pI shatter boulders for training\nevery day!
 
-@@ 0423BDE
+@@ 03C11F2
 Yow!\nStubbed fingers!
 
-@@ 0423BF4
+@@ 03C1208
 The only thing that frightens us is\npsychic power!
 
-@@ 0423C27
+@@ 03C123B
 Hwaah!\pYou’re trespassing in our\nfighting dojo!
 
-@@ 0423C57
+@@ 03C126B
 Oof!\nI give up!
 
-@@ 0423C67
+@@ 03C127B
 The prime fighters across the land\ntrain here.
 
-@@ 0423D6E
+@@ 03C1382
 Enemies on every side!
 
-@@ 0423D85
+@@ 03C1399
 What goes around comes around.
 
-@@ 04243F6
+@@ 03C1A0A
 Challenge
 
-@@ 0424400
+@@ 03C1A14
 Info
 
-@@ 0424419
+@@ 03C1A2D
 Single Battle
 
-@@ 0424427
+@@ 03C1A3B
 Double Battle
 
-@@ 0425184
+@@ 03C27B7
 Psychic power isn’t something that\nonly a few people have.\pEveryone has psychic power.\nPeople just don’t realize it.
 
-@@ 04252D6
+@@ 03C2909
 Your bag is full of other items.
 
-@@ 04252F7
+@@ 03C292A
 Sabrina is far younger than I,\nbut she has earned my respect.
+
+@@ 03C2979
+In a battle of equals, the one\nwith the stronger will wins.\pIf you wish to beat Sabrina, focus\nand will yourself to victory.
+
+@@ 03C29F6
+Does our unseen power scare you?
+
+@@ 03C2A17
+I never foresaw this!
+
+@@ 03C2A2D
+Psychic Pokémon fear only ghosts\nand bugs!
 

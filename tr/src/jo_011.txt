@@ -1,843 +1,561 @@
-@@ 04FF158
-MUS-RG-GYM
-
-@@ 04FF163
-MUS-RG-OBTAIN-KEY-ITEM
-
-@@ 04FF17A
-SE-M-SWORDS-DANCE
-
-@@ 04FF18C
-SE-M-TWISTER
-
-@@ 04FF199
-MUS-VS-MEW
-
-@@ 04FF1A4
-MUS-B-PIKE
-
-@@ 04FF1AF
-SE-M-SACRED-FIRE2
-
-@@ 04FF1C1
-SE-GLASS-FLUTE
-
-@@ 04FF1D0
-SE-M-SACRED-FIRE
-
-@@ 04FF1E1
-MUS-VS-AQUA-MAGMA
-
-@@ 04FF1F3
-SE-M-NIGHTMARE
-
-@@ 04FF202
-SE-POKENAV-ON
-
-@@ 04FF210
-SE-M-THUNDERBOLT
-
-@@ 04FF221
-MUS-RAYQUAZA-APPEARS
-
-@@ 04FF236
-SE-M-PSYBEAM2
-
-@@ 04FF244
-SE-CONTEST-ICON-CHANGE
-
-@@ 04FF25B
-MUS-RG-SEVII-DUNGEON
-
-@@ 04FF270
-SE-ROULETTE-BALL2
-
-@@ 04FF282
-SE-M-SCRATCH
-
-@@ 04FF28F
-MUS-SURF
-
-@@ 04FF298
-SE-BALLOON-YELLOW
-
-@@ 04FF2AA
-SE-M-DOUBLE-SLAP
-
-@@ 04FF2BB
-SE-M-DRAGON-RAGE
-
-@@ 04FF2CC
-SE-M-ENCORE2
-
-@@ 04FF2D9
-MUS-CONTEST-LOBBY
-
-@@ 04FF2EB
-SE-M-BLIZZARD2
-
-@@ 04FF305
-SE-M-FLY
-
-@@ 04FF315
-SE-PIKE-CURTAIN-CLOSE
-
-@@ 04FF32B
-MUS-ABANDONED-SHIP
-
-@@ 04FF33E
-MUS-VS-RIVAL
-
-@@ 04FF34B
-SE-EGG-HATCH
-
-@@ 04FF358
-MUS-VICTORY-WILD
-
-@@ 04FF369
-MUS-C-COMM-CENTER
-
-@@ 04FF37B
-SE-M-ATTRACT2
-
-@@ 04FF389
-MUS-GSC-PEWTER
-
-@@ 04FF398
-SE-M-CHARM
-
-@@ 04FF3A3
-MUS-RG-FUCHSIA
-
-@@ 04FF3B2
-SE-NOTE-A
-
-@@ 04FF3BC
-SE-NOTE-C
-
-@@ 04FF3C6
-SE-NOTE-B
-
-@@ 04FF3D0
-SE-NOTE-E
-
-@@ 04FF3DA
-SE-NOTE-D
-
-@@ 04FF3E4
-SE-FU-ZAKU
-
-@@ 04FF3EF
-SE-NOTE-G
-
-@@ 04FF3F9
-SE-NOTE-F
-
-@@ 04FF403
-SE-EXP-MAX
-
-@@ 04FF40E
-MUS-ROULETTE
-
-@@ 04FF41B
-MUS-RG-CREDITS
-
-@@ 04FF42A
-MUS-RG-VICTORY-GYM-LEADER
-
-@@ 04FF444
-SE-BREAKABLE-DOOR
-
-@@ 04FF456
-MUS-RG-SEVII-ROUTE
-
-@@ 04FF469
-MUS-B-PYRAMID
-
-@@ 04FF477
-SE-M-SWAGGER2
-
-@@ 04FF485
-SE-M-STRENGTH
-
-@@ 04FF493
-SE-M-VICEGRIP
-
-@@ 04FF4A1
-SE-M-SPIT-UP
-
-@@ 04FF4AE
-SE-M-TRI-ATTACK2
-
-@@ 04FF4C6
-SE-ICE-CRACK
-
-@@ 04FF4D3
-SE-M-FAINT-ATTACK
-
-@@ 04FF4E5
-MUS-VICTORY-LEAGUE
-
-@@ 04FF4F8
-MUS-INTRO
-
-@@ 04FF502
-SE-POKENAV-OFF
-
-@@ 04FF511
-SE-M-DOUBLE-TEAM
-
-@@ 04FF522
-MUS-TITLE
-
-@@ 04FF52C
-MUS-ENCOUNTER-MALE
-
-@@ 04FF53F
-MUS-RG-VS-GYM-LEADER
-
-@@ 04FF554
-MUS-C-VS-LEGEND-BEAST
-
-@@ 04FF56A
-SE-UNLOCK
-
-@@ 04FF574
-MUS-OBTAIN-BADGE
-
-@@ 04FF585
-MUS-SLATEPORT
-
-@@ 04FF593
-SE-M-STRING-SHOT2
-
-@@ 04FF5A5
-MUS-MOVE-DELETED
-
-@@ 04FF5B6
-SE-SUCCESS
-
-@@ 04FF5C1
-SE-RG-DEOXYS-MOVE
-
-@@ 04FF5D3
-MUS-RG-TITLE
-
-@@ 04FF5E0
-MUS-MT-PYRE-EXTERIOR
-
-@@ 04FF5F5
-MUS-RG-MT-MOON
-
-@@ 04FF604
-SE-RG-SHOP
-
-@@ 04FF61E
-SE-M-ICY-WIND
-
-@@ 04FF62C
-SE-FAINT
-
-@@ 04FF635
-SE-CONTEST-HEART
-
-@@ 04FF646
-MUS-ENCOUNTER-COOL
-
-@@ 04FF659
-MUS-RG-TRAINER-TOWER
-
-@@ 04FF66E
-SE-ESCALATOR
-
-@@ 04FF67B
-SE-THUNDER
-
-@@ 04FF686
-SE-DEX-SEARCH
-
-@@ 04FF694
-MUS-ENCOUNTER-BRENDAN
-
-@@ 04FF6AA
-MUS-RG-POKE-TOWER
-
-@@ 04FF6BC
-MUS-RG-SLOW-PALLET
-
-@@ 04FF6CF
-MUS-RG-CAUGHT
-
-@@ 04FF6DD
-MUS-B-TOWER-RS
-
-@@ 04FF6EC
-MUS-B-PALACE
-
-@@ 04FF6F9
-SE-M-TOXIC
-
-@@ 04FF704
-SE-ROTATING-GATE
-
-@@ 04FF715
-SE-M-HYPER-BEAM2
-
-@@ 04FF726
-SE-M-COSMIC-POWER
-
-@@ 04FF738
-SE-M-TELEPORT
-
-@@ 04FF746
-MUS-SEALED-CHAMBER
-
-@@ 04FF759
-SE-M-ATTRACT
-
-@@ 04FF766
-SE-M-GRASSWHISTLE
-
-@@ 04FF778
-MUS-LITTLEROOT
-
-@@ 04FF787
-SE-POKENAV-HANG-UP
-
-@@ 04FF79A
-SE-M-BUBBLE-BEAM
-
-@@ 04FF7AB
-MUS-ENCOUNTER-SUSPICIOUS
-
-@@ 04FF7C4
-MUS-SLOTS-JACKPOT
-
-@@ 04FF7D6
-SE-BALL-OPEN
-
-@@ 04FF7E3
-MUS-ENCOUNTER-CHAMPION
-
-@@ 04FF7FA
-MUS-CABLE-CAR
-
-@@ 04FF808
-MUS-B-DOME
-
-@@ 04FF813
-MUS-RG-ROCKET-HIDEOUT
-
-@@ 04FF829
-MUS-VS-GYM-LEADER
-
-@@ 04FF849
-MUS-RG-VICTORY-TRAINER
-
-@@ 04FF860
-MUS-RG-POKE-JUMP
-
-@@ 04FF871
-MUS-VS-ELITE-FOUR
-
-@@ 04FF883
-MUS-INTRO-BATTLE
-
-@@ 04FF894
-SE-M-BUBBLE2
-
-@@ 04FF8A1
-SE-M-BUBBLE3
-
-@@ 04FF8AE
-MUS-VS-KYOGRE-GROUDON
-
-@@ 04FF8C4
-MUS-HALL-OF-FAME
-
-@@ 0500EC0
-Mirage Island
-
-@@ 0500F36
-Mt. Silver
-
-@@ 0500F41
-Amber Town
-
-@@ 0500F9B
-Dewford Town
-
-@@ 0500FB5
-Mauville City
-
-@@ 0500FF9
-Fallarbor Town
-
-@@ 050106D
-Lostelle
-
-@@ 0501076
-Sevii 1-3
-
-@@ 050108D
-Mossdeep City
-
-@@ 050114A
-Grunt
-
-@@ 0501170
-Artisan Cave
-
-@@ 0501183
-Petalburg City
-
-@@ 05011AA
-Sunset Shore
-
-@@ 05011B7
-Route 133
-
-@@ 05011C1
-Route 134
-
-@@ 05011CB
-Route 131
-
-@@ 05011D5
-Route 132
-
-@@ 05011DF
-Route 130
-
-@@ 05011F8
-Sevii 6-7
-
-@@ 0501202
-Fortree City
-
-@@ 0501274
-Route 113
-
-@@ 050127E
-Route 114
-
-@@ 0501288
-Route 115
-
-@@ 0501292
-Route 116
-
-@@ 050129C
-Route 110
-
-@@ 05012A6
-Route 111
-
-@@ 05012B0
-Route 112
-
-@@ 05012BA
-Route 117
-
-@@ 05012CF
-Route 118
-
-@@ 05012D9
-Route 119
-
-@@ 05012F7
-Warden
-
-@@ 0501375
-Route 126
-
-@@ 050137F
-Route 125
-
-@@ 0501389
-Route 124
-
-@@ 0501393
-Route 123
-
-@@ 050139D
-Route 122
-
-@@ 05013A7
-Route 121
-
-@@ 05013B1
-Route 120
-
-@@ 05013BB
-Route 129
-
-@@ 05013C5
-Route 128
-
-@@ 05013CF
-Route 127
-
-@@ 0501422
-Route 28
-
-@@ 0501480
-Route 108
-
-@@ 050148A
-Route 107
-
-@@ 0501494
-Route 109
-
-@@ 050149E
-Route 104
-
-@@ 05014A8
-Route 103
-
-@@ 05014B2
-Route 106
-
-@@ 05014BC
-Route 105
-
-@@ 05014C6
-Route 102
-
-@@ 05014D0
-Route 101
-
-@@ 05014DA
-Rocket
-
-@@ 05014E1
-Terra Cave
-
-@@ 050150B
-Aqua Hideout
-
-@@ 0501567
-Lavaridge Town
-
-@@ 05015A2
-Nurse Joy
-
-@@ 05015B6
-Special Area
-
-@@ 05015D1
-Rustboro City
-
-@@ 05015DF
-Executive
-
-@@ 05015E9
-Sevii 4-5
-
-@@ 05015F9
-Ever Grande City
-
-@@ 05019B4
-Our lab can revive fossils.\nAsk in the room next door!
-
-@@ 05019EB
-the girl in Lavender
-
-@@ 0501A0E
-Find Clefairy
-
-@@ 0501A1C
-At night I hear singing from the\ntower. A lullaby, in pieces…\pMy Cubone can’t sleep. It keeps\nlooking at the tower.\pThey say spirits drift on the\nlower floors after dark.\pWill you listen to them and\ntell me the song?
-
-@@ 0501AF5
-Pokémon learn new techniques as\nthey grow.\pBut some moves must be taught to\nthem by people.\pWhen I was young, I traveled\nKanto to learn from the tutors.\pWill you walk the same road?\nLearn 5 moves from tutors!
-
-@@ 0501BC6
-Ahh! That’s everything!\nNow we can open again!\pHere! This is for your trouble!
-
-@@ 0501C15
-A huge Gyarados scares\nthe fish in Vermilion.
-
-@@ 0501C43
-the lab scientist
-
-@@ 0501C55
-Find who took the chef’s\nsecret curry recipe.
-
-@@ 0501C83
-the boy at the Celadon hotel
-
-@@ 0501CA0
-Hurry! Down Cycling road to the\ngate by Route 18!
-
-@@ 0501CD2
-Mansion journals
-
-@@ 0501CE3
-Vermilion sunset
-
-@@ 0501CF4
-Battle items are disabled.
-
-@@ 0501D0F
-The lab’s evolution study\nis finally complete!
-
-@@ 0501D3E
-That Gyarados is still out\nthere…
-
-@@ 0501D60
-Golden mornings, red skies over\nthe harbor, a silver night…\pI can see them already!\nThis stone has the dusk in it.
-
-@@ 0501DD3
-Level up a friendly\nEevee during the day.
-
-@@ 0501DFD
-I’m the fishing guru!\n…But I haven’t fished in days.\pA huge, raging Gyarados has made\nthe harbor its home!\pAll the fish are scared away!\nWill you deal with it for me?
-
-@@ 0501EA4
-The stolen recipe
-
-@@ 0501EB6
-You’re a true angler\nin the guru’s family!
-
-@@ 0501EEE
-The boy can’t stop talking\nabout your adventures!
-
-@@ 0501F29
-Coming up with nicknames is fun,\nbut it’s not so easy to do.\p…I’ve run out of ideas!\pWill you show me a Pokémon\nwith a nickname?
-
-@@ 0501FAA
-Look at those happy eyes!\nThis Pokémon simply adores you!\pOur chairman wants you to have\nthis!
-
-@@ 0502009
-Learn 5 moves from the\nmove tutors of Kanto.
-
-@@ 0502036
-When I grow up, I’m going to\nexplore caves just like you!
-
-@@ 0502070
-I wrote the story!\nIsn’t Erika cute?\p…But I’m stuck on the next one.\nI need some inspiration!\pThey say a burned mansion on\nCinnabar hides some old diaries.\pWill you read them all and tell\nme what they say?
-
-@@ 050213E
-Oh, no… Oh, no, no, no!\pMy secret curry recipe!\nIt was right here on the counter!\pSomeone in here took it!\nI’m sure of it!\pYou look sharp. Will you find\nthe thief for me?
-
-@@ 05021E9
-Read the 4 diaries in\nCinnabar’s burned mansion.
-
-@@ 050221A
-Our chairman still talks about\nyour Pokémon!
-
-@@ 0502247
-Name the thief
-
-@@ 0502256
-My grandson guards the gate at\nthe bottom of Cycling road.\pHe works the cold night shift.\nI warmed up some Moomoo milk…\pBut it cools in 3 minutes, and\nthese legs can’t ride a bike!\pWill you race it down to him?
-
-@@ 0502329
-the girl in Cerulean
-
-@@ 050233E
-Campfire tales
-
-@@ 050234D
-Explore 4 caves for the\nboy at the Celadon hotel.
-
-@@ 050239C
-The harbor terror
-
-@@ 05023AE
-Someone at the Mt. Moon\nPokémon center saw it.
-
-@@ 05023DD
-He got it while it was warm?\nHo ho! That’s my grandson!\pYou’re a fast one. Wear this.\nIt’ll make you even faster!
-
-@@ 050244F
-Your Pokémon know moves\nfrom all over Kanto!
-
-@@ 050247C
-You’ve learned from {FD 02} tutors.\pThere’s one right here in the\nPewter museum, you know.
-
-@@ 05024DF
-All 8! That’s incredible!\pThe whole lab chipped in for this.\nPlease, accept it!
-
-@@ 050252F
-Me again?\nWell, okay. I’ll play!\pI’ve been trying to get stronger.\nWant to see?
-
-@@ 050257F
-Hahaha!\nThe little toughie is back!\pGot even tougher, did you?\nCare to show me?
-
-@@ 05025CF
-I’m still floating with the fishes\namong the waves.\pWill you join me in battle?
-
-@@ 050261F
-Mt. Ember is still active, ready\nto erupt at any time!\pAre you ready to battle?
-
-@@ 050266F
-Wait! Slow down!\nYou’ll have a heart attack!\pHow about a battle while you rest?
-
-@@ 05026BF
-Stones, friendship, the time\nof day…\pEevee is full of surprises!
-
-@@ 0502700
-Diary: July 5
-
-@@ 050270E
-Evolve Eevee with a\nThunder Stone.
-
-@@ 0502731
-The fire bird
-
-@@ 050273F
-Eeveelution study
-
-@@ 0502751
-Ask around the restaurant.\nSomeone must have seen something!\pTell me when you know who did it.
-
-@@ 05027B9
-Hear the 3 old tales told\nby campfires at night.
-
-@@ 05027EA
-Show the fan club a\nPokémon that adores you.
-
-@@ 0502817
-A move taught with care is never\ntruly forgotten.
-
-@@ 0502849
-Ask the woman who eats\nhere every day.
-
-@@ 0502870
-Evolve Eevee with a\nWater Stone.
-
-@@ 0502891
-Pallet Town at dawn,\nfrom 5 to 7 AM.
-
-@@ 05028B6
-The campfire in the\nRoute 16 woods, at night.
-
-@@ 05028E4
-The Fan Club made you an\nhonorary member!
-
-@@ 050290E
-The thief confessed and the\nrecipe is back home.
-
-@@ 050293F
+@@ 046A760
 We study Pokémon extensively\nevery day.\pOur latest research is on Eevee.\nIt can evolve in 8 different ways!\pIf you register all 8 in your\nPokédex, our study is complete!
 
-@@ 05029E9
+@@ 046A80A
 Lavender moonlight
 
-@@ 05029FC
+@@ 046A81D
 Race warm milk down Cycling\nroad in 3 minutes.
 
-@@ 0502A2B
+@@ 046A84C
 Kitchen crisis
 
-@@ 0502A3A
+@@ 046A85B
 A loving Eevee that knows\na Fairy-type move.
 
-@@ 0502A67
+@@ 046A888
 Dawn in Pallet
 
-@@ 0502A76
+@@ 046A897
 The story of Mew and\nMewtwo is finally told.
 
-@@ 0502AA3
+@@ 046A8C4
 I found this most remarkable fossil\ninside Mt. Moon.\p…But bones are only bones!\nI want to see them alive!\pRevive a Mt. Moon fossil and\nthe old amber, won’t you?
 
-@@ 0502B44
+@@ 046A965
 Second whisper
 
-@@ 0502B53
+@@ 046A974
 Race down the road
 
-@@ 0502B66
+@@ 046A987
 See 3 towns in the light\nthe graphic artist needs.
 
-@@ 0502B99
+@@ 046A9BA
 I draw the backgrounds for our\ngames. Light is everything!\pI need references: Pallet Town\nat dawn, Vermilion at sunset…\p…and Lavender Town under the\nmoon.\pWill you go see them at those\nhours and tell me about them?
 
-@@ 0502C70
+@@ 046AA91
 Hi!\pSorry, but we’re taking a break\nright now.\p…Our drinks never came!\nWe can’t open without them!\pThe vending machines on the\nDept. store roof sell them.\pWill you bring me 3 Fresh water,\n2 Soda pop and 1 Lemonade?
 
-@@ 0502D5A
+@@ 046AB7B
 Look for your scenes in our\nnext game. I painted them all!
 
-@@ 0502D95
+@@ 046ABB6
 Clefairy is home, still\nhumming its moon song.
 
-@@ 0502DC4
+@@ 046ABE5
 The last diary waits in\nthe basement.
 
-@@ 0502DEA
+@@ 046AC0B
 3 Fresh water, 2 Soda pop\nand 1 Lemonade, please!\pThe Dept. store roof has\nvending machines.
 
-@@ 0502E47
+@@ 046AC68
 Revive the helix or dome\nfossil at Cinnabar’s lab.
 
-@@ 0502E7A
+@@ 046AC9B
 Bring the milk to the\nFuchsia-side gate, warm!
 
-@@ 0502EA9
+@@ 046ACCA
 Clefairy! You came home!\pIt keeps humming a song I’ve never\nheard. Was it singing to the moon?\pThank you so much!\nPlease, take these!
 
-@@ 0502F2F
+@@ 046AD50
 Show a man in Viridian a\nPokémon with a nickname.
 
-@@ 0502F61
+@@ 046AD82
 A pitch-dark cave north\nof Lavender Town.
 
-@@ 0502F8B
+@@ 046ADAC
 You know {FD 02} of the {FD 03} tales.\pLight the fire, wait for the\nstars, and listen.
 
-@@ 0502FD8
+@@ 046ADF9
 The spirits’ lullaby is\nwhole again.
 
-@@ 0502FFD
+@@ 046AE1E
 None of your Pokémon have a\nnickname?\pThe Name Rater in Lavender Town\ncan help you with that!
 
-@@ 050305B
+@@ 046AE7C
 Ask around
 
-@@ 0503066
+@@ 046AE87
 Vending machines on the\nDept. store roof sell it.
 
-@@ 0503098
+@@ 046AEB9
 A diary lies on the 2nd\nfloor of the mansion.
 
-@@ 05030C6
+@@ 046AEE7
 Oh! What a lovely name!\nSimple names are the best!\pHere, take these.\nYour Pokémon will love them!
 
-@@ 0503128
+@@ 046AF49
 The guard drank it warm.\nGrandpa is beaming!
 
-@@ 0503155
+@@ 046AF76
 The sea, the giant and the\nfire bird… You heard them all!\pThis stone kept our fires warm\nfor years. Keep it close.
 
-@@ 05031C8
+@@ 046AFE9
 When I was young, travelers\nshared tales by the campfires.\pThree tales belong to three\nfires: the Route 13 shore…\p…the Route 16 woods and\nthe hill on Route 24.\pSit by those fires at night,\nand the tales will come to you.
 
-@@ 05032A5
+@@ 046B0C6
+Hmm… Your Pokémon likes you,\nbut it isn’t quite there yet.\pWalk together, battle together.\nIt’ll get there!
+
+@@ 046B19E
+Hold on.\nI want you to have this Mega Stone.\pMy partner drew strength from it\nin our battle. Put it to use.
+
+@@ 046B20A
 the writer in Celadon
 
-@@ 05032BB
+@@ 046B220
 the old man in Pewter
 
-@@ 05032D1
+@@ 046B236
 Listen to 3 spirits in\nthe Pokémon Tower at night.
 
-@@ 050330E
+@@ 046B273
 Three new backgrounds,\npainted from your memories.
 
-@@ 0503341
+@@ 046B2A6
 You’ve heard {FD 02} of the {FD 03} verses.\pThe spirits only show up\nat night…
 
-@@ 0503386
+@@ 046B2EB
 Diary: July 10
 
-@@ 0503395
+@@ 046B2FA
 Diary: Sept. 1
 
-@@ 05033B2
+@@ 046B317
 Express delivery
+
+@@ 046B328
+You know the tales the old\ntravelers told.
+
+@@ 046B353
+A new Pokémon named Mew…\nAnd a clone that grew too strong…\pThat’s it! My next story!\nPlease, take this as thanks!
+
+@@ 046B3C5
+You did it!\nThe harbor is safe again!\pI found this odd stone where it\nused to swim. It’s yours!
+
+@@ 046B4E5
+The president still hasn’t\ncalled me back from Tiksi!\pI’ll take it out on you.\nUp for a battle?
+
+@@ 046B545
+You again! You’ve got nerve\nwandering around this building.\pEnough silly games.\nWant to battle?
+
+@@ 046B5A5
+Icy caves on the sea\nbetween Fuchsia and Cinnabar.
+
+@@ 046B5D8
+the fishing guru’s brother
+
+@@ 046B5F4
+The last one waits on\nthe 3rd floor at night.
+
+@@ 046B622
+Revive the old amber from\nthe Pewter museum.
+
+@@ 046B64F
+Harbor terror
+
+@@ 046B698
+Another diary waits on\nthe 2nd floor.
+
+@@ 046B6BE
+An abandoned plant full\nof Electric Pokémon.
+
+@@ 046B6EB
+First whisper
+
+@@ 046B6F9
+The campfire on Route 24’s\nhill, at night.
+
+@@ 046B745
+Name that Pokémon
+
+@@ 046B757
+Did you explore the caves?\pYou’ve seen {FD 02} of the {FD 03}?\nTell me when you’ve seen them all!
+
+@@ 046B85F
+Wait.\nThis Mega Stone belongs with you.\pMy partner resonated with it\nduring our battle.
+
+@@ 046B8B7
+Still riding out here in the wide-\nopen spaces.\pWant to race your Pokémon\nagainst mine?
+
+@@ 046B90F
+My senses are sharp and clear.\pI won’t lose myself this time.\nShall we battle properly?
+
+@@ 046B967
+Heheh! You know I’m no ordinary\nSilph worker by now, right?\pWant to battle the real me?
+
+@@ 046B9BF
+I finished that triathlon!\nNow I’m training for the next.\pWant to battle as part of it?
+
+@@ 046BA17
+I bent twigs all along the way,\njust like I told you!\pI won’t get lost. Care to battle?
+
+@@ 046BA6F
+Careful! The cables are still live!\pBut I’ve got a break. Want to\nbattle while I’m off?
+
+@@ 046BAC7
+Fresh water x3
+
+@@ 046BAD6
+Whoa! Dark tunnels, zappy\nPokémon and frozen caves?!\pSo cool! Here, take these!\nThey work great in caves!
+
+@@ 046BB40
+My Clefairy stares at the moon\nevery night…\pLast night it hopped out of the\nwindow and never came back!\pI think it went toward Mt. Moon.\nPlease, will you find it?
+
+@@ 046BBE3
+A diary lies on the 3rd\nfloor of the mansion.
+
+@@ 046BC11
+Defeat or catch the huge\nGyarados in the harbor.
+
+@@ 046BC42
+15 bites! Grand!\nYou have the spirit of an angler!\pTake these! They’re made for\nPokémon on the hook!
+
+@@ 046BCA7
+My grandson says the milk was\nthe best part of his shift!
+
+@@ 046BCE1
+Tower whispers
+
+@@ 046BCF0
+Tutor pilgrimage
+
+@@ 046BD01
+Ancient Pokémon live again,\nthanks to you!
+
+@@ 046BD2C
+The harbor at sunset,\nfrom 5 to 7 PM.
+
+@@ 046BD52
+The curry tastes even better\nnow that the recipe is safe!
+
+@@ 046BD8C
+Yippee! I’m on vacation!\nMy sis brought me along!\pBut she won’t let me go into\nany caves… Boo!\pHey! You’re a trainer, right?\nWill you explore caves for me?\pDiglett’s cave, Rock Tunnel,\nthe Power Plant and Seafoam!
+
+@@ 046BE62
+the fishing guru
+
+@@ 046BE73
+Best friends
+
+@@ 046BE8E
+It wandered deep into\nthe caves of Mt. Moon.
+
+@@ 046BEBB
+Moonlight wanderer
+
+@@ 046BECE
+Ask the man who lost it\nall at the slots.
+
+@@ 046BEF8
+Vermilion’s harbor is calm\nonce more.
+
+@@ 046BF1E
+Living fossils!\nWhat a time to be a scientist!
+
+@@ 046BF4D
+Tell those tales to someone\nsomeday. That’s how they live.
+
+@@ 046BF88
+Diary: Feb. 6
+
+@@ 046BF96
+Last whisper
+
+@@ 046BFA3
+Every full moon we go up on the\nroof. Clefairy dances, I listen!
+
+@@ 046BFE4
+The sleeping giant
+
+@@ 046BFF7
+The campfire on the\nRoute 13 shore, at night.
+
+@@ 046C025
+My recipe! It’s really back!\pYou’re a real detective!\nPlease, take this!
+
+@@ 046C075
+A long tunnel dug by\nDiglett, east of Route 2.
+
+@@ 046C0A4
+Angler’s challenge
+
+@@ 046C0B7
+Hello there, {FD 01}!\nHow are the fish biting?\pA true angler fishes every day!\nHow about a little challenge?\pHook 15 Pokémon with any rod,\nthen come back and tell me!
+
+@@ 046C159
+Living fossils
+
+@@ 046C168
+{FD 02} of the {FD 03} scenes so far!\pDawn, sunset and night.\nThe light changes with the hour.
+
+@@ 046C1BD
+{FD 02} ate the Smoked-Tail Curry!\nRegenerator active for 24 hours!{FC 09}
+
+@@ 046C1FE
+{FD 02} ate the Coconut Curry!\nShell Armor active for 24 hours!{FC 09}
+
+@@ 046C241
+Curry 
+
+@@ 046C248
+Tail 
+
+@@ 046C24E
+Toast 
+
+@@ 046C255
+Bone 
+
+@@ 046C25B
+{FD 02} ate the Spicy Curry!\nSuper Luck active for 24 hours!{FC 09}
+
+@@ 046C295
+{FD 02} ate the Golden Curry!\nGood as Gold active for 24 hours!{FC 09}
+
+@@ 046C2D9
+Seasoned 
+
+@@ 046C2E3
+{FD 02} ate the Toast Curry!\nShield Dust active for 24 hours!{FC 09}
+
+@@ 046C325
+Apple 
+
+@@ 046C336
+{FD 02} ate the Seasoned Curry!\nWonder Guard active for 24 hours!{FC 09}
+
+@@ 046C375
+The usual static\nencounters.
+
+@@ 046C392
+All trainers and bosses scale 3-5\nlevels below your best Pokémon.
+
+@@ 046C3D9
+The usual moves.
+
+@@ 046C3EA
+The usual types.
+
+@@ 046C3FB
+Fast clock speed: 60x\n(1 game day every 24 minutes).
+
+@@ 046C430
+Eggs hatch twice as fast\n(64 steps per egg cycle).
+
+@@ 046C46D
+Randomized type\neffectiveness.
+
+@@ 046C48C
+Shiny Pokémon bypass capture quotas.
+
+@@ 046C4B1
+A shiny rate of 1 in 4096.
+
+@@ 046C4CC
+Scale strategic EVs: 48 to 508 total.
+
+@@ 046C4F2
+Eggs hatch 4x faster\n(32 steps per egg cycle).
+
+@@ 046C521
+Wild Pokémon scale from 1 below\nto 1 above your strongest Pokémon.
+
+@@ 046C564
+Normal egg hatch speed\n(128 steps per egg cycle).
+
+@@ 046C596
+Keep the copied team permanently.
+
+@@ 046C5B8
+A team restricted to Fire.
+
+@@ 046C5D3
+Trainers pay x3.0 prize money.
+
+@@ 046C5FE
+A shiny rate of 1 in 2048.
+
+@@ 046C619
+Trainers score KOs, status, and\nsmart party choices.
+
+@@ 046C654
+A team restricted to\nElectric.
+
+@@ 046C681
+Eggs hatch 8x faster\n(16 steps per egg cycle).
+
+@@ 046C6B0
+NPCs and recipes keep their\nusual badge requirements.
+
+@@ 046C6E6
+Nuzlocke
+
+@@ 046C6EF
+Keep legendary species unchanged.
+
+@@ 046C711
+Poison damage
+
+@@ 046C71F
+Cemetery
+
+@@ 046C728
+Time speed
+
+@@ 046C743
+A randomly selected team\ntype.
+
+@@ 046C762
+Trainers with two or more Pokémon\nfight in Double Battles.
+
+@@ 046C79D
+A stricter level cap before each\nGym and the League.
+
+@@ 046C7D2
+Randomized moves.
+
+@@ 046C7EB
+Edit your Pokémon’s stats, IVs,\nEVs, and EV lock from the party.
+
+@@ 046C836
+The usual prices.
+
+@@ 046C848
+Custom rules
+
+@@ 046C85B
+Randomized evolutions.
+
+@@ 046C878
+A team restricted to Dark.
+
+@@ 046C893
+Prev
+
+@@ 046C898
+The usual type\neffectiveness.
+
+@@ 046C8B6
+Set each base stat to 255.
+
+@@ 046C8D1
+Trainers pay x1.5 prize money.
+
+@@ 046C8F5
+Starter {PKMN}
+
+@@ 046C905
+All trainers and bosses scale 2-4\nlevels above your best Pokémon.
+
+@@ 046C947
+Set each base stat to 500.
+
+@@ 046C962
+Difficulty
+
+@@ 046C96D
+All trainers and bosses scale 1-3\nlevels below your best Pokémon.
+
+@@ 046C9AF
+Trainers pay x2.0 prize money.
+
+@@ 046C9D7
+Classic rules
+
+@@ 046C9E5
+A shiny rate of 1 in 256.
+
+@@ 046C9FF
+With randomization\ndisabled.
+
+@@ 046CA1C
+Evo lines
+
+@@ 046CA26
+Include legendary species in the pool.
+
+@@ 046CA4D
+Evolutions
+
+@@ 046CA58
+Player EVs
+
+@@ 046CA63
+Badge requirement
+
+@@ 046CA75
+Normal rules; losing erases\nthe save.
+
+@@ 046CA9B
+A team restricted to\nPsychic.
+
+@@ 046CAB9
+The usual trainer parties.
+
+@@ 046CAD4
+Often
+
+@@ 046CADA
+A team restricted to Rock.
+
+@@ 046CAF5
+Player items
+
+@@ 046CB02
+Keep trainer IVs from their teams.
+
+@@ 046CB25
+A team restricted to\nNormal.
+
+@@ 046CB5E
+A team restricted to Bug.
+
+@@ 046CB85
+Trainer AI
+
+@@ 046CB90
+Trainers pay no prize money.
+
+@@ 046CBB2
+Trainer items
+
+@@ 046CBD2
+The usual party size.
+
+@@ 046CBE8
+Wild scaling
+
+@@ 046CBF5
+Poisoned Pokémon lose HP every 4\nsteps in the overworld.
+
+@@ 046CC2E
+Abilities
+
+@@ 046CC38
+Standard trainer AI behavior.
+
+@@ 046CC56
+Using Escape Rope and Dig.
+
+@@ 046CC71
+Consumable held items (Berries,\nGems, etc.) return after battle.
+
+@@ 046CCBE
+Rain, sandstorms, and fog come\nless often.
+
+@@ 046CCEE
+Extrem
+
+@@ 046CCF5
+Randomized types.
+
+@@ 046CD07
+Random
+
+@@ 046CD0E
+Ruthless omniscient AI that reads\nswitches and punishes setup.
+
+@@ 046CD4D
+A team restricted to\nFighting.
 

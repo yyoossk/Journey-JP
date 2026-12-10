@@ -1,375 +1,375 @@
-@@ 044D3AA
+@@ 03EA992
 {FD 01}{FD 05}, welcome!\pWhat can I do for you?
 
-@@ 044D4D4
+@@ 03EAABC
 Hello, and welcome to\nthe Pokémon Center.\pWe restore your tired Pokémon\nto full health.\pWould you like to rest your Pokémon?
 
-@@ 044D5DE
+@@ 03EABC6
 Hello, and welcome to\nthe Pokémon Center.\pWe restore your tired Pokémon\nto full health.\pWould you like to…
 
-@@ 044D649
+@@ 03EAC31
 Th-that card…\nCould it be… The gold card?!\pOh, the gold color is brilliant!\nThe four stars seem to sparkle!\pI’ve seen several trainers with\na silver card before, but, {FD 01},\lyou’re the first trainer I’ve ever\lseen with a gold card!\pOkay, {FD 01}, please allow me\nthe honor of resting your Pokémon!
 
-@@ 044D76B
+@@ 03EAD53
 I’m delighted to see you, {FD 01}!\nYou want the usual, am I right?
 
-@@ 044D7D9
+@@ 03EADC1
 Thank you for waiting.
 
-@@ 044D82C
+@@ 03EAE14
 {FD 01} put away the {FD 03}\nin the {FD 04} pocket.
 
-@@ 044D87C
+@@ 03EAE64
 {FD 01} put away the {FD 03}\nin the bag.
 
-@@ 044D8FC
+@@ 03EAEE4
 Obtained {FD 02} {FD 03}!
 
-@@ 044D9B0
+@@ 03EAF98
 Hi, I’m the move relearner.\nWould you like to learn new moves?
 
-@@ 044D9EF
+@@ 03EAFD7
 Level up moves
 
-@@ 044D9FE
+@@ 03EAFE6
 Egg moves
 
-@@ 044DA08
+@@ 03EAFF0
 TM moves
 
-@@ 044DA11
+@@ 03EAFF9
 Tutor moves
 
-@@ 044DA25
+@@ 03EB00D
 Is there anything else I may do for you?
 
-@@ 044DA4E
+@@ 03EB036
 Please choose your Pokémon.
 
-@@ 044DA6A
+@@ 03EB052
 You have no Pokémon.
 
-@@ 044DA7F
+@@ 03EB067
 Sorry…\nBut an egg can’t learn moves.
 
-@@ 044DAED
+@@ 03EB0D5
 Level up move
 
-@@ 044DAFB
+@@ 03EB0E3
 Egg move
 
-@@ 044DB0C
+@@ 03EB0F4
 Tutor move
 
-@@ 044DB1C
+@@ 03EB104
 Which {FD 04} should I teach?
 
-@@ 044DB35
+@@ 03EB11D
 Thank you for using our services.\nPlease come again!
 
-@@ 044DB6A
+@@ 03EB152
 “Selected items for your convenience!”\nPokémon mart
 
-@@ 044DB9E
+@@ 03EB186
 “Rejuvenate your tired partners!”\nPokémon Center
 
-@@ 044DBCF
+@@ 03EB1B7
 {FD 02} might like this program.\n… … … … … … … … … … … … … … … …\pBetter get going!
 
-@@ 044DC1D
+@@ 03EB205
 Welcome to Lilycove department store.\pWhich floor would you like?
 
-@@ 044DC5F
+@@ 03EB247
 The sandstorm is vicious.\nIt’s impossible to keep going.
 
-@@ 044DCD5
+@@ 03EB2BD
 There’s an e-mail from Pokémon trainer\nschool.\p… … … … … …\pA Pokémon may learn up to four moves.\pA trainer’s expertise is tested on the\nmove sets chosen for Pokémon.\p… … … … … …
 
-@@ 044DD9C
+@@ 03EB384
 The link was canceled.
 
-@@ 044DFCC
+@@ 03EB5B4
 Mom: Oh, good! You and your\nPokémon are looking great.\pI just heard from {FD 02}.\pHe said that Pokémon’s energy is\nmeasured in HP.\pIf your Pokémon lose their HP,\nyou can restore them at any\lPokémon Center.\pIf you’re going to travel far away,\nthe smart trainer stocks up on\lpotions at the Pokémon mart.\pMake me proud, honey!\pTake care!
 
-@@ 044E116
+@@ 03EB6FE
 Registered {FD 02} {FD 03}\nin the Pokénav.
 
-@@ 044E137
+@@ 03EB71F
 Do you know the TM secret power?\pOur group, we love the TM secret\npower.\pOne of our members will give it to you.\nCome back and show me if you get it.\pWe’ll accept you as a member and sell\nyou good stuff in secrecy.
 
-@@ 044E20E
+@@ 03EB7F6
 Your Pokémon may be infected with\npokérus.\pLittle is known about the pokérus\nexcept that they are microscopic life-\lforms that attach to Pokémon.\pWhile infected, Pokémon are said to\ngrow exceptionally well.
 
-@@ 044E359
+@@ 03EB941
 It sounded as if a door opened\nsomewhere far away.
 
-@@ 044E38C
+@@ 03EB974
 There is a big hole in the wall.
 
-@@ 044E50E
+@@ 03EBAF6
 The weird tree doesn’t like the\nWailmer pail!\pThe weird tree attacked!
 
-@@ 044E680
+@@ 03EBC68
 {FD 03} was sent to\n{FD 27} PC.\pIt was placed in \nbox “{FD 02}”.
 
-@@ 044E8B0
+@@ 03EBE98
 Oh, hello!\nYou know those words?\pThat means you must know about\nthe mystery event.
 
-@@ 044E903
+@@ 03EBEEB
 Once you save your game, you can\naccess the mystery event.
 
-@@ 044E93E
+@@ 03EBF26
 Thank you for using the mystery\nevent system.\pYou must be {FD 01}.\nThere is a ticket here for you.
 
-@@ 044E99C
+@@ 03EBF84
 It appears to be for use at\nthe Lilycove City port.\pWhy not give it a try and see what\nit is about?
 
-@@ 044EA00
+@@ 03EBFE8
 The massive downpour appears to\nhave stopped…
 
-@@ 044EA2E
+@@ 03EC016
 The intense sunshine appears to\nhave subsided…
 
-@@ 044F9E8
+@@ 03ECFD0
 It’s soft, loamy soil.\nWant to plant a berry?
 
-@@ 044FA16
+@@ 03ECFFE
 {FD 01} planted one {FD 02} in\nthe soft, loamy soil.
 
-@@ 044FA41
+@@ 03ED029
 One {FD 02} was planted here.
 
-@@ 044FA5A
+@@ 03ED042
 {FD 02} has sprouted.
 
-@@ 044FA6B
+@@ 03ED053
 This {FD 02} plant is growing taller.
 
-@@ 044FA8C
+@@ 03ED074
 The {FD 02}’s trunk is getting bigger!
 
-@@ 044FAAE
+@@ 03ED096
 The {FD 02} tree has buds!
 
-@@ 044FAC4
+@@ 03ED0AC
 These {FD 02} flowers are blooming\n{FD 03}.
 
-@@ 044FAE6
+@@ 03ED0CE
 Very beautifully
 
-@@ 044FAF7
+@@ 03ED0DF
 Cutely
 
-@@ 044FAFE
+@@ 03ED0E6
 Prettily
 
-@@ 044FB07
+@@ 03ED0EF
 You found {FD 03} {FD 02}!\pDo you want to pick the\n{FD 02}?
 
-@@ 044FB34
+@@ 03ED11C
 {FD 01} picked the {FD 03} {FD 02}.
 
-@@ 044FB49
+@@ 03ED131
 {FD 01} put away the {FD 02}\nin the bag’s berries pocket.\pThe soil returned to its soft and\nloamy state.
 
-@@ 044FBA8
+@@ 03ED190
 The bag’s berries pocket is full.\pThe {FD 02} couldn’t be taken.
 
-@@ 044FBE4
+@@ 03ED1CC
 {FD 01} left the {FD 02}\nunpicked.
 
-@@ 044FBFD
+@@ 03ED1E5
 Want to water the {FD 02} with the\nWailmer pail?
 
-@@ 044FC29
+@@ 03ED211
 {FD 01} watered the {FD 02}.
 
-@@ 044FC3C
+@@ 03ED224
 The plant seems to be delighted.
 
-@@ 045188E
+@@ 03EEE76
 Find a big tree that looks like it might\ndrop some vines.\pUse secret power in front of the tree.\nSome vines should get free and drop\ldown, so you can climb the tree.\pYou’ll find a lot of space for putting\nyour favorite things.\pIt’ll be your own secret room…\nA secret base!\pYou should make one, too.\pAnother thing, you don’t always have\nto make your secret base in a tree.\pTry using secret power on rock walls\nthat have small indents in them.\pI’m going to look for other places, too.\nOkay, bye!
 
-@@ 0451A7C
+@@ 03EF064
 Oh, you don’t want this?\nIf you change your mind, tell me, okay?
 
-@@ 0451ABD
+@@ 03EF0A5
 Oh, you don’t have any room for this.\pI’ll hold on to it, so come back for it\nanother time, okay?
 
-@@ 04534B6
+@@ 03F0A9E
 You can use the record corner with\nothers using a GBA Game link cable.
 
-@@ 04539D4
+@@ 03F0FBC
 Please take your place and start\nyour battle.
 
-@@ 0453A2E
+@@ 03F1016
 Thanks for coming.
 
-@@ 0453B3C
+@@ 03F1124
 Please take your seat and wait.
 
-@@ 0453B5C
+@@ 03F1144
 {FD 02} sent over one\n{FD 03}.
 
-@@ 0453B71
+@@ 03F1159
 Sorry, there is a transmission error.\pYou may not mix records with  \njapanese ruby or sapphire games.\pAlso, you can’t mix records with\njapanese emerald and overseas ruby\lor sapphire games at the same time.
 
-@@ 0453D51
+@@ 03F1339
 The records of two to four players\ncan be mixed together.
 
-@@ 04541CC
+@@ 03F17B4
 If you want to play a game,\nplease tell the old man beside me.
 
-@@ 045420B
+@@ 03F17F3
 Hi, welcome!\nAre you here to play games using\lwireless communication?\pCan you wait just a little bit?
 
-@@ 04544C4
+@@ 03F1AAC
 Dodrio berry-picking is a game that \nonly Dodrio may enter.
 
-@@ 0454608
+@@ 03F1BF0
 Would you like to access\nthe record corner?
 
-@@ 046A179
+@@ 0407761
 {FD 02} used rock climb!
 
-@@ 046A18D
+@@ 0407775
 The cliff is steep.\nA Pokémon may be able to climb it.
 
-@@ 046AEDC
+@@ 04084C4
 By the way, about your {FD 02},\nit seemed to be friendly with\l{FD 03}’s {FD 04}.\pI may even have seen it receiving\na piece of mail.
 
-@@ 046B0A6
+@@ 040868E
 We can raise two of your Pokémon.\nWould you like us to raise one more?
 
-@@ 046B1E6
+@@ 04087CE
 Your Pokémon team is full.\nMake room, then come see me.
 
-@@ 046B364
+@@ 040894C
 Huh?\nNow, now.\pIf you leave that Pokémon with\nme, you’ll be left with just one.\pYou will be better off if you catch\nsome more, I dare say.
 
-@@ 047DA35
+@@ 041B01D
 {FD 02}’s effect wore off!\nUse another?
 
-@@ 047DA58
+@@ 041B040
 {FD 02}’s effect wore off…\nUse a {FD 03}?
 
-@@ 047DB63
+@@ 041B14B
 Ding-dong! Time’s up!\nYour safari Game is over.
 
-@@ 047DB93
+@@ 041B17B
 You’ve run out of safari balls.\nYour safari Game is over.
 
-@@ 047DC02
+@@ 041B1EA
 The {FD 02} you left\nbefore is still here.
 
-@@ 047DC4F
+@@ 041B237
 Welcome to the Safari Zone!\pHere, you may witness many kinds of\nPokémon rarely seen in Hoenn.\pAnd, you’ll see them in their wild,\nuntamed state in natural habitats.\pWhat’s more, we’ve thrown open the\ngates to Pokémon trainers.\pYou’re encouraged to catch Pokémon\nfor keeps!\pCome in and enjoy the Safari Zone!
 
-@@ 047DD83
+@@ 041B36B
 Welcome to the Safari Zone!\nIs it your first time here?
 
-@@ 047DDBB
+@@ 041B3A3
 Come in and enjoy the Safari Zone!
 
-@@ 047DDDE
+@@ 041B3C6
 When you enter the Safari Zone, you\nstart with 30 safari balls for\lcatching Pokémon.\pThe safari Game is over when you run\nout of safari balls, or when you’ve\lwalked 500 steps.\pCome in and enjoy the Safari Zone!
 
-@@ 047DEB1
+@@ 041B499
 Welcome to the Safari Zone!\pAll you can catch for just ¥500!\nWould you like to play a safari Game?
 
-@@ 047DF14
+@@ 041B4FC
 Okay.\nPlease play another time!
 
-@@ 047DF34
+@@ 041B51C
 You don’t have enough money.\nSorry.
 
-@@ 047DF58
+@@ 041B540
 That will be ¥500, please.
 
-@@ 047DF73
+@@ 041B55B
 Here are your safari balls.
 
-@@ 047DF8F
+@@ 041B577
 {FD 01} received 30 safari balls.
 
-@@ 047DFAC
+@@ 041B594
 We’ll let you know when your game\nis over.\pSo, until then, enjoy yourself, please!\nOff you go on your wild excursion!
 
-@@ 047E111
+@@ 041B6F9
 You still have time left. Would you like\nto exit the Safari Zone now?
 
-@@ 047E157
+@@ 041B73F
 Please enjoy the rest of your wild\nadventure!
 
-@@ 047E185
+@@ 041B76D
 Okay.\pI’ll take back your remaining safari\nballs.\pThank you for playing.\nWe hope to see you again.
 
-@@ 047E1E8
+@@ 041B7D0
 Good luck!\pIf you need anything, don’t hesitate\nto tell me, please!
 
-@@ 047E278
+@@ 041B860
 I want to keep going deeper, but I\nforgot to bring a bike.\pSomething tells me that rare Pokémon\nlive in the outlying areas.
 
-@@ 047E369
+@@ 041B951
 Gasp… Gasp…\nI…Made it out here…But…\pI’m exhausted… I don’t have the\nenergy to catch Pokémon…
 
-@@ 047E3C6
+@@ 041B9AE
 I’m on a mission to find water Pokémon\nyou don’t see in Hoenn.\pDo you have any idea where the lake is?
 
-@@ 047E42D
+@@ 041BA15
 I’m going to catch a lot of rare Pokémon\nhere and trade them with my friends!
 
-@@ 047E550
+@@ 041BB38
 “Relieve your tired feet.”\nRest house
 
-@@ 047E72B
+@@ 041BD13
 This area is still under construction.\nIt’s off-limits, sorry!
 
-@@ 047E76A
+@@ 041BD52
 The Safari Zone’s expansion project\nis finished now.\pWe hope you will enjoy the new area.
 
-@@ 047E803
+@@ 041BDEB
 Wow! Whee! I haven’t seen any of\nthese Pokémon before!
 
-@@ 047E83A
+@@ 041BE22
 The Pokémon in this area are all\nnew to me.\pAnd I’m allowed to catch these rare\nPokémon! Too cool!
 
-@@ 047E89D
+@@ 041BE85
 The Pokémon around here seem to be\nfrom somewhere other than Hoenn.
 
-@@ 047E8E1
+@@ 041BEC9
 I only have a couple safari balls left.\pI’m having a hard time trying to\ndecide what I should catch.
 
-@@ 047E946
+@@ 041BF2E
 I heard that you can see Pikachu here.\nWhere might one be?
 
-@@ 047E981
+@@ 041BF69
 Oh, boo!\nI can’t seem to catch anything!\pI’ll end up wasting the admission\nprice if I don’t catch something!
 
-@@ 047EB92
+@@ 041C17A
 Hm? Oh, you haven’t caught enough\nPokémon to make it worthwhile.
 
-@@ 047EBD3
+@@ 041C1BB
 Hmhm…\pSo, you’ve seen {FD 02} Pokémon,\nand you’ve caught {FD 03} Pokémon…
 
-@@ 047EC13
+@@ 041C1FB
 Go into grassy areas more and look\nfor Pokémon more carefully.
 
-@@ 047EC52
+@@ 041C23A
 I guess you’re getting the hang\nof it. But, it gets harder from here.
 
-@@ 047EC98
+@@ 041C280
 Some Pokémon only appear in\ncertain areas.\lYou must be persistent.
 
-@@ 047ECDB
+@@ 041C2C3
 Well, it could use more quantity,\nbut this is looking more like\la Pokédex now.
 
-@@ 047ED2A
+@@ 041C312
 This is coming along pretty good.\nKeep up the effort.
 
-@@ 047ED60
+@@ 041C348
 Are you using any rods?\nThere are many Pokémon in the sea.
 
-@@ 047ED9B
+@@ 041C383
 Instead of just catching Pokémon,\nhow about making them evolve, too?
 

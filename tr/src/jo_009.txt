@@ -1,756 +1,1395 @@
-@@ 04E47ED
-Finely seasoned curry.\nSets Ability to Wonder\nGuard for a day.
+@@ 0457CB6
+Skin
 
-@@ 04E4B3E
-Heals the user by\nup to half of its\nfull HP.
+@@ 0457CBB
+Tone: 
 
-@@ 04E5076
-Strikes, then swaps\nthe user out.
+@@ 0457CCD
+Or are you a girl?
 
-@@ 04E5487
-Stimulates the brain\nto sharply raise\nSp. Atk.
+@@ 0457CE0
+Beige
 
-@@ 04E54B6
-Makes the foe repeat its\nlast move over 3 turns.
+@@ 0457CE6
+Gender
 
-@@ 04E5521
-Trade a Pokémon\nwith someone.
+@@ 0457CED
+So this is you?\nYour journey begins!
 
-@@ 04E553F
-A sinister flame\nthat burns the foe.
+@@ 0457D23
+This trainer can’t join you yet.
 
-@@ 04E55C2
-First Gym Win
+@@ 0457D44
+His adventure is about to begin!
 
-@@ 04E597E
-One-Way Ledge
+@@ 0457D65
+ to set off.
 
-@@ 04E598C
-Miracle Catch
+@@ 0457D72
+Hilda
 
-@@ 04E5BBB
-A bitter powder\nthat restores HP\nby 60 points.
+@@ 0457D78
+Choose your skin tone.
 
-@@ 04E5DB0
-Evolve 50 Pokémon.
+@@ 0457D8F
+ can’t join you yet.
 
-@@ 04E60C5
-Blows away hazards\nand lowers the foe’s\nevasiveness.
+@@ 0457DA4
+Nate
 
-@@ 04E60FA
-Powerful, but leaves the\nuser immobile the next turn.
+@@ 0457DB3
+Amethyst
 
-@@ 04E62CC
-Makes a decoy with\nsome of the user’s\nHP to take hits.
+@@ 0457DBC
+Something went wrong…
 
-@@ 04E63B7
-Fires three beams.\nMay burn, freeze or\nparalyze.
+@@ 0457DD9
+CATCH100
 
-@@ 04E67FA
-Raises a Pokémon’s level.\nCan be used repeatedly.
+@@ 0457DE2
+\pAchievements are now\n{FC 01 04}permanently disabled{FC 01 02}.
 
-@@ 04E6857
-Thorny vines crush the foe.\nMay lower defense.
+@@ 0457E1A
+MEGASTONES
 
-@@ 04E7136
-Eyes Met!
+@@ 0457E25
+Tutor & Cap Items
 
-@@ 04E7335
-Returns double the\ndamage of a physical\nhit.
+@@ 0457E37
+{FD 02} activated!\nYour party heals after every battle!
 
-@@ 04E7362
-The foe is infested and\nattacked for 4 or 5 turns.
+@@ 0457E74
+{FD 02} activated!\nRARE CANDIES placed in the BAG!
 
-@@ 04E7395
-Disabled (Cheats)
+@@ 0457EA2
+{FD 02} activated!\nAll Poké Radar POKéMON are visible!
 
-@@ 04E76DE
-Still aiming to get through here\nand meet the Elite Four?\pThen let’s have a rematch!\nAre you ready?
+@@ 0457ED4
+{FD 02} was turned OFF.
 
-@@ 04E77EA
-Herb Curry
+@@ 0457EE7
+TUTORCAPS
 
-@@ 04E7830
-Sharply raises the\nSp. Atk stat\nduring one battle.
+@@ 0457EF1
+There is no room left in the BAG!
 
-@@ 04E834B
-Search 100 times\nwith Poké Radar.
+@@ 0457F13
+There is no room left in the TM CASE!
 
-@@ 04E8750
-Evolve a Pokémon\nfor the first time.
+@@ 0457F39
+BOTTLE CAPS, HEART SCALES, and\nMUSHROOMS are now infinite!
 
-@@ 04E87CA
-Coconut Milks
+@@ 0457F74
+Every MEGA STONE was placed\nin your BAG!
 
-@@ 04E8819
-Raise a party\nPokémon to Lv. 100.
+@@ 0457F9D
+Free Evolution
 
-@@ 04E8AED
-Hurls boulders at\nthe foes. May make\nthem flinch.
+@@ 0457FAC
+{FD 02} activated!\nYour money will never run out!
 
-@@ 04E8E93
-Hearthfire
+@@ 0457FD9
+{FD 02} activated!\nSelect Evolve in the PARTY menu!
 
-@@ 04E931F
-Sap siphon
+@@ 0458008
+POKERADAR
 
-@@ 04E94E8
-Kanto Camper
+@@ 0458012
+Infinite Money
 
-@@ 04E9A9A
-Charges up power for up to\n3 turns. Raises defenses.
+@@ 0458021
+ALLTMS
 
-@@ 04E9C67
-Calls down comets.\nSharply lowers the\nuser’s Sp. Atk.
+@@ 0458028
+AUTOHEAL
 
-@@ 04EA26F
-The user switches places\nwith another party Pokémon.
+@@ 0459075
+Training
 
-@@ 04EA5C8
-Poké Mart VIP
+@@ 045907E
+SE-SWITCH
 
-@@ 04EA8B9
-Poké Radar Pro
+@@ 04590A4
+MUS-MT-CHIMNEY
 
-@@ 04EA921
-Geyser burst
+@@ 04590B3
+SE-M-STAT-INCREASE
 
-@@ 04EAA12
-A mighty blow that\nlowers the user’s\nAtk and Def.
+@@ 04590C6
+SE-M-VITAL-THROW
 
-@@ 04EACA3
-Hurls an electric\norb. Hits harder if\nthe user is faster.
+@@ 04590ED
+MUS-FALLARBOR
 
-@@ 04EAD2A
-Spicy Curries
+@@ 04590FB
+SE-M-TAKE-DOWN
 
-@@ 04EAE07
-Sharply raises\nevasiveness\nduring one battle.
+@@ 045910A
+SE-M-BUBBLE-BEAM2
 
-@@ 04EAE35
-Traps and hurts the foe in\na whirlpool for 4 or 5 turns.
+@@ 045911C
+SE-M-PSYBEAM
 
-@@ 04EAEB5
-Infinite candy
+@@ 0459129
+SE-M-FLAME-WHEEL2
 
-@@ 04EAED8
-Battle 100\nPokémon Trainers.
+@@ 0459142
+SE-SUDOWOODO-SHAKE
 
-@@ 04EAF02
-Slams with a steel\nhead. May make the\nfoe flinch.
+@@ 0459155
+SE-M-STAT-DECREASE
 
-@@ 04EB3AD
-Ember dash
+@@ 0459168
+SE-TRUCK-DOOR
 
-@@ 04EB650
-Walk 1,000 steps.
+@@ 0459176
+SE-BALL-TRAY-ENTER
 
-@@ 04EB729
-Heal at a Pokémon\nCenter 10 times.
+@@ 0459189
+MUS-BIRCH-LAB
 
-@@ 04EBB9D
-Seasoned Curries
+@@ 04591A5
+Quantity:
 
-@@ 04EBD50
-A held item that\ndefrosts Pokémon\nin battle.
+@@ 04591BC
+SE-PC-OFF
 
-@@ 04EC3B4
-Sweet Curries
+@@ 04591C6
+SE-ROULETTE-BALL
 
-@@ 04EC482
-Yells at the foes\nto lower their\nSp. Atk.
+@@ 04591F4
+MUS-AQUA-MAGMA-HIDEOUT
 
-@@ 04EC62A
-Poké Ball Ace
+@@ 0459214
+MUS-RG-ROUTE1
 
-@@ 04EC7BC
-Hits and forces the\nfoe to switch out.
+@@ 0459222
+MUS-RG-ROUTE3
 
-@@ 04ECEC4
-Evolution Pro
+@@ 045923B
+SE-M-BARRIER
 
-@@ 04ECFCF
-A strange beam that\nmay confuse the\nfoe.
+@@ 0459248
+MUS-RG-FOLLOW-ME
 
-@@ 04ED410
-Powerful, but needs\nrecharging the\nnext turn.
+@@ 0459259
+SE-ITEMFINDER
 
-@@ 04ED881
-Hearty camp curry.\nSets Ability to Clear\nBody for a day.
+@@ 0459267
+MUS-ENCOUNTER-AQUA
 
-@@ 04EE0B8
-Blasts the foes with a snowy\ngust. May cause freezing.
+@@ 045927A
+MUS-RG-SS-ANNE
 
-@@ 04EE120
-Plants seeds that drain\nhalf the damage dealt.
+@@ 0459289
+SE-LOW-HEALTH
 
-@@ 04EE41D
-Visit every Fly spot\nin Kanto.
+@@ 0459297
+MUS-RG-PHOTO
 
-@@ 04EE479
-Ice dynamax attack.\nSummons a hailstorm.
+@@ 04592A4
+SE-M-PAY-DAY
 
-@@ 04EE5C6
-Kanto Legend
+@@ 04592B1
+MUS-RG-VS-MEWTWO
 
-@@ 04EEAB0
-Bloom ward
+@@ 04592C2
+SE-M-WATERFALL
 
-@@ 04EEE96
-See 100 different\nspecies of Pokémon.
+@@ 04592D1
+MUS-SCHOOL
 
-@@ 04EF0EA
-A mineral water\nthat restores HP\nby 30 points.
+@@ 0459301
+MUS-RG-PALLET
 
-@@ 04EF14B
-Kanto Rising
+@@ 045931D
+SE-M-WHIRLPOOL
 
-@@ 04EF4A0
-Causes an uproar for 3\nturns and prevents sleep.
+@@ 045932C
+SE-M-REFLECT
 
-@@ 04EF9F8
-A bizarre area in\nwhich slower moves\ngo first.
+@@ 045939A
+SE-M-MINIMIZE
 
-@@ 04EFF59
-Bread
+@@ 04593A8
+MUS-RG-POKE-FLUTE
 
-@@ 04F034A
-A savory smoked tail.\nGreat for Smoked-Tail\nCurry at a campfire.
+@@ 04593BA
+MUS-B-FRONTIER
 
-@@ 04F0456
-Wild herb curry that\nsets Compound Eyes\nas Ability for a day.
+@@ 04593C9
+MUS-ENCOUNTER-INTENSE
 
-@@ 04F04D6
-Falls on the foe as a huge\nball of water. May flinch.
+@@ 04593DF
+SE-LAVARIDGE-FALL-WARP
 
-@@ 04F0517
-Catch all 151 Kanto\nPokédex species.
+@@ 04593F6
+SE-TRUCK-STOP
 
-@@ 04F073A
-Restore a Pokémon\nfrom a fossil.
+@@ 0459404
+MUS-B-DOME-LOBBY
 
-@@ 04F0897
-Curry
+@@ 0459420
+SE-M-TEETER-DANCE
 
-@@ 04F0BFE
-Earn all eight\nKanto Gym Badges.
+@@ 0459439
+SE-M-JUMP-KICK
 
-@@ 04F0E24
-Ride Pager
+@@ 0459456
+SE-BOO
 
-@@ 04F0E2F
-Rams in a coat of\nelectricity. Hurts\nthe user.
+@@ 045945D
+MUS-LEVEL-UP
 
-@@ 04F11A5
-An invisible force.\nMay make the foe\nflinch.
+@@ 045946A
+SE-M-SAND-ATTACK
 
-@@ 04F12FE
-A bitter root\nthat restores HP\nby 120 points.
+@@ 0459488
+SE-M-EXPLOSION
 
-@@ 04F14EA
-Seafloor Find
+@@ 0459497
+MUS-RG-NEW-GAME-EXIT
 
-@@ 04F225B
-Earn four\nGym Badges.
+@@ 04594AC
+SE-M-PERISH-SONG
 
-@@ 04F238D
-Hurls shards of ice\nthat always strike\nfirst.
+@@ 04594BD
+SE-M-CONFUSE-RAY
 
-@@ 04F24C2
-Draws electr. To up Sp. Atk.
+@@ 04594CE
+SE-BALL-TRADE
 
-@@ 04F2851
-Draws water to up Sp. Atk.
+@@ 04594DC
+MUS-VICTORY-GYM-LEADER
 
-@@ 04F2C78
-Ups Speed in hail or snow.
+@@ 04594F3
+MUS-RUSTBORO
 
-@@ 04F2E09
-Ups defense on entry once.
+@@ 0459500
+MUS-RG-BERRY-PICK
 
-@@ 04F32C9
-Ups evasion in hail or snow.
+@@ 045951B
+MUS-ABNORMAL-WEATHER
 
-@@ 04F32E6
-Ups attack on entry once.
+@@ 0459543
+MUS-RG-TEACHY-TV-MENU
 
-@@ 04F3463
-HP recovery in hail or snow.
+@@ 045956B
+SE-M-GUST2
 
-@@ 04F3647
-Blocks weather and powder.
+@@ 0459576
+SE-SELECT
 
-@@ 04F3700
-Blocks attract and taunt.
+@@ 0459587
+SE-M-BLIZZARD
 
-@@ 04F3948
+@@ 0459595
+SE-NOT-EFFECTIVE
+
+@@ 04595A6
+MUS-HEAL
+
+@@ 04595AF
+SE-M-LEER
+
+@@ 04595C3
+MUS-RG-JIGGLYPUFF
+
+@@ 04595D5
+MUS-AWAKEN-LEGEND
+
+@@ 04595E7
+SE-DEX-SCROLL
+
+@@ 045960B
+SE-CONTEST-ICON-CLEAR
+
+@@ 0459621
+MUS-SOOTOPOLIS
+
+@@ 0459630
+MUS-CONTEST-WINNER
+
+@@ 0459643
+SE-RAIN-STOP
+
+@@ 0459650
+SE-M-SNORE
+
+@@ 0459668
+SE-M-SING
+
+@@ 0459685
+SE-M-METRONOME
+
+@@ 0459694
+SE-M-DIZZY-PUNCH
+
+@@ 04596A5
+MUS-RG-TEACHY-TV-SHOW
+
+@@ 04596BB
+SE-M-GUST
+
+@@ 04596C5
+SE-M-ABSORB-2
+
+@@ 04596D3
+SE-BRIDGE-WALK
+
+@@ 04596E2
+MUS-VS-TRAINER
+
+@@ 04596F1
+MUS-RG-VIRIDIAN-FOREST
+
+@@ 0459708
+MUS-RG-SEVII-CAVE
+
+@@ 045971A
+SE-M-SWAGGER
+
+@@ 0459727
+MUS-RG-NEW-GAME-INSTRUCT
+
+@@ 0459740
+SE-M-THUNDERBOLT2
+
+@@ 0459752
+MUS-RG-GAME-CORNER
+
+@@ 045978D
+SE-MUGSHOT
+
+@@ 04597AD
+SE-M-HAZE
+
+@@ 04597B7
+SE-M-LOCK-ON
+
+@@ 04597D1
+SE-M-YAWN
+
+@@ 04597DB
+MUS-VICTORY-ROAD
+
+@@ 04597F6
+SE-DOWNPOUR-STOP
+
+@@ 0459807
+MUS-RG-RIVAL-EXIT
+
+@@ 0459819
+MUS-OLDALE
+
+@@ 0459824
+SE-M-COMET-PUNCH
+
+@@ 045983A
+SE-RG-SS-ANNE-HORN
+
+@@ 045984D
+MUS-RG-VERMILLION
+
+@@ 0459871
+SE-DING-DONG
+
+@@ 045987E
+MUS-RG-NEW-GAME-INTRO
+
+@@ 0459894
+MUS-LILYCOVE
+
+@@ 04598A1
+SE-BERRY-BLENDER
+
+@@ 04598BD
+SE-M-STRING-SHOT
+
+@@ 04598CE
+SE-M-MORNING-SUN
+
+@@ 04598DF
+SE-M-BIND
+
+@@ 0459907
+SE-M-LICK
+
+@@ 0459926
+MUS-RG-ENCOUNTER-BOY
+
+@@ 045993B
+SE-SUPER-EFFECTIVE
+
+@@ 045996B
+SE-M-MIST
+
+@@ 045997A
+MUS-ENCOUNTER-ELITE-FOUR
+
+@@ 0459993
+MUS-RG-POKE-CENTER
+
+@@ 04599A6
+SE-INTRO-BLAST
+
+@@ 04599B5
+SE-M-SWEET-SCENT
+
+@@ 04599DC
+MUS-RG-CELADON
+
+@@ 04599EB
+SE-ICE-STAIRS
+
+@@ 04599F9
+SE-M-FLATTER
+
+@@ 0459A29
+MUS-HELP
+
+@@ 0459A32
+SE-REPEL
+
+@@ 0459A3B
+MUS-RG-VS-DEOXYS
+
+@@ 0459A5A
+SE-EXP
+
+@@ 0459A61
+SE-M-THUNDER-WAVE
+
+@@ 0459A73
+SE-CONTEST-MONS-TURN
+
+@@ 0459AAE
+MUS-RG-GAME-FREAK
+
+@@ 0459AC0
+MUS-RG-VS-LEGEND
+
+@@ 0459AD1
+SE-PIN
+
+@@ 0459AD8
+SE-M-CUT
+
+@@ 0459AFF
+MUS-POKE-MART
+
+@@ 0459B2F
+MUS-ROUTE120
+
+@@ 0459B3C
+MUS-ROUTE122
+
+@@ 0459B5A
+SE-TRUCK-MOVE
+
+@@ 0459B68
+MUS-RG-ENCOUNTER-GIRL
+
+@@ 0459B89
+SE-ICE-BREAK
+
+@@ 0459B96
+SE-M-FLAME-WHEEL
+
+@@ 0459BA7
+MUS-RG-CYCLING
+
+@@ 0459BB6
+MUS-B-FACTORY
+
+@@ 0459BC4
+MUS-RG-OAK
+
+@@ 0459BF7
+MUS-FOLLOW-ME
+
+@@ 0459C0E
+SE-M-VITAL-THROW2
+
+@@ 0459C20
+MUS-ROUTE110
+
+@@ 0459C2D
+MUS-ROUTE113
+
+@@ 0459C3A
+MUS-ROUTE119
+
+@@ 0459C47
+SE-LEDGE
+
+@@ 0459C50
+MUS-CAUGHT
+
+@@ 0459C5B
+MUS-ENCOUNTER-INTERVIEWER
+
+@@ 0459C75
+SE-M-POISON-POWDER
+
+@@ 0459CA9
+MUS-ROUTE104
+
+@@ 0459CB6
+MUS-ROUTE101
+
+@@ 0459CC3
+SE-THUNDERSTORM-STOP
+
+@@ 0459CD8
+MUS-RG-INTRO-FIGHT
+
+@@ 0459CEB
+SE-BALL-BOUNCE-3
+
+@@ 0459CFC
+SE-BALL-BOUNCE-4
+
+@@ 0459D0D
+SE-BALL-BOUNCE-1
+
+@@ 0459D1E
+SE-BALL-BOUNCE-2
+
+@@ 0459D2F
+SE-M-DIVE
+
+@@ 0459D39
+SE-M-BRICK-BREAK
+
+@@ 0459D60
+SE-RG-DOOR
+
+@@ 0459D6B
+MUS-RG-DEX-RATING
+
+@@ 0459D7D
+MUS-RG-PEWTER
+
+@@ 0459DA5
+MUS-RG-UNION-ROOM
+
+@@ 0459DB7
+SE-M-EMBER
+
+@@ 0459DC2
+MUS-RG-SEVII-123
+
+@@ 0459DD3
+MUS-ENCOUNTER-RICH
+
+@@ 0459E04
+MUS-CAVE-OF-ORIGIN
+
+@@ 0459E28
+MUS-EVOLUTION
+
+@@ 0459E36
+MUS-OBTAIN-SYMBOL
+
+@@ 0459E48
+SE-M-HORN-ATTACK
+
+@@ 0459E59
+MUS-OCEANIC-MUSEUM
+
+@@ 0459E6C
+SE-M-HAIL
+
+@@ 0459E76
+MUS-VS-FRONTIER-BRAIN
+
+@@ 0459E8C
+SE-M-SKY-UPPERCUT
+
+@@ 0459E9E
+SE-CONTEST-PLACE
+
+@@ 0459EBC
+SE-RG-BALL-CLICK
+
+@@ 0459EE0
+MUS-ENCOUNTER-FEMALE
+
+@@ 0459EF5
+SE-SHINY
+
+@@ 0459F17
+MUS-RG-ROUTE11
+
+@@ 0459F26
+MUS-RG-OAK-LAB
+
+@@ 0459F4C
+SE-EFFECTIVE
+
+@@ 0459F59
+MUS-HALL-OF-FAME-ROOM
+
+@@ 0459F6F
+SE-M-BITE
+
+@@ 0459F79
+SE-PIKE-CURTAIN-OPEN
+
+@@ 0459F95
+SE-M-DIG
+
+@@ 0459F9E
+SE-RG-BAG-CURSOR
+
+@@ 0459FAF
+MUS-PETALBURG
+
+@@ 0459FC6
+SE-RG-HELP-CLOSE
+
+@@ 0459FD7
+MUS-RG-ROUTE24
+
+@@ 0459FE6
+SE-BALL-TRAY-EXIT
+
+@@ 0459FF8
+SE-M-FLAMETHROWER
+
+@@ 045A00A
+SE-RG-HELP-ERROR
+
+@@ 045A03F
+MUS-VERDANTURF
+
+@@ 045A04E
+SE-BALL-THROW
+
+@@ 045A06B
+SE-BIKE-BELL
+
+@@ 045A078
+MUS-VS-AQUA-MAGMA-LEADER
+
+@@ 045A0CB
+SE-BALL-TRAY-BALL
+
+@@ 045A0DD
+SE-M-HEAT-WAVE
+
+@@ 045A0EC
+SE-M-MOONLIGHT
+
+@@ 045A106
+SE-M-SAND-TOMB
+
+@@ 045A115
+SE-M-PETAL-DANCE
+
+@@ 045A126
+MUS-RG-NET-CENTER
+
+@@ 045A145
+SE-M-SURF
+
+@@ 045A14F
+SE-M-SANDSTORM
+
+@@ 045A168
+MUS-SLOTS-WIN
+
+@@ 045A180
+MUS-RG-VS-TRAINER
+
+@@ 045A192
+MUS-UNDERWATER
+
+@@ 045A1A1
+MUS-DESERT
+
+@@ 045A1AC
+SE-CLICK
+
+@@ 045A1CD
+SE-PUDDLE
+
+@@ 045A1D7
+MUS-B-PYRAMID-TOP
+
+@@ 045A1E9
+SE-CONTEST-CONDITION-LOSE
+
+@@ 045A203
+MUS-RG-SILPH
+
+@@ 045A210
+SE-M-HEAL-BELL
+
+@@ 045A21F
+SE-NOTE-C-HIGH
+
+@@ 045A22E
+SE-M-SELF-DESTRUCT
+
+@@ 045A241
+SE-M-SCREECH
+
+@@ 045A24E
+MUS-RG-VS-WILD
+
+@@ 045A26A
+SE-BALLOON-RED
+
+@@ 045A279
+MUS-ENCOUNTER-GIRL
+
+@@ 045A29B
+MUS-OBTAIN-BERRY
+
+@@ 045A2AC
+SE-M-TAIL-WHIP
+
+@@ 045A2BB
+SE-RG-BAG-POCKET
+
+@@ 045A2CC
+SE-M-SWIFT
+
+@@ 045A2D7
+SE-FAILURE
+
+@@ 045A2F8
+MUS-RG-VS-CHAMPION
+
+@@ 045A31B
+SE-M-RAZOR-WIND2
+
+@@ 045A32C
+MUS-ENCOUNTER-MAY
+
+@@ 045A33E
+SE-ARENA-TIMEUP1
+
+@@ 045A34F
+SE-ARENA-TIMEUP2
+
+@@ 045A367
+SE-TAILLOW-WING-FLAP
+
+@@ 045A37C
+MUS-ENCOUNTER-SWIMMER
+
+@@ 045A3AA
+MUS-RG-ENCOUNTER-RIVAL
+
+@@ 045A3C1
+SE-WARP-IN
+
+@@ 045A3CC
+MUS-VICTORY-AQUA-MAGMA
+
+@@ 045A3E3
+SE-M-REVERSAL
+
+@@ 045A3F1
+SE-M-HEADBUTT
+
+@@ 045A3FF
+SE-M-MEGA-KICK
+
+@@ 045A40E
+SE-M-WING-ATTACK
+
+@@ 045A428
+SE-ORB
+
+@@ 045A42F
+MUS-RG-GYM
+
+@@ 045A444
+MUS-RG-OBTAIN-KEY-ITEM
+
+@@ 045A45B
+SE-M-SWORDS-DANCE
+
+@@ 045A46D
+SE-M-TWISTER
+
+@@ 045A47A
+MUS-VS-MEW
+
+@@ 045A485
+MUS-B-PIKE
+
+@@ 045A490
+SE-M-SACRED-FIRE2
+
+@@ 045A4A2
+SE-GLASS-FLUTE
+
+@@ 045A4EF
+SE-M-SACRED-FIRE
+
+@@ 045A500
+MUS-VS-AQUA-MAGMA
+
+@@ 045A512
+SE-M-NIGHTMARE
+
+@@ 045A521
+SE-POKENAV-ON
+
+@@ 045A52F
+SE-M-THUNDERBOLT
+
+@@ 045A560
+MUS-RAYQUAZA-APPEARS
+
+@@ 045A575
+SE-M-PSYBEAM2
+
+@@ 045A583
+SE-CONTEST-ICON-CHANGE
+
+@@ 045A59A
+MUS-RG-SEVII-DUNGEON
+
+@@ 045A5AF
+SE-ROULETTE-BALL2
+
+@@ 045A5C1
+SE-M-SCRATCH
+
+@@ 045A5CE
+MUS-SURF
+
+@@ 045A5D7
+SE-BALLOON-YELLOW
+
+@@ 045A605
+SE-M-DOUBLE-SLAP
+
+@@ 045A616
+SE-M-DRAGON-RAGE
+
+@@ 045A639
+SE-M-ENCORE2
+
+@@ 045A654
+MUS-CONTEST-LOBBY
+
+@@ 045A666
+SE-M-BLIZZARD2
+
+@@ 045A693
+SE-M-FLY
+
+@@ 045A6A8
+SE-PIKE-CURTAIN-CLOSE
+
+@@ 045A6D3
+MUS-ABANDONED-SHIP
+
+@@ 045A6E6
+MUS-VS-RIVAL
+
+@@ 045A6FD
+SE-EGG-HATCH
+
+@@ 045A70A
+MUS-VICTORY-WILD
+
+@@ 045A71B
+MUS-C-COMM-CENTER
+
+@@ 045A72D
+SE-M-ATTRACT2
+
+@@ 045A73B
+MUS-GSC-PEWTER
+
+@@ 045A74A
+SE-M-CHARM
+
+@@ 045A764
+MUS-RG-FUCHSIA
+
+@@ 045A773
+SE-NOTE-A
+
+@@ 045A77D
+SE-NOTE-C
+
+@@ 045A787
+SE-NOTE-B
+
+@@ 045A791
+SE-NOTE-E
+
+@@ 045A79B
+SE-NOTE-D
+
+@@ 045A7A5
+SE-FU-ZAKU
+
+@@ 045A7B0
+SE-NOTE-G
+
+@@ 045A7BA
+SE-NOTE-F
+
+@@ 045A7C4
+SE-EXP-MAX
+
+@@ 045A7CF
+MUS-ROULETTE
+
+@@ 045A801
+MUS-RG-CREDITS
+
+@@ 045A829
+MUS-RG-VICTORY-GYM-LEADER
+
+@@ 045A843
+SE-BREAKABLE-DOOR
+
+@@ 045A855
+MUS-RG-SEVII-ROUTE
+
+@@ 045A868
+MUS-B-PYRAMID
+
+@@ 045A883
+SE-M-SWAGGER2
+
+@@ 045A891
+SE-M-STRENGTH
+
+@@ 045A89F
+SE-M-VICEGRIP
+
+@@ 045A8AD
+SE-M-SPIT-UP
+
+@@ 045A8BA
+SE-M-TRI-ATTACK2
+
+@@ 045A8E4
+SE-ICE-CRACK
+
+@@ 045A8F1
+SE-M-FAINT-ATTACK
+
+@@ 045A903
+MUS-VICTORY-LEAGUE
+
+@@ 045A928
+MUS-INTRO
+
+@@ 045A932
+SE-POKENAV-OFF
+
+@@ 045A941
+SE-M-DOUBLE-TEAM
+
+@@ 045A952
+MUS-TITLE
+
+@@ 045A95C
+MUS-ENCOUNTER-MALE
+
+@@ 045A96F
+MUS-RG-VS-GYM-LEADER
+
+@@ 045A984
+MUS-C-VS-LEGEND-BEAST
+
+@@ 045A99A
+SE-UNLOCK
+
+@@ 045A9A4
+MUS-OBTAIN-BADGE
+
+@@ 045A9B5
+MUS-SLATEPORT
+
+@@ 045A9F3
+SE-M-STRING-SHOT2
+
+@@ 045AA05
+MUS-MOVE-DELETED
+
+@@ 045AA16
+SE-SUCCESS
+
+@@ 045AA21
+SE-RG-DEOXYS-MOVE
+
+@@ 045AA33
+MUS-RG-TITLE
+
+@@ 045AA40
+MUS-MT-PYRE-EXTERIOR
+
+@@ 045AA55
+MUS-RG-MT-MOON
+
+@@ 045AA64
+SE-RG-SHOP
+
+@@ 045AA7E
 Buffie
 
-@@ 04F394F
+@@ 045AA9C
+SE-M-ICY-WIND
+
+@@ 045AAB3
+SE-FAINT
+
+@@ 045AABC
+SE-CONTEST-HEART
+
+@@ 045AACD
+MUS-ENCOUNTER-COOL
+
+@@ 045AAE7
+MUS-RG-TRAINER-TOWER
+
+@@ 045AAFC
+SE-ESCALATOR
+
+@@ 045AB09
+SE-THUNDER
+
+@@ 045AB19
+SE-DEX-SEARCH
+
+@@ 045AB27
+MUS-ENCOUNTER-BRENDAN
+
+@@ 045AB3D
+MUS-RG-POKE-TOWER
+
+@@ 045AB5E
+MUS-RG-SLOW-PALLET
+
+@@ 045AB91
+MUS-RG-CAUGHT
+
+@@ 045AB9F
+MUS-B-TOWER-RS
+
+@@ 045ABAE
+MUS-B-PALACE
+
+@@ 045ABBB
+SE-M-TOXIC
+
+@@ 045ABC6
+SE-ROTATING-GATE
+
+@@ 045ABD7
+SE-M-HYPER-BEAM2
+
+@@ 045ABFA
+SE-M-COSMIC-POWER
+
+@@ 045AC25
+SE-M-TELEPORT
+
+@@ 045AC51
+MUS-SEALED-CHAMBER
+
+@@ 045AC64
+SE-M-ATTRACT
+
+@@ 045AC71
+SE-M-GRASSWHISTLE
+
+@@ 045AC83
+MUS-LITTLEROOT
+
+@@ 045AC92
+SE-POKENAV-HANG-UP
+
+@@ 045ACA5
+SE-M-BUBBLE-BEAM
+
+@@ 045ACC7
+MUS-ENCOUNTER-SUSPICIOUS
+
+@@ 045ACE0
+MUS-SLOTS-JACKPOT
+
+@@ 045ACF2
+SE-BALL-OPEN
+
+@@ 045AD3B
+MUS-ENCOUNTER-CHAMPION
+
+@@ 045AD52
+MUS-CABLE-CAR
+
+@@ 045AD60
+MUS-B-DOME
+
+@@ 045AD6B
+MUS-RG-ROCKET-HIDEOUT
+
+@@ 045AD81
+MUS-VS-GYM-LEADER
+
+@@ 045ADA1
+MUS-RG-VICTORY-TRAINER
+
+@@ 045ADB8
+MUS-RG-POKE-JUMP
+
+@@ 045ADC9
+MUS-VS-ELITE-FOUR
+
+@@ 045ADE9
+MUS-INTRO-BATTLE
+
+@@ 045ADFA
+SE-M-BUBBLE2
+
+@@ 045AE07
+SE-M-BUBBLE3
+
+@@ 045AE14
+MUS-VS-KYOGRE-GROUDON
+
+@@ 045AE2A
+MUS-HALL-OF-FAME
+
+@@ 045D1C8
+Lostelle
+
+@@ 045D1E2
+Grunt
+
+@@ 045D1F4
+Warden
+
+@@ 045D201
+Rocket
+
+@@ 045D216
+Nurse Joy
+
+@@ 045D220
+Executive
+
+@@ 045D22A
+Sevii 1-3
+
+@@ 045D23A
+Sevii 6-7
+
+@@ 045D244
+Sevii 4-5
+
+@@ 045D8C1
 Quick escape\n{F8 01}: Run
 
-@@ 04F3964
+@@ 045D8D6
 Quick escape\n{F8 02}+{F8 03}+{F8 00}
 
-@@ 04F4C0A
-Falls asleep at the end of\nthe next turn.
+@@ 045D950
+An electric hit that\nswaps the user out.
 
-@@ 04F4C34
-All stats raised, but it\ncan’t switch out or flee.
+@@ 045D9E3
+Bone Curry
 
-@@ 04F4C67
-Can’t switch out or flee.
+@@ 045DA5F
+Smoked-tail curry.\nSets Ability to\nRegenerator for a day.
 
-@@ 04F4C81
-Crit stage
+@@ 045DAD0
+Herb Curries
 
-@@ 04F4CA1
-Forced to keep using\n{FD 02}.
+@@ 045DB6A
+Slams with water.\nMay lower Defense.
 
-@@ 04F4CBA
-Confused until it switches out:\n33% chance to hurt itself.
+@@ 045DB96
+Apple Curries
 
-@@ 04F4CF5
-Fire moves deal less damage.
+@@ 045DD16
+Damages all\ntypes except Ice\nfor 5 turns.
 
-@@ 04F4D12
-Held items have no effect.
+@@ 045DD40
+Infinite Candy
 
-@@ 04F4D34
-{FD 02} {FD 03}: the stat is {FD 04}.\nGone when it switches out.
+@@ 045DD4F
+Looses a powerful\nblast of light that\ncuts accuracy.
 
-@@ 04F4D66
-Fire moves are super effective\nagainst it.
+@@ 045DEEF
+Hits harder if the\nfoe has a status\nproblem.
 
-@@ 04F4D97
-Poisoned
+@@ 045E026
+A device for tuning\nyour Pokémon’s\nstats and traits.
 
-@@ 04F4DA0
-Loses 1/4 of its max HP every\nturn while asleep.
+@@ 045E1F4
+Bites the foe and\neats its held\nBerry.
 
-@@ 04F4DD1
-Evasion {FD 03}: foes land {FD 04} as\noften. Gone when it switches out.
+@@ 045E31E
+Copies a move used\nby the foe during\none battle.
 
-@@ 04F4E0F
-Status move: deals no damage.
+@@ 045E38F
+Hits harder if the\nfoe is about to\nswitch out.
 
-@@ 04F4E2D
-Future attack
+@@ 045E3F1
+Creamy coconut curry.\nSets Ability to Shell\nArmor for a day.
 
-@@ 04F4E3B
-Fire moves fail. Water moves\ndeal x1.5 damage.
+@@ 045E4B6
+Seasoned Curry
 
-@@ 04F4E6A
-Moves {FD 02} when moves have the same\npriority. Priority moves go before.
+@@ 045E867
+The foe can only\nuse attack moves\nfor 3 turns.
 
-@@ 04F4EBB
-Non-Fire Pokémon lose 1/8 HP\nevery turn.
+@@ 045EAFD
+A loud voice that\nhits all foes.
 
-@@ 04F4EE4
-No effect on 
+@@ 045EB58
+Uses a random move\nwhile the user is\nasleep.
 
-@@ 04F4EF2
-Copied the target’s look,\nstats, type and moves.
+@@ 045EC77
+A pager that calls\na party Pokémon to\nlet you ride on it.
 
-@@ 04F4F30
-Electric moves deal less\ndamage.
+@@ 045ECF3
+Eats the dream of a\nsleeping foe to\nheal.
 
-@@ 04F4F51
-No ability
+@@ 045EDB3
+A focused headbutt.\nMay make the foe\nflinch.
 
-@@ 04F4F67
-Grass moves x1.3. Grounded\nPokémon heal 1/16 every turn.
+@@ 045EECA
+Uses the foe’s own\nAttack stat to hit\nit.
 
-@@ 04F4FA0
-It isn’t holding an item.
+@@ 045EF2A
+Does double damage\nto a poisoned foe.
 
-@@ 04F4FBA
-Stomp, Body Slam and similar\nmoves deal double damage.
+@@ 045EF50
+A scorching wind\nthat may burn the\nfoes.
 
-@@ 04F4FF1
-Accuracy {FD 03}: its moves land {FD 04}\nas often. Gone when it switches out.
+@@ 045EFF3
+A ghost’s curse or a\nstat-shifting move.
 
-@@ 04F50BD
-My birds just landed here\nafter a long flight.\pWant to battle them?
+@@ 045F05D
+Bites with cold-\ncloaked fangs. May\nfreeze or flinch.
 
-@@ 04F5101
-Ahoy, there!\nNot seasick this time, I see!\pReady to battle on deck?
+@@ 045F0CE
+Weakens damage for\nfive turns. Only in\nhail or snow.
 
-@@ 04F5145
-Hey, you bumped into me!\pYou know what that means.\nUp for a battle?
+@@ 045F209
+A special gold-and-silver\nPoké Ball.
 
-@@ 04F5189
-Oh! I was deep in prayer.\pMy mind is clear now.\nWill you battle me?
+@@ 045F261
+Emits a blast of\ndazzling light at\nall foes.
 
-@@ 04F51CD
-This is STILL a private\nconversation!\pWill you battle me and leave?
+@@ 045F28E
+A frenetic dance\nthat sharply raises\nAttack.
 
-@@ 04F5211
-I found the prettiest seashell\ntoday!\pDo you want to battle for it?
+@@ 045F3FB
+Sharply raises the\nSp. Def stat\nduring one battle.
 
-@@ 04F5255
-I said I’d train hard, and I did!\pWatch me now!\nWill you battle me?
+@@ 045F461
+Sharply raises\ndefensive stats\nduring one battle.
 
-@@ 04F5299
-Yo! I caught stronger ones,\njust like I said!\pYou ready to jam out?
+@@ 045F493
+Stabs with sharp\nstones. High\ncritical-hit ratio.
 
-@@ 04F52DD
-I got a better rod, just like\nI wanted!\pBe patient… Want to battle?
+@@ 045F4F2
+Fires an electric\nbeam. May raise the\nuser’s Sp. Atk.
 
-@@ 04F5321
-The sea cleanses my body and soul!\pWant to cleanse yours in battle?
+@@ 045F532
+Wraps the foe in a\nfierce wind. May\nconfuse.
 
-@@ 04F5365
-I came back here just to\nbattle you!\pWill you face my tiny Pokémon?
+@@ 045F573
+Hits harder if the\nfoe is at half HP\nor less.
 
-@@ 04F53A9
-Win, lose, or draw!\nThat’s still my motto!\pReady for the next game?
+@@ 045F77B
+A punch that heals\nthe user by half the\ndamage dealt.
 
-@@ 04F53ED
-Hi, kid!\nThink you’re still better than me?\pWant to see my Pokémon?
+@@ 045F7BC
+Swings the tail like\na crashing wave.
 
-@@ 04F5431
-Hurts on switch-in; more if\nweak to Steel.
+@@ 045F954
+Bites with charged\nfangs. May paralyze\nor flinch.
 
-@@ 04F545C
-Can’t use sound-based moves.
+@@ 045FAC5
+Hypnotic suggestion\nputs the foe to\nsleep.
 
-@@ 04F5479
-Priority 
+@@ 045FB4F
+A fizzy soda drink\nthat restores HP\nby 50 points.
 
-@@ 04F5483
-Its held item has no effect\nand items can’t be used on it.
+@@ 045FD45
+Fancy Apples
 
-@@ 04F54C8
-Loses more HP every turn:\n1/16, then 2/16, 3/16...
+@@ 045FDAA
+Raises Farfetch’d\nor Sirfetch’d’s\ncritical-hit ratio.
 
-@@ 04F54FB
-Its Fire moves deal x1.5\ndamage.
+@@ 045FEA8
+Makes the foe float\nand easy to hit.
 
-@@ 04F551C
-A delayed attack will hit\nthis spot.
+@@ 0460044
+Foresees an attack\nthat hits the foe\ntwo turns later.
 
-@@ 04F554B
-It wakes up and acts the next\ntime it tries to move.
+@@ 046019A
+Blows cold breath.\nAlways a critical\nhit.
 
-@@ 04F5580
-Speed is halved and it has a\n25% chance to not move.
+@@ 0460316
+Borrows the moon’s\npower. May lower\nSp. Atk.
 
-@@ 04F55BB
-, goes first. 
+@@ 04603B2
+Coconut Curry
 
-@@ 04F55CA
-No weather, terrain or room\nis active.
+@@ 0460434
+Warm toast curry.\nSets Ability to Shield\nDust for a day.
 
-@@ 04F55F1
-Infatuated
+@@ 04604EC
+A kiss that heals\nthe user by most of\nthe damage.
 
-@@ 04F5606
-Harsh sun
+@@ 04605F6
+Sharply raises\noffensive stats\nduring one battle.
 
-@@ 04F5610
-Recharging
+@@ 04607D5
+Soft, sliced bread.\nGreat for making\nToast Curry at camp.
 
-@@ 04F5626
-Raises {FD 02} by 10%\nand lowers {FD 03} by 10%.
+@@ 046084E
+A low-flying charge.\nHurts the user.
 
-@@ 04F564D
-Paralyzed
+@@ 04608E0
+A Galarian crystal\nthat makes certain\nPokémon evolve.
 
-@@ 04F5657
-Calm field
+@@ 04609DB
+Smoked-Poke Tail
 
-@@ 04F5674
-Moves {FD 02}: Trick Room makes the\nslowest go first.
+@@ 0460A2D
+Slashes the foe by\ncrossing its claws\nlike scissors.
 
-@@ 04F56A5
-Must rest and can’t act\nnext turn.
+@@ 0460AA1
+An Alolan ornament\nthat makes certain\nPokémon evolve.
 
-@@ 04F56C8
-Hurts every non-Ice Pokémon\nby 1/16 of its HP every turn.
+@@ 0460C74
+Slashes with blades\nof air. May make the\nfoe flinch.
 
-@@ 04F5702
-Raised 10% by its nature.
+@@ 0460D07
+PokéTuner
 
-@@ 04F571C
-Speed doubled after losing\nits held item.
+@@ 0460F50
+Spins to hit. Slower\nusers hit harder.
 
-@@ 04F5752
-Foes can’t lower the stats of\nthis side.
+@@ 0460FCB
+Copies the foe’s\nstat changes onto\nthe user.
 
-@@ 04F5786
-Burned
+@@ 0461159
+Plants a seed that\ndrains the foe’s HP\nevery turn.
 
-@@ 04F5792
-Grounded Pokémon lose HP on\nswitch-in: 1/8, 1/6, 1/4.
+@@ 04611F0
+A live radar that\ntracks hidden items\nas you explore.
 
-@@ 04F57DF
- turn
-
-@@ 04F5816
-Nothing is affecting this\nPokémon right now.
-
-@@ 04F5843
-, goes last. 
-
-@@ 04F5851
-If it faints from an attack,\nthe attacker faints too.
-
-@@ 04F58A2
-Its next Electric move has\ndouble power.
-
-@@ 04F58DA
-Faints when the count ends.\nSwitching out cancels it.
-
-@@ 04F5910
-{FD 02}: moves of its own type\ndeal x1.5 damage (STAB).
-
-@@ 04F5943
-Resisted by 
-
-@@ 04F5950
-No damage.
-
-@@ 04F5960
-Can’t restore HP.
-
-@@ 04F599A
-ending
-
-@@ 04F59A1
-Can’t escape
-
-@@ 04F59AE
-Heals 1/16 of its max HP\nevery turn.
-
-@@ 04F59D3
-Frozen
-
-@@ 04F59DA
-Defense and Sp. Def are\nswapped for everyone.
-
-@@ 04F5A08
-Asleep
-
-@@ 04F5A14
-Restores half of the max HP\nof the Pokémon in this spot.
-
-@@ 04F5A4D
-Neutral nature: no stat is\nraised or lowered.
-
-@@ 04F5A7B
-Drowsy
-
-@@ 04F5A82
-Its ability is suppressed and\nhas no effect.
-
-@@ 04F5AB6
-No one can switch out or flee\nnext turn.
-
-@@ 04F5ADF
-No effects
-
-@@ 04F5AFA
-Can only use moves that\ndeal damage.
-
-@@ 04F5B1F
-Water moves x1.5, Fire x0.5.\nThunder and Hurricane can’t miss.
-
-@@ 04F5B66
-Loses 1/8 HP every turn and\ncan’t switch out.
-
-@@ 04F5B9D
-Bound
-
-@@ 04F5BA3
-No screens, winds or hazards\non this side.
-
-@@ 04F5BCE
-Foes can’t use moves that it\nalso knows.
-
-@@ 04F5C06
-Identified
-
-@@ 04F5C11
-Badly poisoned
-
-@@ 04F5C20
-Nobody on the field can fall\nasleep.
-
-@@ 04F5C45
- turns
-
-@@ 04F5C4C
-Water moves fail. Fire moves\ndeal x1.5 damage.
-
-@@ 04F5C7B
-A decoy takes the hits for it\nuntil the decoy breaks.
-
-@@ 04F5CCA
-Grounded
-
-@@ 04F5CD3
-Can’t move. 20% chance to thaw\neach turn; Fire moves thaw it.
-
-@@ 04F5D11
-waking
-
-@@ 04F5D18
-Can’t move for the turns shown;\nthen it wakes up and acts.
-
-@@ 04F5D53
-Neutral damage on 
-
-@@ 04F5D80
-Nothing here
-
-@@ 04F5D8D
-Loses 1/8 HP every turn\n(1/4 if Water or Steel).
-
-@@ 04F5DBE
-Loses 1/8 of its max HP\nat the end of every turn.
-
-@@ 04F5DF0
-Everyone is grounded and moves\nare more accurate.
-
-@@ 04F5E22
-Psychic moves x1.3. Grounded\nPokémon are safe from priority.
-
-@@ 04F5E5F
-Can’t switch out; Defense and\nSp. Def drop every turn.
-
-@@ 04F5E96
-Moves always hit it, but\nGround moves can’t.
-
-@@ 04F5EC3
-Speed of this side is\ndoubled.
-
-@@ 04F5EF3
-Attack and Speed are halved.
-
-@@ 04F5F16
-Knocked down: Ground moves\ncan hit it.
-
-@@ 04F5F54
-Rollout and Ice Ball deal\ndouble damage.
-
-@@ 04F5F7D
-Defense and Sp. Def are raised.\nPowers up Spit Up and Swallow.
-
-@@ 04F5FBC
-Locked into its move; gets\nconfused when it ends.
-
-@@ 04F5FFD
-Every hit it lands is a\ncritical hit.
-
-@@ 04F6034
-Speed of this side is\nquartered.
-
-@@ 04F6055
-Hurts on switch-in; more if\nweak to Rock (up to 1/2 HP).
-
-@@ 04F608E
-Fire moves x1.5, Water x0.5.\nNo one can be frozen.
-
-@@ 04F60C1
-Strong winds
-
-@@ 04F60CE
-Loses 1/16 HP every turn and\nits special damage is halved.
-
-@@ 04F6109
-Special damage taken is\nhalved (x0.67 in doubles).
-
-@@ 04F613C
-Can’t use {FD 02}.
-
-@@ 04F614A
-Heals 1/16 HP every turn but\ncan’t switch out.
-
-@@ 04F6180
-Electric moves x1.3. Grounded\nPokémon can’t fall asleep.
-
-@@ 04F61B9
-Floating: Ground moves\ncan’t hit it.
-
-@@ 04F6208
-Minimized
-
-@@ 04F622B
-, no stage changes
-
-@@ 04F623E
-Physical and special damage\ntaken are reduced.
-
-@@ 04F626D
-Hurts non Rock/Ground/Steel by\n1/16. Rock types: Sp. Def x1.5.
-
-@@ 04F62AC
-Speed drops by one stage\nevery turn.
-
-@@ 04F62D1
-Lowered 10% by its nature.
-
-@@ 04F6319
-Turn
-
-@@ 04F6341
-Resist
-
-@@ 04F6472
-Pow 
-
-@@ 04F662D
-Lv
-
-@@ 04F66BB
-You 1
-
-@@ 04F66C1
-You 2
-
-@@ 04F6841
-Acc 
-
-@@ 04F69AB
-Resisted
-
-@@ 04F69DE
-Immune
-
-@@ 04F6B30
-No effect
-
-@@ 04F6C36
-Foe Team
-
-@@ 04F6CE5
-Foe 2
-
-@@ 04F6CEB
-Foe 1
-
-@@ 04F6D4C
-Physical
-
-@@ 04F6E57
-Your Team
-
-@@ 04F6EC4
-Neutral damage
-
-@@ 04F70B9
-Clever names are nice, but simple\nnames are easier to remember.
-
-@@ 04F70F9
-Catch one species in a row to raise\nshiny odds and perfect IVs.
-
-@@ 04F7139
-I told my boyfriend about you.\nNow he wants to battle you, too!
-
-@@ 04F7179
-My bird Pokémon flew all the\nway over the sea!\pReady to battle?
-
-@@ 04F71B9
-Yeah!\nI got a big bite this time!\pWant to see what I reeled in?
+@@ 0461293
+A very sweet drink\nthat restores HP\nby 70 points.
 

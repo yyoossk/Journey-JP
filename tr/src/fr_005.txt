@@ -1,366 +1,366 @@
-@@ 03F723B
+@@ 0394763
 There aren’t many serious Pokémon\ntrainers here.\pThey’re all like bug catchers,\nyou know, just hobbyists.\pBut Pewter gym’s Brock isn’t like\nthat, not one bit.
 
-@@ 03F72DA
+@@ 0394802
 Did you check out the museum?
 
-@@ 03F72F8
+@@ 0394820
 Weren’t those fossils from Mt. Moon\namazing?
 
-@@ 03F7325
+@@ 039484D
 Really?\nYou absolutely have to go!
 
-@@ 03F7348
+@@ 0394870
 This is it, the museum.\pYou have to pay to get in, but it’s\nworth it. See you around!
 
-@@ 03F739E
+@@ 03948C6
 Psssst!\nDo you know what I’m doing?
 
-@@ 03F73C2
+@@ 03948EA
 That’s right!\nIt’s hard work!
 
-@@ 03F73E0
+@@ 0394908
 I’m spraying repel to keep wild\nPokémon out of my garden!
 
-@@ 03F7492
+@@ 03949BA
 Trainer tips\pAll Pokémon that appear in battle,\nhowever briefly, earn EXP points.
 
-@@ 03F74E4
+@@ 0394A0C
 Notice!\pThieves have been stealing Pokémon\nfossils from Mt. Moon.\pPlease call the Pewter police if\nyou have any information.
 
-@@ 03F7561
+@@ 0394A89
 Pewter museum of science
 
-@@ 03F757A
+@@ 0394AA2
 Pewter City Pokémon Gym\nleader: Brock\lthe rock-solid Pokémon trainer!
 
-@@ 03F75C0
+@@ 0394AE8
 Pewter City\na stone gray city
 
-@@ 03F7A63
+@@ 0394F8B
 You’re a trainer, too?\pCollecting, battling…\nIt’s a tough life, isn’t it?
 
-@@ 03F7AAD
+@@ 0394FD5
 Did you know that you can cut down\nsmall trees?\pEven that small tree in front of\nthe shop can be cut down.\pI think there’s a way around it,\nthough.
 
-@@ 03F7B41
+@@ 0395069
 If that Slowbro wasn’t there, you\ncould cut down the small tree.\pThat way, you could get to the\nother side.\pI think there’s a way around it,\nthough.
 
-@@ 03F7BD6
+@@ 03950FE
 You’re making an encyclopedia on\nPokémon? That sounds amusing.
 
-@@ 03F7C15
+@@ 039513D
 Okay! Slowbro!\nUse sonicboom!
 
-@@ 03F7C33
+@@ 039515B
 Come on, Slowbro, pay attention!
 
-@@ 03F7C54
+@@ 039517C
 Slowbro, punch!
 
-@@ 03F7C64
+@@ 039518C
 No!\nYou blew it again!
 
-@@ 03F7C7B
+@@ 03951A3
 Slowbro, withdraw!
 
-@@ 03F7C8E
+@@ 03951B6
 No! That’s wrong!\nIt’s so hard to control Pokémon!\pYour Pokémon’s obedience depends\non your abilities as a trainer.
 
-@@ 03F7D02
+@@ 039522A
 Slowbro took a snooze…
 
-@@ 03F7D19
+@@ 0395241
 Slowbro is loafing around…
 
-@@ 03F7D34
+@@ 039525C
 Slowbro turned away…
 
-@@ 03F7D49
+@@ 0395271
 Slowbro ignored orders…
 
-@@ 03F7D61
+@@ 0395289
 I want a bright red bicycle.\pI’ll keep it at home, so it won’t\nget dirty.
 
-@@ 03F7E65
+@@ 039538D
 Cerulean City\na mysterious, blue aura surrounds\lit
 
-@@ 03F7E98
+@@ 03953C0
 Trainer tips\pA Pokémon can be made to hold\nan item.\pSome items can even be used by\nthe holding Pokémon in battle.
 
-@@ 03F7F0A
+@@ 0395432
 Grass and caves handled easily!\nBike shop
 
-@@ 03F7F34
+@@ 039545C
 Cerulean City Pokémon Gym\nleader: Misty\lthe tomboyish mermaid!
 
-@@ 03F7FFE
+@@ 0395526
 Really?\nSo there are believers…
 
-@@ 03F801E
+@@ 0395546
 Hahaha, I guess not.\pThat white hand on your shoulder…\nI’m just imagining it.
 
-@@ 03F806C
+@@ 0395594
 This town is known as the grave\nsite of Pokémon.\pMemorial services are held in\nPokémon Tower.
 
-@@ 03F80CA
+@@ 03955F2
 Ghosts appeared in Pokémon Tower.\pI think they’re the spirits of\nPokémon that the rockets killed.
 
-@@ 03F812C
+@@ 0395654
 Lavender Town\nthe noble purple town
 
-@@ 03F8150
-New Silph scope!\nMake the invisible plain to see!\pSilph Co.
+@@ 0395678
+New Silph Scope!\nMake the invisible plain to see!\pSilph Co.
 
-@@ 03F818C
+@@ 03956B4
 Lavender volunteer\nPokémon house
 
-@@ 03F81AD
+@@ 03956D5
 Pokémon Tower\nbecalm the spirits of Pokémon
 
-@@ 03F85E6
+@@ 0395B0E
 Did you see the S.S. Anne moored\nin the harbor?
 
-@@ 03F8616
+@@ 0395B3E
 I’m putting up a building on this\nplot of land. I own it all.\pMy Pokémon is tamping the land\nto lay the foundation.
 
-@@ 03F8795
+@@ 0395CBD
 Vermilion City\nthe port of exquisite sunsets
 
-@@ 03F87C2
+@@ 0395CEA
 Notice!\pRoute 12 may be blocked off by a\nsleeping Pokémon.\pDetour through Rock Tunnel to\nLavender Town.\pVermilion police
 
-@@ 03F883B
+@@ 0395D63
 Pokémon fan club\nall Pokémon fans welcome!
 
-@@ 03F8866
+@@ 0395D8E
 Vermilion City Pokémon Gym\nleader: Lt. Surge\lthe lightning american!
 
-@@ 03F88AB
+@@ 0395DD3
 Vermilion harbor
 
-@@ 03F88BC
+@@ 0395DE4
 Welcome to the S.S. Anne!
 
-@@ 03F88D6
+@@ 0395DFE
 Welcome to the S.S. Anne!\pExcuse me, do you have a {FC 01 04}{FC 03 05}ticket{FC 1D}?
 
-@@ 03F8919
+@@ 0395E41
 {FC 06 01}{FD 01} flashed the S.S. Ticket!\p{FC 06 01}Great!\nWelcome to the S.S. Anne!
 
-@@ 03F895C
+@@ 0395E84
 {FC 06 01}{FD 01} doesn’t have the needed\nS.S. Ticket.\p{FC 06 01}Sorry!\pYou need a {FC 01 04}{FC 03 05}ticket{FC 1D} to get aboard.
 
-@@ 03F89BA
+@@ 0395EE2
 The ship set sail.
 
-@@ 03F89CD
+@@ 0395EF5
 Ah, you have a tri-pass.\pWould you like to board\na seagallop ferry?
 
-@@ 03F8A11
+@@ 0395F39
 Okay, everything’s in order.\pSeagallop hi-speed 7 will be\ndeparting immediately.
 
-@@ 03F8A62
+@@ 0395F8A
 Ah, you have a rainbow pass.\pWould you like to board\na seagallop ferry?
 
-@@ 03F8AAA
+@@ 0395FD2
 Oh! That’s a mysticticket!\nNow that is rare.\pWe’ll be happy to take you to\nNavel Rock anytime.
 
-@@ 03F8B09
+@@ 0396031
 Oh! That’s an auroraticket!\nNow that is rare.\pWe’ll be happy to take you to\nBirth Island anytime.
 
-@@ 03F8B6B
+@@ 0396093
 Would you like to board\na seagallop ferry?
 
-@@ 03F8B96
+@@ 03960BE
 Okay, everything’s in order for you\nto board a special ferry.\pSeagallop hi-speed 10 will be\ndeparting immediately.
 
-@@ 03F8C09
+@@ 0396131
 Okay, everything’s in order for you\nto board a special ferry.\pSeagallop hi-speed 12 will be\ndeparting immediately.
 
-@@ 03F8E81
+@@ 03963A9
 Heheh! This gym is great!\nIt’s full of women!
 
-@@ 03F8EAF
+@@ 03963D7
 Celadon takes pride in its efforts\nto keep the city beautiful.\pThat’s why the new Game Corner is\nbad for our city’s image.
 
-@@ 03F8F2A
+@@ 0396452
 Moan…\nI blew it all at the slots!\pI knew I should have cashed in my\ncoins for prizes!
 
-@@ 03F8F80
+@@ 03964A8
 This is my trusted pal, Poliwrath.\pIt evolved from a Poliwhirl when\nI used a water stone.
 
-@@ 03F8FF1
+@@ 0396519
 Trainer tips\pX accuracy boosts the accuracy of\ntechniques.\pDire hit jacks up the likelihood\nof critical hits.\pGet your items at the Celadon\ndept. Store!
 
-@@ 03F908A
+@@ 03965B2
 Celadon City\nthe city of rainbow dreams
 
-@@ 03F90B2
+@@ 03965DA
 Celadon City Pokémon Gym\nleader: Erika\lthe nature-loving princess!
 
-@@ 03F90F5
+@@ 039661D
 Celadon Mansion
 
-@@ 03F9105
+@@ 039662D
 Find what you need at the\nCeladon dept. Store!
 
-@@ 03F9134
+@@ 039665C
 Trainer tips\pGuard spec. Protects Pokémon\nfrom status-reduction moves during\lbattle.\pGet your items at the\nCeladon dept. Store!
 
-@@ 03F91B4
+@@ 03966DC
 Coins exchanged for prizes!\nPrize exchange
 
-@@ 03F91DF
+@@ 0396707
 Rocket Game Corner\nthe playground for grown-ups!
 
-@@ 03F9210
+@@ 0396738
 Aaaagh, ow…\nI scalded my tongue!\pThis nice old lady in the mansion\ngave me some tea.\pBut it was boiling hot!\nGotta cool it to drink it.
 
-@@ 03F9298
+@@ 03967C0
 Hello, there!\pI’ve seen you about, but I never\nhad a chance to chat.\pIt must be good luck that brought\nus together finally.\pI’d like to celebrate by teaching\nyou the move softboiled.
 
-@@ 03F934F
+@@ 0396877
 I’ll always be keeping an eye out\nfor you.\pI hope we can chat again.
 
-@@ 03F9394
+@@ 03968BC
 So, who’s the Pokémon that gets\nthe chance to learn softboiled?
 
-@@ 03F93D4
+@@ 03968FC
 I wish you the best of luck!
 
-@@ 03F93F1
-Oh, what am I to do…\pSomeone stole our Silph scope.\pThe thief came running this way,\nI’m sure of it.\pBut I lost sight of him!\nWhere’d he go?
+@@ 0396919
+Oh, what am I to do…\pSomeone stole our Silph Scope.\pThe thief came running this way,\nI’m sure of it.\pBut I lost sight of him!\nWhere’d he go?
 
-@@ 03F9637
+@@ 0396B5F
 The Safari Zone has a zoo in front\nof the entrance.\pOut back is the safari Game for\ncatching Pokémon.
 
-@@ 03F969D
+@@ 0396BC5
 Erik: Where’s sara?\nI said I’d meet her here.
 
-@@ 03F96CB
+@@ 0396BF3
 That item ball in there…\nWere you wanting that?\pMe, too!\n…Huh? That’s a Pokémon?
 
-@@ 03F971C
+@@ 0396C44
 Fuchsia City\nbehold! It’s passion pink!
 
-@@ 03F9744
+@@ 0396C6C
 Pokémon paradise\nSafari Zone
 
-@@ 03F9761
+@@ 0396C89
 Safari Game\npokémon-u-catch!
 
-@@ 03F977E
+@@ 0396CA6
 Safari Zone\nwarden’s home
 
-@@ 03F9798
+@@ 0396CC0
 Pokémon paradise!\nWelcome to the Safari Zone!\lSafari Zone office
 
-@@ 03F97D9
+@@ 0396D01
 Fuchsia City Pokémon Gym\nleader: Koga\lthe poisonous ninja master
 
-@@ 03F981A
+@@ 0396D42
 Name: Chansey\ncatching one is all up to chance.
 
-@@ 03F984A
-Name: Voltorb\nthe very image of a Poké ball.
+@@ 0396D72
+Name: Voltorb\nthe very image of a Poké Ball.
 
-@@ 03F9877
+@@ 0396D9F
 Name: Kangaskhan\pA maternal Pokémon that raises its\nyoung in a pouch on its belly.
 
-@@ 03F98CA
+@@ 0396DF2
 Name: Slowpoke\nfriendly and very slow moving.
 
-@@ 03F98F8
+@@ 0396E20
 Name: Lapras\naka the king of the seas.
 
-@@ 03F991F
+@@ 0396E47
 Name: Omanyte\nan extremely rare Pokémon that was\lregenerated from a fossil.
 
-@@ 03F996B
+@@ 0396E93
 Name: Kabuto\nan extremely rare Pokémon that was\lregenerated from a fossil.
 
-@@ 03F99B9
+@@ 0396EE1
 Aww, I wish I was a Kangaskhan\nbaby.\pI’d love to be a substitute for the\nbaby…\pAnd snuggle in the mother\nKangaskhan’s belly pouch.\pBut only Pokémon can use the\ntechnique substitute…\pWant me to teach substitute to\none of your Pokémon?
 
-@@ 03F9AA3
+@@ 0396FCB
 Oh, really?\nSubstitute seems so fun…
 
-@@ 03F9AC8
+@@ 0396FF0
 Which Pokémon wants to learn\nsubstitute?
 
-@@ 03F9AF1
+@@ 0397019
 Boy, what I’d give to crawl inside\na Kangaskhan belly pouch…
 
-@@ 03F9B2E
+@@ 0397056
 My father is the Gym Leader of\nthis town.\pI’m training to use poison Pokémon\nas well as my father.
 
-@@ 03F9F00
+@@ 0397428
 Cinnabar gym’s Blaine is quite the\nodd fellow.\pHe’s lived on the island since way\nbefore the lab was built.
 
-@@ 03F9F6C
+@@ 0397494
 Scientists conduct experiments \nin the burned-out building.\pYou know, the one they call the\nPokémon Mansion.
 
-@@ 03F9FD9
+@@ 0397501
 Cinnabar Island\nthe fiery town of burning desire
 
-@@ 03FA00A
+@@ 0397532
 Pokémon lab
 
-@@ 03FA016
+@@ 039753E
 Cinnabar Island Pokémon Gym\nleader: Blaine\lthe hotheaded quiz master!
 
-@@ 03FA05C
+@@ 0397584
 Huh?\nHey, if it isn’t {FD 01}!
 
-@@ 03FA076
+@@ 039759E
 Look, it’s me, Bill.\nLong time no see!\pI hope you’re still using my\nPC system.\pWell, listen, since we met up here,\nhow about spending time with me?\pThere’s this little island in the far\nsouth called One Island.\pA friend invited me, so I’m on my\nway out there.\pHow about it?\nDo you feel like coming with me?
 
-@@ 03FA1A9
+@@ 03976D1
 All right, then.\nLet’s go!
 
-@@ 03FA1C4
+@@ 03976EC
 What, are you too busy?\pWell, all right.\nThe boat hasn’t arrived yet anyway.\pI’ll be waiting at the Pokémon\ncenter over there.\pCome see me when you’re done with\nyour business here.
 
-@@ 03FA279
+@@ 03977A1
 Looks like my pal’s boat arrived,\ntoo.\pHe sent it specially here to\nCinnabar to pick me up.
 
-@@ 03FA2D5
+@@ 03977FD
 Hey, wasn’t that a long cruise?\pMy buddy Celio seemed to enjoy\nyour company.\pI’m sure he’d welcome you if you\nwere to visit him again.\pIf you have a tri-pass, you can\nalways take a ferry there from\lVermilion port.\pAll right, thanks for your company!
 
-@@ 03FA676
+@@ 0397BE7
 You beat Team Rocket all alone?\nThat’s amazing!
 
-@@ 03FA6A6
+@@ 0397C17
 Yeah! Team Rocket is gone!\nIt’s safe to go out again!
 
-@@ 03FA6DC
+@@ 0397C4D
 People fled from here in droves\nwhen those rockets came.\pThey should be flocking back to\nSaffron now.
 
-@@ 03FA742
+@@ 0397CB3
 I flew here on my Pidgeot when\nI read about Silph.\pIt’s already over?\nI missed the media action…
 
-@@ 03FA7B6
+@@ 0397D27
 I saw the Rocket boss escaping\nSilph’s building.
 
-@@ 03FA7E7
+@@ 0397D58
 Saffron City\nshining, golden land of commerce
 
-@@ 03FA823
+@@ 0397D94
 Saffron City Pokémon Gym\nleader: Sabrina\lthe master of psychic Pokémon!
 
-@@ 03FA86B
-Trainer tips\pFull heal cures all ailments like\nburns, paralysis, poisoning,\lfreezing, and sleep.\pIt costs a bit more, but it’s more\nconvenient than buying other items.
+@@ 0397DDC
+Trainer tips\pFull Heal cures all ailments like\nburns, paralysis, poisoning,\lfreezing, and sleep.\pIt costs a bit more, but it’s more\nconvenient than buying other items.
 
-@@ 03FA913
+@@ 0397E84
 Trainer tips\pThe new great ball offers improved\ncatching rates.\pTry it on those hard-to-catch\nPokémon.
 
-@@ 03FA97A
+@@ 0397EEB
 Silph Co. Office building
 
-@@ 03FA994
+@@ 0397F05
 Mr. Psychic’s house
 
-@@ 03FA9A8
+@@ 0397F19
 Silph’s latest product!\nRelease to be determined…
 

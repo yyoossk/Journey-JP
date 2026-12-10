@@ -1,318 +1,318 @@
-@@ 03F2E1E
+@@ 0390343
 That’s quite enough of you \nplaying the hero, kid.\pSpreading lies about how team\nRocket has disbanded…\pIt’s such an obvious attempt to\ncause confusion in our ranks.\pFortunately, we’re not so ignorant\nto fall for the lies of a child!\pAnd now, I’ll show you how scary\nan angry adult can be!
 
-@@ 03F2F3F
+@@ 0390464
 Urgh…\nYou were too strong…\p…\nTh-that’s Giovanni’s badge!\pSo it’s true?\nTeam Rocket really has disbanded?
 
-@@ 03F2FA8
+@@ 03904CD
 We will abandon this warehouse…\pBut don’t think this is over.\nI won’t let this be the end.\pI will find Giovanni.\nAnd I will resurrect Team Rocket!\lI will…\pUntil then, farewell!
 
-@@ 03F3059
+@@ 039057E
 A report with graphs and text is on\nthe PC monitor.\p“The influence of magnetic waves\non Pokémon evolution”…\p… … … … … …\pIt’s too difficult to understand…
 
-@@ 03F30F3
+@@ 0390618
 I almost managed to sell the\nsapphire for huge money…\pThen, you just had to come along\nand blow the whole deal apart!\pFufu… Fufufufu…\nThere’s no forgiveness for you!
 
-@@ 03F3199
+@@ 03906BE
 Gah! Darn!\nDarn! Darn!
 
-@@ 03F31B0
+@@ 03906D5
 If I can’t sell it, it’s worthless!\nGo ahead, take it!
 
-@@ 03F31E7
+@@ 039070C
 What do you want now?\nGo on, get lost, leave me be.
 
-@@ 03F321B
+@@ 0390740
 What, you again?\pYou… You’re not Giovanni’s kid,\nare you?\pNo, that can’t be right!\nGiovanni’s kid has red hair.\pYou don’t have any reasons for\nbugging me. Leave me alone!
 
-@@ 03F36B7
+@@ 0390BDC
 Fufu… Fufufufu…\nI guessed right.\pI was right in tailing you!
 
-@@ 03F36F4
+@@ 0390C19
 I knew that there was a sapphire\nhere, so it belongs to me!\pI’ll sell it to Team Rocket for\nserious money.\p…D-don’t glare at me like that!\pIf you want it back, why don’t you\ngo get it after I sell it?\pI’ll even tell you one of the\npasswords to Team Rocket’s\lwarehouse.\pThe warehouse password I know is\n“yes, nah, Chansey.”\pI’m done.\nDon’t think badly of me!
 
-@@ 03F3B15
+@@ 039103A
 You raise your Pokémon with a\nwhole lot of love!
 
-@@ 03F3B46
+@@ 039106B
 In the same way your mother raised\nyou full of love, you should raise\lyour Pokémon.
 
-@@ 03F3B9A
+@@ 03910BF
 I’m working to preserve the natural\necology of Pokémon here.
 
-@@ 03F3BD7
+@@ 03910FC
 Oh, for someone so young, you are\ntremendous!
 
-@@ 03F3C05
+@@ 039112A
 I’m not saying that you shouldn’t\ncatch Pokémon.\pI just want people to raise their\nPokémon responsibly.
 
-@@ 03F3C6D
+@@ 0391192
 I caught a bug Pokémon that lives\nonly around here!
 
-@@ 03F3CA1
+@@ 03911C6
 Heheh…\nIsn’t my Pokémon awesome?
 
-@@ 03F3CC2
+@@ 03911E7
 There’s a girl near the bush who\nmeasures Heracross for trainers.
 
-@@ 03F3D04
+@@ 0391229
 You know, it just doesn’t feel right\nif I don’t use bug Pokémon.
 
-@@ 03F3D45
+@@ 039126A
 It’s okay, losing is a fun part of\nPokémon’s appeal, too.
 
-@@ 03F3D7F
+@@ 03912A4
 By the way, “appeal” is a weird\nword, if you think about it.\pLike, is it like an orange peel?\nOr like a ringing bell?
 
-@@ 03F3DF5
+@@ 039131A
 Yeah, yeah, yeah!\nLook at all the bug Pokémon!
 
-@@ 03F3E24
+@@ 0391349
 I got beat while I was still busy\ncelebrating!
 
-@@ 03F3E53
+@@ 0391378
 I’m going to bring my little brother\nhere next time.
 
-@@ 03F3E88
+@@ 03913AD
 Look, look! There are funny\npatterns on the ground.
 
-@@ 03F3EBC
+@@ 03913E1
 Super awesome!
 
-@@ 03F3ECB
+@@ 03913F0
 The funny patterns on the ground…\pThey look like the patterns on my\ngrandpa’s clothes.
 
-@@ 03F3F22
+@@ 0391447
 I bet you think I’m just some guy,\ndon’t you, eh?
 
-@@ 03F3F54
+@@ 0391479
 I bet you think I’m weak,\ndon’t you, eh?
 
-@@ 03F3F7D
+@@ 03914A2
 Ayup, you townies come around all\nso dandy with a hat that flashy…\pHow about giving me that?
 
-@@ 03F3FDA
+@@ 03914FF
 Take a deep breath.\nIsn’t the air delicious?
 
-@@ 03F4007
+@@ 039152C
 If you’d like, I can teach you how\nto breathe properly.
 
-@@ 03F403F
+@@ 0391564
 First, exhale.\nBlow everything out.\pWhen you can’t exhale anymore,\ninhale the clean air!\pIsn’t it refreshing?
 
-@@ 03F40AD
+@@ 03915D2
 I love bug Pokémon.\nThat’s why I’m here all the time.\pAm I the only girl like that?
 
-@@ 03F4101
+@@ 0391626
 I lost, but I’m still laughing.\nAm I the only girl like that?
 
-@@ 03F413F
+@@ 0391664
 I’m going to keep on collecting\nbug Pokémon.\pAm I the only girl like that?
 
-@@ 03F418A
+@@ 03916AF
 This is a good spot.\nI’ll pitch my tent here.
 
-@@ 03F41B8
+@@ 03916DD
 Wimped out…
 
-@@ 03F41C4
+@@ 03916E9
 I’m going to observe the night sky\nhere.
 
-@@ 03F41ED
+@@ 0391712
 Oh, yuck!\nI think a bug stung me!
 
-@@ 03F420F
+@@ 0391734
 It wasn’t a bug.\nI cut my shin on some grass.
 
-@@ 03F423D
+@@ 0391762
 A little cut like that…\nA little spit’s enough to cure it!
 
-@@ 03F4278
+@@ 039179D
 Have you noticed something odd\nabout these parts?
 
-@@ 03F42AA
+@@ 03917CF
 Have you taken a good look around\nyour feet?
 
-@@ 03F42D7
+@@ 03917FC
 There are places here in pattern\nbush where grass won’t grow.\pWhat could be the cause of such\na phenomenon?
 
-@@ 03F47E3
+@@ 0391D0B
 Trainers from all over the world\ngather here to battle.\pLet me see…\pRight now, there are trainers only\nup to floor {FD 02}.
 
-@@ 03F485A
+@@ 0391D82
 Trainers are awaiting your\nchallenge up to the eighth floor.
 
-@@ 03F48C9
+@@ 0391DF1
 Okay, I’ll get the clock started,\nso give it everything you have.\pOn your marks…\pGet set…\pGo!
 
-@@ 03F4A64
+@@ 0391F8C
 Hello…\pI am the owner of this tower…\pHow the sky soars above this\nrooftop…\pThe caress of the winds up here…\pIt’s all so perfect…\pThe way you battled…\nIt, too, was perfection…
 
-@@ 03F4B13
+@@ 039203B
 This is for you…
 
-@@ 03F4B24
+@@ 039204C
 Oh!\nStupendous!\pIt’s marvelous how you’ve come up\nhere so quickly.\pThe fact is, you’ve done it in\nrecord time…\pI’ll have your record posted at\nthe reception counter.
 
-@@ 03F4BCA
+@@ 03920F2
 You seem to have taken your sweet\ntime getting here…
 
-@@ 03F4BFF
+@@ 0392127
 What I would like to see is a\nbetter time out of you…\pI’m counting on you.\pUntil then, farewell…
 
-@@ 03F4C7D
+@@ 03921A5
 This is a two-on-two battle.\pYou may not battle unless you have\nat least two Pokémon.
 
-@@ 03F4CD3
+@@ 03921FB
 Here at Trainer Tower, there is an\nevent called time attack.\pYou will be timed on how quickly\nyou can get from the reception\lcounter to the owner on the roof.\pThe best times will be recorded on\nthe time board.\pTry competing with friends to see\nwho can beat it the fastest.\pYou will not earn any EXP. points\nor money by beating trainers here.
 
-@@ 03F4E29
+@@ 0392351
 Thank you for competing!
 
-@@ 03F4E42
+@@ 039236A
 I’m here to see how good I am.\pI wonder what kinds of trainers\nare waiting for me?\pIt’s nerve-racking!
 
-@@ 03F4EA9
+@@ 03923D1
 Gasp, gasp…\nGasp…\pNever mind battling! These stairs…\nThey’re tougher than any battle…
 
-@@ 03F507D
+@@ 03925A5
 Aiyeeeeeh!\nMercy!
 
-@@ 03F508F
+@@ 03925B7
 I’m trying to get out of here, but\nI always end up at the same spot.\pMaybe the number of boulders is\na hint…
 
-@@ 03F516B
+@@ 0392693
 If you don’t go into the right\ntunnel, you won’t get ahead.
 
-@@ 03F51A7
+@@ 03926CF
 Earlier, a lady went into the caves\nahead.
 
-@@ 03F5286
+@@ 03927AE
 W-what do you intend to do with\nme?
 
-@@ 03F52AA
+@@ 03927D2
 Oh… I was afraid that you meant to\nharm me.
 
-@@ 03F52D6
+@@ 03927FE
 I am so glad that you happened\nhere.\pI grew rather bored of walking,\nand I am feeling fatigued.\pMay I ask you to take me home\nfrom here?
 
-@@ 03F54EE
+@@ 0392A16
 Hey, there! How’s it going?\nDid you hear? I’ve struck gold!\pYou remembered that I was\nprospecting, didn’t you?\pYou can’t begin to imagine just\nhow happy I am.\pSo, I’ll show you!\nThis is for you!
 
-@@ 03F55B1
+@@ 0392AD9
 That’s a nugget!\pI can’t give you any nuggets of\nwisdom, so that’ll have to do!
 
-@@ 03F5601
+@@ 0392B29
 Whoops, your bag is crammed full!\nI’ll give this to you later.
 
-@@ 03F5D07
+@@ 039322F
 My favorite part of bathing comes\nup right after this.\pI enjoy a bowl of chowder to\nwarm me from the inside, too!
 
-@@ 03F5D79
+@@ 03932A1
 The water is perfectly warm.\nIt feels exquisite…\p{FD 01} and the Pokémon were\nfully refreshed!
 
-@@ 03F5DD3
+@@ 03932FB
 Soaking in a hot spring pool is\ntherapeutic, people say.
 
-@@ 03F5E0C
+@@ 0393334
 Have a look at my face.\nSee how smooth my skin is?\pThe hot spring’s water keeps my\nskin younger than my age.
 
-@@ 03F5E79
+@@ 03933A1
 After an honest day of training,\nnothing beats a relaxing soak in\lthe hot spring pool.\pBruno, who’s a senior ahead of me,\nvisits the SPA on occasion.\pHe comes to rehab injuries, both\nhis own and his Pokémon’s.
 
-@@ 03F5F4B
+@@ 0393473
 Hot springs go hand-in-hand with\nvolcanoes.\pThe Ember Spa here, well,\nI made it years ago.\pI hewed the pool right out of a\ngigantic boulder by hand.\pI was using this at the time.\nI suppose I can part with it.
 
-@@ 03F601C
+@@ 0393544
 That shatters boulders as if they\nwere made of crackers.
 
-@@ 03F6560
+@@ 0393A88
 Oak: It’s unsafe!\nWild Pokémon live in tall grass!\pYou need your own Pokémon for\nyour protection.\pI know!\nHere, come with me!
 
-@@ 03F65DE
+@@ 0393B06
 I’m raising Pokémon, too.\pWhen they get strong, they can\nprotect me.
 
-@@ 03F6623
+@@ 0393B4B
 Technology is incredible!\pYou can now store and recall items\nand Pokémon as data via PC.
 
-@@ 03F667C
+@@ 0393BA4
 Oak Pokémon research lab
 
-@@ 03F66A0
+@@ 0393BC8
 {FD 06}’s house
 
-@@ 03F66AB
+@@ 0393BD3
 Pallet Town\nshades of your journey await!
 
-@@ 03F66D5
+@@ 0393BFD
 Oak: Ah, {FD 01}!\nYou’re back, are you?\pHow much have you filled in your\nPokédex?\pMay I see it?\pLet’s see…
 
-@@ 03F673B
+@@ 0393C63
 You’ve caught {FD 03}…\pHm, it looks as if you’re putting\nin an honest effort.\pWhen you manage to fill it some\nmore, come show me, please.
 
-@@ 03F67C0
+@@ 0393CE8
 You’ve caught… {FD 03}!?\nNow, this is impressive!\pThere’s something I wanted to ask\nof you, {FD 01}.\pCome.\nFollow me.
 
-@@ 03F682C
+@@ 0393D54
 Oak: Ah, {FD 01}!\nYou seem to be enjoying traveling.\pKnowing you, {FD 01}, I can easily\nimagine you going out to even more\lexotic locales.\pGood for you, good for you.\nHohoho.
 
-@@ 03F68D1
+@@ 0393DF9
 Hmm…\nIs that right…
 
-@@ 03F68E5
+@@ 0393E0D
 Oh!\nLook, look!
 
-@@ 03F68F5
+@@ 0393E1D
 Read it, read it!
 
-@@ 03F6907
+@@ 0393E2F
 Trainer tips\pPress start to open the menu!
 
-@@ 03F6932
+@@ 0393E5A
 Signs are useful, aren’t they?
 
-@@ 03F6951
+@@ 0393E79
 Look, look!\pI copied what it said on one of\nthose trainer tips signs!
 
-@@ 03F6997
+@@ 0393EBF
 Trainer tips!\pPress start to open the menu!
 
-@@ 03F6B51
+@@ 0394079
 You want to know about the two\nkinds of caterpillar Pokémon?
 
-@@ 03F6B8E
+@@ 03940B6
 Oh, okay then!
 
-@@ 03F6B9D
+@@ 03940C5
 Caterpie has no poison,\nbut Weedle does.\pWatch that your Pokémon aren’t\nstabbed by Weedle’s poison sting.
 
-@@ 03F6C07
+@@ 039412F
 Oh, grandpa!\nDon’t be so mean!\pI’m so sorry.\nHe hasn’t had his coffee yet.
 
-@@ 03F6C52
+@@ 039417A
 I go shopping in Pewter City\noccasionally.\pI have to take the winding trail in\nViridian Forest when I go.
 
-@@ 03F6CBC
+@@ 03941E4
 I absolutely forbid you from\ngoing through here!\pThis is private property!
 
-@@ 03F6D35
+@@ 039425D
 Viridian City \nthe eternally green paradise
 
-@@ 03F6D61
+@@ 0394289
 Trainer tips\pCatch Pokémon and expand your\ncollection.\pThe more you have, the easier it\nis to battle.
 
-@@ 03F6DC7
+@@ 03942EF
 Trainer tips\pThe battle moves of Pokémon are\nlimited by their power points, PP.\pTo replenish PP, rest your tired\nPokémon at a Pokémon Center.
 
-@@ 03F6E55
+@@ 039437D
 Viridian City Pokémon Gym
 
-@@ 03F718D
+@@ 03946B5
 Which Pokémon wants to learn\ndream eater?
 
-@@ 03F71B7
+@@ 03946DF
 …Zzz…\nI…Can’t eat…Anymore…
 
-@@ 03F71D2
+@@ 03946FA
 Clefairy came from the moon.\nThat’s what the rumor is.\pThey appeared after moon stones\nfell on Mt. Moon.
 

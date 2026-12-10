@@ -1,657 +1,639 @@
-@@ 04C46E5
-Rains embers on all foes.\nMay inflict a burn.
+@@ 044E056
+Register all 8 of Eevee’s\nevolutions as caught.
 
-@@ 04C4ADF
-Shiny Hunter
+@@ 044E086
+{FD 02} ate the Curry!\nEffect active for 24 hours!{FC 09}
 
-@@ 04C4BE4
-Bites with charged\nfangs. May paralyze\nor flinch.
+@@ 044E0B6
+Without a level cap. Train as high\nas you want.
 
-@@ 04C51C3
-Curry Master
+@@ 044E326
+A warm, gentle flame that\nrestores half its HP.
 
-@@ 04C51DF
-Envelops the foes in a toxic\ngas that poisons.
+@@ 044E7A6
+Stokes its inner flame.\nUps attack and Sp. Atk.
 
-@@ 04C5422
-Hypnotic suggestion\nputs the foe to\nsleep.
+@@ 044EC26
+Busy, eh? Stop and chat another\ntime, stranger.
 
-@@ 04C5744
-A fizzy soda drink\nthat restores HP\nby 50 points.
+@@ 044EC56
+Carbos made them fast,\nbut you’re still faster!
 
-@@ 04C609B
-Wait.\nThis Mega Stone belongs with you.\pMy partner resonated with it\nduring our battle.
+@@ 044EC86
+Oh… Just looking, then?\nThat’s intriguing, too.
 
-@@ 04C60F3
-Did you explore the caves?\pYou’ve seen {FD 02} of the {FD 03}?\nTell me when you’ve seen them all!
+@@ 044ECB6
+Okay. I’ll keep looking for wild\nPokémon, then.
 
-@@ 04C614B
-Still riding out here in the wide-\nopen spaces.\pWant to race your Pokémon\nagainst mine?
+@@ 044ECE6
+Just leave me alone for now.\nI’ll train harder.
 
-@@ 04C61A3
-My senses are sharp and clear.\pI won’t lose myself this time.\nShall we battle properly?
+@@ 044ED16
+That’s fine. We’re both on\nvacation, after all.
 
-@@ 04C61FB
-Heheh! You know I’m no ordinary\nSilph worker by now, right?\pWant to battle the real me?
+@@ 044ED46
+Relax, I’m not after your cash!\nWhatever, then.
 
-@@ 04C6253
-I finished that triathlon!\nNow I’m training for the next.\pWant to battle as part of it?
+@@ 044ED76
+My pride can wait.\nIt’s had plenty of practice.
 
-@@ 04C62AB
-I bent twigs all along the way,\njust like I told you!\pI won’t get lost. Care to battle?
+@@ 044EDA6
+Aww… Then at least let me look\nat your Pokédex!
 
-@@ 04C6303
-Careful! The cables are still live!\pBut I’ve got a break. Want to\nbattle while I’m off?
+@@ 044EDD6
+No girls came to see that.\nGood thing, I guess…
 
-@@ 04C635B
-Kindle spirit
+@@ 044EE06
+Keep walking!\nAnd keep training those beauties!
 
-@@ 04C6598
-Fancy Apples
+@@ 044EE36
+Silph’s maze still confuses me.\nWhat about you?
 
-@@ 04C68A1
-Raises Farfetch’d\nor Sirfetch’d’s\ncritical-hit ratio.
+@@ 044EE66
+No? Then I’ll ramble off and\nfind another game!
 
-@@ 04C6DE5
-Makes the foe float\nand easy to hit.
+@@ 044EE96
+The Tentacool still sting.\nWatch out out there.
 
-@@ 04C71BE
-Find a hidden item\nvia Itemfinder.
+@@ 044EEC6
+Sorry about last time!\nKekeke… Oops. Old habit.
 
-@@ 04C71EB
-Foresees an attack\nthat hits the foe\ntwo turns later.
+@@ 044EEF6
+Okay… Can I at least look at your\nBadges again?
 
-@@ 04C7910
-Blows cold breath.\nAlways a critical\nhit.
+@@ 044EF26
+Whisper…\nWhisper…\pYes, it’s the same kid again.
 
-@@ 04C7DA7
-Bramble crush
+@@ 044EF56
+No? Then our big celebration\nwill have to wait!
 
-@@ 04C7E6D
-Borrows the moon’s\npower. May lower\nSp. Atk.
+@@ 044EF86
+Might is right!\nAnd you’ve still got the might.
 
-@@ 04C807D
-Coconut Curry
+@@ 044EFB6
+Okay. I’ll just sit here and\nwatch the flowers.
 
-@@ 04C83D2
-Warm toast curry.\nSets Ability to Shield\nDust for a day.
+@@ 044EFE6
+Then go search for the winged\nmirages yourself!
 
-@@ 04C8743
-A kiss that heals\nthe user by most of\nthe damage.
+@@ 044F016
+This road’s ours, man.\nYou can ride it, though.
 
-@@ 04C8980
-A geyser erupts under the\nfoe. May lower accuracy.
+@@ 044F050
+It wakes up and acts the next\ntime it tries to move.
 
-@@ 04C8C51
-Sharply raises\noffensive stats\nduring one battle.
+@@ 044F085
+Speed is halved and it has a\n25% chance to not move.
 
-@@ 04C9ABF
-Soft, sliced bread.\nGreat for making\nToast Curry at camp.
+@@ 044F0BA
+Lv
 
-@@ 04C9C97
-A low-flying charge.\nHurts the user.
+@@ 044F0C3
+, goes first. 
 
-@@ 04C9F60
-Kanto Diploma
+@@ 044F0D2
+No weather, terrain or room\nis active.
 
-@@ 04CA206
-Causes fainting. Unlikely to\nhit if user isn’t ice-type.
+@@ 044F0F9
+Infatuated
 
-@@ 04CA23F
-A Galarian crystal\nthat makes certain\nPokémon evolve.
+@@ 044F10E
+Harsh sun
 
-@@ 04CA6F2
-Smoked-Poke Tail
+@@ 044F118
+Recharging
 
-@@ 04CA7D3
-Slashes the foe by\ncrossing its claws\nlike scissors.
+@@ 044F12E
+Raises {FD 02} by 10%\nand lowers {FD 03} by 10%.
 
-@@ 04CA9AB
-An Alolan ornament\nthat makes certain\nPokémon evolve.
+@@ 044F155
+Paralyzed
 
-@@ 04CAAEF
-Hold on.\nI want you to have this Mega Stone.\pMy partner drew strength from it\nin our battle. Put it to use.
+@@ 044F15F
+Calm field
 
-@@ 04CAB5B
-Hmm… Your Pokémon likes you,\nbut it isn’t quite there yet.\pWalk together, battle together.\nIt’ll get there!
+@@ 044F17C
+You 1
 
-@@ 04CB4E3
-Summons a hailstorm that\nstrikes every turn.
+@@ 044F182
+You 2
 
-@@ 04CB75E
-Slashes with blades\nof air. May make the\nfoe flinch.
+@@ 044F188
+Moves {FD 02}: Trick Room makes the\nslowest go first.
 
-@@ 04CB893
-PokéTuner
+@@ 044F1B9
+Must rest and can’t act\nnext turn.
 
-@@ 04CB9E1
-Level 100 Club
+@@ 044F1DC
+Hurts every non-Ice Pokémon\nby 1/16 of its HP every turn.
 
-@@ 04CBA1F
-Flashes a light that\ndrastically raises Sp. Atk.
+@@ 044F216
+Raised 10% by its nature.
 
-@@ 04CBAF7
-Cinnabar Relic
+@@ 044F230
+Speed doubled after losing\nits held item.
 
-@@ 04CC3F8
-Tall Grass Pro
+@@ 044F266
+Foes can’t lower the stats of\nthis side.
 
-@@ 04CC461
-Blooms with calm petals.\nUps Sp. Atk and Sp. Def.
+@@ 044F29A
+Burned
 
-@@ 04CC51D
-A 2-turn move with a\nhigh critical-hit ratio.
+@@ 044F2A6
+Grounded Pokémon lose HP on\nswitch-in: 1/8, 1/6, 1/4.
 
-@@ 04CC8D0
-Spins to hit. Slower\nusers hit harder.
+@@ 044F2F3
+ turn
 
-@@ 04CCCFE
-Copies the foe’s\nstat changes onto\nthe user.
+@@ 044F32A
+Nothing is affecting this\nPokémon right now.
 
-@@ 04CCDA1
-Mega bracelet
+@@ 044F357
+, goes last. 
 
-@@ 04CCFF2
-Catch 50 different\nspecies of Pokémon.
+@@ 044F365
+If it faints from an attack,\nthe attacker faints too.
 
-@@ 04CD48B
-Howls to raise the spirit\nand raises allies’ attack.
+@@ 044F3B6
+Its next Electric move has\ndouble power.
 
-@@ 04CD4E0
-Fires hard seeds at the\nfoe. Hits twice in a row.
+@@ 044F3DF
+Acc 
 
-@@ 04CD5B5
-Hits the foes with an icy\nstorm that may freeze.
+@@ 044F3F3
+Faints when the count ends.\nSwitching out cancels it.
 
-@@ 04CD906
-Plants a seed that\ndrains the foe’s HP\nevery turn.
+@@ 044F429
+{FD 02}: moves of its own type\ndeal x1.5 damage (STAB).
 
-@@ 04CDD30
-A live radar that\ntracks hidden items\nas you explore.
+@@ 044F45C
+Resisted by 
 
-@@ 04CDEE1
-Electric bursts always go\nfirst and raise evasion.
+@@ 044F469
+No damage.
 
-@@ 04CDF8F
-A very sweet drink\nthat restores HP\nby 70 points.
+@@ 044F47E
+Can’t restore HP.
 
-@@ 04CE103
-An old lantern. Caves are always\nlit now, so it is no longer needed.
+@@ 044F497
+Resisted
 
-@@ 04CE2FC
-Throws a rock to\nground airborne\nfoes.
+@@ 044F4B6
+Immune
 
-@@ 04CE332
-Kanto Explorer
+@@ 044F4BD
+Physical damage taken is\nhalved (x0.67 in doubles).
 
-@@ 04CE36F
-May cause flinching or\nleave the foe frozen.
+@@ 044F4F1
+Grounded Pokémon lose one\nSpeed stage on switch-in.
 
-@@ 04CE3CB
-Slashes with a leaf.\nHigh critical-hit\nratio.
+@@ 044F865
+A blinding steel\nbeam. May lower the\nfoe’s Sp. Def.
 
-@@ 04CE49E
-Shoots bubbles that absorb\nall the damage inflicted.
+@@ 044F8CD
+Sharply raises\noffense & defense\nduring one battle.
 
-@@ 04CE673
-Golden Curries
+@@ 044FC41
+Swaps out and passes\nstat changes to the\nnext ally.
 
-@@ 04CE9E6
-Smoked-Tail Curry
+@@ 044FE15
+Hits with the foe’s\nown item. Fails if\nit has none.
 
-@@ 04CEAFD
-Battle 10\nPokémon Trainers.
+@@ 044FF4D
+Whips up leaves.\nSharply lowers the\nuser’s Sp. Atk.
 
-@@ 04CEE45
-Hail & snow renew free hit.
+@@ 0450155
+Scatters spikes that\nhurt foes when they\nswitch in.
 
-@@ 04CF18D
-Ice types get Defense x1.5.
+@@ 04502C1
+Muddy water that\nhits all foes. May\nlower accuracy.
 
-@@ 04CF1A9
-Thick fog covers the field.
+@@ 0450495
+An aromatic tea\nprepared by an old\nlady in Celadon.
 
-@@ 04CF465
-Now tell me. Are you a boy?
+@@ 04504FD
+People often bring us rare\nPokémon for examination.
 
-@@ 04CF481
-MUS-RG-ENCOUNTER-GYM-LEADER
+@@ 0450531
+Bring drinks to the chef\nof the Celadon restaurant.
 
-@@ 04CF49D
-A team restricted to Steel.
+@@ 0450565
+{FD 02} ate the Curry!\nClear Body active for 24 hours!{FC 09}
 
-@@ 04CF4B9
-A team restricted to Water.
+@@ 045069D
+Minimizes the user’s size\nto sharply raise evasion.
 
-@@ 04CF4D5
-Randomized starter species.
+@@ 0450B49
+Creates a huge wave, then\ncrashes it on all others.
 
-@@ 04CF4F1
-A party limit of 4 Pokémon.
+@@ 0450DED
+Traps the foe in a vortex\nof fire for 4 or 5 turns.
 
-@@ 04CF50D
-Prices multiplied by fifty.
+@@ 0450FF5
+Spitefully cuts the PP of\nthe foe’s last move by 4.
 
-@@ 04CF529
-A team restricted to Grass.
+@@ 045139D
+Blasts the foe with an icy\nbeam that may freeze it.
 
-@@ 04CF545
-A party limit of 2 Pokémon.
+@@ 045160D
+Wait until the battle ends\nbefore evolving Pokémon.
 
-@@ 04CF561
-Generate normal random IVs.
+@@ 0451641
+Reduce message pauses and speed\nup HP and EXP bars.
 
-@@ 04CF57D
-A party limit of 3 Pokémon.
+@@ 0451675
+Offer a switch after defeating\nan opposing Pokémon.
 
-@@ 04CF599
-Keep the normal base stats.
+@@ 04516A9
+My boss won’t be pleased if I\nkeep losing to a kid.
 
-@@ 04CF5B5
-Optional Pokémon nicknames.
+@@ 04516DD
+Still nothing good.\nNot one good Pokémon to be had!
 
-@@ 04CF5D1
-Real-time clock speed (1x).
+@@ 0451711
+The party’s long over, but the\nfishing never stops!
 
-@@ 04CF5ED
-Randomized trainer parties.
+@@ 0451745
+Games and Pokémon are like\npeanuts. Just one more…!
 
-@@ 04CF609
-A team restricted to Fairy.
+@@ 0451779
+Oh, your Bag is full…\nPlease make room for this TM!
 
-@@ 04CF625
-A team restricted to Ghost.
+@@ 04517AD
+Okay. I’ll keep practicing\nwith the local trainers.
 
-@@ 04CF641
-Randomized evolution lines.
+@@ 04517E1
+You still remind me of the guy\nwho dumped me… Hmph!
 
-@@ 04CF65D
-A party limit of 5 Pokémon.
+@@ 0451815
+My calculations were sound.\nYou’re just an outlier!
 
-@@ 04CF679
-Trainers battle one on one.
+@@ 0451849
+Okay! My Clefairy is happy\nyou won’t be mean to it!
 
-@@ 04CF695
-A party limit of 1 Pokémon.
+@@ 045187D
+Huh? But I finally got new\nPokémon! Come back soon!
 
-@@ 04CF6E9
-Running away, little mouse?
+@@ 04518B1
+My cute Pokémon are sad now.\nPlease come back soon.
 
-@@ 04CF705
-Okay… I’ll just float here.
+@@ 04518E5
+Those islands over yonder…\nSomeday I’ll swim there.
 
-@@ 04CF721
-Pant… Pant… What a workout!
+@@ 0451919
+I’ll keep getting up early.\nOne day, it’ll pay off!
 
-@@ 04CF73D
-Oh, no! My precious pearls!
+@@ 045194D
+Oh, I understand.\nDo visit again whenever you wish.
 
-@@ 04CF759
-No way! That can’t be true!
+@@ 0451981
+My friend’s Pokémon are cute,\nbut yours are strong!
 
-@@ 04CF775
-Oh, no! I’m out of Pokémon!
+@@ 04519B5
+Maybe I’ll try riding a Pokémon.\nSwimming’s tiring!
 
-@@ 04CF791
-Okay. My birds need a rest.
+@@ 04519E9
+Did you see the cavern under the\nisland? It’s huge!
 
-@@ 04CF7AD
-Whoa! That cleared my head!
+@@ 0451A1D
+Then don’t sneak around in the\ndark like that! Eek!
 
-@@ 04CF7E5
-You beat me twice in a row!
+@@ 0451A61
+ending
 
-@@ 04CF801
-Guess we weren’t ready yet!
+@@ 0451A68
+Can’t escape
 
-@@ 04CF81D
-My loyal servant will wait.
+@@ 0451A75
+Heals 1/16 of its max HP\nevery turn.
 
-@@ 04CF839
-Then quit scaring the fish!
+@@ 0451A9A
+Frozen
 
-@@ 04CF855
-Oh, no! My lights went out!
+@@ 0451AA1
+Defense and Sp. Def are\nswapped for everyone.
 
-@@ 04CF871
-Whoa… I think I overdid it…
+@@ 0451ACF
+Asleep
 
-@@ 04CF88D
-Ugh… I’m totally exhausted…
+@@ 0451ADB
+Restores half of the max HP\nof the Pokémon in this spot.
 
-@@ 04CF8A9
-What’s that?! Unbelievable!
+@@ 0451B14
+Neutral nature: no stat is\nraised or lowered.
 
-@@ 04CF8C5
-Whew! What a great workout!
+@@ 0451B42
+Drowsy
 
-@@ 04CF8E1
-I knew I’d lose\nagain, too!
+@@ 0451B49
+Its ability is suppressed and\nhas no effect.
 
-@@ 04CF8FD
-Humph. I’m still not angry!
+@@ 0451B7D
+No one can switch out or flee\nnext turn.
 
-@@ 04CF919
-Aw, that one got away, too!
+@@ 0451BA6
+No effects
 
-@@ 04CF935
-No way! My bird combo lost!
+@@ 0451BC1
+Can only use moves that\ndeal damage.
 
-@@ 04CF951
-Okay. I’ll keep stretching.
+@@ 0451BEB
+Water moves x1.5, Fire x0.5.\nThunder and Hurricane can’t miss.
 
-@@ 04CF96D
-Your team ran out\nof steam.
+@@ 0451C32
+Loses 1/8 HP every turn and\ncan’t switch out.
 
-@@ 04CF989
-That is the gap\nbetween us!
+@@ 0451C69
+Bound
 
-@@ 04CFA72
-Boosts Latios or\nLatias’ psychic- &\ndragon-type moves.
+@@ 0451C6F
+No screens, winds or hazards\non this side.
 
-@@ 04CFC16
-Rakes with burning claws.\nHigh critical-hit ratio.
+@@ 0451C9A
+Foes can’t use moves that it\nalso knows.
 
-@@ 04CFD9D
-Slams with a rugged\nbody. Hurts the\nuser.
+@@ 0451CD2
+Identified
 
-@@ 04D0A4F
-A ball that works\nbetter on Pokémon\nthat are alseep.
+@@ 0451CDD
+Badly poisoned
 
-@@ 04D0C7C
-Scatters spores that\nput the foe to\nsleep.
+@@ 0451CEC
+Nobody on the field can fall\nasleep.
 
-@@ 04D0DFA
-A piercing screech\nharshly lowers the\nfoe’s Defense.
+@@ 0451D11
+ turns
 
-@@ 04D139F
-A storm of petals and\npollen. May cause sleep.
+@@ 0451D18
+No effect
 
-@@ 04D14A6
-Wraps and squeezes the foe\n4 or 5 times with vines, etc.
+@@ 0451D22
+Water moves fail. Fire moves\ndeal x1.5 damage.
 
-@@ 04D16A1
-Reel in a treasure\nwhile fishing.
+@@ 0451D51
+A decoy takes the hits for it\nuntil the decoy breaks.
 
-@@ 04D1D26
-Golden Curry
+@@ 0451DA0
+Grounded
 
-@@ 04D1E8B
-Intensifies gravity\nand grounds airborne\nfoes.
+@@ 0451DA9
+Can’t move. 20% chance to thaw\neach turn; Fire moves thaw it.
 
-@@ 04D222F
-I’m hungry and mean today!\pAnd you’re the only punching bag\nthat hits back. Up for a fight?
+@@ 0451DE7
+waking
 
-@@ 04D228B
-Still exploring this cave?\nMe too!\pIf I beat you, the girls will\nnotice me. Want to battle?
+@@ 0451DEE
+Can’t move for the turns shown;\nthen it wakes up and acts.
 
-@@ 04D22E7
-I came to the sea to forget the\nbad things… like losing to you.\pWill you give me a rematch?
+@@ 0451E29
+Neutral damage on 
 
-@@ 04D2343
-Strong or rare… Have you made up\nyour mind since we last met?\pShall we settle it in battle?
+@@ 0451E56
+Nothing here
 
-@@ 04D239F
-You insolent pup!\nYou barged in again!\pVery well. Shall I teach you\nsome manners this time?
+@@ 0451E63
+Loses 1/8 HP every turn\n(1/4 if Water or Steel).
 
-@@ 04D23FB
-Crunches the foe.\nMay lower its\nDefense.
+@@ 0451E94
+Loses 1/8 of its max HP\nat the end of every turn.
 
-@@ 04D24DD
-Restores half the\nuser’s HP. Loses\nFlying that turn.
+@@ 0451EC6
+Everyone is grounded and moves\nare more accurate.
 
-@@ 04D253B
-Sharply raises the\nspeed stat\nduring one battle.
+@@ 0451EF8
+Psychic moves x1.3. Grounded\nPokémon are safe from priority.
 
-@@ 04D299D
-A sneaky punch that\nstrikes first if the\nfoe attacks.
+@@ 0451F35
+Can’t switch out; Defense and\nSp. Def drop every turn.
 
-@@ 04D2A81
-Hardens the body to\nsharply raise\nDefense.
+@@ 0451F6C
+Moves always hit it, but\nGround moves can’t.
 
-@@ 04D2F0B
-Sharply raises the\nattack stat\nduring one battle.
+@@ 0451F99
+Foe Team
 
-@@ 04D2F3D
-Take part in\n100 battles.
+@@ 0451FA2
+Speed of this side is\ndoubled.
 
-@@ 04D34CC
-Toast Curries
+@@ 0451FD2
+Attack and Speed are halved.
 
-@@ 04D34DA
-Inflicts severe\ndamage, but makes\nthe user faint.
+@@ 0451FEF
+Foe 2
 
-@@ 04D3B73
-Cloaks in flame to\ncharge. May burn.\nHurts the user.
+@@ 0451FF5
+Foe 1
 
-@@ 04D3FCD
-Buy items at\nshops 25 times.
+@@ 0452001
+Knocked down: Ground moves\ncan hit it.
 
-@@ 04D49EA
-Brittle Bones
+@@ 045202D
+Physical
 
-@@ 04D5091
-Six-Ball Belt
+@@ 0452048
+Rollout and Ice Ball deal\ndouble damage.
 
-@@ 04D514E
-Mud weakens electric-\ntype moves for 5 turns.
+@@ 0452071
+Defense and Sp. Def are raised.\nPowers up Spit Up and Swallow.
 
-@@ 04D5219
-A ball that works\nbetter on Pokémon\nin the water.
+@@ 04520B0
+Locked into its move; gets\nconfused when it ends.
 
-@@ 04D62B2
-Sweeps the foe’s\nlegs to lower its\nSpeed.
+@@ 04520F1
+Every hit it lands is a\ncritical hit.
 
-@@ 04D6570
-Endures any hit with\nat least 1 HP for\nthe turn.
+@@ 0452121
+Your Team
 
-@@ 04D662C
-Stomps the ground to\nhit all and lower\nSpeed.
+@@ 0452132
+Speed of this side is\nquartered.
 
-@@ 04D6A75
-Spores cling to the foes,\nharshly lowering speed.
+@@ 0452153
+Hurts on switch-in; more if\nweak to Rock (up to 1/2 HP).
 
-@@ 04D6D94
-Still keeping watch for suspicious\nmen in this cave.\pYou’re not one of them, right?\nProve it in a battle, okay?
+@@ 045218C
+Neutral damage
 
-@@ 04D70F9
-Coconut Milk
+@@ 045219B
+Fire moves x1.5, Water x0.5.\nNo one can be frozen.
 
-@@ 04D7356
-Sharply raises the\ndefense stat\nduring one battle.
+@@ 04521CE
+Strong winds
 
-@@ 04D7B96
-Fires a pulse of\naura that never\nmisses.
+@@ 04521DB
+Loses 1/16 HP every turn and\nits special damage is halved.
 
-@@ 04D801C
-Kanto Traveler
+@@ 0452216
+Special damage taken is\nhalved (x0.67 in doubles).
 
-@@ 04D839E
-Locked
+@@ 0452249
+Can’t use {FD 02}.
 
-@@ 04D847E
-Restores the HP of\na Pokémon by\n60 points.
+@@ 0452257
+Heals 1/16 HP every turn but\ncan’t switch out.
 
-@@ 04D85CA
-Fires a shock wave\nfrom the mouth at\nthe foe.
+@@ 045228D
+Electric moves x1.3. Grounded\nPokémon can’t fall asleep.
 
-@@ 04D86EB
-Changes the user’s type into\nthe first known move’s type.
+@@ 04522C6
+Floating: Ground moves\ncan’t hit it.
 
-@@ 04D91C4
-Zaps the foe with a\nweak jolt that\nparalyzes it.
+@@ 0452315
+Minimized
 
-@@ 04D98B8
-Scatters poison\nspikes at the foe’s\nfeet.
+@@ 0452338
+, no stage changes
 
-@@ 04D9C02
-Phoenix talon
+@@ 045234B
+Physical and special damage\ntaken are reduced.
 
-@@ 04D9C10
-A horrible aura that\nmay make the foe\nflinch.
+@@ 045237A
+Hurts non Rock/Ground/Steel by\n1/16. Rock types: Sp. Def x1.5.
 
-@@ 04D9E87
-Light every\ncampfire in Kanto.
+@@ 04523B9
+Speed drops by one stage\nevery turn.
 
-@@ 04D9FDB
-Walk 20,000 steps.
+@@ 04523DE
+Lowered 10% by its nature.
 
-@@ 04DA4D1
-A wave of sludge\nthat may poison all\nnear.
+@@ 04524D1
+Clever names are nice, but simple\nnames are easier to remember.
 
-@@ 04DA6DA
-Fires rings of water that\nalways lower speed.
+@@ 0452511
+Use each area’s natural wild\nPokémon levels instead of scaling.
 
-@@ 04DAA45
-Breathes a special\nfire that lowers the\nfoe’s Sp. Atk.
+@@ 0452551
+Catch one species in a row to raise\nshiny odds and perfect IVs.
 
-@@ 04DB059
-Crunches with sharp fangs.\nMay lower defense.
+@@ 0452591
+I told my boyfriend about you.\nNow he wants to battle you, too!
 
-@@ 04DB6FD
-Burns up certain items,\nmaking them unusable.
+@@ 04525D1
+My bird Pokémon flew all the\nway over the sea!\pReady to battle?
 
-@@ 04DB887
-You did it!\nThe harbor is safe again!\pI found this odd stone where it\nused to swim. It’s yours!
+@@ 0452611
+Yeah!\nI got a big bite this time!\pWant to see what I reeled in?
 
-@@ 04DB8E7
-The president still hasn’t\ncalled me back from Tiksi!\pI’ll take it out on you.\nUp for a battle?
+@@ 0452651
+It really does evolve with a Moon\nStone! The journal was right!
 
-@@ 04DB947
-You again! You’ve got nerve\nwandering around this building.\pEnough silly games.\nWant to battle?
+@@ 0452691
+I’m still an artist, not a fighter.\nBut that was good material!
 
-@@ 04DBBEC
-Wraps in a veil of mist.\nUps defense and Sp. Def.
+@@ 04526D1
+Mushrooms grow back, you know.\nI’ll keep searching around here.
 
-@@ 04DC1B3
-Creates a huge\nwave, then crashes\nit down on the foe.
+@@ 0452711
+I rested on the sandbar, so\nI’m full of energy!\pWant to battle?
 
-@@ 04DC544
-Smoked-Poke Tails
+@@ 0452751
+The switches open and close the\ndoors. I keep forgetting which.
 
-@@ 04DC596
-Slams the foe with\nthe full power of\nthe user’s body.
+@@ 0453221
+Did you find out what’s beyond\nthe horizon?\pCare to tell me after a battle?
 
-@@ 04DCB3D
-Binds the foe. Hits\nheavier foes harder.
+@@ 045326D
+Still a rebel!\nAnd you’re still in my way!\pWill you fight for your beliefs?
 
-@@ 04DD554
-Whips up a wind that boosts\nallies’ speed for 4 turns.
+@@ 04532B9
+You want to know if the fish are\nbiting today?\pCare to battle and find out?
 
-@@ 04DD5B2
-Cloaks in flame to\nstrike and raise\nSpeed.
+@@ 0453305
+My birds rested up.\nThey can fly me back now!\pBefore we go, want to battle?
 
-@@ 04DD681
-Battle 250\nwild Pokémon.
+@@ 0453351
+Watch out for live wires!\pOh, it’s the spark plug kid.\nWant to spark again?
 
-@@ 04DDB65
-The foe can use only attack\nmoves for 3 turns.
+@@ 045339D
+I’ve refined my strategy since\nyou beat me!\pAre you informed enough to win?
 
-@@ 04DDE54
-Cinder storm
+@@ 04533E9
+I didn’t curse you last time…\pSo I’ll battle you properly.\nWill you accept?
 
-@@ 04DE959
-Catch 10 different\nspecies of Pokémon.
+@@ 0453435
+Only the chosen can pass here.\nYou passed once.\pCan you pass a second time?
 
-@@ 04DEB1B
-Pokédex Scout
+@@ 0453481
+Brr! The wind from that cave\nis colder than ever!\pWill a battle warm me up?
 
-@@ 04DEB37
-An electric punch\nthat may paralyze\nthe foe.
+@@ 04534CD
+My Cloyster has kept my pearls\nsafe!\pWill you be careful with it this\ntime?
 
-@@ 04DEE9F
-Beat the Elite Four\nand the Champion.
+@@ 0454CC3
+I’ve still never won…\pBut today might be different!\nWill you battle me?
 
-@@ 04DEFC3
-Unlocked!
+@@ 0454D0B
+You still have Pokémon with you!\pThis time, you’re mine!\nAre you ready?
 
-@@ 04DF18F
-But Nothing...
+@@ 0454D53
+Kurukkoo!\nMy birdcall got even better!\pDid you like it? Care to battle?
 
-@@ 04DF19E
-Slams the foe with\nthe whole body. May\nparalyze.
+@@ 0454D9B
+I made new sandwiches for my\npicnic today!\pWant to battle before lunch?
 
-@@ 04DF281
-Sharply raises\naccuracy during\none battle.
+@@ 0454DE3
+I’m all stretched out and\nready to swim.\pBut first, how about a battle?
 
-@@ 04DF7D9
-A punch that raises\nAttack when it\nhits.
+@@ 0454E2B
+Don’t worry, nothing strange will\nhappen this time!\pWill you battle me?
 
-@@ 04DF802
-Fake crying sharply\nlowers the foe’s\nSp. Def.
+@@ 0454E73
+I checked every grassy area\nand found new Pokémon!\pWant to battle them?
 
-@@ 04DFA3B
-Wood
+@@ 0454EBB
+I still love swimming!\nDo you love it yet?\pWant to battle in the water?
 
-@@ 04DFF80
-Pollen burst
+@@ 0454F03
+My Voltorb’s all charged up!\pWant to see if it can shock you\nthis time?
 
-@@ 04E0191
-Oh? Evolving!
+@@ 0454F4B
+You still have that Pokédex?\nHow full is it now?\pShow me with a battle?
 
-@@ 04E0854
-Rich golden curry.\nSets Ability to Good\nas Gold for a day.
+@@ 0454F93
+Oh, it’s the little cutie!\nStill like a darling Pokémon!\pShall we play?
 
-@@ 04E08C8
-Traps the foe in a ring of\nfire for 4 or 5 turns.
+@@ 0456D43
+{FD 0F}’s {FD 16} is reacting to {FD 35}’s Mega bracelet!
 
-@@ 04E0A86
-A reckless charge.\nThe user must rest\nnext turn.
+@@ 0457B62
+FIGHT!
 
-@@ 04E0CBE
-A focused blast of\npower. May lower\nSp. Def.
+@@ 0457B69
+BAIT
 
-@@ 04E0EFD
-Reflects status\nmoves back at their\nuser.
+@@ 0457BB1
+BALL!
 
-@@ 04E10CA
-A chilling gust that\nlowers the foes’\nSpeed.
+@@ 0457BBC
+Her adventure is about to begin!
 
-@@ 04E13C0
-Hurls boulders 2 to\n5 times in a row.
+@@ 0457BE3
+Onyx
 
-@@ 04E15EE
-Indigo Champ
+@@ 0457BED
+Are you ready to set off?
 
-@@ 04E16F7
-A toxic jab that\nmay poison the foe.
+@@ 0457C07
+Confirm your trainer’s look.
 
-@@ 04E17BA
-A fierce all-out\nattack. Lowers the\nuser’s defenses.
+@@ 0457C24
+Style
 
-@@ 04E1964
-Hits harder when\nthe user holds no\nitem.
+@@ 0457C34
+Leaf, a girl from Pallet Town.
 
-@@ 04E21BD
-Binds the foe with string\nto harshly lower its speed.
+@@ 0457C53
+Look forward to a future update!
 
-@@ 04E280A
-Earn your first\nGym Badge.
+@@ 0457C74
+Choose your outfit style.
 
-@@ 04E2C0A
-Tricks the foe into\nswapping held items.
+@@ 0457C8E
+Lucas
 
-@@ 04E2E7A
-Sweet honey curry.\nSets Ability to Serene\nGrace for a day.
+@@ 0457C94
+Red, a boy from Pallet Town.
 
-@@ 04E3135
-Maelstrom
-
-@@ 04E32D6
-Extends a shadow to\nstrike first.
-
-@@ 04E346A
-Bites with flame-\ncloaked fangs. May\nburn or flinch.
-
-@@ 04E3727
-Defeat the\nPokémon Master.
-
-@@ 04E43DC
-Defrosts a frozen\nPokémon.
-
-@@ 04E4574
-Nurse Joy Fan
-
-@@ 04E45F6
-Bone Curries
+@@ 0457CB1
+Kris
 

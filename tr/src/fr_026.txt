@@ -1,552 +1,588 @@
-@@ 1139448
-Union trades & battles
+@@ 0FA6C38
+{FD 02} wants to learn the\nmove {FD 03}.\pHowever, {FD 02} already\nknows four moves.\pShould a move be deleted and\nreplaced with {FD 03}?
 
-@@ 1139540
-Link battles
+@@ 0FA6CAC
+{FD 02} and {FD 03}\nare not compatible.\p{FD 03} can’t be\nlearned.{FC 09}
 
-@@ 119B9B0
-{FD 03} contacted you for\n{FD 02}. Accept?
+@@ 0FA6CE4
+{FD 02} learned\n{FD 03}!{FC 09}
 
-@@ 119B9D4
-{FD 03} contacted you.\nWill you share {FD 02}?
+@@ 0FA6CF8
+{FD 02} learned\n{FD 03}!
 
-@@ 119B9FC
-{FD 03} contacted you.\nAdd to the members?
+@@ 0FA6D44
+Mail was transferred from\nthe mailbox.{FC 09}
 
-@@ 119BBC0
-{FD 02}! Awaiting link!\nPress start when everyone’s ready.
+@@ 0FA6D70
+This Pokémon is holding an\nitem. It cannot hold mail.{FC 09}
 
-@@ 119BBF8
-{FD 02}! Awaiting\ncommunication from another player.
+@@ 0FA6DA8
+The {FD 03} was taken and\nreplaced with the {FD 02}.{FC 09}
 
-@@ 119BC30
-An “OK” was sent\nto {FD 02}.
+@@ 0FA6DD8
+Mail was taken from the\nPokémon.{FC 09}
 
-@@ 119BC48
-{FD 02}!\nAre these members OK?
+@@ 0FA6DFC
+Received the {FD 03}\nfrom {FD 02}.{FC 09}
 
-@@ 119BC64
-Cancel {FD 02} mode\nwith these members?
+@@ 0FA6E18
+{FD 02} isn’t holding\nanything.{FC 09}
 
-@@ 119BC88
-The {FD 02} mode with\nthese members will be canceled.{FC 08 3C}
+@@ 0FA6E38
+{FD 02} is already holding\none {FD 03}.\pWould you like to switch the\ntwo items?
 
-@@ 119BD60
-Awaiting {FD 02}’s response…
+@@ 0FA6E80
+{FD 02} was given the\n{FD 03} to hold.{FC 09}
 
-@@ 119BD78
-{FD 02} has been asked to register\nyou as a member. Please wait.
+@@ 0FA6EA0
+Mail must be removed before\nholding an item.{FC 09}
 
-@@ 119BDB4
-{FD 02} sent back an “OK”!
+@@ 0FA6ED0
+If the mail is removed, the\nmessage will be lost. Okay?
 
-@@ 119BDCC
-{FD 02} ok’d your registration as\na member.
+@@ 0FA6F08
+Your pc’s mailbox is full.{FC 09}
 
-@@ 119BDF4
-{FD 02}!\nAwaiting other members!
+@@ 0FA6F28
+The mail was sent to your PC.{FC 09}
 
-@@ 119BE10
-Quit being a member?
+@@ 0FA6F48
+Send the removed mail to\nyour PC?
 
-@@ 119BE90
-{FD 02} replied, “no…”\p
+@@ 0FA6F94
+This can’t be used until a new\nbadge is obtained.{FC 09}
 
-@@ 119BECC
-The other trainer(s) is/are not\nready yet.\p
+@@ 0FA6FC8
+An egg can’t battle!{FC 09}
 
-@@ 119BEF8
-You can’t transmit with a trainer\nwho is too far away.\p
+@@ 0FA6FE0
+You can’t switch {FD 02}’s\nPokémon with one of yours!{FC 09}
 
-@@ 119C0D4
-Please choose the trainer who is\nsharing wonder news.
+@@ 0FA7014
+{FD 02} has no energy\nleft to battle!{FC 09}
 
-@@ 119C10C
-Please choose the trainer who is\nsharing wonder cards.
+@@ 0FA7038
+{FD 02} has already been\nselected.{FC 09}
 
-@@ 119C144
-Dodrio berry-picking!\nPlease choose the leader.
+@@ 0FA7058
+{FD 02} is already\nin battle!{FC 09}
 
-@@ 119C174
-Berry crush!\nPlease choose the leader.
+@@ 0FA7074
+{FD 02} can’t be switched\nout!{FC 09}
 
-@@ 119C19C
-Jump with mini Pokémon!\nPlease choose the leader.
+@@ 0FA7090
+This can’t be used on\nthat Pokémon.{FC 09}
 
-@@ 119C1D0
-Please choose the trainer to\ntrade with.
+@@ 0FA70D0
+It won’t have any effect.{FC 09}
 
-@@ 119C1FC
-Please choose the leader\nfor a multi battle.
+@@ 0FA712C
+I can pay ¥{FD 02}.\nWould that be okay?
 
-@@ 119C22C
-Please choose a trainer for\na double battle.
+@@ 0FA7150
+{FD 03}?\nHow many would you like to sell?
 
-@@ 119C25C
-Please choose a trainer for\na single battle.
+@@ 0FA7178
+{FD 03}? Oh, No.\nI can’t buy that.{FC 09}
 
-@@ 119C28C
-There is a member who can no\nlonger remain available.\p
+@@ 0FA7254
+You have no more room for this\nitem.{FC 09}
 
-@@ 119C2C4
-The other trainer doesn’t appear\nto be available now…\p
+@@ 0FA727C
+You don’t have enough money.{FC 09}
 
-@@ 119C3A0
-Berry-picking
+@@ 0FA73A4
+{FD 02}? Certainly.\nHow many would you like?
 
-@@ 119C3D4
-Wonder news
+@@ 0FA73F4
+Quit shopping.
 
-@@ 119C3E0
-Wonder cards
+@@ 0FA7404
+In bag: {FD 02}
 
-@@ 119C43C
-5-Player\nmode
+@@ 0FA7444
+Quit
 
-@@ 119C44C
-3-Player\nmode
+@@ 0FA744C
+Sell
 
-@@ 119C45C
-4-Player\nmode
+@@ 0FA7518
+The box is full.{FC 09}
 
-@@ 119C46C
-2 players\nneeded.
+@@ 0FA7560
+But the effects of a repel\nlingered from earlier.{FC 09}
 
-@@ 119C480
-3 players\nneeded.
+@@ 0FA7594
+{FD 01} used the\n{FD 03}.{FC 09}
 
-@@ 119C494
-2-Player\nmode
+@@ 0FA7634
+The {FD 02} can’t be held.
 
-@@ 119FB3C
-{F7}  joined the chat!
+@@ 0FA7660
+There is no\nPokémon.
 
-@@ 119FB50
-{F7}  left the chat.
+@@ 0FA7678
+You can’t write\nmail here.
 
-@@ 119FB64
-The link with your friend has been\ndropped…
+@@ 0FA76B0
+{FD 02} coins
 
-@@ 119FB90
-Please start over from the beginning.
+@@ 0FA76EC
+Go back to the\nprevious menu.
 
-@@ 119FBB8
-Searching for a wireless\ncommunication system. Wait...
+@@ 0FA781C
+Lv. 
 
-@@ 119FBF0
-Awaiting a response from the\nwireless communication system.
+@@ 0FA782C
+League champion!\nCongratulations!
 
-@@ 119FC2C
-The wireless communication\nsystem link has been established.
+@@ 0FA7850
+Hall of Fame No. {FD 02}
 
-@@ 119FC6C
-The wireless communication\nsystem link has been dropped…
+@@ 0FA7864
+The Hall of Fame data is corrupted.
 
-@@ 119FCA8
-The wireless communication\nsystem search has been canceled.
+@@ 0FA790C
+Welcome to the Hall of Fame!
 
-@@ 119FCEC
-Please choose a trainer.
+@@ 0FA7994
+{F8 00}Exit
 
-@@ 119FD30
-There is an offer to trade your\nregistered egg.\lWill you accept this trade offer?
+@@ 0FA799C
+{F8 0A}Pick {F8 00}{F8 01}Cancel
 
-@@ 119FD84
-The other trainer challenges you\nto battle.\pWill you accept the battle\nchallenge?
+@@ 0FA79B0
+{F8 0A}Pick {F8 00}Next {F8 01}Cancel
 
-@@ 119FDD8
-The other trainer invites you\nto chat.\pWill you accept the chat\ninvitation?
+@@ 0FA7AC4
+Maxie
 
-@@ 119FE24
-There is an offer to trade your\nregistered Lv. {F7}  {F7}À\pIn exchange for a\nLv. {F7}Á {F7}Â.\pWill you accept this trade\noffer?
+@@ 0FA7ACC
+Archie
 
-@@ 119FE98
-The other trainer showed\nyou their trainer card.\pWould you like to show your\ntrainer card?
+@@ 0FA7AD4
+Magma
 
-@@ 119FEF4
-The chat has been dropped.\p
+@@ 0FA7ADC
+Aqua
 
-@@ 119FF10
-Egg trade
+@@ 0FA93A4
+There’s no room to\nstore items.
 
-@@ 119FFA8
-……\nThe trainer appears to be busy…\p
+@@ 0FA93DC
+The {FD 02} can’t be held\nhere.
 
-@@ 119FFCC
-Whoops! Sorry, but I have to do\nsomething else.\lAnother time, okay?\p
-
-@@ 11A0014
-The chat was ended.\p
-
-@@ 11A002C
-Cancel the registration of your\negg?
-
-@@ 11A0080
-Registration has been canceled.\p
-
-@@ 11A00A4
-Please choose the type of Pokémon\nthat you would like in the trade.\n
-
-@@ 11A00EC
-The trade has been canceled.\p
-
-@@ 11A012C
-Awaiting {FD 02}’s response about\nthe trade…
-
-@@ 11A0214
-Your trade offer was rejected.\p
-
-@@ 11A0254
-For a battle, you need two\nPokémon that are below Lv. 30.\p
-
-@@ 11A0290
-You declined the offer.\p
-
-@@ 11A0300
-Cancel the registration of your\nLv. {FD 03} {FD 02}?
-
-@@ 11A034C
-Which of your party Pokémon will\nyou offer in trade?\p
-
-@@ 11A03A4
-Registration has been completed.\p
-
-@@ 11A03C8
-The registration has been canceled.\p
-
-@@ 11A03F0
-{FD 02} checked the\ntrading board.\p
-
-@@ 11A0454
-Would you like to ask {FD 02} to\nmake a trade?
-
-@@ 11A0480
-You don’t have a {FD 03}-type\nPokémon that {FD 02} wants.\p
-
-@@ 11A04B4
-You don’t have an egg that\n{FD 02} wants.\p
-
-@@ 11A04DC
-Please wait a while{FC 08 0F}.{FC 08 0F}.{FC 08 0F}.{FC 08 0F}.{FC 08 0F}.{FC 08 0F}.\n{FC 08 0F}.{FC 08 0F}.{FC 08 0F}.{FC 08 0F}.{FC 08 0F}.{FC 08 0F}.{FC 08 0F}.{FC 08 0F}.{FC 08 0F}.{FC 08 0F}.{FC 08 0F}.{FC 08 0F}.{FC 08 0F}.{FC 08 0F}.{FC 08 0F}.{FC 08 0F}.{FC 08 0F}.{FC 08 0F}.
-
-@@ 11A0570
-Communication standby…\nAwaiting another player to choose.
-
-@@ 11A05AC
-Refused the battle.{FC 08 3C}
-
-@@ 11A05C4
-The battle was refused.{FC 08 3C}
-
-@@ 11A06E4
+@@ 0FB52F0
 uvwxy
 
-@@ 11A06EC
+@@ 0FB52F8
 pqrst
 
-@@ 11A06F4
+@@ 0FB5300
 klmno
 
-@@ 11A06FC
+@@ 0FB5308
 fghij
 
-@@ 11A0704
+@@ 0FB5310
 abcde
 
-@@ 11A0734
+@@ 0FB5340
 UVWXY
 
-@@ 11A073C
+@@ 0FB5348
 PQRST
 
-@@ 11A0744
+@@ 0FB5350
 KLMNO
 
-@@ 11A074C
+@@ 0FB5358
 FGHIJ
 
-@@ 11A0754
+@@ 0FB5360
 ABCDE
 
-@@ 11A09C8
-We’re showing each other our\ntrainer cards to get acquainted.\p
+@@ 11C0770
+Is this trade okay?
 
-@@ 11A0A08
-I hope I get to know you better!\p
+@@ 11CB134
+NAME
 
-@@ 11A0A68
-In other words…\nYes! That’s right!\p
+@@ 12429C8
+Egg trade
 
-@@ 11A0A8C
-Yes, that’s exactly it!\nThat’s what I meant.\p
+@@ 1242A60
+Finished checking {F7}À’s\ntrainer card.{FC 08 3C}
 
-@@ 11A0ABC
-Ahaha!\nWhat is that about?\p
+@@ 1242B00
+{FD 03} contacted you for\n{FD 02}. Accept?
 
-@@ 11A0AD8
-Is that right?\nI didn’t know that.\p
+@@ 1242B24
+{FD 03} contacted you.\nWill you share {FD 02}?
 
-@@ 11A0AFC
-Hmhm… What?\nSo is this what you’re saying?\p
+@@ 1242B4C
+{FD 03} contacted you.\nAdd to the members?
 
-@@ 11A0B28
-Oh?\nSomething like that happened.\p
+@@ 1242B78
+Searching for a wireless\ncommunication system. Wait...
 
-@@ 11A0B4C
-Don’t say anything funny anymore!\nI’m sore from laughing!\p
+@@ 1242BB8
+Awaiting a response from the\nwireless communication system.
 
-@@ 11A0BAC
-I finally got that Pokémon I\nwanted in a trade!\p
+@@ 1242BF4
+The wireless communication\nsystem link has been established.
 
-@@ 11A0BE0
-I’m trading Pokémon right now.\p
+@@ 1242C34
+The wireless communication\nsystem link has been dropped…
 
-@@ 11A0C00
-Finally, a trade got me that\nPokémon I’d wanted a long time.\p
+@@ 1242C70
+The wireless communication\nsystem search has been canceled.
 
-@@ 11A0C68
-You have exquisite timing for\nswitching Pokémon!\p
+@@ 1242D58
+Awaiting {FD 02}’s response…
 
-@@ 11A0C9C
-That’s awesome!\nYou can battle that way?\p
+@@ 1242D70
+{FD 02} has been asked to register\nyou as a member. Please wait.
 
-@@ 11A0CC8
-That’s it!\nThis is the right move now!\p
+@@ 1242DAC
+{FD 02} sent back an “OK”!
 
-@@ 11A0CF0
-That Pokémon…\nIt’s been raised really well!\p
+@@ 1242DC4
+{FD 02} ok’d your registration as\na member.
 
-@@ 11A0D20
-Oh! How could you use that\nPokémon in that situation?\p
+@@ 1242E60
+{FD 02}!\nAwaiting other members!
 
-@@ 11A0D58
-Way to go!\nThat was an eye-opener!\p
+@@ 1242E7C
+Quit being a member?
 
-@@ 11A0D7C
-You used that move?\nThat’s good strategy!\p
+@@ 1242EEC
+{FD 02}! Awaiting\ncommunication from another player.
 
-@@ 11A0DD0
-Communicating with {FD 02}{FC 08 0F}.{FC 08 0F}.{FC 08 0F}.\n{FC 08 0F}.{FC 08 0F}.{FC 08 0F}.{FC 08 0F}.{FC 08 0F}.{FC 08 0F}.{FC 08 0F}.{FC 08 0F}.{FC 08 0F}.{FC 08 0F}.{FC 08 0F}.{FC 08 0F}.{FC 08 0F}.{FC 08 0F}.{FC 08 0F}.{FC 08 0F}.{FC 08 0F}.{FC 08 0F}.
+@@ 1242F1C
+The link with your friend has been\ndropped…
 
-@@ 11A0E3C
-Communicating{FC 08 0F}.{FC 08 0F}.{FC 08 0F}.{FC 08 0F}.{FC 08 0F}.\n{FC 08 0F}.{FC 08 0F}.{FC 08 0F}.{FC 08 0F}.{FC 08 0F}.{FC 08 0F}.{FC 08 0F}.{FC 08 0F}.{FC 08 0F}.{FC 08 0F}.{FC 08 0F}.{FC 08 0F}.{FC 08 0F}.{FC 08 0F}.{FC 08 0F}.{FC 08 0F}.{FC 08 0F}.{FC 08 0F}.
+@@ 1242F48
+An “OK” was sent\nto {FD 02}.
 
-@@ 11A0EA8
-{FD 02}: Oh, hi, {FD 01}!\nWe’re having a chat now.\lWould you like to join us?
+@@ 1242F60
+Please start over from the beginning.
 
-@@ 11A0EEC
-{FD 02}: Hey, {FD 01}!\nWe’re having a chat right now.\lWant to join us?
+@@ 1242FFC
+{FD 02}! Awaiting link!\nPress start when everyone’s ready.
 
-@@ 11A0F2C
-Oh, hi! We’re having a chat now.\nWould you like to join us?
+@@ 124303C
+{FD 02}!\nAre these members OK?
 
-@@ 11A1044
-Oh? Now where did I put my\ntrainer card?…\lSorry! I’ll show you later!\p
+@@ 1243058
+Cancel {FD 02} mode\nwith these members?
 
-@@ 11A10DC
-I’m terribly sorry, but my Pokémon\naren’t feeling well…\pLet’s battle another time.\p
+@@ 124307C
+The {FD 02} mode with\nthese members will be canceled.{FC 08 3C}
 
-@@ 11A1190
-Sorry I made you wait!\nLet’s chat.{FC 08 3C}
+@@ 12430B0
+Please choose a trainer.
 
-@@ 11A11B8
-Sorry I made you wait!\nLet’s get started!{FC 08 3C}
+@@ 12430F4
+Registration has been canceled.\p
 
-@@ 11A11E8
-All right!\nLet’s chat!{FC 08 3C}
+@@ 1243118
+Please choose the type of Pokémon\nthat you would like in the trade.\n
 
-@@ 11A1204
-Thanks for waiting!\nLet’s get our battle started!{FC 08 3C}
+@@ 1243160
+The trade has been canceled.\p
 
-@@ 11A123C
-The trade will be started.{FC 08 3C}
+@@ 124320C
+……\nThe trainer appears to be busy…\p
 
-@@ 11A125C
-Entering the chat…{FC 08 3C}
+@@ 1243230
+Awaiting {FD 02}’s response about\nthe trade…
 
-@@ 11A1274
-The battle will be started.{FC 08 3C}
+@@ 12432D4
+Whoops! Sorry, but I have to do\nsomething else.\lAnother time, okay?\p
 
-@@ 11A13D0
-Oh, I’m sorry.\nI have too much to do right now.\lLet’s chat some other time.\p
+@@ 1243360
+Your trade offer was rejected.\p
 
-@@ 11A1468
-Oh…\nPlease come by anytime.\p
+@@ 12433A0
+The other trainer challenges you\nto battle.\pWill you accept the battle\nchallenge?
 
-@@ 11A1488
-Oh, all right.\nCome see me anytime, okay?\p
+@@ 12433F4
+The other trainer invites you\nto chat.\pWill you accept the chat\ninvitation?
 
-@@ 11A14B4
-Awaiting a response from\n{FD 02}…
+@@ 1243440
+There is an offer to trade your\nregistered egg.\lWill you accept this trade offer?
 
-@@ 11A1500
-As my introduction, I’ll show you\nmy trainer card.
+@@ 1243494
+There is an offer to trade your\nregistered Lv. {F7}  {F7}À\pIn exchange for a\nLv. {F7}Á {F7}Â.\pWill you accept this trade\noffer?
 
-@@ 11A1534
-Did you want to chat?\nOkay, but please wait a moment.
+@@ 1243508
+The other trainer showed\nyou their trainer card.\pWould you like to show your\ntrainer card?
 
-@@ 11A156C
-A battle? Of course, but I need\ntime to get ready.
+@@ 1243564
+The chat has been dropped.\p
 
-@@ 11A15A0
-Sure thing! As my “greetings,”\nhere’s my trainer card.
+@@ 1243580
+The chat was ended.\p
 
-@@ 11A15D8
-You want to chat, huh?\nSure, just wait a little.
+@@ 1243598
+For a battle, you need two\nPokémon that are below Lv. 30.\p
 
-@@ 11A160C
-A battle, huh?\nAll right, just give me some time.
+@@ 12435D4
+You declined the offer.\p
 
-@@ 11A1640
-If you want to do something with\nme, don’t be shy.\p
+@@ 124363C
+Cancel the registration of your\negg?
 
-@@ 11A1704
-{FD 02}: Hiya, we meet again!\nWhat are you up for this time?
+@@ 1243664
+Cancel the registration of your\nLv. {FD 03} {FD 02}?
 
-@@ 11A173C
-Hello!\nWould you like to do something?
+@@ 12436B0
+Which of your party Pokémon will\nyou offer in trade?\p
 
-@@ 11A1794
-No news appears to be shared\nright now.
+@@ 1243708
+Registration has been completed.\p
 
-@@ 11A17BC
-No cards appear to be shared \nright now.
+@@ 124372C
+The registration has been canceled.\p
 
-@@ 11A17E8
-{FD 02} replied, “no…”
+@@ 1243751
+   {FD 02} checked the\ntrading board.\p
 
-@@ 11A19A4
-This trading board is used for\noffering a Pokémon for a trade.\pAll you need to do is register a\nPokémon for a trade.\pAnother trainer may offer a party\nPokémon in return for the trade.\pWe hope you will register Pokémon\nand trade them with many, many\lother trainers.\pWould you like to register one of\nyour Pokémon?
+@@ 1243754
+{FD 02} checked the\ntrading board.\p
 
-@@ 11A1AE0
-Welcome to the trading board.\pYou may register your Pokémon\nand offer it up for a trade.\pWould you like to register one of\nyour Pokémon?
+@@ 12437B8
+Would you like to ask {FD 02} to\nmake a trade?
 
-@@ 11A260C
-Beauty 
+@@ 12437E4
+You don’t have a {FD 03}-type\nPokémon that {FD 02} wants.\p
 
-@@ 11A2614
-Cuteness 
+@@ 1243818
+You don’t have an egg that\n{FD 02} wants.\p
 
-@@ 11A261E
-  Smartness 
+@@ 1243840
+Please wait a while{FC 08 0F}.{FC 08 0F}.{FC 08 0F}.{FC 08 0F}.{FC 08 0F}.{FC 08 0F}.\n{FC 08 0F}.{FC 08 0F}.{FC 08 0F}.{FC 08 0F}.{FC 08 0F}.{FC 08 0F}.{FC 08 0F}.{FC 08 0F}.{FC 08 0F}.{FC 08 0F}.{FC 08 0F}.{FC 08 0F}.{FC 08 0F}.{FC 08 0F}.{FC 08 0F}.{FC 08 0F}.{FC 08 0F}.{FC 08 0F}.
 
-@@ 11A2620
-Smartness 
-
-@@ 11A262C
-Toughness 
-
-@@ 11A2638
-Coolness 
-
-@@ 11A28BC
-{F7}  saved the game.
-
-@@ 11A292F
- The registered text has been changed.\nIs it okay to save the game?
-
-@@ 11A2930
-The registered text has been changed.\nIs it okay to save the game?
-
-@@ 11A2974
-The leader, {F7} , has\nleft, ending the chat.
-
-@@ 11A299F
- Exiting the chat…
-
-@@ 11A29A0
-Exiting the chat…
-
-@@ 11A29B4
-Input text.
-
-@@ 11A29C0
-Register text here?
-
-@@ 11A29D4
-Register text where?
-
-@@ 11A29EC
-Quit chatting?
-
-@@ 11A2A18
-lower
-
-@@ 11A2A20
-Upper
-
-@@ 11A432C
-Wireless communication status
-
-@@ 11A4690
-    {F7}À: Glad to meet you!{FC 08 3C}
-
-@@ 11A4694
-{F7}À: Glad to meet you!{FC 08 3C}
-
-@@ 11A46B0
+@@ 1243AD8
 {F7}À: Glad to have met you!{FC 08 3C}
 
-@@ 11A46D0
+@@ 1243AF8
 It’s a gold card!
 
-@@ 11A46E4
+@@ 1243B0C
 It’s a silver card!
 
-@@ 11A46F8
+@@ 1243B20
 It’s a copper card!
 
-@@ 11A470C
+@@ 1243B34
 It’s a bronze card!
 
-@@ 11A4720
+@@ 1243B48
 It’s a normal card.
 
-@@ 11A4734
-People in the union room:
+@@ 1243C00
+Berry-picking
 
-@@ 11A4750
-People battling:
+@@ 1243C4E
+  Chat
 
-@@ 11A4764
-People trading:
+@@ 1243CCC
+No news appears to be shared\nright now.
 
-@@ 11AB450
-your
+@@ 1243CF4
+No cards appear to be shared \nright now.
 
-@@ 11AB4AC
-someone’s
+@@ 1243EC4
+Dodrio berry-picking!\nPlease choose the leader.
 
-@@ 11AB4B8
-Bill’s
+@@ 1243EF4
+Berry crush!\nPlease choose the leader.
 
-@@ 11E94E8
-love
+@@ 1243F1C
+Jump with mini Pokémon!\nPlease choose the leader.
 
-@@ 11E950C
-ice
+@@ 1243F50
+Please choose the trainer who is\nsharing wonder news.
 
-@@ 11E9518
-burn
+@@ 1243F88
+Please choose the trainer who is\nsharing wonder cards.
 
-@@ 11E9528
-paralysis
+@@ 1243FC0
+Please choose the trainer to\ntrade with.
 
-@@ 11E953C
-sleep
+@@ 1243FEC
+Please choose the leader\nfor a multi battle.
 
-@@ 11E954C
-poison
+@@ 124401C
+Please choose a trainer for\na double battle.
 
-@@ 11EA4D0
-Wireless communication
+@@ 124404C
+Please choose a trainer for\na single battle.
 
-@@ 11F95D4
-Water {F9 0A}
+@@ 124407C
+This trading board is used for\noffering a Pokémon for a trade.\pAll you need to do is register a\nPokémon for a trade.\pAnother trainer may offer a party\nPokémon in return for the trade.\pWe hope you will register Pokémon\nand trade them with many, many\lother trainers.\pWould you like to register one of\nyour Pokémon?
 
-@@ 11F960C
-Water {F9 0C}
+@@ 12441B8
+Welcome to the trading board.\pYou may register your Pokémon\nand offer it up for a trade.\pWould you like to register one of\nyour Pokémon?
 
-@@ 11F962C
-Water {F9 0B}
+@@ 1244244
+I finally got that Pokémon I\nwanted in a trade!\p
+
+@@ 1244278
+I’m trading Pokémon right now.\p
+
+@@ 1244298
+Finally, a trade got me that\nPokémon I’d wanted a long time.\p
+
+@@ 1244300
+Glad to meet you.\nPlease don’t be a stranger!\p
+
+@@ 1244330
+We’re showing each other our\ntrainer cards to get acquainted.\p
+
+@@ 1244370
+I hope I get to know you better!\p
+
+@@ 12443D0
+In other words…\nYes! That’s right!\p
+
+@@ 12443F4
+Yes, that’s exactly it!\nThat’s what I meant.\p
+
+@@ 1244424
+Ahaha!\nWhat is that about?\p
+
+@@ 1244440
+Is that right?\nI didn’t know that.\p
+
+@@ 1244464
+Hmhm… What?\nSo is this what you’re saying?\p
+
+@@ 1244490
+Oh?\nSomething like that happened.\p
+
+@@ 12444B4
+Don’t say anything funny anymore!\nI’m sore from laughing!\p
+
+@@ 1244514
+You have exquisite timing for\nswitching Pokémon!\p
+
+@@ 1244548
+That’s awesome!\nYou can battle that way?\p
+
+@@ 1244574
+That’s it!\nThis is the right move now!\p
+
+@@ 124459C
+That Pokémon…\nIt’s been raised really well!\p
+
+@@ 12445CC
+Oh! How could you use that\nPokémon in that situation?\p
+
+@@ 1244604
+Way to go!\nThat was an eye-opener!\p
+
+@@ 1244628
+You used that move?\nThat’s good strategy!\p
+
+@@ 124467C
+Oh, I’m sorry.\nI have too much to do right now.\lLet’s chat some other time.\p
+
+@@ 1244714
+Oh…\nPlease come by anytime.\p
+
+@@ 1244734
+Oh, all right.\nCome see me anytime, okay?\p
+
+@@ 1244760
+If you want to do something with\nme, don’t be shy.\p
+
+@@ 12447D0
+Oh? Now where did I put my\ntrainer card?…\lSorry! I’ll show you later!\p
+
+@@ 1244868
+I’m terribly sorry, but my Pokémon\naren’t feeling well…\pLet’s battle another time.\p
+
+@@ 124491C
+Entering the chat…{FC 08 3C}
+
+@@ 1244934
+The battle will be started.{FC 08 3C}
+
+@@ 1244954
+The trade will be started.{FC 08 3C}
+
+@@ 1244974
+Sorry I made you wait!\nLet’s chat.{FC 08 3C}
+
+@@ 124499C
+Sorry I made you wait!\nLet’s get started!{FC 08 3C}
+
+@@ 12449CC
+All right!\nLet’s chat!{FC 08 3C}
+
+@@ 12449E8
+Thanks for waiting!\nLet’s get our battle started!{FC 08 3C}
+
+@@ 1244A20
+As my introduction, I’ll show you\nmy trainer card.
+
+@@ 1244A54
+Did you want to chat?\nOkay, but please wait a moment.
+
+@@ 1244A8C
+A battle? Of course, but I need\ntime to get ready.
+
+@@ 1244AC0
+Sure thing! As my “greetings,”\nhere’s my trainer card.
+
+@@ 1244AF8
+You want to chat, huh?\nSure, just wait a little.
+
+@@ 1244B2C
+A battle, huh?\nAll right, just give me some time.
+
+@@ 1244B5E
+  {FD 02}: Oh, hi, {FD 01}!\nWe’re having a chat now.\lWould you like to join us?
+
+@@ 1244B60
+{FD 02}: Oh, hi, {FD 01}!\nWe’re having a chat now.\lWould you like to join us?
+
+@@ 1244BA4
+Oh, hi! We’re having a chat now.\nWould you like to join us?
+
+@@ 1244BE0
+{FD 02}: Hey, {FD 01}!\nWe’re having a chat right now.\lWant to join us?
+
+@@ 1244C58
+Awaiting a response from\n{FD 02}…
+
+@@ 1244CA4
+{FD 02} has contacted you.{FC 08 3C}
+
+@@ 1244CE0
+{FD 02}: Oh! {FD 01}, hello!\nWould you like to do something?
+
+@@ 1244D14
+{FD 02}: Hiya, we meet again!\nWhat are you up for this time?
+
+@@ 1244D4C
+Hello!\nWould you like to do something?
+
+@@ 1244DA4
+Communicating with {FD 02}{FC 08 0F}.{FC 08 0F}.{FC 08 0F}.\n{FC 08 0F}.{FC 08 0F}.{FC 08 0F}.{FC 08 0F}.{FC 08 0F}.{FC 08 0F}.{FC 08 0F}.{FC 08 0F}.{FC 08 0F}.{FC 08 0F}.{FC 08 0F}.{FC 08 0F}.{FC 08 0F}.{FC 08 0F}.{FC 08 0F}.{FC 08 0F}.{FC 08 0F}.{FC 08 0F}.
+
+@@ 1244E10
+Communicating{FC 08 0F}.{FC 08 0F}.{FC 08 0F}.{FC 08 0F}.{FC 08 0F}.\n{FC 08 0F}.{FC 08 0F}.{FC 08 0F}.{FC 08 0F}.{FC 08 0F}.{FC 08 0F}.{FC 08 0F}.{FC 08 0F}.{FC 08 0F}.{FC 08 0F}.{FC 08 0F}.{FC 08 0F}.{FC 08 0F}.{FC 08 0F}.{FC 08 0F}.{FC 08 0F}.{FC 08 0F}.{FC 08 0F}.
+
+@@ 1244E7C
+{FD 02} replied, “no…”
+
+@@ 1244E90
+You stopped being a member.\p
+
+@@ 1244EB0
+{FD 02} replied, “no…”\p
 

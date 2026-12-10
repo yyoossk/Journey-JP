@@ -1,318 +1,318 @@
-@@ 0409800
+@@ 03A202D
+Tim: I only battle with my\nbig sis!\pDon’t you have two Pokémon?
+
+@@ 03A21AF
+A Big Nugget is worth a fortune\nat any Poké Mart.\pYou truly earned it!
+
+@@ 03A6D74
 Mom: Oh, before you go!\nI just finished making a fresh\lbatch of curry.\pTake some along for you and\nyour Pokémon!
 
-@@ 0409871
+@@ 03A6DE5
 Mom: Come back anytime if you’re\nhungry or need a rest, dear!
 
-@@ 04098AF
+@@ 03A6E23
 Mom: Oh, my… Your Bag is full.\nCome back once you’ve made some\lroom, dear.
 
-@@ 0409C79
+@@ 03A71ED
 Daisy: Hi, {FD 01}!\pPokémon that truly love their\nTrainers can do amazing things.\pA partner Pikachu or Eevee, or a\nstarter Pokémon, can even learn\lmoves of its very own.\pI used to show off moves like\nthat at Pokémon Contests. Giggle…\pMay I see one of your Pokémon?
 
-@@ 0409D7D
+@@ 03A72F1
 Daisy: Oh, sorry. I honestly can’t\nteach an egg any moves.
 
-@@ 0409DB8
+@@ 03A732C
 Daisy: Oh, what a sweet Pokémon!\pBut only a partner Pikachu or\nEevee, or a starter Pokémon,\lcan learn these moves.\pI’m sorry, {FD 02}.
 
-@@ 0409E3A
+@@ 03A73AE
 Daisy: Hmm…\nIt’s not quite familiar with you\lyet.\pPokémon grow to love you if you\nraise them with love.\pCome see me again when it’s\ncloser to you.
 
-@@ 0409ECD
+@@ 03A7441
 Daisy: It’s warming up to you.\nTrust must be growing between you.\pThat’s enough for it to learn\nsomething special!
 
-@@ 0409F40
+@@ 03A74B4
 Daisy: It’s quite friendly with\nyou. Keep being good to it!\pIt can learn a few more moves\nnow.
 
-@@ 0409F9F
+@@ 03A7513
 Daisy: It looks very happy.\pIt can learn almost every move\nI know.
 
-@@ 0409FE2
+@@ 03A7556
 Daisy: It couldn’t possibly love\nyou any more than it does now.\pIt can learn every move I know!\nGiggle…
 
-@@ 040A04A
+@@ 03A75BE
 Daisy: Which move should it learn?
 
-@@ 040A06D
+@@ 03A75E1
 Daisy: There you go! All done.\nSee? Doesn’t it look proud?\pGiggle…\nIt’s such a cute Pokémon.
 
-@@ 040A0CA
+@@ 03A763E
 Daisy: Oh, it already knows every\nmove I can teach it now.
 
-@@ 040A105
+@@ 03A7679
 Daisy: Oh, not today?\nOkay, we’ll just have tea.
 
-@@ 040AFF8
+@@ 03A8560
 Oak: Welcome, {FD 01}!\nYour adventure starts right here.\pFirst, pick a Pokémon to be\nyour partner.\pThen you can choose where in\nKanto your journey begins.
 
-@@ 040B08E
+@@ 03A85F6
 Oak: Which Pokémon will be\nyour first partner?
 
-@@ 040B0BD
+@@ 03A8625
 Oak: So, you’d like {FD 02}.\nIs that your choice?
 
-@@ 040B0EA
+@@ 03A8652
 {FD 01} received {FD 02}\nfrom Prof. Oak!
 
-@@ 040B109
+@@ 03A8671
 Oak: Here’s a Pokédex and ten\nPoké Balls for your journey.
 
-@@ 040B144
+@@ 03A86AC
 Oak: Would you like to give your\nnew partner a nickname?
 
-@@ 040B17D
+@@ 03A86E5
 Oak: I’ve also added the Poké Radar\nto your Start menu.\pIt helps you track down wild\nPokémon.
 
-@@ 040B1DB
-Oak: One more thing, {FD 01}!\pThis is a Town Map.\nYou’ll want it in Kanto!
+@@ 03A8743
+Oak: One more thing, {FD 01}!\pI’ve added the Region Map to your\nStart menu, too!
 
-@@ 040B221
-Oak: Open it from your Bag\noutdoors.\pPlaces you’ve visited glow green.\nPick one and press {F8 00} to fly there!
+@@ 03A878F
+Oak: Open it from your Start menu\noutdoors.\pPlaces you’ve visited glow green.\nPick one and press {F8 00} to fly there!
 
-@@ 040B28C
+@@ 03A8801
 Oak: Where in Kanto would you like\nto start your journey?
 
-@@ 040B2C6
+@@ 03A883B
 Oak: You want to start in\n{FD 03}?
 
-@@ 040B2E4
+@@ 03A8859
 Oak: All right! I’ll send you\nto {FD 03}.\pTake good care of your partner,\nand enjoy your adventure!
 
-@@ 040CA53
+@@ 03A9FC8
 My daddy loves Pokémon, too.\pWhen I ring my bell, Speary gets\nall calm and happy.\pYou love Pokémon, too, right?\nThen you can have this!
 
-@@ 040CADB
+@@ 03AA050
 If a Pokémon holds the Soothe Bell,\nit will grow to like you faster.\pThat’s how Speary and I became\nbest friends!
 
-@@ 040CB4D
+@@ 03AA0C2
 Speary and I are best friends!\pIs your Pokémon happy with you?
 
-@@ 040D00A
+@@ 03AA59E
 Oh…\nI lost…\pI could feel it the whole time.\nYour Pokémon really trust you.\pHere, please take this.\nIt’s the Forest Badge!\p{FD 01} received the Forest Badge\nfrom Yellow!{FC 17}{FC 0B 71 01}{FC 0A}{FC 18}
 
-@@ 040D0B8
+@@ 03AA64C
 Pokémon have feelings, too.\nJust like people do.\pIf you listen to them, they will\nalways answer you.\pUm… That’s what the forest\ntaught me, anyway.
 
-@@ 040D100
-they will\nalways answer you.\pUm… That’s what the forest\ntaught me, anyway.
-
-@@ 040D14B
+@@ 03AA6DF
 I hope the Forest Badge reminds\nyou to listen to your Pokémon.\pIf you ever want a rematch, um…\nI’ll be right here.\pWith all eight badges, you can\nchallenge the Pokémon League.
 
-@@ 040D1FB
+@@ 03AA78F
 Oh, and um…\nPlease take this, too!
 
-@@ 040D21E
+@@ 03AA7B2
 {FD 01} received {FD 03}\nfrom Yellow.
 
-@@ 040D23A
+@@ 03AA7CE
 {FD 03} contains\n{FD 02}.\pIt’s a move that bug Pokémon\nare really good at!
 
-@@ 040D27B
+@@ 03AA80F
 Oh…\nYou don’t have room for this.
 
-@@ 040D30F
+@@ 03AA8A3
 Isn’t this gym lovely?\nIt’s like a picnic in the woods!
 
-@@ 040D347
+@@ 03AA8DB
 Oh, my!\nMy lunch got trampled!
 
-@@ 040D366
+@@ 03AA8FA
 Yellow made this gym just like\nthe forest she grew up in.
 
-@@ 040D3A0
+@@ 03AA934
 Hey!\nYou’re stepping on my bug-hunting\lspot!
 
-@@ 040D3CD
+@@ 03AA961
 Aww!\nMy bugs got squashed!
 
-@@ 040D3E8
+@@ 03AA97C
 Our leader knows the forest\nbetter than anyone!
 
-@@ 040D418
+@@ 03AA9AC
 I’ve been camping in here for\ndays to train my bug Pokémon!
 
-@@ 040D454
+@@ 03AA9E8
 My campfire went out!
 
-@@ 040D46A
+@@ 03AA9FE
 Our leader is gentle…\nBut her Pokémon sure aren’t!
 
-@@ 040D4FE
+@@ 03AAA92
 Shh!\nYou’ll scare off the bugs hiding\lin the bushes!
 
-@@ 040D533
+@@ 03AAAC7
 Oh, no!\nThey all ran away!
 
-@@ 040D54E
+@@ 03AAAE2
 Bug Pokémon like to hide where\nit’s dark and damp.
 
-@@ 040D581
+@@ 03AAB15
 My bug Pokémon slice through the\ngrass like the wind!
 
-@@ 040D5B7
+@@ 03AAB4B
 Snip, snip…\nI got cut down!
 
-@@ 040D5D3
+@@ 03AAB67
 Bug Pokémon get really tough\nwhen they evolve!
 
-@@ 040D602
+@@ 03AAB96
 Viridian gym was closed for a\nlong time.\pBut now, we have a new leader!
 
-@@ 040D69E
+@@ 03AAC32
 Yo!\nChamp in the making!\pThe leader here is a girl from\nViridian Forest.\pShe may look gentle, but don’t\nlet that fool you.\pShe’s a seriously tough\nGym Leader!\pThe trainers here all use\nbug-type Pokémon.\pFire- and flying-type moves\nshould work wonders!
 
-@@ 040D79A
+@@ 03AAD2E
 Blow me away!\nYou beat Yellow!\pYou’re ready for the Pokémon\nleague, champ!
 
-@@ 040D7E5
+@@ 03AAD79
 Blow me away!\nYou beat Yellow!\pKeep this up, and you’ll be\nready for the Pokémon League!
 
-@@ 040D83E
+@@ 03AADD2
 Viridian Pokémon Gym\nleader: Yellow\pWinning trainers:\n{FD 06}
 
-@@ 040D877
+@@ 03AAE0B
 Viridian Pokémon Gym\nleader: Yellow\pWinning trainers:\n{FD 06}, {FD 01}
 
-@@ 040D97E
+@@ 03AAF12
 {FD 01} received the Mega Bracelet\nfrom Yellow.
 
-@@ 040D9A9
+@@ 03AAF3D
 Give a Pokémon its Mega Stone and\npress START before choosing a move.\pIt can Mega Evolve once per battle.\nI know you’ll take good care of it.
 
-@@ 040DA37
+@@ 03AAFCB
 Oh, your Bag is full…\nPlease make room and come back!
 
-@@ 040DB30
+@@ 03AB0C4
 You’re amazing!\nMy Pokémon had so much fun!
 
-@@ 040DB5C
+@@ 03AB0F0
 Thank you for battling with us!\pMy Pokémon and I will be right here\nwhenever you want to visit.
 
-@@ 040EBE9
+@@ 03AC17D
 That’s the {FC 01 04}{FC 03 05}Boulder Badge{FC 1D}!\nYou beat Brock? Wonderful!\pI’ve been keeping this amber here,\nbut the Cinnabar lab can study it.\pTake it there for me, will you?\nLet’s keep this between us!
 
-@@ 040ECA8
+@@ 03AC23C
 {FD 01} received Old Amber\nfrom the scientist!
 
-@@ 040ECD2
+@@ 03AC266
 Ssh! The lab is on Cinnabar Island.\nDon’t forget that amber!
 
-@@ 040ED0F
+@@ 03AC2A3
 Make a little room in your Bag,\nthen come see me.
 
-@@ 040EE17
+@@ 03AC3AB
 See this amber? There’s an ancient\nPokémon inside!\pI’d ask you to take it to Cinnabar,\nbut it’s a long trip.\pShow me the {FC 01 04}{FC 03 05}Boulder Badge{FC 1D}.\nThen I’ll know it’s in good hands!
 
-@@ 040F565
+@@ 03ACB18
 I took you for granted, and so\nI lost.\pAs proof of your victory, I confer\non you the Boulder Badge!\p{FD 01} received the Boulder Badge\nfrom Brock!{FC 17}{FC 0B 71 01}{FC 0A}{FC 18}
 
-@@ 040F5FD
+@@ 03ACBB0
 That badge proves you broke through\na wall of solid rock.\pKeep collecting badges, and the\nPokémon League will open to you!
 
-@@ 040F692
+@@ 03ACC45
 {FD 01} received {FD 03}\nfrom Brock.
 
-@@ 040F6AD
+@@ 03ACC60
 {FD 03} contains\n{FD 02}.\pIt’s as tough as my rock-hard\nwillpower!
 
-@@ 040F6E6
+@@ 03ACC99
 There are all kinds of trainers in\nthis huge world of ours.\pYou appear to be very gifted as a\nPokémon trainer.\pSo let me make a suggestion.\pChallenge the other gyms and test\nyour abilities.
 
-@@ 040FBA7
+@@ 03AD15A
 {FD 01} received the Mega Bracelet\nfrom Brock.
 
-@@ 040FBD1
+@@ 03AD184
 Give a Pokémon its Mega Stone and\npress START before picking a move.\pIt can Mega Evolve once per battle,\nthen returns to normal afterward.\pShow me how far your rock-hard\nwillpower can take you!
 
-@@ 040FC93
+@@ 03AD246
 You don’t have room for this.\nMake space in your Bag and return.
 
-@@ 040FDA5
+@@ 03AD358
 I gave it my all, and you still\nbroke through.\pYour strength is truly rock-solid!
 
-@@ 040FDF7
+@@ 03AD3AA
 A true trainer never stops honing\nboth skill and willpower.\pWhenever you want another test,\nPewter Gym will be waiting.
 
-@@ 04105A0
+@@ 03ADB50
 The Boulder Badge comes from\nBrock, in Pewter City.\pHe trains rock-hard Pokémon.
 
-@@ 04105F1
+@@ 03ADBA1
 The Cascade Badge comes from\nMisty, right here in Cerulean.\pShe loves Water-type Pokémon.
 
-@@ 041064B
+@@ 03ADBFB
 The Thunder Badge comes from\nLt. Surge, in Vermilion City.\pHis Electric Pokémon are shocking!
 
-@@ 04106A9
+@@ 03ADC59
 The Rainbow Badge comes from\nErika, in Celadon City.\pShe grows Grass-type Pokémon.
 
-@@ 04106FC
+@@ 03ADCAC
 The Soul Badge comes from\nKoga, in Fuchsia City.\pBeware his Poison-type ninjutsu!
 
-@@ 041074E
+@@ 03ADCFE
 The Marsh Badge comes from\nSabrina, in Saffron City.\pHer Psychic Pokémon read minds.
 
-@@ 04107A3
+@@ 03ADD53
 The Volcano Badge comes from\nBlaine, on Cinnabar Island.\pHis Fire-type Pokémon burn hot!
 
-@@ 04107FC
+@@ 03ADDAC
 The Forest Badge comes from\nYellow, in Viridian City.\pShe raises Bug-type Pokémon.
 
-@@ 0410A0C
+@@ 03ADFBC
 Whoa! That’s the cascadebadge!\pYou beat Misty? That girl’s as\ntough as the rapids!\pThen you’ve earned this!
 
-@@ 0410A78
+@@ 03AE028
 {FD 01} received TM109!
 
-@@ 0410A8B
+@@ 03AE03B
 TM109 contains Scald.\pIt shoots boiling-hot water that\nmay leave the target burned.\pCerulean’s water is cool and\nclear, but this one’ll sting!
 
-@@ 0410B1A
+@@ 03AE0CA
 Whoa, your Bag’s full!\nMake some room, then come back.
 
-@@ 0410B51
+@@ 03AE101
 My dad loves water Pokémon.\pHe says the water here makes\nPokémon grow big and strong!
 
-@@ 0411196
+@@ 03AE765
 The Cascade Badge shows you can\nhandle any current.\pCome back for a rematch anytime.\nI’ll be even stronger!
 
-@@ 0411202
+@@ 03AE7D1
 You can also have my favorite TM!
 
-@@ 0411224
+@@ 03AE7F3
 {FD 01} received {FD 03}\nfrom Misty.
 
-@@ 041123F
+@@ 03AE80E
 {FD 03} contains\n{FD 02}.\pUse it on an aquatic Pokémon!
 
-@@ 041128C
+@@ 03AE85B
 Wow!\nYou’re too much!\pAll right!\pYou can have the Cascade Badge to\nshow you beat me.\p{FD 01} received the Cascade Badge\nfrom Misty!{FC 17}{FC 0B 71 01}{FC 0A}{FC 18}
 
-@@ 04116B2
+@@ 03AEC81
 {FD 01} received the Mega Bracelet\nfrom Misty.
 
-@@ 04116DC
+@@ 03AECAB
 Have a Pokémon hold its Mega Stone\nand press START in battle.\pYou can Mega Evolve once per match,\nso make a big splash with it!
 
-@@ 041175C
+@@ 03AED2B
 Your Bag is full!\nYou better make room for this!
 
-@@ 041184F
+@@ 03AEE1E
 Wow!\nYou’re still too much for me!
 
-@@ 0411872
+@@ 03AEE41
 I won’t stay down for long!\pI’ll keep training my water Pokémon\nuntil I can beat you!
 
-@@ 04125A4
+@@ 03AFB70
 Which shards will you trade?
 
-@@ 04125EC
+@@ 03AFBB8
 Five {FC 01 04}{FC 03 05}{FD 02}{FC 1D} for one Egg.\nIs that a deal?
 
-@@ 0412619
+@@ 03AFBE5
 {FD 01} received an Egg from\nthe gentleman!
-
-@@ 0412640
-I can’t say what will hatch\nfrom it.\pRaise it with care, and it will\nserve you well!
 

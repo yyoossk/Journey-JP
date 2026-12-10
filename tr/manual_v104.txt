@@ -1,0 +1,173 @@
+# v1.0.4 へ移したときに足した訳（英語 → 日本語。同じ英語の文は全部この訳になる）
+# 1) v1.0.1 の tr/src にあったが、v1.0.4 の取り出し（extract_tr.py）では外れた文。ROM の中にはまだあるので、ここで訳しつづける
+# 2) v1.0.4 で道具・わざの名前が大文字になった（Poké ball → Poké Ball など）ため、manual*.txt の英語と合わなくなった文
+# 3) v1.0.4 で新しく出てきた、マップからたどれる文
+# 1) v1.0.1 の取り出しにあった文
+@@ I am so sorry, but you’ve wasted\nyour time coming here.\pLorelei of the Elite Four is\nabsent, you see.\pAs a result, the Pokémon League is\nclosed for the time being.
+せっかく きて もらったのに\nもうしわけ ありません\pしてんのうの カンナさんが\nいま るす なのです\pその ため ポケモンリーグは\nしばらく おやすみ なのです
+@@ Doduo: Giiih!\pPretty mirror look at me,\nsee how pretty I can be?
+ドードー『ギィーッ！\pかがみよ かがみ わたしを みて\nこんなに きれいな わたしを みて！』
+@@ Young man
+わかもの
+@@ Poké balls
+ボール
+@@  a ground move
+ じめんの わざ
+@@  berry
+のみ
+@@ {FD 02}min. {FD 03}.{FD 04}sec.
+{FD 02}ふん {FD 03}.{FD 04}びょう
+@@ speed
+はやさ
+@@ Pokémon firered version\nstaff
+ポケットモンスター ファイアレッド\nスタッフ
+@@ Stop\n{FD 02}    \n{FD 03}
+やめる\n{FD 02}    \n{FD 03}
+@@    son
+  むすこ
+@@ moves
+わざ
+@@ {F8 0C}Move  {F8 00}OK  {F8 01}Back
+{F8 0C}いどう {F8 00}けってい {F8 01}もどる
+@@   Yay{F9 F9}
+  やったー{F9 F9}
+@@   Bye-bye!
+  バイバイ！
+@@ {F8 0A} Day
+{F8 0A} ひる
+@@ {F8 0A} Night
+{F8 0A} よる
+@@   Strategy
+  さくせん
+@@  The registered text has been changed.\nIs it okay to save the game?
+ とうろくした ことばが かわりました\nレポートを かいても いいですか？
+@@  Exiting the chat…
+ チャットを ぬけます…
+@@ {F7}À: Glad to meet you!{FC 08 3C}
+{F7}À『よろしく ね！{FC 08 3C}
+@@ they will\nalways answer you.\pUm… That’s what the forest\ntaught me, anyway.
+いつでも こたえてくれるよ\pえっと… もりが おしえてくれたの
+@@ according to reports. But for some reason\nits droppings have never been found.
+と いわれている ふしぎなことに\nフンは みつかって いない
+@@ Debugger
+デバッグ
+@@ Land
+りく
+@@ to scan
+しらべる
+@@ its loot.
+もちものが わかる
+@@ Do you want to let this one go?
+この ポケモンを にがしますか？
+@@ in a row: {FD 02}
+れんしょう: {FD 02}
+@@ battle room results
+バトルルームの せいせき
+@@ results
+せいせき
+@@ The fire crackles. Embers rise to\nthe stars. A tale comes back…\pWhen the first travelers froze on\nthis hill, a bird of flame landed.\pIt gave them one feather of fire\nand flew south, to a mountain.\pEvery campfire, they say, burns\nwith a spark of that feather.
+たきびが パチパチ はぜる\nひのこが ほしへ のぼっていく\lむかしばなしが よみがえる…\pむかし この おかで たびびとが\nこごえていると ほのおの とりが\lまいおりた\pとりは ほのおの はねを 1まい\nのこして みなみの やまへ\lとびさった\pどの たきびにも その はねの\nひのこが やどって いるという
+@@ Heard
+きいた
+@@ a new card anyway?
+あたらしい カードを いれる？
+@@ thrown away.
+すてました
+@@ {FD 02}\nwas thrown away.
+{FD 02}を\nすてました
+@@ mon jump records
+ジャンプの きろく
+@@ done yet.
+まだ おわっていない
+@@  Rumors
+ うわさ
+@@ Part {FD 02} of {FD 03}
+パート {FD 02}/{FD 03}
+@@ \n\nPRESS A
+\n\nAを おせ
+@@ to hold.{FC 09}
+もたせられない{FC 09}
+@@ NO USE
+つかえない
+@@ message will be lost. Okay?
+メッセージが きえます いいですか？
+@@    Met in a trade
+   こうかんで であった
+@@ Somewhat stubborn
+ちょっぴり ごうじょう
+@@ Spent
+しはらい
+@@ be canceled.{FC 08 3C}
+ちゅうし されます{FC 08 3C}
+@@ offer{FC 13 C6}Lv.
+こうかん{FC 13 C6}Lv.
+@@ Amelie
+アメリ
+@@ Enigma
+なぞ
+@@ {FD 1F} sent out {FD 0B}! Go, {FD 09}!
+{FD 1F}は {FD 0B}を くりだした！ ゆけっ {FD 09}！
+@@ severely 
+がくっと 
+@@ {FD 02} is shivering with the\neffects of being poisoned.
+{FD 02}は どくの せいで\nぶるぶる ふるえて いる
+@@ {FD 02} looked off into the\ndistance and barked!
+{FD 02}は とおくを みて\nほえた！
+@@ Wallace
+ミクリ
+@@ 1 minute +
+1ぷん いじょう
+@@  {FD 01}’s single battle tourney results
+ {FD 01}の シングル トーナメント せいせき
+@@   and {FD 03} of the Pokémon species\nyou caught are inelegible
+  と つかまえた ポケモンの うち\n{FD 03}しゅるいは さんか できません
+@@ Teach {FD 03}?\nThis will consume one {FD 04}.
+{FD 03}を おしえますか？\n{FD 04}を 1こ つかいます
+@@ Don’t specify.
+していしない
+@@ love for Pokémon.
+ポケモンへの あいじょうを
+@@   2004 Regional tourney
+  2004 ちほうたいかい
+@@ being a hard worker.
+がんばりやの しるし
+@@  as a super sketch model.
+ スーパー スケッチモデルに
+@@ It might affect {FD 02}’s stats.\nAre you sure you want to use it?{FC 09}
+{FD 02}の のうりょくに えいきょう\nするかも しれません つかいますか？{FC 09}
+@@   Cannot send a mon that doesn’t\nbelong to you to the box.{FC 09}
+  ほかの ひとの ポケモンは\nボックスに おくれません{FC 09}
+@@ Your party is full!
+てもちが いっぱいです！
+@@ There is just one Pokémon with you.
+てもちの ポケモンが 1ぴき しか いません
+@@ was enhanced!
+が パワーアップした！
+@@ well as intelligence.
+かしこさを あらわすの
+# 2) 大文字になった名前
+@@ POKÉMON
+ポケモン
+@@ Pokémon
+ポケモン
+@@ Even we could not identify the\nwayward ghosts.\pA Silph Scope might be able to\nunmask them.
+おぬし！ まよい さまよう\nゆうれいの しょうたいは…\lわれわれでも つかめない！\pもし とくべつな どうぐが…\nシルフスコープさえ あれば\lみやぶれるかも しれないが…
+@@ Those Poké Balls at your waist!\nYou have Pokémon, don’t you?\pIt’s great that you can carry and\nuse Pokémon anytime, anywhere.
+きみが こしに つけてる\nその モンスターボールは…！\lまさしく ポケモンだね！\pいつでも ポケモンの だしいれが\nじゆうに できる なんて\lべんりな よのなかだね
+@@ A Poké Flute awakens sleeping\nPokémon. You know that.\pIt does so with a sound that only\nthey can hear.
+ポケモンのふえで ねてる ポケモンが\nとび おきるのは\pひとには きこえない\nとくべつな おとも でてる からだよ
+@@ Max Repel keeps weaker Pokémon\nfrom appearing.\pMax Repel stays effective longer\nthan super repel.
+ゴールドスプレーは\nよわい ポケモンを よせ つけない\lシルバースプレー より\lながもち するって
+@@ Okay, set six Poké Balls in my\nbelt…\pYeah, that’ll do it. At most, you\ncan have six Pokémon with you.
+よし ベルトに モンスターボールを\n6こ セットして…\pうん これで いい てもちに\nできる ポケモンは 6ぴき までだ
+@@ Super Repel keeps weak Pokémon at\nbay…\pHmm, it’s a more powerful repel.
+シルバースプレーは よわい\nポケモンを よせつけない…\pふむ もっと つよい\nむしよけスプレー だね
+@@ Mega Stones are useless without\na Mega Bracelet.\pCome back once a Gym Leader\ntrusts you with one!
+メガストーンは メガバングルが\nないと つかえないよ\pジムリーダーに メガバングルを\nまかされたら また おいで！
+@@ Our staff found this Silph Scope.\pIt can identify ghosts in\nPokémon Tower. Please take it!
+スタッフが この シルフスコープを\nみつけました\pポケモンタワーの ゆうれいの\nしょうたいが わかります どうぞ！
+# 3) 新しい文
+@@ Indigo Plateau\nThe ultimate goal of Trainers!\pPokémon League HQ
+セキエイこうげん\nトレーナーの さいしゅう もくひょう！\pポケモンリーグ ほんぶ
+@@ Your Pokémon were restored\nto full health!
+ポケモンは すっかり\nげんきに なった！

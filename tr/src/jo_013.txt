@@ -1,552 +1,966 @@
-@@ 0505AFB
-Use the normal Pokémon Center\ndialogue and healing animation.
+@@ 0492219
+Still exploring this cave?\nMe too!\pIf I beat you, the girls will\nnotice me. Want to battle?
 
-@@ 0505B46
-Use {F8 02}/{F8 03} as directional buttons\non supported screens.
+@@ 0492275
+I came to the sea to forget the\nbad things… like losing to you.\pWill you give me a rematch?
 
-@@ 0505B98
-Play separate left and right\naudio channels.
+@@ 04922D1
+Strong or rare… Have you made up\nyour mind since we last met?\pShall we settle it in battle?
 
-@@ 05067B3
+@@ 049232D
+You insolent pup!\nYou barged in again!\pVery well. Shall I teach you\nsome manners this time?
+
+@@ 04953A0
+Still keeping watch for suspicious\nmen in this cave.\pYou’re not one of them, right?\nProve it in a battle, okay?
+
+@@ 049A6AE
+Ups evasion in hail or snow.
+
+@@ 049A756
+Ups attack on entry once.
+
+@@ 049D008
+once.
+
+@@ 049D861
+HP recovery in hail or snow.
+
+@@ 049FC5C
+Still aiming to get through here\nand meet the Elite Four?\pThen let’s have a rematch!\nAre you ready?
+
+@@ 04A16DB
+Blocks weather and powder.
+
+@@ 04A2808
+Blocks attract and taunt.
+
+@@ 04A699B
+Mirage Island
+
+@@ 04A6A08
+Mt. Silver
+
+@@ 04A6A13
+Amber Town
+
+@@ 04A6A6D
+Dewford Town
+
+@@ 04A6A87
+Mauville City
+
+@@ 04A6AC4
+Fallarbor Town
+
+@@ 04A6B3B
+Mossdeep City
+
+@@ 04A6C01
+Artisan Cave
+
+@@ 04A6C0E
+Petalburg City
+
+@@ 04A6C35
+Sunset Shore
+
+@@ 04A6C42
+Route 133
+
+@@ 04A6C4C
+Route 134
+
+@@ 04A6C56
+Route 131
+
+@@ 04A6C60
+Route 132
+
+@@ 04A6C6A
+Route 130
+
+@@ 04A6C83
+Fortree City
+
+@@ 04A6CF5
+Route 113
+
+@@ 04A6CFF
+Route 114
+
+@@ 04A6D09
+Route 115
+
+@@ 04A6D13
+Route 116
+
+@@ 04A6D1D
+Route 110
+
+@@ 04A6D27
+Route 111
+
+@@ 04A6D31
+Route 112
+
+@@ 04A6D3B
+Route 117
+
+@@ 04A6D50
+Route 118
+
+@@ 04A6D5A
+Route 119
+
+@@ 04A6DE9
+Route 126
+
+@@ 04A6DF3
+Route 125
+
+@@ 04A6DFD
+Route 124
+
+@@ 04A6E07
+Route 123
+
+@@ 04A6E11
+Route 122
+
+@@ 04A6E1B
+Route 121
+
+@@ 04A6E25
+Route 120
+
+@@ 04A6E2F
+Route 129
+
+@@ 04A6E39
+Route 128
+
+@@ 04A6E43
+Route 127
+
+@@ 04A6E90
+Route 28
+
+@@ 04A6EEE
+Route 108
+
+@@ 04A6EF8
+Route 107
+
+@@ 04A6F02
+Route 109
+
+@@ 04A6F0C
+Route 104
+
+@@ 04A6F16
+Route 103
+
+@@ 04A6F20
+Route 106
+
+@@ 04A6F2A
+Route 105
+
+@@ 04A6F34
+Route 102
+
+@@ 04A6F3E
+Route 101
+
+@@ 04A6F48
+Terra Cave
+
+@@ 04A6F6D
+Aqua Hideout
+
+@@ 04A6FC3
+Lavaridge Town
+
+@@ 04A7005
+Special Area
+
+@@ 04A7020
+Rustboro City
+
+@@ 04A702E
+Ever Grande City
+
+@@ 04A7629
 Crafting
 
-@@ 0506899
+@@ 04A76D9
 Pass time
 
-@@ 05068B8
+@@ 04A7712
 Original
 
-@@ 05069C4
+@@ 04A782E
+Need another dose?\nDon’t be shy!
+
+@@ 04A7874
+Mabel
+
+@@ 04A787A
+Diana
+
+@@ 04A7880
+Most unusual.\nWell played.
+
+@@ 04A78A1
+Rina
+
+@@ 04A78AC
+Kenshiro
+
+@@ 04A78B5
+Marina
+
+@@ 04A78BC
+Sora
+
+@@ 04A78C1
+Hideo
+
+@@ 04A78CD
+Vera
+
+@@ 04A78D2
+Takumi
+
+@@ 04A78D9
+Completely shut\ndown! Nice work!
+
+@@ 04A78FA
+Enzo
+
+@@ 04A7906
+Yuma
+
+@@ 04A790B
+Yumi
+
+@@ 04A7910
+Asuka
+
+@@ 04A7916
+Maya
+
+@@ 04A791B
+Masaru
+
+@@ 04A7922
+Akane
+
+@@ 04A7928
+I didn’t foresee\nthis outcome.
+
+@@ 04A7955
+My team needs\nmore training…
+
+@@ 04A7972
+Miyu
+
+@@ 04A7977
+Bianca
+
+@@ 04A7984
+Rowan
+
+@@ 04A7990
+Whoa! I got\nflattened!
+
+@@ 04A79AE
+Kaede
+
+@@ 04A79B4
+Zane
+
+@@ 04A79B9
+Daigo
+
+@@ 04A79BF
+Naomi
+
+@@ 04A79C5
+Lydia
+
+@@ 04A79CB
+Keiko
+
+@@ 04A79D1
+I couldn’t keep\nup with your pace!
+
+@@ 04A79F4
+Hoo-ah!\nYou’ve got guts!
+
+@@ 04A7A0D
+Sakura
+
+@@ 04A7A1A
+Makoto
+
+@@ 04A7A21
+Nozomi
+
+@@ 04A7A28
+What a fierce\nrhythm you have!
+
+@@ 04A7A47
+Hmph. You know\nyour stuff.
+
+@@ 04A7A62
+Orson
+
+@@ 04A7A68
+Isamu
+
+@@ 04A7A6E
+Akira
+
+@@ 04A7A74
+Reina
+
+@@ 04A7A7A
+Freya
+
+@@ 04A7A80
+Wren
+
+@@ 04A7A85
+Alden
+
+@@ 04A7A8B
+Yuto
+
+@@ 04A7A9B
+Jiro
+
+@@ 04A7AA0
+Ryota
+
+@@ 04A7AA6
+Ugh! My strategy\nwas too slow!
+
+@@ 04A7AC5
+That’s a\nreal Trainer!
+
+@@ 04A7ADC
+Did you think it’d\nbe that easy?
+
+@@ 04A7B03
+Celine
+
+@@ 04A7B0A
+Shinji
+
+@@ 04A7B11
+Bram
+
+@@ 04A7B16
+Hikaru
+
+@@ 04A7B1D
+Victor
+
+@@ 04A7B24
+Hector
+
+@@ 04A7B2B
+My training\nwasn’t enough…
+
+@@ 04A7B46
+Sera
+
+@@ 04A7B4B
+Fumiko
+
+@@ 04A7B52
+Back to the\ndrawing board!
+
+@@ 04A7B72
+Vance
+
+@@ 04A7B78
+My strongest strikes\nwere blocked!
+
+@@ 04A7BA2
+Haruka
+
+@@ 04A7BA9
+Goro
+
+@@ 04A7BAE
+Cora
+
+@@ 04A7BB3
+Hayato
+
+@@ 04A7BBF
+Oharu
+
+@@ 04A7BC5
+Sonia
+
+@@ 04A7BD0
+Lina
+
+@@ 04A7BD5
+Felix
+
+@@ 04A7BDB
+Edward
+
+@@ 04A7BE2
+Tessa
+
+@@ 04A7BE8
+Mizuki
+
+@@ 04A7BEF
+Alice
+
+@@ 04A7BF5
+My combo got\nall mixed up!
+
+@@ 04A7C10
+My mind went\ncompletely blank!
+
+@@ 04A7C35
+Hyah! I lost?\nNo way!
+
+@@ 04A7C4B
+Cyrus
+
+@@ 04A7C51
+Hah! That’s the way\nof the fist!
+
+@@ 04A7C72
+Axel
+
+@@ 04A7C77
+Taro
+
+@@ 04A7C7C
+A true master!\nI salute you!
+
+@@ 04A7C99
+My Pokémon gave\nit their all.
+
+@@ 04A7CC2
+Well fought!\nKeep that streak going!
+
+@@ 04A7CE7
+Kana
+
+@@ 04A7CEC
+Such power!\nI concede!
+
+@@ 04A7D03
+Nolan
+
+@@ 04A7D09
+Shiori
+
+@@ 04A7D10
+Noboru
+
+@@ 04A7D17
+Gonzo
+
+@@ 04A7D1D
+Tomoe
+
+@@ 04A7D23
+Haruto
+
+@@ 04A7D2A
+Talia
+
+@@ 04A7D30
+You still have much\nto learn.
+
+@@ 04A7D59
+Lyra
+
+@@ 04A7D69
+Your strength is\nquite something.
+
+@@ 04A7D92
+Kieran
+
+@@ 04A7D99
+Kenji
+
+@@ 04A7DA6
+Riku
+
+@@ 04A7DAB
+Klara
+
+@@ 04A7DB1
+Sachi
+
+@@ 04A7DB7
+Yuki
+
+@@ 04A7DBC
+Koji
+
+@@ 04A7DC7
+Mariko
+
+@@ 04A7DCE
+Kaito
+
+@@ 04A7DD4
+My team…\ncompletely overwhelmed!
+
+@@ 04A7DF5
+Soren
+
+@@ 04A7DFB
+Outclassed?!\nUnbelievable!
+
+@@ 04A7E1D
+Ayaka
+
+@@ 04A7E23
+Iris
+
+@@ 04A7E28
+Rhea
+
+@@ 04A7E2D
+Tetsu
+
+@@ 04A7E33
+You broke right\nthrough my guard!
+
+@@ 04A7E5A
+{FD 02} already has\n{FD 03}.\pIt won’t have any effect.{FC 09}
+
+@@ 04A7EA7
+Evo. & Forms
+
+@@ 04A7EC3
+{FD 02} already has an\nactive Curry!{FC 09}
+
+@@ 04A7EF0
+Price
+
+@@ 04A7F3E
+Battle Items
+
+@@ 04A7F58
+Can’t change {FD 02}’s\nAbility while Curry is active!{FC 09}
+
+@@ 04A7FA7
+This item can’t be registered.
+
+@@ 04A7FF3
+Press a direction on the\nD-Pad to register it.
+
+@@ 04A802F
+Medicine
+
+@@ 04A80B1
+Edit stats
+
+@@ 04A81E4
+This Pokémon cannot\njoin your party.
+
+@@ 04A8243
+Continue P.C. operations?
+
+@@ 04A8486
+scribable
+
+@@ 04A8493
+bolt
+
+@@ 04A8498
+riat
+
+@@ 04A849D
+La
+
+@@ 04A84A5
+ckle
+
+@@ 04A84AA
+Incine
+
+@@ 04A84B1
+motes
+
+@@ 04A84B7
+Decidu
+
+@@ 04A84BE
+ating
+
+@@ 04A84CA
+Poké
+
+@@ 04A84CF
+Elec
+
+@@ 04A84D4
+tric
+
+@@ 04A84D9
+Marsha
+
+@@ 04A84E0
+inde
+
+@@ 04A84F3
 Tiksi branch… Russian no-man’s-\nland. I’m not going!
 
-@@ 05069F9
+@@ 04A8528
 The spirits in this tower are\njust lost Pokémon at heart.
 
-@@ 0506A33
+@@ 04A8562
 My Pokémon evolved with an\nelement stone, like you said!\pWant to see it?
 
-@@ 0506A82
+@@ 04A85AB
 My feelings are always right.\nThat’s what scares me!
 
-@@ 0506AB7
+@@ 04A85E0
 Still on vacation at Seafoam.\nIt’s nice and quiet here.\pWill you battle me anyway?
 
-@@ 0506B0A
+@@ 04A8633
 My stinking Pokémon still bite.\nThey just don’t bite you.
 
-@@ 0506B44
+@@ 04A866D
 You beat me at Pokémon,\nbut I’m still the fishing champ!
 
-@@ 0506B7D
+@@ 04A86A6
 No coward ever wins in the world\nof Pokémon. I’ll be back!
 
-@@ 0506BB8
+@@ 04A86E1
 You came all the way out to my\nsandbar?\pThen how about a battle?
 
-@@ 0506BF9
+@@ 04A8722
 Hahaha! Scared of my power?\nSmart kid!
 
-@@ 0506C20
+@@ 04A8749
 Fine! I’ll go complain to the\npresident instead!
 
-@@ 0506C51
+@@ 04A877A
 I’m not mad!\nReally! Come back later.
 
-@@ 0506C77
+@@ 04A87A0
 Okay. My Pokémon might evolve\nagain while you’re gone!
 
-@@ 0506CAE
+@@ 04A87D7
 You still earned your right to\nbe on Victory Road.
 
-@@ 0506CE1
+@@ 04A880A
 Ha-hahah-ah-ha!\pMy hay fever’s better now!\nWant to battle?
 
-@@ 0506D1C
+@@ 04A8845
 I knew how this would end!
 
-@@ 0506D37
+@@ 04A8860
 Ooh, it’s you!\pLet’s try really, really hard\ntogether! Will you battle us?
 
-@@ 0506D82
+@@ 04A88AB
 Why, you little…!
 
-@@ 0506D94
+@@ 04A88BD
 Focus on the battle, not on\neach other… Easier said than done!
 
-@@ 0506DD3
+@@ 04A88FC
 Hmph! Just like the guy who\ndumped me!
 
-@@ 0506E19
+@@ 04A8942
 Oh! Still no ride for me!
 
-@@ 0506E33
+@@ 04A895C
 Still got that nice bike!\nHow’s it handle on this slope?\pRace me with Pokémon?
 
-@@ 0506E82
+@@ 04A89AB
 I polished my techniques since\nyou beat me!\pThis time you’ll cry. Ready?
 
-@@ 0506ECB
+@@ 04A89F4
 No? Then I’ll keep raising them,\nkid. You’ll see.
 
-@@ 0506EFD
+@@ 04A8A26
 Lost again!\nLost! Lost! Lost!
 
-@@ 0506F1B
+@@ 04A8A44
+Wait!\nTake this TM with you as well.
+
+@@ 04A8A69
 Head down Route 4 if you’re going\nto Mt. Moon. But you knew that!
 
-@@ 0506F5D
+@@ 04A8AAB
 Satisfied?\nThen go on home, already!
 
-@@ 0506F82
+@@ 04A8AD0
 I made it through the Rock Tunnel\nto Lavender and back!\pReady to measure up?
 
-@@ 0506FCF
+@@ 04A8B1D
 Okay. I’ll head back to the Rock\nTunnel, then.
 
-@@ 0506FFE
+@@ 04A8B4C
 Kurukkoo…\nThat’s my sad birdcall.
 
-@@ 0507020
+@@ 04A8B6E
 Okay. I’ll race by myself.
 
-@@ 050703B
+@@ 04A8B89
 Evil spirits won’t take me again.\nMy training is stronger now.
 
-@@ 050707A
+@@ 04A8BC8
 The lava hardens, the magma flows\nout, and a cave is left behind.
 
-@@ 05070BC
+@@ 04A8C0A
 Ha-ha-choo!\nSnort! Maybe later, then.
 
-@@ 05070E2
+@@ 04A8C30
 All right!\nIt’s game time!\pAre you ready to play?
 
-@@ 0507114
+@@ 04A8C62
 No friends, no fossils…\nBut at least I got a good battle.
 
-@@ 050714E
+@@ 04A8C9C
 Hi again!\nMy boyfriend is still cool!\pBut I want to be cool, too.\nWill you battle me?
 
-@@ 05071A4
+@@ 04A8CF2
+You’ve got real voltage, kid!\nTake this TM, too!
+
+@@ 04A8D23
 Huhuhu…\nThe tower will be waiting.
 
-@@ 05071C7
+@@ 04A8D46
 You done got me real good!
 
-@@ 05071F4
+@@ 04A8D73
 Hmm? My birds are shivering!\pYou’ve gotten even better,\nhaven’t you? Care for a match?
 
-@@ 050724B
+@@ 04A8DCA
 Those good-looking Pokémon again!\pThey look even better now.\nWill you battle me?
 
-@@ 050729C
+@@ 04A8E1B
 Hahahaha!\nNext time, then!
 
-@@ 05072B7
+@@ 04A8E36
 Good match!\nAh, younger still!
 
-@@ 05072D6
+@@ 04A8E55
 Um… Have you tried Pokémon\ncosplay since we talked?\pNo? Then how about a battle?
 
-@@ 0507327
+@@ 04A8EA6
 Still not enough!
 
-@@ 0507339
+@@ 04A8EB8
 What? No way!
 
-@@ 0507347
+@@ 04A8EC6
 Huh?\nThat’s still not right!
 
-@@ 0507364
+@@ 04A8EE3
+{FD 03} contains\n{FD 02}.\pTeach it to your team and shock\nthe competition!
+
+@@ 04A8F24
 You remember what they say about\nsailors and battling, mate?\pShall we prove it again?
 
-@@ 05073BA
+@@ 04A8F7A
 Whoa! Totally smoked!
 
-@@ 05073D0
+@@ 04A8F90
 With a Silph Scope, one can see\nthe truth behind the ghosts.
 
-@@ 050740D
+@@ 04A8FCD
 What’s cool and happening?\nStill trading Pokémon!\pBut a battle’s fine, too.\nWant to have a match?
 
-@@ 050746F
+@@ 04A902F
 Ugh! Burned out!
 
-@@ 0507480
+@@ 04A9040
 Whimper… We lost, didn’t we?
 
-@@ 050749D
+@@ 04A905D
 Oh, no!\nAll around the world for this!
 
-@@ 05074C4
+@@ 04A9084
 My collection at home keeps\ngrowing. Rare ones, of course!
 
-@@ 05074FF
+@@ 04A90BF
 Water conducts electricity.\nIt conducts losing, too, I guess.
 
-@@ 050753D
+@@ 04A90FD
+Wait!\nAccept this Mega Stone.\pIt is the hidden power my partner\nused against you. Master it!
+
+@@ 04A915A
 Your loss! It’s the biggest\nI’ve ever fished up!
 
-@@ 050756E
+@@ 04A918B
 Next time you stare, I’ll be ready\nfor you. Just you wait!
 
-@@ 05075A9
+@@ 04A91C6
 A prodigy has nothing to prove,\nI suppose.
 
-@@ 05075D4
+@@ 04A91F1
 Greatness eluded us before.\pTogether, we’re destined for it!\nWill you face us?
 
-@@ 0507623
+@@ 04A9240
 Did you get on the S.S. Anne?\nI still remember that party!\pWant to battle like the trainers\non board?
 
-@@ 0507689
+@@ 04A92A6
 Aww… I wanted to show off what\nthe Moon Stone did.
 
-@@ 05076BC
+@@ 04A92D9
 Get lost, kid!\nI’m still bushed!\pUnless you want a quick battle?
 
-@@ 05076FD
+@@ 04A931A
 Hey! Quit it!
 
-@@ 050770B
+@@ 04A9328
 Ke… Ke… Ke…\pDon’t worry, I’m fully awake now.\nShall we battle?
 
-@@ 050774A
+@@ 04A9367
 Keep walking, then!\nBut let me look at them once more.
 
-@@ 0507781
+@@ 04A939E
 Oh, it’s you! I adored your\nstrong Pokémon.\pMay I see them up close again?
 
-@@ 05077CC
+@@ 04A93E9
 You’re listening in on us again!\pFine. Want to battle to keep\nour secret?
 
-@@ 0507816
+@@ 04A9433
 Ow!\nAnother meltdown!
 
-@@ 0507833
+@@ 04A9449
 Ah, the challenger returns!\pStill aiming for the Elite Four?\nShall we battle?
 
-@@ 0507881
+@@ 04A9497
 I still hate thinking.\nPower is all I need… right?
 
-@@ 05078B4
+@@ 04A94CA
 Ooh! Still chilly!
 
-@@ 05078C7
+@@ 04A94DD
 Argh! You little rat!
 
-@@ 05078DD
+@@ 04A94F3
+Your Bag has no room.\nMake space for this Mega Stone.
+
+@@ 04A9529
 My girlfriend says I’m still\ncool. That cheers me up!
 
-@@ 0507913
+@@ 04A955F
 I’ll become a good trainer.\nI’m still watching you, too!
 
-@@ 0507956
+@@ 04A9598
 I still hate losing!\nGet out of my face!
 
-@@ 050797F
+@@ 04A95C1
 Fine by me.\nThese cables won’t lay themselves.
 
-@@ 05079AE
+@@ 04A95F0
 I got new Pokémon, just like\nI said!\pNow I can win!\nLet’s get with it, okay?
 
-@@ 05079FB
+@@ 04A963D
 Do you remember my cute, round,\nfluffy Pokémon?\pWill you be nice to it this time?
 
-@@ 0507A4D
+@@ 04A968F
 Well, that’s that.\nI’ll go work on my costume.
 
-@@ 0507A7C
+@@ 04A96BE
 We’ll always be hanging around.\nTake the coast if you don’t like it.
 
-@@ 0507AC1
+@@ 04A9703
 I could still belly-bump you\noutta here. I won’t, though.
 
-@@ 0507AFB
+@@ 04A973D
 Atchah! Shockingly good!
 
-@@ 0507B14
+@@ 04A9756
 No jig? Ah, well.\nI’ll dance alone, matey.
 
-@@ 0507B3F
+@@ 04A9781
+Oh, your Bag appears to be full.\nPlease make room for this TM.
+
+@@ 04A97C0
 Why? Why did I lose?!
 
-@@ 0507B55
+@@ 04A97D6
 So it’s not my Pokémon.\nI’m just bad… for now!
 
-@@ 0507B84
+@@ 04A9805
 That Machop is still around here.\nI heard it, too!
 
-@@ 0507BB7
+@@ 04A9838
 You’re back! Did you bring me a\nClefairy from Mt. Moon?\pNo? Then battle me instead!\nOkay?
 
-@@ 0507C11
+@@ 04A9892
+Your strength continues to grow.\nPlease, take this TM.
+
+@@ 04A98C9
 Can you still solve the maze?\nI get lost in it myself.
 
-@@ 0507C48
+@@ 04A9900
 My Pokémon have grown since you\nbeat me! I’m sure of it!\pWill you battle me?
 
-@@ 0507C95
+@@ 04A994D
 Whoo! Not enough training!
 
-@@ 0507CB0
+@@ 04A9968
 I’m beat.\nGuess I’ll fly on home.
 
-@@ 0507CD2
+@@ 04A998A
 This place is still ideal for\na lab. All this space!\pCare to be my research subject?
 
-@@ 0507D27
+@@ 04A99DF
 I tried the same-type moves trick\non my Pokémon.\pIt really works! Want to see?
 
-@@ 0507D76
+@@ 04A9A2E
 Stay ready to fight for your\nbeliefs. I always am!
 
-@@ 0507DA9
+@@ 04A9A61
 Oh, I still love your ride!\pCan I have it if I win\nthis time?
 
-@@ 0507DE7
+@@ 04A9A9F
 No? Then let’s compare Pokémon\nknowledge instead!
 
-@@ 0507E19
+@@ 04A9AD1
 You didn’t even try to avoid me.\nI kind of like that!
 
-@@ 0507E4F
+@@ 04A9B07
 Game over before it started?\nBoring!
 
-@@ 0507E74
+@@ 04A9B2C
 Okay… I’ll keep waiting for\nmy friends, then.
 
-@@ 0507EA2
+@@ 04A9B5A
 Too scary?\nIt was only a joke!
 
-@@ 0507EC1
+@@ 04A9B79
 Ow! I pulled a muscle!
 
-@@ 0507ED8
+@@ 04A9B90
 Oh, see? We lost. Happy now?
 
-@@ 0507EF5
+@@ 04A9BAD
 Scared I’ll show you how good\nI really am?
 
-@@ 0507F20
+@@ 04A9BE2
 Gasp! That was your all!
 
-@@ 0507F4B
+@@ 04A9C0D
 That tunnel was dark and long.\nYou made it look easy!
 
-@@ 0507F81
+@@ 04A9C43
 Doh! You beat me!
 
-@@ 0507F93
+@@ 04A9C55
 Greatness will have to wait,\nthen.
-
-@@ 0507FB6
-You didn’t cheat last time,\nright? I’m watching you!\pLet’s go again, fair and square?
-
-@@ 050800C
-Bike’s fine, battles not so much.\nWhatever, man.
-
-@@ 050803D
-Did you visit the lab on Cinnabar?\nMy daddy still works there!\pWill you battle me?
-
-@@ 05080A7
-Everyone here is still headed to\nthe League. Keep your guard up.
-
-@@ 05080E8
-That’s all right.\nMy Pokémon will be waiting at home.
-
-@@ 050811E
-Afraid to lose to me?\nThat’s what I thought.
-
-@@ 050814B
-Don’t make me mad, I said!
-
-@@ 0508166
-How did you see right through me?
-
-@@ 0508188
-Hey, take it easy on me!
-
-@@ 05081A1
-Trained Pokémon really are\nstronger. Yours sure are!
-
-@@ 05081D6
-Okay, kid. I’ll go take another\nlook at that collection.
-
-@@ 050820F
-What do you want this time?\pAnother battle?\nFine, are you ready?
-
-@@ 0508250
-No battle and no Clefairy?\nYou’re no fun!
-
-@@ 050827A
-Oh, okay. I’ll go back to\nlooking for mushrooms.
-
-@@ 05082AB
-Whoa! Fired away!
-
-@@ 05082BD
-You came back! I still love\nPokémon!\pThat makes us friends, right?\nWant to battle?
-
-@@ 0508310
-Feeling seasick after all?\nGet some fresh air, then!
-
-@@ 0508345
-Huh? Then why did you want to\ntalk to me?
-
-@@ 050836F
-Swimming’s still great!\nThe sunburn’s still not!\pWant to battle out here?
-
-@@ 05083B9
-Shoot! Foiled!
-
-@@ 05083C8
-I understand…\nI won’t curse you. Promise.
-
-@@ 05083F2
-No! Simply unbelievable!
-
-@@ 050840B
-Right!\nAnother good battle, mate!
-
-@@ 050842D
-Whew… I need a break…
-
-@@ 0508460
-Your loss! It’s not just\nMagikarp this time!
-
-@@ 050848D
-I give! You’re the better\ntechnician!
-
-@@ 05084B3
-Skitty keeps batting my\nseashells back into the sea.
-
-@@ 05084E8
-If you find the way out, tell\nme. My bugs are getting hungry.
-
-@@ 0508526
-I took your advice and zapped\nsome sea Pokémon!\pNow I’m fully charged.\nUp for a match?
-
-@@ 050857D
-No? Some PokéManiac you are!
-
-@@ 050859A
-Very well. My mentor’s notes\nawait me.
-
-@@ 05085C1
-Whoa, you play hard!
-
-@@ 05085D6
-Game over! Total wipeout!
-
-@@ 05085F0
-Whoa! Total wipeout!
-
-@@ 0508605
-Is that sleeping Pokémon still on\nRoute 12? I can’t go around!
-
-@@ 0508644
-New Pokémon…\nand I still lost!
-
-@@ 0508663
-Working under Team Rocket is\nway too stressful. Trust me.
-
-@@ 05086A3
-No? Then I’ll get back to\ncatching Magikarp.
-
-@@ 05086D0
-I’m going back to the sandbar\nto rest.
-
-@@ 05086F7
-Fine. The girls weren’t\nwatching anyway.
-
-@@ 0508720
-Your loss! It’s a whopper!
-
-@@ 050873B
-Groan! I need to lie down.
-
-@@ 0508756
-Element stones really work.\nYou really work, too.
-
-@@ 0508788
-I still can’t find my way out\nof these fences!\pCare to battle while I’m stuck?
-
-@@ 05087D7
-Ugh!\nI still hate losing.
-
-@@ 05087F1
-Dang! Stripped my gears!
-
-@@ 050880A
-My Pokémon is still my loyal\nservant!\pWill you test its loyalty?
-
-@@ 050884B
-Hahaha!\nI built up even more power!\pCan you beat it this time?
-
-@@ 0508890
-Well done! Bravo!
-
-@@ 05088A8
-Okay… I’ll go back to hiding\nin the grass.
-
-@@ 05088D3
-A key? I still don’t know what\nyou’re talking about.
-
-@@ 0508908
-We’re still waiting for our big\nwin to celebrate our love!\pWill you battle the two of us?
-
-@@ 0508971
-Whoa! Shocked me good!
-
-@@ 0508988
-They still shouldn’t evolve.\nThey’d get ugly!
-
-@@ 05089B6
-Grimer first… And then…\nNo, wait. Let me start over.
-
-@@ 0508A00
-Walk carefully in the dark.\nEven a hiker can trip in here.
-
-@@ 0508A3B
-We still study Poké Ball\ntechnology on this floor.\pWant to see our progress?
-
-@@ 0508A88
-I’m not mad!\nReally!
-
-@@ 0508A9D
-Okay. I’ll keep looking for\nthe way out…
-
-@@ 0508AC6
-Fine. I’ll train some more\ntomorrow morning, then.
-
-@@ 0508AF9
-You’re still good.
-
-@@ 0508B0C
-Last time, you showed me how\ngood I was.\pThis time, I’ll show you.\nAre you ready?
-
-@@ 0508B5E
-Get lost!\nAnd don’t come lookin’ back!
-
-@@ 0508B85
-Glub… Swamped!
-
-@@ 0508B94
-Okay. I’ll try my traded Pokémon\non someone else.
-
-@@ 0508BC6
-Forget it!\nWho needs your bike anyway!
-
-@@ 0508BED
-You’re still causing problems\naround here!\pAt least give me a rematch.\nWill you?
-
-@@ 0508C3E
-Come out and play, little mouse!\pThis time, I’ll catch you.\nAre you ready?
-
-@@ 0508C89
-Better rod, better Pokémon.\nBut you’re still better.
-
-@@ 0508CBE
-Lost… In every sense!
 

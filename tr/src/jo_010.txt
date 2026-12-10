@@ -1,1056 +1,507 @@
-@@ 04F71F9
-It really does evolve with a Moon\nStone! The journal was right!
+@@ 04612F9
+An old lantern. Caves are always\nlit now, so it is no longer needed.
 
-@@ 04F7239
-I’m still an artist, not a fighter.\nBut that was good material!
+@@ 04613A9
+Throws a rock to\nground airborne\nfoes.
 
-@@ 04F7279
-Mushrooms grow back, you know.\nI’ll keep searching around here.
+@@ 046140A
+Slashes with a leaf.\nHigh critical-hit\nratio.
 
-@@ 04F72B9
-I rested on the sandbar, so\nI’m full of energy!\pWant to battle?
+@@ 04614E2
+Golden Curries
 
-@@ 04F72F9
-The switches open and close the\ndoors. I keep forgetting which.
+@@ 0461557
+Smoked-Tail Curry
 
-@@ 04F7DC9
-Did you find out what’s beyond\nthe horizon?\pCare to tell me after a battle?
+@@ 0461569
+Boosts Latios or\nLatias’ psychic- &\ndragon-type moves.
 
-@@ 04F7E15
-Still a rebel!\nAnd you’re still in my way!\pWill you fight for your beliefs?
+@@ 04616C2
+Slams with a rugged\nbody. Hurts the\nuser.
 
-@@ 04F7E61
-You want to know if the fish are\nbiting today?\pCare to battle and find out?
+@@ 04617A8
+A ball that works\nbetter on Pokémon\nthat are alseep.
 
-@@ 04F7EAD
-My birds rested up.\nThey can fly me back now!\pBefore we go, want to battle?
+@@ 0461820
+Scatters spores that\nput the foe to\nsleep.
 
-@@ 04F7EF9
-Watch out for live wires!\pOh, it’s the spark plug kid.\nWant to spark again?
+@@ 0461890
+A piercing screech\nharshly lowers the\nfoe’s Defense.
 
-@@ 04F7F45
-I’ve refined my strategy since\nyou beat me!\pAre you informed enough to win?
+@@ 0461B99
+Golden Curry
 
-@@ 04F7F91
-I didn’t curse you last time…\pSo I’ll battle you properly.\nWill you accept?
+@@ 0461BB0
+Intensifies gravity\nand grounds airborne\nfoes.
 
-@@ 04F7FDD
-Only the chosen can pass here.\nYou passed once.\pCan you pass a second time?
+@@ 0461C26
+Crunches the foe.\nMay lower its\nDefense.
 
-@@ 04F8029
-Brr! The wind from that cave\nis colder than ever!\pWill a battle warm me up?
+@@ 0461C78
+Restores half the\nuser’s HP. Loses\nFlying that turn.
 
-@@ 04F8075
-My Cloyster has kept my pearls\nsafe!\pWill you be careful with it this\ntime?
+@@ 0461CD5
+Sharply raises the\nspeed stat\nduring one battle.
 
-@@ 04F8310
-FIGHT!
+@@ 0461DD3
+A sneaky punch that\nstrikes first if the\nfoe attacks.
 
-@@ 04F9074
-BAIT
+@@ 0461E40
+Hardens the body to\nsharply raise\nDefense.
 
-@@ 04F9850
-I’ve still never won…\pBut today might be different!\nWill you battle me?
+@@ 0461EB8
+Sharply raises the\nattack stat\nduring one battle.
 
-@@ 04F9898
-You still have Pokémon with you!\pThis time, you’re mine!\nAre you ready?
+@@ 0462027
+Toast Curries
 
-@@ 04F98E0
-Kurukkoo!\nMy birdcall got even better!\pDid you like it? Care to battle?
+@@ 0462035
+Inflicts severe\ndamage, but makes\nthe user faint.
 
-@@ 04F9928
-I made new sandwiches for my\npicnic today!\pWant to battle before lunch?
+@@ 04621B3
+Cloaks in flame to\ncharge. May burn.\nHurts the user.
 
-@@ 04F9970
-I’m all stretched out and\nready to swim.\pBut first, how about a battle?
+@@ 0462467
+Brittle Bones
 
-@@ 04F99B8
-Don’t worry, nothing strange will\nhappen this time!\pWill you battle me?
+@@ 046250E
+A ball that works\nbetter on Pokémon\nin the water.
 
-@@ 04F9A00
-I checked every grassy area\nand found new Pokémon!\pWant to battle them?
+@@ 0462851
+Sweeps the foe’s\nlegs to lower its\nSpeed.
 
-@@ 04F9A48
-I still love swimming!\nDo you love it yet?\pWant to battle in the water?
+@@ 04628B0
+Endures any hit with\nat least 1 HP for\nthe turn.
 
-@@ 04F9A90
-My Voltorb’s all charged up!\pWant to see if it can shock you\nthis time?
+@@ 04628E1
+Stomps the ground to\nhit all and lower\nSpeed.
 
-@@ 04F9AD8
-You still have that Pokédex?\nHow full is it now?\pShow me with a battle?
+@@ 0462ACC
+Coconut Milk
 
-@@ 04F9B20
-Oh, it’s the little cutie!\nStill like a darling Pokémon!\pShall we play?
+@@ 0462BC9
+Sharply raises the\ndefense stat\nduring one battle.
 
-@@ 04FB280
-BALL!
+@@ 0462D0F
+Fires a pulse of\naura that never\nmisses.
 
-@@ 04FB74B
-{FD 0F}’s {FD 16} is reacting to {FD 35}’s Mega bracelet!
+@@ 0462F9E
+Restores the HP of\na Pokémon by\n60 points.
 
-@@ 04FBE15
-Her adventure is about to begin!
+@@ 046303F
+Fires a shock wave\nfrom the mouth at\nthe foe.
 
-@@ 04FBE3C
-Onyx
+@@ 04633A7
+Zaps the foe with a\nweak jolt that\nparalyzes it.
 
-@@ 04FBE46
-Wait!\nTake this TM with you as well.
+@@ 0463475
+Scatters poison\nspikes at the foe’s\nfeet.
 
-@@ 04FBE6B
-You’ve got real voltage, kid!\nTake this TM, too!
+@@ 046349F
+A horrible aura that\nmay make the foe\nflinch.
 
-@@ 04FBE9C
-Are you ready to set off?
+@@ 04635F5
+A wave of sludge\nthat may poison all\nnear.
 
-@@ 04FBEB6
-{FD 03} contains\n{FD 02}.\pTeach it to your team and shock\nthe competition!
+@@ 04636BC
+Breathes a special\nfire that lowers the\nfoe’s Sp. Atk.
 
-@@ 04FBEF7
-Wait!\nAccept this Mega Stone.\pIt is the hidden power my partner\nused against you. Master it!
+@@ 0463BAD
+Creates a huge\nwave, then crashes\nit down on the foe.
 
-@@ 04FBF54
-Something went wrong…
+@@ 0463C82
+Smoked-Poke Tails
 
-@@ 04FBF6A
-Your Bag has no room.\nMake space for this Mega Stone.
+@@ 0463C9E
+Slams the foe with\nthe full power of\nthe user’s body.
 
-@@ 04FBFA0
-Oh, your Bag appears to be full.\nPlease make room for this TM.
+@@ 0463D7F
+Binds the foe. Hits\nheavier foes harder.
 
-@@ 04FBFDF
-Confirm your trainer’s look.
+@@ 0463F84
+Cloaks in flame to\nstrike and raise\nSpeed.
 
-@@ 04FBFFC
-Style
+@@ 046430F
+An electric punch\nthat may paralyze\nthe foe.
 
-@@ 04FC002
-Your strength continues to grow.\nPlease, take this TM.
+@@ 04643FA
+Slams the foe with\nthe whole body. May\nparalyze.
 
-@@ 04FC043
-Leaf, a girl from Pallet Town.
+@@ 04644BC
+Sharply raises\naccuracy during\none battle.
 
-@@ 04FC073
-CATCH100
+@@ 046459F
+A punch that raises\nAttack when it\nhits.
 
-@@ 04FC07C
-Look forward to a future update!
+@@ 04645D5
+Fake crying sharply\nlowers the foe’s\nSp. Def.
 
-@@ 04FC09D
-\pAchievements are now\n{FC 01 04}permanently disabled{FC 01 02}.
+@@ 0464612
+Wood
 
-@@ 04FC0CF
-Um… wait!\nPlease take this Mega Stone!\pMy Pokémon used it in our battle,\nand it wants you to have it.
+@@ 0464767
+Rich golden curry.\nSets Ability to Good\nas Gold for a day.
 
-@@ 04FC135
-{FD 03} contains\n{FD 02}.\pI am sure it will suit your\nPokémon wonderfully.
+@@ 0464826
+A reckless charge.\nThe user must rest\nnext turn.
 
-@@ 04FC17C
-Choose your outfit style.
+@@ 0464857
+A focused blast of\npower. May lower\nSp. Def.
 
-@@ 04FC196
-I see. Train well, and return\nwhen your will is ready.
+@@ 0464920
+Reflects status\nmoves back at their\nuser.
 
-@@ 04FC1CD
-{FD 03} contains\n{FD 02}.\pI think your Pokémon will really\nlike it!
+@@ 0464981
+A chilling gust that\nlowers the foes’\nSpeed.
 
-@@ 04FC207
-Hold it! Take this Mega Stone!\pIt’s what fired up my partner\njust now. Go make it blaze!
+@@ 04649FF
+Hurls boulders 2 to\n5 times in a row.
 
-@@ 04FC260
-Hey, you’ve earned this!\nTake another favorite TM of mine!
+@@ 0464A3F
+A toxic jab that\nmay poison the foe.
 
-@@ 04FC2A1
-Take these as well.\nA ninja uses every advantage.
+@@ 0464A64
+A fierce all-out\nattack. Lowers the\nuser’s defenses.
 
-@@ 04FC2D3
-Lucas
+@@ 0464AB9
+Hits harder when\nthe user holds no\nitem.
 
-@@ 04FC2D9
-Red, a boy from Pallet Town.
+@@ 0464DA0
+Tricks the foe into\nswapping held items.
 
-@@ 04FC2F6
-Kris
+@@ 0464E38
+Sweet honey curry.\nSets Ability to Serene\nGrace for a day.
 
-@@ 04FC2FB
-Here, take these, kid!\nKeep your team charged up!
+@@ 0464F67
+Extends a shadow to\nstrike first.
 
-@@ 04FC32D
-You have grown so much.\nPlease, take this TM with you.
+@@ 0464FA3
+Bites with flame-\ncloaked fangs. May\nburn or flinch.
 
-@@ 04FC364
-I see… Then our battle will wait\nfor another time.
+@@ 04651FD
+Mega Bracelet
 
-@@ 04FC397
-Take these, too.\nThey’ll sharpen your team’s edge.
+@@ 0465244
+Defrosts a frozen\nPokémon.
 
-@@ 04FC3CA
-Skin
+@@ 046530D
+Bone Curries
 
-@@ 04FC3CF
-Whoa, your Bag is packed, kid!\nMake room for this TM!
+@@ 046533D
+Finely seasoned curry.\nSets Ability to Wonder\nGuard for a day.
 
-@@ 04FC433
-Please take these as well.\nA token of a lovely match.
+@@ 0465389
+Heals the user by\nup to half of its\nfull HP.
 
-@@ 04FC46F
-MEGASTONES
+@@ 046548D
+Strikes, then swaps\nthe user out.
 
-@@ 04FC47A
-Tutor & Cap Items
+@@ 0465576
+Stimulates the brain\nto sharply raise\nSp. Atk.
 
-@@ 04FC48C
-Tone: 
+@@ 04655A5
+A sinister flame\nthat burns the foe.
 
-@@ 04FC493
-Oh, that’s okay…\nCome talk to me anytime!
+@@ 046560A
+A bitter powder\nthat restores HP\nby 60 points.
 
-@@ 04FC4BD
-Your Bag is full!\nClear space for this technique.
+@@ 0465690
+Blows away hazards\nand lowers the foe’s\nevasiveness.
 
-@@ 04FC4FA
-{FD 02} activated!\nYour party heals after every battle!
+@@ 04656C5
+Makes a decoy with\nsome of the user’s\nHP to take hits.
 
-@@ 04FC52D
-Or are you a girl?
+@@ 0465716
+Fires three beams.\nMay burn, freeze or\nparalyze.
 
-@@ 04FC540
-Oh, and take these!\nThey’ll give your moves a boost!
+@@ 0465885
+Raises a Pokémon’s level.\nCan be used repeatedly.
 
-@@ 04FC575
-Beige
+@@ 0465A6F
+Returns double the\ndamage of a physical\nhit.
 
-@@ 04FC57B
-Gender
+@@ 0465AFC
+Herb Curry
 
-@@ 04FC582
-Your Bag is full.\nMake room for this TM.
+@@ 0465B55
+Sharply raises the\nSp. Atk stat\nduring one battle.
 
-@@ 04FC5B5
-{FD 03} contains\n{FD 02}.\pIt will serve a trainer of your\ncaliber well.
+@@ 0465D9F
+Coconut Milks
 
-@@ 04FC5F3
-So this is you?\nYour journey begins!
+@@ 0465DEF
+Hurls boulders at\nthe foes. May make\nthem flinch.
 
-@@ 04FC618
-{FD 02} activated!\nRARE CANDIES placed in the BAG!
+@@ 046618A
+Calls down comets.\nSharply lowers the\nuser’s Sp. Atk.
 
-@@ 04FC64F
-Oh, your Bag is full.\nPlease make room for this stone.
+@@ 04664B2
+A mighty blow that\nlowers the user’s\nAtk and Def.
 
-@@ 04FC689
-{FD 02} activated!\nAll Poké Radar POKéMON are visible!
+@@ 046658C
+Hurls an electric\norb. Hits harder if\nthe user is faster.
 
-@@ 04FC6BB
-{FD 02} was turned OFF.
+@@ 0466606
+Spicy Curries
 
-@@ 04FC6CE
-Oh, and please take these!\nI found them for you.
+@@ 046662B
+Sharply raises\nevasiveness\nduring one battle.
 
-@@ 04FC704
-Wait! Take this Mega Stone!\pMy partner used it against you,\nand you totally earned it!
+@@ 04666BF
+Slams with a steel\nhead. May make the\nfoe flinch.
 
-@@ 04FC75B
-Your Bag is packed tight!\nMake room for this TM!
+@@ 046683C
+Seasoned Curries
 
-@@ 04FC78C
-Take these.\nThey will amplify your power.
+@@ 04668FE
+A held item that\ndefrosts Pokémon\nin battle.
 
-@@ 04FC7B6
-TUTORCAPS
+@@ 0466AAB
+Sweet Curries
 
-@@ 04FC7C0
-Oh, your Bag is full…\nMake room for this Mega Stone!
+@@ 0466AC6
+Yells at the foes\nto lower their\nSp. Atk.
 
-@@ 04FC7FB
-This trainer can’t join you yet.
+@@ 0466BF2
+Hits and forces the\nfoe to switch out.
 
-@@ 04FC81C
-There is no room left in the BAG!
+@@ 0466D8E
+A strange beam that\nmay confuse the\nfoe.
 
-@@ 04FC83E
-Hah! That was a scorching match!\nHere, take this TM, too!
+@@ 0466E8F
+Powerful, but needs\nrecharging the\nnext turn.
 
-@@ 04FC878
-Please, wait a moment.\nI would like you to have this.\pIt is the Mega Stone my partner\nheld in our battle.
+@@ 0466F9B
+Hearty camp curry.\nSets Ability to Clear\nBody for a day.
 
-@@ 04FC8F5
-There is no room left in the TM CASE!
+@@ 04673CB
+A mineral water\nthat restores HP\nby 30 points.
 
-@@ 04FC91B
-His adventure is about to begin!
+@@ 04675AF
+A bizarre area in\nwhich slower moves\ngo first.
 
-@@ 04FC93C
-BOTTLE CAPS, HEART SCALES, and\nMUSHROOMS are now infinite!
+@@ 0467658
+Bread
 
-@@ 04FC977
-You and your Pokémon are so strong!\nUm… please take this TM, too!
+@@ 0467769
+A savory smoked tail.\nGreat for Smoked-Tail\nCurry at a campfire.
 
-@@ 04FC9B9
- to set off.
+@@ 04677C4
+Wild herb curry that\nsets Compound Eyes\nas Ability for a day.
 
-@@ 04FC9C6
-Hilda
+@@ 04678A9
+Curry
 
-@@ 04FC9CC
-Your Bag is full!\nMake room for this Mega Stone!
+@@ 046790B
+Ride Pager
 
-@@ 04FC9FD
-Choose your skin tone.
+@@ 0467916
+Rams in a coat of\nelectricity. Hurts\nthe user.
 
-@@ 04FCA14
-Hold up, kid!\nTake this Mega Stone!\pIt gave my partner serious juice.\nNow it’s yours, soldier!
+@@ 046795E
+An invisible force.\nMay make the foe\nflinch.
 
-@@ 04FCA73
- can’t join you yet.
+@@ 04679B6
+A bitter root\nthat restores HP\nby 120 points.
 
-@@ 04FCA88
-Nate
+@@ 0467B17
+Hurls shards of ice\nthat always strike\nfirst.
 
-@@ 04FCA8D
-Every MEGA STONE was placed\nin your BAG!
+@@ 0467B91
+Battle items are disabled.
 
-@@ 04FCABB
-Free Evolution
+@@ 0467BAC
+Our lab can revive fossils.\nAsk in the room next door!
 
-@@ 04FCACF
-Your Bag is full.\nMake room for this Mega Stone.
+@@ 0467BE3
+the girl in Lavender
 
-@@ 04FCB31
-{FD 02} activated!\nYour money will never run out!
+@@ 0467C06
+Find Clefairy
 
-@@ 04FCB5E
-Aw, come on! Don’t tell me you’re\nafraid of getting wet!
+@@ 0467C14
+At night I hear singing from the\ntower. A lullaby, in pieces…\pMy Cubone can’t sleep. It keeps\nlooking at the tower.\pThey say spirits drift on the\nlower floors after dark.\pWill you listen to them and\ntell me the song?
 
-@@ 04FCB97
-Here, take these, too!\nAdd a little extra spark!
+@@ 0467CED
+Pokémon learn new techniques as\nthey grow.\pBut some moves must be taught to\nthem by people.\pWhen I was young, I traveled\nKanto to learn from the tutors.\pWill you walk the same road?\nLearn 5 moves from tutors!
 
-@@ 04FCBC8
-{FD 02} activated!\nSelect Evolve in the PARTY menu!
+@@ 0467DBE
+Ahh! That’s everything!\nNow we can open again!\pHere! This is for your trouble!
 
-@@ 04FCBF7
-POKERADAR
+@@ 0467E0D
+A huge Gyarados scares\nthe fish in Vermilion.
 
-@@ 04FCC01
-Fwahaha! You have mastered much.\nTake this secret technique, too!
+@@ 0467E3B
+the lab scientist
 
-@@ 04FCC43
-Amethyst
+@@ 0467E4D
+Find who took the chef’s\nsecret curry recipe.
 
-@@ 04FCC4C
-No room in your Bag!\nClear space for this Mega Stone!
+@@ 0467E7B
+the boy at the Celadon hotel
 
-@@ 04FCC82
-Infinite Money
+@@ 0467E98
+Hurry! Down Cycling road to the\ngate by Route 18!
 
-@@ 04FCC91
-ALLTMS
+@@ 0467ECA
+Mansion journals
 
-@@ 04FCC98
-Humph! A wise ninja knows when\nto bide his time.
+@@ 0467EDB
+5 tutors! You walked the same\nroad I did long ago.\pThese help Pokémon remember\nmoves they’ve forgotten.
 
-@@ 04FCCC9
-AUTOHEAL
+@@ 0468013
+I swam out here with my friends…\nWhew, I’m tired…\pMaybe a battle will wake me up.\nWill you help me out?
 
-@@ 04FDD7D
-Training
+@@ 046807B
+Vermilion sunset
 
-@@ 04FE287
-SE-SWITCH
+@@ 046808C
+Magnificent! An ancient shell\nand the king of the old skies!\pThis stone resonates with\nAerodactyl. Please, take it!
 
-@@ 04FE291
-MUS-MT-CHIMNEY
+@@ 04684A0
+The lab’s evolution study\nis finally complete!
 
-@@ 04FE2A0
-SE-M-STAT-INCREASE
+@@ 04684CF
+That Gyarados is still out\nthere…
 
-@@ 04FE2B3
-SE-M-VITAL-THROW
+@@ 04684F1
+Golden mornings, red skies over\nthe harbor, a silver night…\pI can see them already!\nThis stone has the dusk in it.
 
-@@ 04FE2C4
-MUS-FALLARBOR
+@@ 0468564
+Level up a friendly\nEevee during the day.
 
-@@ 04FE2D2
-SE-M-TAKE-DOWN
+@@ 046858E
+I’m the fishing guru!\n…But I haven’t fished in days.\pA huge, raging Gyarados has made\nthe harbor its home!\pAll the fish are scared away!\nWill you deal with it for me?
 
-@@ 04FE2E1
-SE-M-BUBBLE-BEAM2
+@@ 0468635
+The stolen recipe
 
-@@ 04FE2F3
-SE-M-PSYBEAM
+@@ 0468647
+You’re a true angler\nin the guru’s family!
 
-@@ 04FE300
-SE-M-FLAME-WHEEL2
+@@ 046867F
+The boy can’t stop talking\nabout your adventures!
 
-@@ 04FE312
-SE-SUDOWOODO-SHAKE
+@@ 04686BA
+Coming up with nicknames is fun,\nbut it’s not so easy to do.\p…I’ve run out of ideas!\pWill you show me a Pokémon\nwith a nickname?
 
-@@ 04FE325
-SE-M-STAT-DECREASE
+@@ 046873B
+Look at those happy eyes!\nThis Pokémon simply adores you!\pOur chairman wants you to have\nthis!
 
-@@ 04FE338
-SE-TRUCK-DOOR
+@@ 046879A
+Our chairman is very vocal about\nPokémon.\pHe only adores Pokémon that\nadore their trainers.\pCome back with a Pokémon that\nloves you with all its heart!
 
-@@ 04FE346
-SE-BALL-TRAY-ENTER
+@@ 0468832
+…“Sleep, little one, the stars\nkeep watch. Mother is near.”\pCubone… is asleep. It’s smiling.\pThank you. This tag kept me\nsafe in the tower. It’s yours.
 
-@@ 04FE359
-MUS-BIRCH-LAB
+@@ 0469E2A
+Learn 5 moves from the\nmove tutors of Kanto.
 
-@@ 04FE367
-Quantity:
+@@ 0469E57
+When I grow up, I’m going to\nexplore caves just like you!
 
-@@ 04FE371
-SE-PC-OFF
+@@ 0469E91
+I wrote the story!\nIsn’t Erika cute?\p…But I’m stuck on the next one.\nI need some inspiration!\pThey say a burned mansion on\nCinnabar hides some old diaries.\pWill you read them all and tell\nme what they say?
 
-@@ 04FE37B
-SE-ROULETTE-BALL
+@@ 0469F5F
+Oh, no… Oh, no, no, no!\pMy secret curry recipe!\nIt was right here on the counter!\pSomeone in here took it!\nI’m sure of it!\pYou look sharp. Will you find\nthe thief for me?
 
-@@ 04FE3A9
-MUS-AQUA-MAGMA-HIDEOUT
+@@ 046A00A
+Read the 4 diaries in\nCinnabar’s burned mansion.
 
-@@ 04FE3C0
-MUS-RG-ROUTE1
+@@ 046A03B
+Our chairman still talks about\nyour Pokémon!
 
-@@ 04FE3CE
-MUS-RG-ROUTE3
+@@ 046A068
+Name the thief
 
-@@ 04FE3DC
-SE-M-BARRIER
+@@ 046A077
+My grandson guards the gate at\nthe bottom of Cycling road.\pHe works the cold night shift.\nI warmed up some Moomoo milk…\pBut it cools in 3 minutes, and\nthese legs can’t ride a bike!\pWill you race it down to him?
 
-@@ 04FE3E9
-MUS-RG-FOLLOW-ME
+@@ 046A14A
+the girl in Cerulean
 
-@@ 04FE3FA
-SE-ITEMFINDER
+@@ 046A15F
+Campfire tales
 
-@@ 04FE408
-MUS-ENCOUNTER-AQUA
+@@ 046A16E
+Explore 4 caves for the\nboy at the Celadon hotel.
 
-@@ 04FE41B
-MUS-RG-SS-ANNE
+@@ 046A1BD
+The harbor terror
 
-@@ 04FE42A
-SE-LOW-HEALTH
+@@ 046A1CF
+Someone at the Mt. Moon\nPokémon center saw it.
 
-@@ 04FE438
-MUS-RG-PHOTO
+@@ 046A1FE
+He got it while it was warm?\nHo ho! That’s my grandson!\pYou’re a fast one. Wear this.\nIt’ll make you even faster!
 
-@@ 04FE445
-SE-M-PAY-DAY
+@@ 046A270
+Your Pokémon know moves\nfrom all over Kanto!
 
-@@ 04FE452
-MUS-RG-VS-MEWTWO
+@@ 046A29D
+You’ve learned from {FD 02} tutors.\pThere’s one right here in the\nPewter museum, you know.
 
-@@ 04FE463
-SE-M-WATERFALL
+@@ 046A300
+All 8! That’s incredible!\pThe whole lab chipped in for this.\nPlease, accept it!
 
-@@ 04FE472
-MUS-SCHOOL
+@@ 046A350
+Me again?\nWell, okay. I’ll play!\pI’ve been trying to get stronger.\nWant to see?
 
-@@ 04FE47D
-MUS-RG-PALLET
+@@ 046A3A0
+Hahaha!\nThe little toughie is back!\pGot even tougher, did you?\nCare to show me?
 
-@@ 04FE48B
-SE-M-WHIRLPOOL
+@@ 046A3F0
+I’m still floating with the fishes\namong the waves.\pWill you join me in battle?
 
-@@ 04FE49A
-SE-M-REFLECT
+@@ 046A440
+Mt. Ember is still active, ready\nto erupt at any time!\pAre you ready to battle?
 
-@@ 04FE4AE
-SE-M-MINIMIZE
+@@ 046A490
+Wait! Slow down!\nYou’ll have a heart attack!\pHow about a battle while you rest?
 
-@@ 04FE4BC
-MUS-RG-POKE-FLUTE
+@@ 046A4E0
+Stones, friendship, the time\nof day…\pEevee is full of surprises!
 
-@@ 04FE4CE
-MUS-B-FRONTIER
+@@ 046A521
+Diary: July 5
 
-@@ 04FE4DD
-MUS-ENCOUNTER-INTENSE
+@@ 046A52F
+Evolve Eevee with a\nThunder Stone.
 
-@@ 04FE4F3
-SE-LAVARIDGE-FALL-WARP
+@@ 046A552
+The fire bird
 
-@@ 04FE50A
-SE-TRUCK-STOP
+@@ 046A560
+Eeveelution study
 
-@@ 04FE518
-MUS-B-DOME-LOBBY
+@@ 046A572
+Ask around the restaurant.\nSomeone must have seen something!\pTell me when you know who did it.
 
-@@ 04FE529
-SE-M-TEETER-DANCE
+@@ 046A5DA
+Hear the 3 old tales told\nby campfires at night.
 
-@@ 04FE53B
-SE-M-JUMP-KICK
+@@ 046A60B
+Show the fan club a\nPokémon that adores you.
 
-@@ 04FE54A
-SE-BOO
+@@ 046A638
+A move taught with care is never\ntruly forgotten.
 
-@@ 04FE551
-MUS-LEVEL-UP
+@@ 046A66A
+Ask the woman who eats\nhere every day.
 
-@@ 04FE55E
-SE-M-SAND-ATTACK
+@@ 046A691
+Evolve Eevee with a\nWater Stone.
 
-@@ 04FE56F
-SE-M-EXPLOSION
+@@ 046A6B2
+Pallet Town at dawn,\nfrom 5 to 7 AM.
 
-@@ 04FE57E
-MUS-RG-NEW-GAME-EXIT
+@@ 046A6D7
+The campfire in the\nRoute 16 woods, at night.
 
-@@ 04FE593
-SE-M-PERISH-SONG
+@@ 046A705
+The Fan Club made you an\nhonorary member!
 
-@@ 04FE5A4
-SE-M-CONFUSE-RAY
-
-@@ 04FE5B5
-SE-BALL-TRADE
-
-@@ 04FE5C3
-MUS-VICTORY-GYM-LEADER
-
-@@ 04FE5DA
-MUS-RUSTBORO
-
-@@ 04FE5E7
-MUS-RG-BERRY-PICK
-
-@@ 04FE602
-MUS-ABNORMAL-WEATHER
-
-@@ 04FE617
-MUS-RG-TEACHY-TV-MENU
-
-@@ 04FE62D
-SE-M-GUST2
-
-@@ 04FE638
-SE-SELECT
-
-@@ 04FE642
-SE-M-BLIZZARD
-
-@@ 04FE650
-SE-NOT-EFFECTIVE
-
-@@ 04FE661
-MUS-HEAL
-
-@@ 04FE66A
-SE-M-LEER
-
-@@ 04FE674
-MUS-RG-JIGGLYPUFF
-
-@@ 04FE686
-MUS-AWAKEN-LEGEND
-
-@@ 04FE698
-SE-DEX-SCROLL
-
-@@ 04FE6A6
-SE-CONTEST-ICON-CLEAR
-
-@@ 04FE6BC
-MUS-SOOTOPOLIS
-
-@@ 04FE6CB
-MUS-CONTEST-WINNER
-
-@@ 04FE6DE
-SE-RAIN-STOP
-
-@@ 04FE6EB
-SE-M-SNORE
-
-@@ 04FE6F6
-SE-M-SING
-
-@@ 04FE700
-SE-M-METRONOME
-
-@@ 04FE70F
-SE-M-DIZZY-PUNCH
-
-@@ 04FE720
-MUS-RG-TEACHY-TV-SHOW
-
-@@ 04FE736
-SE-M-GUST
-
-@@ 04FE740
-SE-M-ABSORB-2
-
-@@ 04FE74E
-SE-BRIDGE-WALK
-
-@@ 04FE75D
-MUS-VS-TRAINER
-
-@@ 04FE76C
-MUS-RG-VIRIDIAN-FOREST
-
-@@ 04FE783
-MUS-RG-SEVII-CAVE
-
-@@ 04FE795
-SE-M-SWAGGER
-
-@@ 04FE7A2
-MUS-RG-NEW-GAME-INSTRUCT
-
-@@ 04FE7BB
-SE-M-THUNDERBOLT2
-
-@@ 04FE7CD
-MUS-RG-GAME-CORNER
-
-@@ 04FE7E0
-SE-MUGSHOT
-
-@@ 04FE7EB
-SE-M-HAZE
-
-@@ 04FE7F5
-SE-M-LOCK-ON
-
-@@ 04FE80F
-SE-M-YAWN
-
-@@ 04FE819
-MUS-VICTORY-ROAD
-
-@@ 04FE82A
-SE-DOWNPOUR-STOP
-
-@@ 04FE83B
-MUS-RG-RIVAL-EXIT
-
-@@ 04FE84D
-MUS-OLDALE
-
-@@ 04FE858
-SE-M-COMET-PUNCH
-
-@@ 04FE86E
-SE-RG-SS-ANNE-HORN
-
-@@ 04FE881
-MUS-RG-VERMILLION
-
-@@ 04FE893
-SE-DING-DONG
-
-@@ 04FE8A0
-MUS-RG-NEW-GAME-INTRO
-
-@@ 04FE8B6
-MUS-LILYCOVE
-
-@@ 04FE8C3
-SE-BERRY-BLENDER
-
-@@ 04FE8DF
-SE-M-STRING-SHOT
-
-@@ 04FE8F0
-SE-M-MORNING-SUN
-
-@@ 04FE901
-SE-M-BIND
-
-@@ 04FE912
-SE-M-LICK
-
-@@ 04FE91C
-MUS-RG-ENCOUNTER-BOY
-
-@@ 04FE931
-SE-SUPER-EFFECTIVE
-
-@@ 04FE944
-SE-M-MIST
-
-@@ 04FE94E
-MUS-ENCOUNTER-ELITE-FOUR
-
-@@ 04FE967
-MUS-RG-POKE-CENTER
-
-@@ 04FE97A
-SE-INTRO-BLAST
-
-@@ 04FE989
-SE-M-SWEET-SCENT
-
-@@ 04FE99A
-MUS-RG-CELADON
-
-@@ 04FE9A9
-SE-ICE-STAIRS
-
-@@ 04FE9B7
-SE-M-FLATTER
-
-@@ 04FE9C4
-MUS-HELP
-
-@@ 04FE9CD
-SE-REPEL
-
-@@ 04FE9D6
-MUS-RG-VS-DEOXYS
-
-@@ 04FE9E7
-SE-EXP
-
-@@ 04FE9EE
-SE-M-THUNDER-WAVE
-
-@@ 04FEA00
-SE-CONTEST-MONS-TURN
-
-@@ 04FEA15
-MUS-RG-GAME-FREAK
-
-@@ 04FEA27
-MUS-RG-VS-LEGEND
-
-@@ 04FEA38
-SE-PIN
-
-@@ 04FEA3F
-SE-M-CUT
-
-@@ 04FEA66
-MUS-POKE-MART
-
-@@ 04FEA74
-MUS-ROUTE120
-
-@@ 04FEA81
-MUS-ROUTE122
-
-@@ 04FEA8E
-SE-TRUCK-MOVE
-
-@@ 04FEA9C
-MUS-RG-ENCOUNTER-GIRL
-
-@@ 04FEABD
-SE-ICE-BREAK
-
-@@ 04FEACA
-SE-M-FLAME-WHEEL
-
-@@ 04FEADB
-MUS-RG-CYCLING
-
-@@ 04FEAEA
-MUS-B-FACTORY
-
-@@ 04FEAF8
-MUS-RG-OAK
-
-@@ 04FEB03
-MUS-FOLLOW-ME
-
-@@ 04FEB11
-SE-M-VITAL-THROW2
-
-@@ 04FEB23
-MUS-ROUTE110
-
-@@ 04FEB30
-MUS-ROUTE113
-
-@@ 04FEB3D
-MUS-ROUTE119
-
-@@ 04FEB4A
-SE-LEDGE
-
-@@ 04FEB53
-MUS-CAUGHT
-
-@@ 04FEB5E
-MUS-ENCOUNTER-INTERVIEWER
-
-@@ 04FEB78
-SE-M-POISON-POWDER
-
-@@ 04FEB8B
-MUS-ROUTE104
-
-@@ 04FEB98
-MUS-ROUTE101
-
-@@ 04FEBA5
-SE-THUNDERSTORM-STOP
-
-@@ 04FEBBA
-MUS-RG-INTRO-FIGHT
-
-@@ 04FEBCD
-SE-BALL-BOUNCE-3
-
-@@ 04FEBDE
-SE-BALL-BOUNCE-4
-
-@@ 04FEBEF
-SE-BALL-BOUNCE-1
-
-@@ 04FEC00
-SE-BALL-BOUNCE-2
-
-@@ 04FEC11
-SE-M-DIVE
-
-@@ 04FEC1B
-SE-M-BRICK-BREAK
-
-@@ 04FEC2C
-SE-RG-DOOR
-
-@@ 04FEC37
-MUS-RG-DEX-RATING
-
-@@ 04FEC49
-MUS-RG-PEWTER
-
-@@ 04FEC57
-MUS-RG-UNION-ROOM
-
-@@ 04FEC69
-SE-M-EMBER
-
-@@ 04FEC74
-MUS-RG-SEVII-123
-
-@@ 04FEC85
-MUS-ENCOUNTER-RICH
-
-@@ 04FEC98
-MUS-CAVE-OF-ORIGIN
-
-@@ 04FECAB
-MUS-EVOLUTION
-
-@@ 04FECB9
-MUS-OBTAIN-SYMBOL
-
-@@ 04FECCB
-SE-M-HORN-ATTACK
-
-@@ 04FECDC
-MUS-OCEANIC-MUSEUM
-
-@@ 04FECEF
-SE-M-HAIL
-
-@@ 04FECF9
-MUS-VS-FRONTIER-BRAIN
-
-@@ 04FED0F
-SE-M-SKY-UPPERCUT
-
-@@ 04FED21
-SE-CONTEST-PLACE
-
-@@ 04FED3F
-SE-RG-BALL-CLICK
-
-@@ 04FED50
-MUS-ENCOUNTER-FEMALE
-
-@@ 04FED65
-SE-SHINY
-
-@@ 04FED6E
-MUS-RG-ROUTE11
-
-@@ 04FED7D
-MUS-RG-OAK-LAB
-
-@@ 04FED8C
-SE-EFFECTIVE
-
-@@ 04FED99
-MUS-HALL-OF-FAME-ROOM
-
-@@ 04FEDAF
-SE-M-BITE
-
-@@ 04FEDB9
-SE-PIKE-CURTAIN-OPEN
-
-@@ 04FEDCE
-SE-M-DIG
-
-@@ 04FEDD7
-SE-RG-BAG-CURSOR
-
-@@ 04FEDE8
-MUS-PETALBURG
-
-@@ 04FEDFF
-SE-RG-HELP-CLOSE
-
-@@ 04FEE10
-MUS-RG-ROUTE24
-
-@@ 04FEE1F
-SE-BALL-TRAY-EXIT
-
-@@ 04FEE31
-SE-M-FLAMETHROWER
-
-@@ 04FEE43
-SE-RG-HELP-ERROR
-
-@@ 04FEE54
-MUS-VERDANTURF
-
-@@ 04FEE63
-SE-BALL-THROW
-
-@@ 04FEE71
-SE-BIKE-BELL
-
-@@ 04FEE7E
-MUS-VS-AQUA-MAGMA-LEADER
-
-@@ 04FEE97
-SE-BALL-TRAY-BALL
-
-@@ 04FEEA9
-SE-M-HEAT-WAVE
-
-@@ 04FEEB8
-SE-M-MOONLIGHT
-
-@@ 04FEEC7
-SE-M-SAND-TOMB
-
-@@ 04FEED6
-SE-M-PETAL-DANCE
-
-@@ 04FEEE7
-MUS-RG-NET-CENTER
-
-@@ 04FEEF9
-SE-M-SURF
-
-@@ 04FEF03
-SE-M-SANDSTORM
-
-@@ 04FEF12
-MUS-SLOTS-WIN
-
-@@ 04FEF20
-MUS-RG-VS-TRAINER
-
-@@ 04FEF32
-MUS-UNDERWATER
-
-@@ 04FEF41
-MUS-DESERT
-
-@@ 04FEF4C
-SE-CLICK
-
-@@ 04FEF55
-SE-PUDDLE
-
-@@ 04FEF5F
-MUS-B-PYRAMID-TOP
-
-@@ 04FEF71
-SE-CONTEST-CONDITION-LOSE
-
-@@ 04FEF8B
-MUS-RG-SILPH
-
-@@ 04FEF98
-SE-M-HEAL-BELL
-
-@@ 04FEFA7
-SE-NOTE-C-HIGH
-
-@@ 04FEFB6
-SE-M-SELF-DESTRUCT
-
-@@ 04FEFC9
-SE-M-SCREECH
-
-@@ 04FEFD6
-MUS-RG-VS-WILD
-
-@@ 04FEFE5
-SE-BALLOON-RED
-
-@@ 04FEFF4
-MUS-ENCOUNTER-GIRL
-
-@@ 04FF007
-MUS-OBTAIN-BERRY
-
-@@ 04FF018
-SE-M-TAIL-WHIP
-
-@@ 04FF027
-SE-RG-BAG-POCKET
-
-@@ 04FF038
-SE-M-SWIFT
-
-@@ 04FF043
-SE-FAILURE
-
-@@ 04FF059
-MUS-RG-VS-CHAMPION
-
-@@ 04FF06C
-SE-M-RAZOR-WIND2
-
-@@ 04FF07D
-MUS-ENCOUNTER-MAY
-
-@@ 04FF08F
-SE-ARENA-TIMEUP1
-
-@@ 04FF0A0
-SE-ARENA-TIMEUP2
-
-@@ 04FF0B1
-SE-TAILLOW-WING-FLAP
-
-@@ 04FF0C6
-MUS-ENCOUNTER-SWIMMER
-
-@@ 04FF0DC
-MUS-RG-ENCOUNTER-RIVAL
-
-@@ 04FF0F3
-SE-WARP-IN
-
-@@ 04FF0FE
-MUS-VICTORY-AQUA-MAGMA
-
-@@ 04FF115
-SE-M-REVERSAL
-
-@@ 04FF123
-SE-M-HEADBUTT
-
-@@ 04FF131
-SE-M-MEGA-KICK
-
-@@ 04FF140
-SE-M-WING-ATTACK
-
-@@ 04FF151
-SE-ORB
+@@ 046A72F
+The thief confessed and the\nrecipe is back home.
 

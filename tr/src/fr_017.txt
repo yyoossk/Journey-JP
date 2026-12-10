@@ -1,249 +1,249 @@
-@@ 042CEE0
-I’m modifying the network machine\nright now.\pI’m changing it so it can handle\ntrades over long distances.\pWhen I get finished, you’ll be\ntrading for exotic Pokémon from\ltrainers far away.
-
-@@ 042CF9C
+@@ 03CA5D0
 But, there is a slight catch.\pFor the link to work, the machine\nneeds a special gemstone.\pIt’s supposed to be on One Island,\nbut I haven’t found one yet.\pWho knows where it could be.
 
-@@ 042D053
+@@ 03CA687
 I was trying to find the gem\neven while I was studying.\pAs a result, I’ve made no headway\nin both my search and studies…\pIf I relied on Bill, I’m sure my\nresearch would progress.\pBut this time, I want to try to do\nthings by myself.
 
-@@ 042D13B
+@@ 03CA76F
 Oh!\nTh-that’s…
 
-@@ 042D14A
+@@ 03CA77E
 {FD 01} handed the ruby\nto Celio.
 
-@@ 042D167
+@@ 03CA79B
 Thank you!\n{FD 01}, you’re simply amazing.\p… … …  … … …\pUm… May I ask one more giant favor\nof you?
 
-@@ 042D1C5
+@@ 03CA7F9
 It… It’s not anything weird.\nPlease, I need your help.
 
-@@ 042D1FC
+@@ 03CA830
 While I was studying gemstones,\nI discovered something important.\pThere is another gem that forms\na pair with this ruby.\pThat other gemstone is supposed to\nbe in the Sevii Islands.\p{FD 01}, please, I need you to go\nfind the other gem.\p{FD 01}, may I have your ferry\npass and the town map?
 
-@@ 042D313
+@@ 03CA947
 {FD 01} returned the tri-pass and\nreceived the rainbow pass.
 
-@@ 042D34B
+@@ 03CA97F
 Obtained an extra page for the\ntown map!
 
-@@ 042D374
+@@ 03CA9A8
 This is my own ferry pass.\pIt will let you get to all the\nSevii Islands.\p{FD 01}, please, I can’t do\nit without your help.
 
-@@ 042D3EA
+@@ 03CAA1E
 {FD 01} handed the sapphire\nto Celio.
 
-@@ 042D40B
+@@ 03CAA3F
 Celio: So this is the gem that\nforms a pair with the ruby…\p{FD 01}, you’ve gone through a lot\nto get this, didn’t you?\pYou don’t have to tell me. I know\nit wasn’t easy.\pThank you so much!\pNow it’s my turn to work for you!\nPlease give me a little time.
 
-@@ 042D502
+@@ 03CAB36
 Okay, this is good…
 
-@@ 042D516
+@@ 03CAB4A
 I did it!\nI linked up with Lanette!
 
-@@ 042D53A
+@@ 03CAB6E
 {FD 01}…\n{FD 01}, I did it!\pI’ve managed to link up with\ntrainers in the Hoenn region!\pFinally, the network machine is\nfully operational!\p{FD 01}, I owe it all to you!\pThanks to you, my dream came\ntrue…
 
-@@ 042D5F6
+@@ 03CAC2A
 I…\nI’m not crying.\pThat’s enough about me!\p{FD 01}, you’re going to keep\nlooking for exotic Pokémon, right?\pI wish you the best of luck!
 
-@@ 042D67A
+@@ 03CACAE
 Celio: Hello!\p{FD 01}, I’ve been hearing rumors\nabout you.
 
-@@ 042D6B0
+@@ 03CACE4
 {FD 01}, what’s your favorite kind\nof Pokémon?\pBill is a pokémaniac, so he loves\nevery kind.\pApparently, the first one he caught\nwas an Abra.
 
-@@ 042D739
+@@ 03CAD6D
 By the way, {FD 01}, you’re from\nPallet Town, aren’t you?\pI’ve heard that it’s a quiet and\npleasant place.\pBill’s hometown is goldenrod city,\nwhere his folks still live.\pI’ve heard that it’s quite the\nfestive, bustling city.\pI’d like to go there one day.
 
-@@ 042D833
+@@ 03CAE67
 {FD 01}, is there anything that\nyou can’t stand?\pApparently, Bill simply can’t\nstomach milk at all.
 
-@@ 042D892
+@@ 03CAEC6
 Oh, you’re a stranger here!\nHi! Where did you come from?\p…Pallet Town?\nI don’t know it!
 
-@@ 042D8EA
+@@ 03CAF1E
 On this island, there’s an enormous\nvolcano.\pIt hasn’t erupted lately, so why\nnot enjoy a hike?
 
-@@ 042D94A
+@@ 03CAF7E
 I wish I could trade Pokémon with\nmy boyfriend who lives far away…
 
-@@ 042D98D
+@@ 03CAFC1
 I traded Pokémon with my boyfriend\nfar away!\pEveryone’s saying that we can\nthank you and Celio.\pSo, thank you!
 
-@@ 042D9FC
+@@ 03CB030
 Network machine\nlink level 0\p…Pokémon storage system under\nadjustment…
 
-@@ 042DA43
+@@ 03CB077
 Network machine\nlink level 1\pLink established with the Kanto\nregion.
 
-@@ 042DA88
+@@ 03CB0BC
 Network machine\nlink level 2\pLink established with the Kanto\nand Hoenn regions.
 
-@@ 042DAD8
+@@ 03CB10C
 Obtained the tri-pass!
 
-@@ 042DB77
+@@ 03CB1AB
 Let me think… When was the last\ntime Mt. Ember erupted?
 
-@@ 042DF0A
+@@ 03CB53E
 Hm? You, there!\nAre you a friend of lostelle’s?\pHave you seen lostelle around?\nI don’t know where she might be.\lShe should’ve been here long ago.\pLostelle’s a cutie - she got my\nlooks - so what if someone…\pWhat if something’s happened to\nmy lostelle?!\pPlease, help me find her!\nPlease go search Three Island!
 
-@@ 042E03F
+@@ 03CB673
 Hah? What is this Game Corner?\nHow much sadder can this get?\pThose clowns…\pThey said they’d be waiting on the\nisland, so where are they?\pHey, you! Is this the only three\nisland around here?
 
-@@ 042E0FD
+@@ 03CB731
 Try waking up before you crawl out\nof bed, you punk.\pThis is Two Island!\pMove it! Get your filthy motorbike\nout of my place!
 
-@@ 042E17A
+@@ 03CB7AE
 Huh…\nOh, oh, gotcha.\pTch…\nThese islands are confusing…
 
-@@ 042E1B1
+@@ 03CB7E5
 Would you look at that?\nThat punk scuffed up my floor.
 
-@@ 042E1E8
+@@ 03CB81C
 Hey, but listen! I’m begging you,\nyou have to go to Three Island.\pIf anything were to happen to my\nlostelle…\pMy place is the house with the red\nroof on Three Island.\pShe may just show up late here,\nso I can’t run off anywhere.\pThat’s why I have to get you to do\nme this big favor.
 
-@@ 042E301
+@@ 03CB935
 I’m sorry.\nWe’re not running any games today.
 
-@@ 042E32F
+@@ 03CB963
 We’ll get the games going soon\nfor you!
 
-@@ 042E357
+@@ 03CB98B
 So you rescued lostelle?\nHow can I thank you?\pLostelle, darling, forgive me!\pDaddy didn’t know you were scared\nand in trouble!
 
-@@ 042E3D6
+@@ 03CBA0A
 Lostelle: It’s okay, daddy.\nI got to be friends with {FD 01}!
 
-@@ 042E40F
+@@ 03CBA43
 Oh, what’s that?\nYou’re saying that this is for me?\pHow did you know that I love rare\nrocks and gems?\pYou sure know how to make a guy\nhappy.
 
-@@ 042E49C
+@@ 03CBAD0
 {FD 01} handed the meteorite\nto lostelle’s daddy.
 
-@@ 042E4C9
+@@ 03CBAFD
 Oh, I see, this is from Bill!\nYou have to thank him for me!\pYou know, you’ve been fantastic.\nI want you to have this.
 
-@@ 042E53F
+@@ 03CBB73
 {FD 01} received a moon stone\nfrom lostelle’s daddy.
 
-@@ 042E56F
+@@ 03CBBA3
 Your bag’s not going to fit another\nthing…
 
-@@ 042E59A
+@@ 03CBBCE
 All right, I’ll get the Game Corner\nrunning right away.\pYou have to come visit with a\nfriend.
 
-@@ 042E5F8
+@@ 03CBC2C
 Listen, listen!\pPlease show me you being cool\nagain!
 
-@@ 042E893
+@@ 03CBEC7
 Sniff, sniff…\nHm! You smell of mushrooms!\pDo you want me to teach a move\nto a Pokémon of yours?
 
-@@ 042E92C
+@@ 03CBF60
 Sorry…\pIt doesn’t appear as if I have a\nmove I can teach that Pokémon.
 
-@@ 042EA10
+@@ 03CC044
 If your Pokémon need to learn a\nmove, I need a mushroom or two.
 
-@@ 042EB18
+@@ 03CC14C
 Not many people live on\nTwo Island.\pThere is this old lady who lives\nout on the cape.\pShe’s been there since I don’t know\nwhen.
 
-@@ 042EC40
+@@ 03CC274
 Rare rocks and gems are displayed.
 
-@@ 042ED1C
+@@ 03CC350
 It’s impossible to surf between the\nislands around these parts.\pThe tides are too fast and\ntreacherous.
 
-@@ 042ED84
+@@ 03CC3B8
 Let’s crush berries!\n…That’d be wasting berries?\pYou can always find some berries\non the ground in Berry Forest.
 
-@@ 042EEC3
+@@ 03CC4F7
 I sometimes buy medicine here.\pBut a lot of people heal Pokémon\nwith berries from Berry Forest.\pAfter all, berries are free and\nthey never run out.
 
-@@ 042EF57
+@@ 03CC58B
 Those bikers were about to trash\nthis Pokémon mart.\pAm I glad they decided to leave!
 
-@@ 042F054
+@@ 03CC688
 You know about a girl Gym Leader\nin Saffron City?\pShe uses psychic-type Pokémon,\nright?\pI admire her, I really do.\pI’ve heard that she’s one cool\ncustomer and beautiful, too.
 
-@@ 042F1D6
+@@ 03CC80A
 Papa keeps lying to me, and won’t\nlet me go out and play!
 
-@@ 042F2A2
+@@ 03CC8D6
 I think I’ll go play with lostelle\ntoday.
 
-@@ 042F661
+@@ 03CCC95
 Come again!\nBoing!
 
-@@ 042F674
+@@ 03CCCA8
 Which Pokémon wants to learn how\nto body slam?
 
-@@ 042F6A3
+@@ 03CCCD7
 Boioing!
 
-@@ 042F6C1
+@@ 03CCCF5
 There’s a rare kind of ice Pokémon\nthat lives in the cave.\pWe get a lot of visitors hoping to\nsee that Pokémon.
 
-@@ 042F731
+@@ 03CCD65
 Oh? A Pokémon egg?\n…I have no idea.\p…Oh, wait. The day-care people\nin town were saying something.\pThey said that they’d found eggs\nbefore on their property.
 
-@@ 042F7CE
+@@ 03CCE02
 What’s this?\pThe new Pokémon journal hasn’t\narrived on this island?
 
-@@ 042F997
+@@ 03CCFCB
 Lorelei: So, you managed to solve\nall the problems here?\pThat’s wonderful.\pThat means there isn’t any reason\nfor me to be here all the time.\pThank you…\pI’ll return to the Pokémon League\nin a short while.
 
-@@ 042FA63
+@@ 03CD097
 I don’t know what will happen in\nthe future, but…\pI will do what I can here and now.\nThat’s all I can do.
 
-@@ 042FACD
+@@ 03CD101
 Stuffed Pokémon dolls galore!
 
-@@ 042FC01
+@@ 03CD235
 The Sevii Islands are in a warm\nregion overall.\pBut there is one exception you\nneed to know about.\pThe Icefall Cave is frigid because\nof the Pokémon that live in it.
 
-@@ 042FD14
+@@ 03CD348
 You’re on a quest to catch every\nsingle kind of Pokémon?\p…How incredible. Please tell me if\nyou catch a strong one!
 
-@@ 0430068
+@@ 03CD69C
 You know of Pokémon that evolve\nonly upon trading, yes?\pBut did you know that there are\nstill others?\pSome Pokémon evolve only when\ntraded while holding specific items.
 
-@@ 0430111
+@@ 03CD745
 {FD 06}: Hey, {FD 01}!\nHow’s your Pokédex filling up?\pIt looks like it’s impossible to get\nall the Pokémon by hanging around\ljust these parts.\pMaybe there are Pokémon we don’t\nknow about somewhere far away…\p… … …  … … …  … … …\pWell, if I can’t do it, there’s no\nway for you to get it done.\pI’m not going to get all desperate\nover this.\pI’ll keep collecting Pokémon at my\nown pace while I train them.\pThat’s what I’ll do.\nSo there’s no point staying here.\lI may as well leave for home.\pThat’s that, then!\nSmell ya later!
 
-@@ 04304E4
+@@ 03CDB18
 I should buy some mail and write\nhim a letter…
 
-@@ 0430739
+@@ 03CDD6D
 I wish to see a Pokémon.\nA darling {FD 02}.\pI want to see one right away.\nPlease, make my wish come true.
 
-@@ 043079E
+@@ 03CDDD2
 Selphy: Oh, I’m tired of this.\nI’m tired of waiting for you.\pI’ll forgive you this time, but\nplease don’t fail me next time.
 
-@@ 043081B
+@@ 03CDE4F
 Selphy: Oh, hello, there.\pOh, my gracious. That must be the\n{FD 02} you caught for me.\pGiggle…\nI see a resemblance to you.\pThank you so kindly.\p… …  … …  … …\nIs something the matter?\pYou may leave.\p… …  … …  … …\nOh, fine. I understand now.\pSebastian!\nI need you here this instant!
 
-@@ 043092F
+@@ 03CDF63
 Butler: Yes, my lady.
 
-@@ 0430945
+@@ 03CDF79
 Selphy: See to it that this person\nis given a token of appreciation.
 
-@@ 043098A
+@@ 03CDFBE
 Butler: I shall do as you bid,\nmy lady.
 
-@@ 04309B2
+@@ 03CDFE6
 Butler: I sincerely thank you for\npleasing lady Selphy.\pPlease accept this as her thanks…
 
-@@ 0430A0C
+@@ 03CE040
 Butler: Your bag appears to be\nunfortunately full.
 
-@@ 0430A3F
+@@ 03CE073
 Oh…\nHow disappointing.
 
-@@ 0430A56
+@@ 03CE08A
 Selphy: I wish you the best of\nluck.
+
+@@ 03CE0AF
+Butler: The smile of lady Selphy\nhas the brilliance of the sun.\pPlease, I beg you to bring joy\nto lady Selphy.
 

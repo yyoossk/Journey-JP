@@ -14,6 +14,8 @@ sys.path.insert(0, HERE)
 from charmap import dec
 
 ROOT = os.path.join(HERE, '..')
+# 取り出す ROM（環境変数 JOURNEY_SRC で別の版を指定できる。なしなら roms/journey.gba）
+JSRC = os.environ.get('JOURNEY_SRC') or os.path.join(ROOT, 'roms', 'journey.gba')
 E = sys.argv[1]
 SKIP_FILES = {
     'match_call.inc', 'tv.inc', 'apprentice.inc', 'trainers.inc', 'mauville_man.inc', 'pokemon_news.inc',
@@ -98,10 +100,10 @@ def main():
     for k in X:
         names |= {nk(e) for e in X[k]}
     us = {nk(s) for s in rom_strings(os.path.join(ROOT, 'roms', 'fr_us.gba')).values()}
-    J = rom_strings(os.path.join(ROOT, 'roms', 'journey.gba'))
+    J = rom_strings(JSRC)
     groups = {'jo': {}, 'map': {}, 'sys': {}, 'fr': {}}
     skipped = 0
-    d = open(os.path.join(ROOT, 'roms', 'journey.gba'), 'rb').read()
+    d = open(JSRC, 'rb').read()
     em_all = '\x00'.join(em_maps) + '\x00' + '\x00'.join(k for k, f in other.items()
                                                           if os.path.basename(f) in SKIP_FILES | SKIP_SRC)
     for t in sorted(J):

@@ -60,6 +60,7 @@ def reachable(d):
 
 
 if __name__ == '__main__':
-    d = open(os.path.join(HERE, '..', 'roms', 'journey.gba'), 'rb').read()
+    # 環境変数 JOURNEY_SRC で別の版の ROM を指定できる（なしなら roms/journey.gba）
+    d = open(os.environ.get('JOURNEY_SRC') or os.path.join(HERE, '..', 'roms', 'journey.gba'), 'rb').read()
     t = reachable(d)
     print(len(t))

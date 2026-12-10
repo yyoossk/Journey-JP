@@ -1,1377 +1,993 @@
-@@ 0510AB1
-Put this item in the bag?
+@@ 0477D97
+{FD 02}’s nickname?
 
-@@ 0510AD4
-Was it worried about you?
+@@ 0477E13
+ Coins
 
-@@ 0510AF5
-You can’t release an egg.
+@@ 0478011
+Battle scene
 
-@@ 0510B16
-Mail can’t be stored!
+@@ 0478032
+Pink
 
-@@ 0510B2C
-Mark
+@@ 0478072
+Mono
 
-@@ 0510B31
-Wallpaper
+@@ 0478231
+Slow
 
-@@ 0510B3B
-Bye-bye, {F7} !
+@@ 04784B7
+Text speed
 
-@@ 0510B4F
-You’re holding a Pokémon!
+@@ 04786B0
+Save
 
-@@ 0510B73
-{F7}  came back!
+@@ 04786C1
+Stereo
 
-@@ 0510B86
-The bag is full.
+@@ 047880E
+Shift
 
-@@ 0510BA4
-Release this Pokémon?
+@@ 0478A6A
+Sound
 
-@@ 0510BD2
-{F7}  was released.
+@@ 0478AA7
+Battle style
 
-@@ 0510DEF
-Retire
+@@ 0478AF4
+Item storage
 
-@@ 0510EDB
-Morning
+@@ 0478B06
+Store items in the PC.
 
-@@ 0510EE3
- nature
+@@ 0478B1D
+Turn off
 
-@@ 0510F03
-Unknown
+@@ 0478B31
+Read
 
-@@ 0511113
-{F8 01} Exit
+@@ 0478C18
+Lightest mode
 
-@@ 0511203
-Ability
+@@ 0478C26
+Smallest mode
 
-@@ 051120B
-Nothing
+@@ 0478CD7
+Black
 
-@@ 0511233
-Trainer
+@@ 0478D30
+Numerical mode
 
-@@ 051123B
-Sabrina
-
-@@ 0511263
-Choose 
-
-@@ 051128B
-Berries
-
-@@ 05112B3
-Tuesday
-
-@@ 0511353
-Lacking
-
-@@ 051135B
-Decided
-
-@@ 0511363
-Bye-bye
-
-@@ 051136B
-Pretend
-
-@@ 0511373
-Daytime
-
-@@ 051137B
-Hoo-hah
-
-@@ 0511383
-Without
-
-@@ 051138B
-Collect
-
-@@ 0511393
-Destiny
-
-@@ 051139B
-Hurried
-
-@@ 05113AB
-To whom
-
-@@ 05113B3
-Doesn’t
-
-@@ 05113BB
-Forgets
-
-@@ 05113C3
-Someone
-
-@@ 05113CB
-Go home
-
-@@ 05113D3
-Somehow
-
-@@ 05113DB
-Digital
-
-@@ 05113E3
-Scatter
-
-@@ 05113EB
-Current
-
-@@ 05113F3
-Haven’t
-
-@@ 05113FB
-Viewing
-
-@@ 0511403
-Mystery
-
-@@ 051140B
-She was
-
-@@ 0511413
-Yeehaw!
-
-@@ 051141B
-Kidding
-
-@@ 0511423
-Heroine
-
-@@ 0511433
-Forever
-
-@@ 051143B
-Happily
-
-@@ 0511443
-Contest
-
-@@ 051144B
-Brother
-
-@@ 0511453
-Fishing
-
-@@ 051145B
-Earlier
-
-@@ 0511463
-To them
-
-@@ 0511473
-They’re
-
-@@ 051147B
-Forgive
-
-@@ 0511483
-Gourmet
-
-@@ 051148B
-Pokénav
-
-@@ 0511493
-Wannabe
-
-@@ 051149B
-Welcome
-
-@@ 05114A3
-Shallow
-
-@@ 05114AB
-Who was
-
-@@ 05114B3
-Teaches
-
-@@ 05114BB
-Teacher
-
-@@ 05114C3
-Release
-
-@@ 05114CB
-Lessons
-
-@@ 05114D3
-Endings
-
-@@ 05114DB
-Amusing
-
-@@ 05114E3
-Thirsty
-
-@@ 05114EB
-Mistake
-
-@@ 05114F3
-Believe
-
-@@ 05114FB
-Natural
-
-@@ 0511503
-Appears
-
-@@ 051150B
-They’ve
-
-@@ 0511513
-Dislike
-
-@@ 051151B
-Working
-
-@@ 0511523
-Can win
-
-@@ 051152B
-Concede
-
-@@ 051153B
-Shocked
-
-@@ 0511543
-Lolling
-
-@@ 051154B
-Healthy
-
-@@ 0511553
-Flatten
-
-@@ 051155B
-Rickety
-
-@@ 0511563
-Service
-
-@@ 0511573
-Fashion
-
-@@ 051157B
-Capable
-
-@@ 0511583
-Promise
-
-@@ 051158B
-Another
-
-@@ 0511593
-Weren’t
-
-@@ 051159B
-Flowers
-
-@@ 05115A3
-Becomes
-
-@@ 05115AB
-Pokémon
-
-@@ 05115B3
-Give me
-
-@@ 05115BB
-Partner
-
-@@ 05115C3
-However
-
-@@ 05115CB
-Come on
-
-@@ 05115D3
-Hobbies
-
-@@ 05115DB
-Holiday
-
-@@ 05115E3
-Wake up
-
-@@ 05115EB
-Perfect
-
-@@ 05115F3
-Instead
-
-@@ 05115FB
-Outside
-
-@@ 0511603
-Listens
-
-@@ 051160B
-Hip and
-
-@@ 0511613
-Message
-
-@@ 051161B
-Actions
-
-@@ 0511623
-Go easy
-
-@@ 051162B
-Awfully
-
-@@ 0511633
-Leaders
-
-@@ 051163B
-Walking
-
-@@ 0511643
-Correct
-
-@@ 051164B
-Totally
-
-@@ 0511653
-Channel
-
-@@ 051165B
-Pattern
-
-@@ 0511663
-Useless
-
-@@ 051166B
-Skilled
-
-@@ 051167B
-Machine
-
-@@ 0511683
-Awesome
-
-@@ 051168B
-Fainted
-
-@@ 0511693
-Finally
-
-@@ 051169B
-Talking
-
-@@ 05116A3
-Popular
-
-@@ 05116AB
-Must be
-
-@@ 05116B3
-Give up
-
-@@ 05116BB
-Version
-
-@@ 05116C3
-Pokédex
-
-@@ 05116CB
-Route 7
-
-@@ 05116D3
-Route 8
-
-@@ 05116DB
-Route 9
-
-@@ 05116E3
-Route 1
-
-@@ 05116EB
-Route 2
-
-@@ 05116F3
-Route 3
-
-@@ 05116FB
-Route 4
-
-@@ 0511703
-Route 5
-
-@@ 051170B
-Route 6
-
-@@ 0511713
-Lorelei
-
-@@ 0511763
-Wild {PKMN}
-
-@@ 05117BB
-Symbols
-
-@@ 051184B
-Summary
-
-@@ 05118AC
+@@ 0478D9C
 {F9 00}cuteness
 
-@@ 05118C3
-{F9 00}toughness
-
-@@ 05118F3
-{F9 00}smartness
-
-@@ 05129BB
-{FD 11} woke up!
-
-@@ 05129C7
-{FD 45} used {FD 16}!
-
-@@ 05129D3
-{FD 13} woke up!
-
-@@ 05129DF
-{FD 0F} woke up!
-
-@@ 05129EB
-{FD 00} woke up!
-
-@@ 0512C8B
-Lovey-dovey
-
-@@ 0512C97
-Battle room
-
-@@ 0512CA3
-Dept. Store
-
-@@ 0512CBB
-Disappoints
-
-@@ 0512CD3
-Avant garde
-
-@@ 0512CDF
-Resuscitate
-
-@@ 0512D1B
-Upside down
-
-@@ 0512D33
-Understands
-
-@@ 0512D57
-Sp. ability
-
-@@ 0512D63
-Information
-
-@@ 0512D7B
-Grandfather
-
-@@ 0512D93
-Secret Base
-
-@@ 0512D9F
-Unavoidable
-
-@@ 0512DAB
-Grandmother
-
-@@ 0512DB7
-Here I come
-
-@@ 0512DC3
-This is it!
-
-@@ 0512DDB
-Commemorate
-
-@@ 0512E0B
-Five Island
-
-@@ 0512E23
-Ruin Valley
-
-@@ 0512E5F
-Bond Bridge
-
-@@ 0512E6B
-Pallet Town
-
-@@ 0512E77
-Dotted Hole
-
-@@ 0512E83
-Pewter City
-
-@@ 0512E8F
-Kindle Road
-
-@@ 0512E9B
-Safari Zone
-
-@@ 0512EA7
-Four Island
-
-@@ 0512F67
-Move to bag
-
-@@ 0512FBB
-Button mode
-
-@@ 0512FD3
-A to Z mode
-
-@@ 0513118
+@@ 0478DCC
  move
 
-@@ 051311E
+@@ 0478DD2
 {F9 00}coolness
 
-@@ 0513148
+@@ 0478DFC
 after 
 
-@@ 0513174
-Day
-
-@@ 0513194
-You
-
-@@ 05131AC
-Foe
-
-@@ 05131B8
-BRN
-
-@@ 05131BC
-PAR
-
-@@ 05131C4
-FRZ
-
-@@ 05131C8
-FOE
-
-@@ 05131CC
-PSN
-
-@@ 05131D0
-YOU
-
-@@ 05131D8
-SLP
-
-@@ 05131DC
-RUN
-
-@@ 05131E0
-BAG
-
-@@ 05131E8
-Boy
-
-@@ 05131EC
-Yes
-
-@@ 0513200
-Hit
-
-@@ 0513204
-Him
-
-@@ 0513208
-His
-
-@@ 051320C
-Mmm
-
-@@ 0513210
-Can
-
-@@ 0513214
-Off
-
-@@ 051321C
-The
-
-@@ 0513220
-Are
-
-@@ 0513224
-Far
-
-@@ 051322C
-End
-
-@@ 0513230
-Yay
-
-@@ 0513234
-Did
-
-@@ 0513238
-Get
-
-@@ 051323C
-Lie
-
-@@ 0513240
-Heh
-
-@@ 0513244
-Her
-
-@@ 0513248
-Hey
-
-@@ 051324C
-Use
-
-@@ 0513254
-Age
-
-@@ 0513258
-Old
-
-@@ 051325C
-Yet
-
-@@ 0513260
-Sad
-
-@@ 0513264
-Top
-
-@@ 0513268
-Too
-
-@@ 051326C
-Rpg
-
-@@ 0513270
-Man
-
-@@ 0513274
-Eh?
-
-@@ 0513278
-Nap
-
-@@ 051327C
-Hmm
-
-@@ 0513280
-Lay
-
-@@ 0513284
-Aim
-
-@@ 0513288
-Try
-
-@@ 0513290
-How
-
-@@ 0513298
-Who
-
-@@ 051329C
-Our
-
-@@ 05132A0
-Why
-
-@@ 05132A4
-Out
-
-@@ 05132A8
-Eek
-
-@@ 05132AC
-Big
-
-@@ 05132B0
-Win
-
-@@ 05132B4
-Cry
-
-@@ 05132B8
-Own
-
-@@ 05132BC
-Wow
-
-@@ 05132C0
-Won
-
-@@ 05132C4
-Son
-
-@@ 05132C8
-Aww
-
-@@ 05132CC
-Eat
-
-@@ 05132D0
-Has
-
-@@ 05132D4
-Hah
-
-@@ 05132D8
-For
-
-@@ 05132DC
-Mr.
-
-@@ 05132E0
-Yup
-
-@@ 05132E4
-New
-
-@@ 05132E8
-Low
-
-@@ 05132EC
-Lol
-
-@@ 05132F0
-Tch
-
-@@ 05132F4
-Got
-
-@@ 05132F8
-Oh?
-
-@@ 05132FC
-Way
-
-@@ 0513300
-Was
-
-@@ 0513304
-Bag
-
-@@ 0513308
-Bad
-
-@@ 051330C
-See
-
-@@ 0513310
-Run
-
-@@ 0513314
-Bug
-
-@@ 0513318
-But
-
-@@ 051331C
-Not
-
-@@ 0513320
-Now
-
-@@ 0513324
-And
-
-@@ 0513328
-Any
-
-@@ 051332C
-Joy
-
-@@ 0513330
-Ice
-
-@@ 0513334
-Kid
-
-@@ 0513338
-She
-
-@@ 051333C
-All
-
-@@ 0513350
-Oak
-
-@@ 0513398
-Sky
-
-@@ 05133A0
-Mid
-
-@@ 05133A4
-Set
-
-@@ 05133FC
-Buy
-
-@@ 0513987
-{FD 0F} sketched {FD 00}!
-
-@@ 0513997
-{FD 11} fell asleep!
-
-@@ 05139B7
-{FD 13} transformed!
-
-@@ 05139C7
-{FD 0F} calmed down.
-
-@@ 05139E7
-A critical hit!
-
-@@ 05139F7
-{FD 0F} turned away!
-
-@@ 0513A07
-was too bitter!
-
-@@ 0513A37
-{FD 0F} obtained {FD 00}.
-
-@@ 0513A47
-{FD 10} obtained {FD 01}.
-
-@@ 0513A57
-{FD 0F} is confused!
-
-@@ 0513DC7
-Memorial Pillar
-
-@@ 0513DF7
-Cinnabar Island
-
-@@ 0513E17
-Tanoby Chambers
-
-@@ 0513E57
-Three Isle Path
-
-@@ 0513E67
-Canyon Entrance
-
-@@ 0513E77
-Three Isle Port
-
-@@ 0513E87
-Water Labyrinth
-
-@@ 0513E97
-Resort Gorgeous
-
-@@ 0513EB7
-Viapois Chamber
-
-@@ 0513EC7
-Pokémon Mansion
-
-@@ 0513ED7
-Dilford Chamber
-
-@@ 0513F17
-Viridian Forest
-
-@@ 0513F27
-Iron{FC 13 63}{FC 06 00}1,000
-
-@@ 0513F37
-Zinc{FC 13 63}{FC 06 00}1,000
-
-@@ 0514097
-2 Tinymushrooms
-
-@@ 0514127
-Deposit Pokémon
-
-@@ 0514154
+@@ 0478E4C
 {F9 00}beauty
 
-@@ 0514163
+@@ 0478E70
  times
 
-@@ 05141B0
+@@ 0478EBD
 knows 
 
-@@ 0A85A28
-This is a newly discovered Pokémon.\nIt is currently under investigation.\nNo detailed information is available\nat this time.
+@@ 048ABD9
+Prevents freezing.
 
-@@ 0A880AC
- Small desk
+@@ 04A67A1
+{F8 01}Cancel
 
-@@ 0BE189C
-What will\n{FD 00} do?
+@@ 04A68A9
+Check
 
-@@ 0BE18E8
-Oak: Keep your eyes on your\nPokémon’s HP.\pIt will faint if the HP drops to\n“0.”\p
+@@ 04A69C6
+Berry Forest
 
-@@ 0BE193C
+@@ 04A69E1
+Liptoo Chamber
+
+@@ 04A69F0
+Two Island
+
+@@ 04A69FB
+Pattern Bush
+
+@@ 04A6A38
+Trainer Tower
+
+@@ 04A6A53
+Five Isle Meadow
+
+@@ 04A6AA6
+Rocket Warehouse
+
+@@ 04A6AB7
+Seven Island
+
+@@ 04A6AFF
+Icefall Cave
+
+@@ 04A6B19
+Ember Spa
+
+@@ 04A6B23
+Navel Rock
+
+@@ 04A6B79
+Three Island
+
+@@ 04A6B91
+Outcast Island
+
+@@ 04A6BA0
+S.S. Anne
+
+@@ 04A6BB7
+Cape Brink
+
+@@ 04A6BC2
+Six Island
+
+@@ 04A6BCD
+Victory Road
+
+@@ 04A6BE7
+One Island
+
+@@ 04A6BF2
+Monean Chamber
+
+@@ 04A6C26
+Sevault Canyon
+
+@@ 04A6C74
+Pokémon League
+
+@@ 04A6C90
+Sevii Isle 22
+
+@@ 04A6C9E
+Sevii Isle 24
+
+@@ 04A6CAC
+Sevii Isle 23
+
+@@ 04A6CC8
+Saffron City
+
+@@ 04A6CD5
+Underground Path
+
+@@ 04A6CE6
+Scufib Chamber
+
+@@ 04A6D45
+Green Path
+
+@@ 04A6D72
+Route 19
+
+@@ 04A6D7B
+Route 17
+
+@@ 04A6D8D
+Route 15
+
+@@ 04A6DA8
+Route 14
+
+@@ 04A6DBA
+Route 12
+
+@@ 04A6E4D
+Tanoby Ruins
+
+@@ 04A6E63
+Route 22
+
+@@ 04A6E6C
+Route 21
+
+@@ 04A6E7E
+Route 23
+
+@@ 04A6E87
+Route 25
+
+@@ 04A6E99
+Indigo Plateau
+
+@@ 04A6EC4
+Cerulean Cave
+
+@@ 04A6EE1
+Rixy Chamber
+
+@@ 04A6F5E
+Weepth Chamber
+
+@@ 04A6F7A
+Tanoby Key
+
+@@ 04A6F93
+Lost Cave
+
+@@ 04A6F9D
+Birth Island
+
+@@ 04A6FAA
+Silph Co.
+
+@@ 04A6FD2
+Water Path
+
+@@ 04A6FDD
+Rocket Hideout
+
+@@ 04A6FEC
+Treasure Beach
+
+@@ 04A6FFB
+Mt. Ember
+
+@@ 04A70AA
+TM24{FC 13 48}{FC 06 00}4,000 coins
+
+@@ 04A710A
+TM35{FC 13 48}{FC 06 00}4,000 coins
+
+@@ 04A7120
+Yellow Flute{FC 13 50}{FC 06 00}1,600 coins
+
+@@ 04A7145
+Battle {PKMN}
+
+@@ 04A715D
+Clefairy{FC 13 55}{FC 06 00} 500 coins
+
+@@ 04A7198
+TM13{FC 13 48}4,000 coins
+
+@@ 04A71C3
+TM30{FC 13 48}{FC 06 00}4,500 coins
+
+@@ 04A71DC
+Pokémon jump
+
+@@ 04A71FA
+Linked Game play
+
+@@ 04A720B
+Abra{FC 13 55}{FC 06 00} 180 coins
+
+@@ 04A7220
+Dodrio berry-picking
+
+@@ 04A7260
+Jump
+
+@@ 04A7272
+Coins
+
+@@ 04A729B
+Scyther{FC 13 4B}{FC 06 00} 5,500 coins
+
+@@ 04A72F2
+Single battle
+
+@@ 04A731B
+Smoke Ball{FC 13 5A}{FC 06 00}800 coins
+
+@@ 04A7387
+Single
+
+@@ 04A738E
+1 Big mushroom
+
+@@ 04A739D
+Dratini{FC 13 4B}{FC 06 00} 2,800 coins
+
+@@ 04A73F6
+TMs & HMs
+
+@@ 04A740A
+Multi battle
+
+@@ 04A7435
+Enter
+
+@@ 04A745E
+TM35{FC 13 48}4,000 coins
+
+@@ 04A7491
+TM13{FC 13 48}{FC 06 00}4,000 coins
+
+@@ 04A74BE
+Key Items
+
+@@ 04A74D3
+Union room
+
+@@ 04A74DE
+Miracle Seed{FC 13 50}{FC 06 00}1,000 coins
+
+@@ 04A74FC
+TM24{FC 13 48}4,000 coins
+
+@@ 04A75B2
+Mystic Water{FC 13 50}{FC 06 00}1,000 coins
+
+@@ 04A75DB
+TM23{FC 13 48}{FC 06 00}3,500 coins
+
+@@ 04A7659
+Join group
+
+@@ 04A7664
+Sepia
+
+@@ 04A7670
+  50 Coins    ¥1,000
+
+@@ 04A769D
+Become leader
+
+@@ 04A76F8
+Double
+
+@@ 04A77CA
+Charcoal{FC 13 50}{FC 06 00}1,000 coins
+
+@@ 04A7800
+Porygon{FC 13 4B}{FC 06 00} 9,999 coins
+
+@@ 04A781A
+Direct corner
+
+@@ 04A7E89
+SHOW
+
+@@ 04A7EA2
+WALK
+
+@@ 04A7EB4
+DESELECT
+
+@@ 04A7F04
+name
+
+@@ 04A7F1E
+CHECK
+
+@@ 04A7F39
+type
+
+@@ 04A8054
+No Entry
+
+@@ 04A80BC
+Send Out
+
+@@ 04A80C5
+Toss
+
+@@ 04A80D2
+Register
+
+@@ 04A8191
+Switch
+
+@@ 04A819D
+The box is full.
+
+@@ 04A81C4
+That’s your last Pokémon!
+
+@@ 04A8214
+Move Pokémon
+
+@@ 04A8221
+Which one will you take?
+
+@@ 04A8291
+Put this item in the bag?
+
+@@ 04A82B4
+Was it worried about you?
+
+@@ 04A82D5
+You can’t release an egg.
+
+@@ 04A82F6
+Mail can’t be stored!
+
+@@ 04A830C
+Mark
+
+@@ 04A8311
+Wallpaper
+
+@@ 04A831B
+Bye-bye, {F7} !
+
+@@ 04A832F
+You’re holding a Pokémon!
+
+@@ 04A838A
+{F7}  came back!
+
+@@ 04A839D
+The bag is full.
+
+@@ 04A83BB
+Release this Pokémon?
+
+@@ 04A83DD
+Withdraw Pokémon
+
+@@ 04A83FA
+{F7}  was released.
+
+@@ 04A8479
+Move Items
+
+@@ 04A8923
+Wait! You’re supposed to wait!
+
+@@ 04A9BD8
+Lt. Surge
+
+@@ 04A9BFB
+Oops! Outmuscled!
+
+@@ 04AA174
+Erika
+
+@@ 04AA1B2
+Good going! You totally won!
+
+@@ 04AA748
+Drat! Came up short!
+
+@@ 04AADE7
+Brock
+
+@@ 04ABDE5
+Whew… I’m exhausted…
+
+@@ 04AC024
+Oh! You little beast!
+
+@@ 04ACD4A
+Why? Why’d I lose?
+
+@@ 04AD66F
+Ohhh! I did my best!
+
+@@ 04AF44E
+Misty
+
+@@ 04AFEEF
+Oh! I lost it!
+
+@@ 04AFF38
+Blaine
+
+@@ 04B1656
+Whew! I’m all sweaty now.
+
+@@ 04B1BC5
+Ouch! Torpedoed!
+
+@@ 04B240D
+Retire
+
+@@ 0527B3C
+What will the\nold man do?
+
+@@ 0527B58
 The trainer that makes the other\ntrainer’s Pokémon faint by lowering\ltheir HP to “0,” wins.\p
 
-@@ 0BE199C
+@@ 0527BB8
 But rather than talking about it,\nyou’ll learn more from experience.\pTry battling and see for yourself.\p
 
-@@ 0BE1A08
-Oak: Inflicting damage on the foe\nis the key to any battle.\p
+@@ 0527C24
+Oak: Keep your eyes on your\nPokémon’s HP.\pIt will faint if the HP drops to\n“0.”\p
 
-@@ 0BE1A48
+@@ 0527C78
 Oak: Lowering the foe’s stats\nwill put you at an advantage.\p
 
-@@ 0BE1A88
+@@ 0527CB8
+Oak: Inflicting damage on the foe\nis the key to any battle.\p
+
+@@ 0527CF8
 Oak: No! There’s no running away\nfrom a trainer Pokémon battle!\p
 
-@@ 0BE1C58
-{FC 1B} {FC 1A} Draw
-
-@@ 0C2B38C
-Oak: Hm…\nHow disappointing…\pIf you win, you earn prize money,\nand your Pokémon grow.\pBut if you lose, {FD 23}, you end\nup paying prize money…\pHowever, since you had no warning\nthis time, I’ll pay for you.\pBut things won’t be this way once\nyou step outside these doors.\pThat’s why you must strengthen your\nPokémon by battling wild Pokémon.\p
-
-@@ 0C2B4DC
+@@ 0527E10
 Oak: Hm! Excellent!\pIf you win, you earn prize money,\nand your Pokémon will grow!\pBattle other trainers and make\nyour Pokémon strong!\p
 
-@@ 0C2B564
+@@ 0527E98
+Oak: Hm…\nHow disappointing…\pIf you win, you earn prize money,\nand your Pokémon grow.\pBut if you lose, {FD 23}, you end\nup paying prize money…\pHowever, since you had no warning\nthis time, I’ll pay for you.\pBut things won’t be this way once\nyou step outside these doors.\pThat’s why you must strengthen your\nPokémon by battling wild Pokémon.\p
+
+@@ 0527FE8
 Oak: Oh, for Pete’s sake…\nSo pushy, as always.\p{FD 23}.\pYou’ve never had a Pokémon battle\nbefore, have you?\pA Pokémon battle is when trainers\npit their Pokémon against each\lother.\p
 
-@@ 0C2C678
-{FC 08 10}Link standby…
-
-@@ 0C379FC
-evasiveness
-
-@@ 0C37A08
-accuracy
-
-@@ 0C3831C
+@@ 052F098
 {PKMN} Trainer
 
-@@ 0C45B10
- a ground move
+@@ 0530400
+ Berry
 
-@@ 0C68AF0
-{FD 1F} sent out {FD 00}!
+@@ 0530454
+Bill’s
 
-@@ 0C68B54
-{FD 1F} withdrew {FD 0B}!
+@@ 053047C
+someone’s
 
-@@ 0C68B88
+@@ 0530490
+your
+
+@@ 0530498
 The ghost appeared!\pDarn!\nThe ghost can’t be ID’d!\p
 
-@@ 0C68BBC
-The ghost appeared!\p
-
-@@ 0C68CD8
-Go! {FD 05} and {FD 07}!
-
-@@ 0C68CE8
-{FD 21} sent out {FD 00}!
-
-@@ 0C68CF8
-{FD 20} sent out {FD 0A}! {FD 21} sent out {FD 0C}!
-
-@@ 0C68D18
-{FD 42} sent out {FD 06}!\p{FD 43} sent out {FD 08}!
-
-@@ 0C68D38
-{FD 1F} withdrew {FD 09}!
-
-@@ 0C68D48
-{FD 20} sent out {FD 0A}!
-
-@@ 0C68D58
-{FD 42} withdrew {FD 00}!
-
-@@ 0C68D68
-{FD 44} withdrew {FD 05}!
-
-@@ 0C68D78
-{FD 20} sent out {FD 06} and {FD 08}!
-
-@@ 0C68DE0
-{FD 44} withdrew {FD 07}!
-
-@@ 0C68E14
-{FD 42} sent out {FD 06}!
-
-@@ 0C68E24
-{FD 43} withdrew {FD 00}!
-
-@@ 0C68E34
-{FD 44} sent out {FD 05}!
-
-@@ 0C68E44
-Go for it, {FD 00}!
-
-@@ 0C68E54
-{FD 20} sent out {FD 00}!
-
-@@ 0C68E64
-{FD 00}, come back!
-
-@@ 0C68E74
-{FD 20} withdrew {FD 00}!
-
-@@ 0C68E84
-{FD 21} withdrew {FD 00}!
-
-@@ 0C68E94
-{FD 0F} used {FD 34}!
-
-@@ 0C68EC8
-{FD 44} sent out {FD 07}!
-
-@@ 0C68ED8
-{FD 00}, that’s enough! Come back!
-
-@@ 0C68EF8
-{FD 20} sent out {FD 0C}!
-
-@@ 0C68F08
-{FD 43} sent out {FD 00}!
-
-@@ 0C68F18
-{FD 42} sent out {FD 00}!
-
-@@ 0C68F28
+@@ 05304CC
 {FD 42} sent out {FD 06} and {FD 08}!
 
-@@ 0C68F5C
-{FC 10 11 00}{FD 20} and {FD 21} fled!
+@@ 05304E4
+{FD 42} sent out {FD 06}!
 
-@@ 0C68F70
+@@ 05304FC
+{FD 0F} used {FD 34}!
+
+@@ 0530560
+{FD 20} sent out {FD 0C}!
+
+@@ 0530570
+{FD 1F} sent out {FD 00}!
+
+@@ 0530580
+{FD 42} sent out {FD 00}!
+
+@@ 05305AC
+{FD 20} sent out {FD 00}!
+
+@@ 0530604
 {FC 10 11 00}{FD 20} fled!
 
-@@ 0C691C8
- berry
+@@ 05306D4
+The ghost appeared!\p
 
-@@ 0C6960C
+@@ 05306F4
+{FD 20} sent out {FD 06} and {FD 08}!
+
+@@ 053070C
+{FD 20} sent out {FD 0A}! {FD 21} sent out {FD 0C}!
+
+@@ 053072C
+{FD 42} sent out {FD 06}!\p{FD 43} sent out {FD 08}!
+
+@@ 05307D8
+Go! {FD 05} and {FD 07}!
+
+@@ 0530810
+{FD 42} withdrew {FD 00}!
+
+@@ 0530820
+{FD 20} sent out {FD 0A}!
+
+@@ 0530830
+{FD 44} withdrew {FD 05}!
+
+@@ 0530840
+{FD 21} withdrew {FD 00}!
+
+@@ 0530850
+{FD 1F} withdrew {FD 0B}!
+
+@@ 0530890
+{FD 00}, that’s enough! Come back!
+
+@@ 05308B0
+{FD 20} withdrew {FD 00}!
+
+@@ 05308C0
+Go for it, {FD 00}!
+
+@@ 05308D0
+{FC 10 11 00}{FD 20} and {FD 21} fled!
+
+@@ 0530900
+{FD 1F} withdrew {FD 09}!
+
+@@ 0530928
+{FD 43} sent out {FD 00}!
+
+@@ 0530938
+{FD 43} withdrew {FD 00}!
+
+@@ 0530948
+{FD 44} sent out {FD 07}!
+
+@@ 0530958
+{FD 44} withdrew {FD 07}!
+
+@@ 0530968
+{FD 44} sent out {FD 05}!
+
+@@ 0530978
+{FD 21} sent out {FD 00}!
+
+@@ 0530988
+{FD 00}, come back!
+
+@@ 0530F1C
+{FC 1B} {FC 1A} Draw
+
+@@ 0530F28
+{FC 1B} {FC 1A} Loss
+
+@@ 0530F34
+{FC 1B} {FC 1A} Win
+
+@@ 0530F68
+ and 
+
+@@ 0530F70
+love
+
+@@ 0530F84
+ice
+
+@@ 0530F88
+paralysis
+
+@@ 0530F94
+burn
+
+@@ 0530F9C
+poison
+
+@@ 0530FA4
+sleep
+
+@@ 0531084
+{FC 05 05}{FC 04 0D 0E 0F}Ball{FC 13 38}bait\nrock{FC 13 38}run
+
+@@ 05310DC
+{FC 08 10}Link standby…
+
+@@ 0531104
+What will\n{FD 23} do?
+
+@@ 0531118
+What will\n{FD 00} do?
+
+@@ 0531134
+Huh? {FD 02}\nstopped evolving!\p
+
+@@ 0531150
+Congratulations! Your {FD 02}\nevolved into {FD 03}!{FC 0A}\p
+
+@@ 0531180
+What?\n{FD 02} is evolving!
+
+@@ 0531F80
+evasiveness
+
+@@ 0531F8C
+accuracy
+
+@@ 0532048
  sharply
 
-@@ 0C69618
+@@ 053208C
 {FD 10} is getting pumped!
 
-@@ 0C78424
-Time board
-
-@@ 0C78444
-{FD 02}min. {FD 03}.{FD 04}sec.
-
-@@ 0C78480
-Mixed
-
-@@ 0C90E44
+@@ 0562184
 Communication standby…
 
-@@ 0C943B0
-You have no berries.\nThe game will be canceled.
-
-@@ 0C943E0
-A member dropped out.\nThe game will be canceled.
-
-@@ 0C94550
-speed
-
-@@ 0C94558
-Time:
-
-@@ 0C94694
-{FD 02} berry
-
-@@ 0C9475C
- min. 
-
-@@ 0C94778
- Times/sec.
-
-@@ 0C96604
-Pressing-power rankings
-
-@@ 0C9661C
-Cooperative rankings
-
-@@ 0C96634
-Neatness rankings
-
-@@ 0C96E14
-Time’s up.\pGood berry powder could not be\nmade…\p
-
-@@ 0C96E48
-Want to play berry crush again?
-
-@@ 0C96E68
-Recording your game results in the\nsave file.\lPlease wait.
-
-@@ 0C96EA4
-{FC 17}{FC 0B 6F 01}You ended up with {FD 02} units of\nsilky-smooth berry powder.{FC 18}\pYour total amount of berry powder\nis {FD 03}.\p
-
-@@ 0C96F10
-Please wait while each member\nchooses a berry.
-
-@@ 0C96F40
-Are you ready to berry-crush?\nPlease pick a berry for use.\p
-
-@@ 0C9C1B0
-{FD 02}p link
-
-@@ 0CA0B7C
-Clearing data…\nPlease wait.
-
-@@ 0CA0C18
-{FD 02} and {FD 03}\nare not compatible.\p{FD 03} can’t be\nlearned.{FC 09}
-
-@@ 0CA0C50
-{FD 02} wants to learn the\nmove {FD 03}.\pHowever, {FD 02} already\nknows four moves.\pShould a move be deleted and\nreplaced with {FD 03}?
-
-@@ 0CA0CC4
-Stop trying to teach\n{FD 03}?
-
-@@ 0CA0CE0
-Which move should be forgotten?{FC 09}
-
-@@ 0CA0D04
-{FD 02} learned\n{FD 03}!{FC 09}
-
-@@ 0CA0D60
-{FD 02} did not learn the\nmove {FD 03}.{FC 09}
-
-@@ 0CA0D80
-{FD 02} already knows\n{FD 03}.{FC 09}
-
-@@ 0CA0DE0
-{FD 02} coins
-
-@@ 0CB7378
-The two don’t seem to like\neach other much.
-
-@@ 0CB73A4
-The two prefer to play with other\nPokémon than each other.
-
-@@ 0CB770C
-Pokémon firered version\nstaff
-
-@@ 0CB8F54
-The two seem to get along.
-
-@@ 0CB8F70
-The two seem to get along\nvery well.
-
-@@ 0CDD80C
+@@ 0584810
 \n\nGraphic designer\n\n\n\n
 
-@@ 0CDD824
+@@ 0584828
 \n\nThe royal new zealand\nfoundation of the blind\nGreg moran\n\n
 
-@@ 0CDD864
+@@ 0584868
 \nBraille code check\n\n\n\n\n
 
-@@ 0CDD880
+@@ 0584884
 \nNicola pratt-barlow\nshellie dow\nAnthony howitt\nnaoko saeki\nkyoko onishi\n
 
-@@ 0CDD8CC
+@@ 05848D0
 Special thanks\n\n\n\n\n\n
 
-@@ 0CDD8E4
+@@ 05848E8
 \nTakehiro izushi\nmotoyasu tojima\nHitoshi yamagami\nhiroyuki uesugi\n\n
 
-@@ 0CDD940
+@@ 0584944
 \n\nNational information library\n{FC 13 2D}service\nmargaret campion\n\n
 
-@@ 0CDD99C
+@@ 05849A0
 \nNational federation\n{FC 13 13}of the blind\nPatricia a. Maurer\njapan braille library\neuropean blind union\n
 
-@@ 0CDDA00
+@@ 0584A04
 Braille code check\n\n\n\n\n\n
 
-@@ 0CDDA1C
+@@ 0584A20
 \nThomas hertzog\nkathy huguenard\nmika kurosawa\n\n\n
 
-@@ 0CDDA50
+@@ 0584A54
 Noa product testing\n\n\n\n\n\n
 
-@@ 0CDDA6C
+@@ 0584A70
 \n\nTeruki murakawa\nsouichi yamamoto\nkimiko nakamichi\n\n
 
-@@ 0CDDAA4
+@@ 0584AA8
 \nEnvironment & tool programmers\n\n\n\n\n
 
-@@ 0CDDACC
+@@ 0584AD0
 \nTeruki murakawa\nsouichi yamamoto\nyuichiro ito\nakira kinashi\n\n
 
-@@ 0CDDB0C
+@@ 0584B10
 Programmers\n\n\n\n\n\n
 
-@@ 0CDDB20
+@@ 0584B24
 \n\nNob ogasawara\n\nteresa lillygren\n\n
 
-@@ 0CDDB44
+@@ 0584B48
 \nTranslator\n\ntext editor\n\n\n
 
-@@ 0CDDB60
+@@ 0584B64
 \n\nHiro nakamura\nseth mcmahill\n\n\n
 
-@@ 0CDDB84
+@@ 0584B88
 \nEnglish version coordinators\n\n\n\n\n
 
-@@ 0CDDBA8
+@@ 0584BAC
 \n\n\nTsunekaz ishihara\n\n\n
 
-@@ 0CDDBC0
+@@ 0584BC4
 \n\nExecutive producer\n\n\n\n
 
-@@ 0CDDBDC
+@@ 0584BE0
 \n\n\nSatoru iwata\n\n\n
 
-@@ 0CDDC0C
+@@ 0584C10
 \n\n\nSatoshi tajiri\n\n\n
 
-@@ 0CDDC24
+@@ 0584C28
 \n\nExecutive director\n\n\n\n
 
-@@ 0CDDC40
+@@ 0584C44
 \n\nHiroyuki jinnai\ntakehiro izushi\nhiroaki tsuru\n\n
 
-@@ 0CDDC74
+@@ 0584C78
 \nProducers\n\n\n\n\n
 
-@@ 0CDDC84
+@@ 0584C88
 \n\nHitoshi yamagami\ngakuji nomoto\n\n\n
 
-@@ 0CDDCA8
+@@ 0584CAC
 \nTask managers\n\n\n\n\n
 
-@@ 0CDDCBC
+@@ 0584CC0
 \nAzusa tajima\nakira kinashi\nkazuki yoshihara\n\nretsuji nomoto\n
 
-@@ 0CDDCFC
+@@ 0584D00
 Coordinators\n\n\n\n\n\n
 
-@@ 0CDDD10
+@@ 0584D14
 \nHiroki enomoto\nkazuyuki terada\nyuri sakurai\nyumi funasaka\nnaoko yanase\n
 
-@@ 0CDDD5C
+@@ 0584D60
 Information supervisors\n\n\n\n\n\n
 
-@@ 0CDDD7C
+@@ 0584D80
 \n\n\nJapan braille library\n\n\n
 
-@@ 0CDDD98
+@@ 0584D9C
 \n\nBraille code check\n\n\n\n
 
-@@ 0CDDDB4
+@@ 0584DB8
 \nMakiko takada\nmikiko ohashi\nshusaku egami\ntakanao kondo\nrui kawaguchi\n
 
-@@ 0CDDE14
+@@ 0584E18
 \nKenji tominaga\n\nkenjiro ito\ntomotaka komura\nmichiko takizawa\n
 
-@@ 0CDDE6C
+@@ 0584E70
 \nHiro nakamura\nhiroyuki uesugi\nteruki murakawa\n\nkazuya suyama\n
 
-@@ 0CDDEC4
+@@ 0584EC8
 \n\n\nNcl super mario club\n\n\n
 
-@@ 0CDDEE0
+@@ 0584EE4
 \n\nNcl product testing\n\n\n\n
 
-@@ 0CDDEFC
+@@ 0584F00
 \nTeruyuki yoshioka\nTakao nakano\n\nsatoshi mitsuhara\nDaisuke hoshino\n
 
-@@ 0CDDF40
+@@ 0584F44
 Supporting programmers\n\n\n\n
 
-@@ 0CDDF5C
+@@ 0584F60
 \nAtsuko nishida\nmuneo saito\nrena yoshikawa\njun okutani\n\n
 
-@@ 0CDDF98
+@@ 0584F9C
 Pokémon designers\n\n\n\n\n\n
 
-@@ 0CDDFB0
+@@ 0584FB4
 \nSatoshi ohta\nasuka iwashita\nTakao unno\nkanako eo\naimi tomita\n
 
-@@ 0CDE008
+@@ 058500C
 \nKen sugimori\nmotofumi fujiwara\nshigeki morimoto\nhironobu yoshida\n\n
 
-@@ 0CDE064
+@@ 0585068
 \n\n\nKenji matsushima\n\n\n
 
-@@ 0CDE07C
+@@ 0585080
 \n\nPokédex text\n\n\n\n
 
-@@ 0CDE090
+@@ 0585094
 \n\nKoji nishino\ntetsuji ohta\nshigeki morimoto\n\n
 
-@@ 0CDE0C0
+@@ 05850C4
 \nParametric designers\n\n\n\n\n
 
-@@ 0CDE0DC
+@@ 05850E0
 \n\nSatoshi nohara\n\nshigeru ohmori\n\n
 
-@@ 0CDE100
+@@ 0585104
 \nScript designer\n\nmap designer\n\n\n
 
-@@ 0CDE124
+@@ 0585128
 \n\nHitomi sato\nsatoshi tajiri\n\n\n
 
-@@ 0CDE144
+@@ 0585148
 \nGame scenario\n\n\n\n\n
 
-@@ 0CDE158
+@@ 058515C
 \n\nHitomi sato\nshigeru ohmori\ntadashi takahashi\n\n
 
-@@ 0CDE18C
+@@ 0585190
 \nGame designers\n\n\n\n\n
 
-@@ 0CDE1A4
+@@ 05851A8
 \n\nJunichi masuda\nKoji nishino\ntetsuji ohta\n\n
 
-@@ 0CDE1EC
+@@ 05851F0
 \n\n\nGo ichinose\n\n\n
 
-@@ 0CDE200
+@@ 0585204
 \n\nSound effects\n\n\n\n
 
-@@ 0CDE214
+@@ 0585218
 \n\nGo ichinose\njunichi masuda\n\n\n
 
-@@ 0CDE234
+@@ 0585238
 \nMusic composition\n\n\n\n\n
 
-@@ 0CDE24C
+@@ 0585250
 \n\nKen sugimori\nhironobu yoshida\n\n\n
 
-@@ 0CDE270
+@@ 0585274
 \nGraphic designers\n\n\n\n\n
 
-@@ 0CDE288
+@@ 058528C
 \nTakao unno\nasuka iwashita\nkanako eo\nhiroki fuchino\n\n
 
-@@ 0CDE2C0
+@@ 05852C4
 Graphic designers\n\n\n\n\n\n
 
-@@ 0CDE2D8
+@@ 05852DC
 \nTetsuya watanabe\nakito mori\nhisashi sogabe\nsousuke tamada\n\n
 
-@@ 0CDE318
+@@ 058531C
 System programmers\n\n\n\n\n\n
 
-@@ 0CDE334
+@@ 0585338
 \nHiroyuki nakamura\nmasao taya\nsatoshi nohara\nmiyuki iwasawa\nDaisuke goto\n
+
+@@ 0585384
+Programmers\n\n\n\n\n
+
+@@ 0585398
+\nTetsuya watanabe\n\nKoji nishino\n\nTakao unno\n
+
+@@ 05853C8
+Program leader\n\nplanning leader\n\ngraphic design leader\n\n
+
+@@ 0585404
+\n\nKen sugimori\n\nshigeki morimoto\n\n
+
+@@ 0585428
+\nArt director\n\nbattle director\n\n\n
+
+@@ 058544C
+\n\n\nJunichi masuda\n\n\n
+
+@@ 0585464
+\n\nDirector\n\n\n\n
+
+@@ 05B2094
+ Small desk
+
+@@ 06FED24
+{FD 01} scurried back home, protecting\nthe exhausted and fainted Pokémon from\nfurther harm…\p
+
+@@ 06FED7C
+{FD 01} scurried to a Pokémon Center,\nprotecting the exhausted and fainted\nPokémon from further harm…\p
+
+@@ 06FF3F8
+Big guy
+
+@@ 06FF400
+Big girl
+
+@@ 06FF40C
+daughter
+
+@@ 06FF418
+son
+
+@@ 0710658
+It got away…{FC 09}
+
+@@ 0710668
+Not even a nibble…{FC 09}
+
+@@ 0710680
+A Pokémon’s on the hook!{FC 09}
+
+@@ 07109EC
+{FD 01} found one\n{FD 03}!
+
+@@ 0710A00
+Too bad!\nThe BAG is full…
+
+@@ 08D4B98
+The Poké flute awakened sleeping\nPokémon.{FC 09}
+
+@@ 08D4BC4
+You can’t dismount your bike here.{FC 09}
+
+@@ 08D4BEC
+Your coins:\n{FD 02}{FC 09}
+
+@@ 08D4C00
+Powder qty: {FD 02}{FC 09}
+
+@@ 08D4C14
+{FD 01} used the\n{FD 03}.\pWild Pokémon will be lured.{FC 09}
+
+@@ 08D4C44
+{FD 01} used the\n{FD 03}.\pWild Pokémon will be repelled.{FC 09}
+
+@@ 08D4D5C
+Played the Poké flute.
+
+@@ 08D4D74
+Played the Poké flute.\pNow, that’s a catchy tune!{FC 09}
+
+@@ 0946C84
+From 
+
+@@ 0946E84
+Player
+
+@@ 0946EA0
+Badges
+
+@@ 0946F5C
+The wireless adapter is not\nconnected.
+
+@@ 0946F84
+Mystery gift can’t be used while\nthe wireless adapter is attached.
 

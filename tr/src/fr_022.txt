@@ -1,702 +1,1476 @@
-@@ 047F75B
+@@ 041CD43
 Your Pokédex is entirely complete!\nCongratulations!!
 
-@@ 047F790
+@@ 041CD78
 And your national Pokédex is:\p{FD 02} Pokémon seen and\n{FD 03} Pokémon owned.
 
-@@ 047F7D4
+@@ 041CDBC
 I’ll be looking forward to seeing\nyou fill the national Pokédex!
 
-@@ 047F815
+@@ 041CDFD
 Finally…\pYou’ve finally completed the\nPokédex!\pIt’s magnificent!\nTruly, this is a fantastic feat!
 
-@@ 047F877
+@@ 041CE5F
 Wroooooooaaaaaarrrr!
 
-@@ 047F88C
+@@ 041CE74
 Thank you, {FD 01}!\nSincerely, thank you!\lYou’ve made my dream a reality!
 
-@@ 047F8D1
+@@ 041CEB9
 Oak: Ah, welcome!\pTell me, how is your Pokédex\ncoming along?\pWahaha!\pActually, I know how it is, but I\nlove seeing it anyway!\pLet’s see…
 
-@@ 04A13F8
+@@ 043E9E0
 Would you like to save the game?
 
-@@ 04A1419
+@@ 043EA01
 There is already a saved file.\nIs it okay to overwrite it?
 
-@@ 04A1454
+@@ 043EA3C
 Saving…\nDon’t turn off the power.
 
-@@ 04A1476
+@@ 043EA5E
 {FD 01} saved the game.
 
-@@ 04A1489
+@@ 043EA71
 Warning!\pThere is a different game file that\nis already saved.\pIf you save now, the other file’s\nadventure, including items and\lPokémon, will be entirely lost.\pAre you sure you want to save now\nand overwrite the other save file?
 
-@@ 04A156E
+@@ 043EB56
 Save error.\pPlease exchange the\nbackup memory.
 
-@@ 04A4E80
-A mat designed with\na surf image.\nPut items on top.
-
-@@ 04A5ECE
-A large, impressive\nplant in a big pot.
-
-@@ 04A5F96
-A small poster\nprinted with Poké\nballs.
-
-@@ 04A605E
-A large pot with\nmany colorful\nflowers.
-
-@@ 04A6086
-An odd mat that\nglitters if stepped\non.
-
-@@ 04A6AFE
-A pot of cute\nflowers.
-
-@@ 04A6BCF
-A small fence that\nblocks passage.
-
-@@ 04A8E91
-A Togepi doll.\nPlace it on a mat\nor a desk.
-
-@@ 04A9049
-A Meowth doll.\nPlace it on a mat\nor a desk.
-
-@@ 04A90F9
-A mat that plays\nan e note when\nstepped on.
-
-@@ 04A91D5
-A mat that plays\nan a note when\nstepped on.
-
-@@ 04A95F5
-A Skitty doll.\nPlace it on a mat\nor a desk.
-
-@@ 04A9679
-A Gulpin doll.\nPlace it on a mat\nor a desk.
-
-@@ 04A97D9
-A Mudkip doll.\nPlace it on a mat\nor a desk.
-
-@@ 04A9A15
-A Seedot doll.\nPlace it on a mat\nor a desk.
-
-@@ 04A9AC5
-A Baltoy doll.\nPlace it on a mat\nor a desk.
-
-@@ 04A9B75
-A Swablu doll.\nPlace it on a mat\nor a desk.
-
-@@ 04A9C51
-A mat that plays\nan f note when\nstepped on.
-
-@@ 04A9CA9
-A Marill doll.\nPlace it on a mat\nor a desk.
-
-@@ 04A9D2D
-A Wynaut doll.\nPlace it on a mat\nor a desk.
-
-@@ 04A9EE5
-The box is full! You can’t catch any more!\p
-
-@@ 04AA636
-A small, gray-\ncolored toy TV.
-
-@@ 04ACD18
+@@ 043FB80
 The sandstorm subsided.
 
-@@ 04ACDD8
+@@ 043FC40
 {FD 0F} knocked off {FD 40}’s {FD 16}!
 
-@@ 04ACE38
+@@ 043FCA0
 {FD 10} was protected by {FD 19}!
 
-@@ 04ACE80
+@@ 043FCE8
 {FD 0F} is ready to help {FD 3F}!
 
-@@ 04ACE98
+@@ 043FD00
 The ghost was Marowak!\p
 
-@@ 04ACEB0
+@@ 043FD18
 {FD 0F} transformed into {FD 00}!
 
-@@ 04ACEF8
+@@ 043FD60
 {FD 0F} transformed into {FD 3F}!
 
-@@ 04ACF10
+@@ 043FD78
 {FD 10} is already confused!
 
-@@ 04ACF28
+@@ 043FD90
 The downpour continues.
 
-@@ 04ACF40
+@@ 043FDA8
 Rain continues to fall.
 
-@@ 04ACF70
+@@ 043FDD8
 {FD 13}’s {FD 00} froze {FD 40} solid!
 
-@@ 04ACFB8
+@@ 043FE20
 {FD 13}’s substitute faded!\p
 
-@@ 04AD000
+@@ 043FE68
 The sunlight is strong.
 
-@@ 04AD078
+@@ 043FEE0
 {FD 0F} is making an uproar!
 
-@@ 04AD270
-Darn! You weak Pokémon!
-
-@@ 04AD300
-Oh, no! My bag of loot!
-
-@@ 04AD480
+@@ 0440378
 Please remove the mail.
 
-@@ 04AD498
+@@ 0440390
 Placed item in the bag.
 
-@@ 04ADE26
-An Azurill doll.\nPlace it on a mat\nor a desk.
+@@ 04403F0
+Darn! You weak Pokémon!
 
-@@ 04ADF64
-A mat designed with\nan attract image.\nPut items on top.
+@@ 0440480
+Oh, no! My bag of loot!
 
-@@ 04AE4A4
-A yellow balloon\nfilled with water.\nPops if stepped on.
+@@ 0440AA0
+A large, impressive\nplant in a big pot.
 
-@@ 04AEE7C
-A large desk made\nof steel. Put some\ndecorations on it.
+@@ 0440AC8
+A small poster\nprinted with Poké\nballs.
 
-@@ 04AF004
-A blue balloon filled\nwith water. Bursts\nif stepped on.
+@@ 0440AF0
+A large pot with\nmany colorful\nflowers.
 
-@@ 04AFC31
-A Pikachu doll.\nPlace it on a mat\nor a desk.
+@@ 0440B18
+An odd mat that\nglitters if stepped\non.
 
-@@ 04B016E
-A Sableye cushion.\nPlace it on a mat\nor a desk.
-
-@@ 04B02EE
-A small desk built in\nthe shape of a Poké\nball.
-
-@@ 04B037E
-A Jigglypuff doll.\nPlace it on a mat\nor a desk.
-
-@@ 04B0E5E
-A Pikachu cushion.\nPlace it on a mat\nor a desk.
-
-@@ 04B0FDE
-A mat that plays\na high c note when\nstepped on.
-
-@@ 04B1DC7
-A small poster with\na Mudkip print.
-
-@@ 04B2463
-{FD 13}’s {FD 1A} intensified the sun’s rays!
-
-@@ 04B24F3
-The substitute took damage for {FD 3F}!\p
-
-@@ 04B340C
-An ornament made\nof sand. Crumbles if\ntouched.
-
-@@ 04B5289
-A Pichu doll.\nPlace it on a mat\nor a desk.
-
-@@ 04B6A8C
-Awarded for 50\nstraight wins at\nthe battle tower.
-
-@@ 04B6D39
-A ball cushion.\nPlace it on a mat\nor a desk.
-
-@@ 04B702E
-No special ability.
-
-@@ 04B70E2
-{FD 10} endured the hit!
-
-@@ 04B715A
-The wall shattered!
-
-@@ 04B7196
-{FD 0F} is frozen solid!
-
-@@ 04B71AA
-{FD 13} regained health!
-
-@@ 04B71BE
-{FD 10} took the attack!
-
-@@ 04B71D2
-The sunlight faded.
-
-@@ 04B71E6
-A downpour started!
-
-@@ 04B720E
-It started to hail!
-
-@@ 04B7236
-It started to rain!
-
-@@ 04B724A
-{FD 11} became confused!
-
-@@ 04B751A
-Energy root{FC 13 72}{FC 06 00}80
-
-@@ 04B7542
-Heal powder{FC 13 72}{FC 06 00}50
-
-@@ 04B8AFE
-A small chair made\nof steel.
-
-@@ 04BA113
-A large poster with\na Seviper print.
-
-@@ 04BA6DA
-A red balloon filled\nwith water. Bursts\nif stepped on.
-
-@@ 04BAF67
+@@ 0441415
 The battlers shared their pain!
 
-@@ 04BB107
+@@ 04415B5
 Gotcha! {FD 39} was caught!{FC 0A}{FC 0B 60 01}{FC 08 7F}
 
-@@ 04BB127
+@@ 04415D5
 {FD 0F} obtained {FD 00}.\p{FD 10} obtained {FD 01}.
 
-@@ 04BB147
+@@ 04415F5
 {FD 13}’s {FD 1A} whipped up a sandstorm!
 
-@@ 04BB207
+@@ 04416B5
 {FD 0F}’s status returned to normal!
 
-@@ 04BB693
-A mat that plays\na d note when\nstepped on.
+@@ 0441E31
+{FD 11} woke up!
 
-@@ 04BDC1E
-A large doll.\nPlace it on a mat\nor a desk.
+@@ 0441E3D
+{FD 45} used {FD 16}!
 
-@@ 04BF12F
-A small chair built\nin the shape of a\nPoké ball.
+@@ 0441E49
+{FD 13} woke up!
 
-@@ 04BF5E7
-A large poster with\na Wingull print.
+@@ 0441E55
+{FD 0F} woke up!
 
-@@ 04C274F
-A Torchic doll.\nPlace it on a mat\nor a desk.
+@@ 0441E61
+{FD 00} woke up!
 
-@@ 04C3CEB
-A large blue tent.\nYou can hide inside\nit.
+@@ 0442101
+Lovey-dovey
 
-@@ 04C4FAD
-A large red tent.\nYou can hide inside\nit.
+@@ 044210D
+Battle room
 
-@@ 04C5860
-A flowering tropical\nplant in a pot.
+@@ 0442119
+Dept. Store
 
-@@ 04C5A9F
-A trick mat that\nspins around when\nstepped on.
+@@ 0442131
+Disappoints
 
-@@ 04C5E18
-A large poster with\na Smoochum print.
+@@ 0442149
+Avant garde
 
-@@ 04C67B0
-A large poster with\na Relicanth print.
+@@ 0442155
+Resuscitate
 
-@@ 04C8709
-A mat that plays\na low c note when\nstepped on.
+@@ 0442191
+Upside down
 
-@@ 04C879F
-A Smoochum doll.\nPlace it on a mat\nor a desk.
+@@ 04421A9
+Understands
 
-@@ 04C8862
-A mat designed with\na spikes image.\nPut items on top.
+@@ 04421CD
+Sp. ability
 
-@@ 04CAA36
-A huge desk made\nof brick. Holds lots\nof decorations.
+@@ 04421D9
+Information
 
-@@ 04CB9F0
-A large poster with\na Pikachu and\nPichu print.
+@@ 04421F1
+Grandfather
 
-@@ 04CBB2C
-Use to slide down\nfrom the platform.
+@@ 0442209
+Secret Base
 
-@@ 04CEA71
-A small chair made\nof wood.
+@@ 0442215
+Unavoidable
 
-@@ 04CEA8D
-A small chair made\nfor one.
+@@ 0442221
+Grandmother
 
-@@ 04CEAA9
-A small chair made\nof logs.
+@@ 044222D
+Here I come
 
-@@ 04CEAC5
-A small chair made\nof rock.
+@@ 0442239
+This is it!
 
-@@ 04CF219
+@@ 0442251
+Commemorate
+
+@@ 0442B39
+Pallet Town
+
+@@ 0442B45
+Pewter City
+
+@@ 04432C5
+Button mode
+
+@@ 04432D1
+Move to bag
+
+@@ 0443319
+A to Z mode
+
+@@ 0443331
+{F9 00}toughness
+
+@@ 0443361
+{F9 00}smartness
+
+@@ 04433E5
+Five Island
+
+@@ 04433F1
+Ruin Valley
+
+@@ 0443409
+Bond Bridge
+
+@@ 0443415
+Dotted Hole
+
+@@ 0443421
+Kindle Road
+
+@@ 044342D
+Safari Zone
+
+@@ 0443439
+Four Island
+
+@@ 04435A5
+{F8 01} Exit
+
+@@ 0443655
+Ability
+
+@@ 044365D
+Nothing
+
+@@ 0443695
+Trainer
+
+@@ 04436B5
+Choose 
+
+@@ 044370D
+Morning
+
+@@ 044374D
+Tuesday
+
+@@ 04437CD
+Lacking
+
+@@ 04437D5
+Decided
+
+@@ 04437DD
+Bye-bye
+
+@@ 04437E5
+Pretend
+
+@@ 04437ED
+Daytime
+
+@@ 04437FD
+Hoo-hah
+
+@@ 0443805
+Without
+
+@@ 044380D
+Collect
+
+@@ 0443815
+Destiny
+
+@@ 044381D
+Hurried
+
+@@ 044382D
+To whom
+
+@@ 0443835
+Doesn’t
+
+@@ 044383D
+Forgets
+
+@@ 0443845
+Someone
+
+@@ 044384D
+Go home
+
+@@ 0443855
+Somehow
+
+@@ 044385D
+Digital
+
+@@ 0443865
+Scatter
+
+@@ 044386D
+Current
+
+@@ 0443875
+Haven’t
+
+@@ 044387D
+Viewing
+
+@@ 0443885
+Mystery
+
+@@ 044388D
+She was
+
+@@ 0443895
+Yeehaw!
+
+@@ 044389D
+Kidding
+
+@@ 04438A5
+Heroine
+
+@@ 04438B5
+Forever
+
+@@ 04438BD
+Happily
+
+@@ 04438C5
+Contest
+
+@@ 04438CD
+Brother
+
+@@ 04438D5
+Fishing
+
+@@ 04438DD
+Earlier
+
+@@ 04438E5
+To them
+
+@@ 04438F5
+They’re
+
+@@ 04438FD
+Forgive
+
+@@ 0443905
+Gourmet
+
+@@ 044390D
+Pokénav
+
+@@ 0443915
+Wannabe
+
+@@ 044391D
+Welcome
+
+@@ 0443925
+Shallow
+
+@@ 044392D
+Who was
+
+@@ 0443935
+Teaches
+
+@@ 044393D
+Teacher
+
+@@ 0443945
+Release
+
+@@ 044394D
+Lessons
+
+@@ 0443955
+Endings
+
+@@ 044395D
+Amusing
+
+@@ 0443965
+Thirsty
+
+@@ 044396D
+Mistake
+
+@@ 0443975
+Believe
+
+@@ 044397D
+Natural
+
+@@ 0443985
+Appears
+
+@@ 044398D
+They’ve
+
+@@ 0443995
+Dislike
+
+@@ 044399D
+Working
+
+@@ 04439A5
+Can win
+
+@@ 04439AD
+Concede
+
+@@ 04439BD
+Shocked
+
+@@ 04439C5
+Lolling
+
+@@ 04439CD
+Healthy
+
+@@ 04439D5
+Flatten
+
+@@ 04439DD
+Rickety
+
+@@ 04439E5
+Service
+
+@@ 04439F5
+Fashion
+
+@@ 04439FD
+Capable
+
+@@ 0443A05
+Promise
+
+@@ 0443A0D
+Another
+
+@@ 0443A15
+Weren’t
+
+@@ 0443A1D
+Flowers
+
+@@ 0443A25
+Becomes
+
+@@ 0443A2D
+Pokémon
+
+@@ 0443A35
+Give me
+
+@@ 0443A3D
+Partner
+
+@@ 0443A45
+However
+
+@@ 0443A4D
+Come on
+
+@@ 0443A55
+Hobbies
+
+@@ 0443A5D
+Holiday
+
+@@ 0443A65
+Wake up
+
+@@ 0443A6D
+Perfect
+
+@@ 0443A75
+Instead
+
+@@ 0443A7D
+Outside
+
+@@ 0443A85
+Listens
+
+@@ 0443A8D
+Hip and
+
+@@ 0443A95
+Message
+
+@@ 0443A9D
+Actions
+
+@@ 0443AA5
+Go easy
+
+@@ 0443AAD
+Awfully
+
+@@ 0443AB5
+Leaders
+
+@@ 0443ABD
+Walking
+
+@@ 0443AC5
+Correct
+
+@@ 0443ACD
+Totally
+
+@@ 0443AD5
+Channel
+
+@@ 0443ADD
+Pattern
+
+@@ 0443AE5
+Useless
+
+@@ 0443AF5
+Skilled
+
+@@ 0443B05
+Machine
+
+@@ 0443B0D
+Awesome
+
+@@ 0443B15
+Fainted
+
+@@ 0443B1D
+Finally
+
+@@ 0443B25
+Talking
+
+@@ 0443B2D
+Popular
+
+@@ 0443B35
+Must be
+
+@@ 0443B3D
+Give up
+
+@@ 0443B45
+Version
+
+@@ 0443B4D
+Pokédex
+
+@@ 0443B5D
+Unknown
+
+@@ 0443B65
+Lorelei
+
+@@ 0443BFD
+Route 4
+
+@@ 0443C2D
+Wild {PKMN}
+
+@@ 0443DE5
+ nature
+
+@@ 0443E45
+Route 7
+
+@@ 0443E4D
+Route 8
+
+@@ 0443E55
+Route 9
+
+@@ 0443E5D
+Route 1
+
+@@ 0443E65
+Route 2
+
+@@ 0443E6D
+Route 3
+
+@@ 0443E75
+Route 5
+
+@@ 0443E7D
+Route 6
+
+@@ 0443E95
+Symbols
+
+@@ 0443EB5
+Berries
+
+@@ 0443F1D
+Summary
+
+@@ 0443F4D
+Sabrina
+
+@@ 044433A
+{FD 13}’s {FD 1A} intensified the sun’s rays!
+
+@@ 04443CA
+The substitute took damage for {FD 3F}!\p
+
+@@ 0444796
+A small poster with\na Mudkip print.
+
+@@ 0444DD0
+{FD 10} endured the hit!
+
+@@ 0444E48
+The wall shattered!
+
+@@ 0444E84
+{FD 0F} is frozen solid!
+
+@@ 0444E98
+{FD 13} regained health!
+
+@@ 0444EAC
+{FD 10} took the attack!
+
+@@ 0444EC0
+The sunlight faded.
+
+@@ 0444ED4
+A downpour started!
+
+@@ 0444EFC
+It started to hail!
+
+@@ 0444F24
+It started to rain!
+
+@@ 0444F38
+{FD 11} became confused!
+
+@@ 04451F4
+Energy root{FC 13 72}{FC 06 00}80
+
+@@ 044521C
+Heal powder{FC 13 72}{FC 06 00}50
+
+@@ 0445424
+No special ability.
+
+@@ 0445A0B
 Items can’t be used now.{FC 08 40}
 
-@@ 04CF2DD
+@@ 0445ACF
 {FD 11}’s {FD 1B} prevents flinching!
 
-@@ 04CF369
+@@ 0445B5B
 {FD 13} is tightening its focus!
 
-@@ 04CF3D9
+@@ 0445BCB
 {FD 0F} pretended not to notice!
 
-@@ 04CF6B1
+@@ 0445CE3
+A small chair made\nof wood.
+
+@@ 0445CFF
+A small chair made\nfor one.
+
+@@ 0445D1B
+A small chair made\nof logs.
+
+@@ 0445D37
+A small chair made\nof rock.
+
+@@ 0445FF3
 Take out items from the PC.
 
-@@ 04CF7C9
+@@ 0446747
 Ohh! After all my training!
 
-@@ 04D05CB
-A mat that plays\na B note when\nstepped on.
+@@ 0446BFC
+{FD 0F} sketched {FD 00}!
 
-@@ 04D10A6
-A Treecko doll.\nPlace it on a mat\nor a desk.
+@@ 0446C0C
+{FD 11} fell asleep!
 
-@@ 04D11F0
-A small poster with\na Treecko print.
+@@ 0446C2C
+{FD 13} transformed!
 
-@@ 04D146C
-A mat designed with\na fire blast image.\nPut items on top.
+@@ 0446C3C
+{FD 0F} calmed down.
 
-@@ 04D4884
-Place over a hole to\ncross to the other\nside.
+@@ 0446C5C
+A critical hit!
 
-@@ 04D49F8
-A Cyndaquil doll.\nPlace it on a mat\nor a desk.
+@@ 0446C6C
+{FD 0F} turned away!
 
-@@ 04D517C
-A huge desk made\nof logs. Put lots of\ndecorations on it.
+@@ 0446C7C
+was too bitter!
 
-@@ 04D6C72
-A large desk made\nof wood. Put some\ndecorations on it.
+@@ 0446CAC
+{FD 0F} obtained {FD 00}.
 
-@@ 04D7F4F
-A grass-mark\ncushion. Place it on\na mat or a desk.
+@@ 0446CBC
+{FD 10} obtained {FD 01}.
 
-@@ 04D8176
-A Ditto doll.\nPlace it on a mat\nor a desk.
+@@ 0446CCC
+{FD 0F} is confused!
 
-@@ 04D949F
-A Clefairy doll.\nPlace it on a mat\nor a desk.
+@@ 044703C
+Iron{FC 13 63}{FC 06 00}1,000
 
-@@ 04D9893
-A small poster with\na Torchic print.
+@@ 044704C
+Zinc{FC 13 63}{FC 06 00}1,000
 
-@@ 04D9F85
-A yellow-colored\nbrick. Put some\ndecorations on top.
+@@ 04472EC
+Cinnabar Island
 
-@@ 04DAD87
-A Totodile doll.\nPlace it on a mat\nor a desk.
+@@ 04472FC
+Pokémon Mansion
 
-@@ 04DADB5
-A fire-mark\ncushion. Place it on\na mat or a desk.
+@@ 04476AC
+Memorial Pillar
 
-@@ 04DBE0B
-A mat designed with\na thunder image.\nPut items on top.
+@@ 04476CC
+Tanoby Chambers
 
-@@ 04DC4DF
-A water-mark\ncushion. Place it on\na mat or a desk.
+@@ 044770C
+Three Isle Path
 
-@@ 04DCF07
-A large, umbrella-\nshaped plant in a\nbig pot.
+@@ 044771C
+Canyon Entrance
 
-@@ 04DD38D
-A Zigzagoon\ncushion. Place it on\na mat or a desk.
+@@ 044772C
+Three Isle Port
 
-@@ 04DD7FA
-A small poster with\nan Azurill print.
+@@ 044773C
+Water Labyrinth
 
-@@ 04DE75C
-A mat with a powder\nsnow image design.\nPut items on top.
+@@ 044774C
+Resort Gorgeous
 
-@@ 04DEFDA
-A large desk made\nof leaves. Put some\ndecorations on it.
+@@ 044776C
+Viapois Chamber
 
-@@ 04DFF55
-A mat that plays\na g note when\nstepped on.
+@@ 044777C
+Dilford Chamber
 
-@@ 04E1F7F
-A Duskull doll.\nPlace it on a mat\nor a desk.
+@@ 04477AC
+Viridian Forest
 
-@@ 04E2C33
-A vivid red potted\nplant.
+@@ 04477CC
+2 Tinymushrooms
 
-@@ 04E3428
-A blue-colored\nbrick. Put some\ndecorations on top.
+@@ 044780C
+Deposit Pokémon
 
-@@ 04E35BB
-A glass replica of\na famous sculpture\nat the art museum.
-
-@@ 04E3F1C
-A large ball of mud.\nCrumbles if stepped\non.
-
-@@ 04E513B
-A Lotad doll.\nPlace it on a mat\nor a desk.
-
-@@ 04E52D1
-A Marill cushion.\nPlace it on a mat\nor a desk.
-
-@@ 04E63FA
-A mat designed with\na fissure image.\nPut items on top.
-
-@@ 04E66FC
-A Kecleon doll.\nPlace it on a mat\nor a desk.
-
-@@ 04E75EB
-A small chair made\nof glass.
-
-@@ 04E80F6
-A red-colored brick.\nDecorations can be\nplaced on top.
-
-@@ 04E8BF6
-An old large tire.\nDecorations can be\nplaced on top.
-
-@@ 04E8C6C
-Awarded for 100\nstraight wins at\nthe battle tower.
-
-@@ 04E92BF
-A huge desk made\nof glass. Holds lots\nof decorations.
-
-@@ 04E9682
-A small chair made\nof brick.
-
-@@ 04E9D56
-A toy TV modeled\nin the image of a\nSeedot.
-
-@@ 04EA104
-A Chikorita doll.\nPlace it on a mat\nor a desk.
-
-@@ 04EA23E
-A weird door that\npeople can walk\nright through.
-
-@@ 04EC170
-A Smoochum\ncushion. Place it on\na mat or a desk.
-
-@@ 04EDD7E
-A trick mat that\njumps when it is\nstepped on.
-
-@@ 04EE5A9
-A large pedestal\nwith steps.
-
-@@ 04EE665
-A huge desk made\nof rocks. Holds\nmany decorations.
-
-@@ 04EFA27
-A small chair made\nof leaves.
-
-@@ 04F1063
-A toy TV modeled\nin the image of a\nSkitty.
-
-@@ 04F1C65
-A Spinda cushion.\nPlace it on a mat\nor a desk.
-
-@@ 04F299D
-Prevents freezing.
-
-@@ 04F39A7
+@@ 0447DF4
 Moves
 
-@@ 04F4056
-Final
-
-@@ 04F49A7
+@@ 0447E55
 Double battle
 
-@@ 04F55B5
+@@ 0448D58
+The box is full! You can’t catch any more!\p
+
+@@ 0448EB8
+A Togepi doll.\nPlace it on a mat\nor a desk.
+
+@@ 0448EE4
+A Meowth doll.\nPlace it on a mat\nor a desk.
+
+@@ 0448F10
+A mat that plays\nan e note when\nstepped on.
+
+@@ 0448F3C
+A mat that plays\nan a note when\nstepped on.
+
+@@ 0448F68
+A Skitty doll.\nPlace it on a mat\nor a desk.
+
+@@ 0448F94
+A Gulpin doll.\nPlace it on a mat\nor a desk.
+
+@@ 0448FC0
+A Mudkip doll.\nPlace it on a mat\nor a desk.
+
+@@ 0448FEC
+A Seedot doll.\nPlace it on a mat\nor a desk.
+
+@@ 0449018
+A Baltoy doll.\nPlace it on a mat\nor a desk.
+
+@@ 0449044
+A Swablu doll.\nPlace it on a mat\nor a desk.
+
+@@ 0449070
+A mat that plays\nan f note when\nstepped on.
+
+@@ 044909C
+A Marill doll.\nPlace it on a mat\nor a desk.
+
+@@ 04490C8
+A Wynaut doll.\nPlace it on a mat\nor a desk.
+
+@@ 044A38B
+BRN
+
+@@ 044A38F
+PAR
+
+@@ 044A397
+FRZ
+
+@@ 044A39B
+You
+
+@@ 044A39F
+FOE
+
+@@ 044A3A3
+PSN
+
+@@ 044A3AB
+YOU
+
+@@ 044A3BF
+Foe
+
+@@ 044A3CB
+SLP
+
+@@ 044A3D3
+RUN
+
+@@ 044A3D7
+BAG
+
+@@ 044A3DF
+Boy
+
+@@ 044A3E3
+Yes
+
+@@ 044A3FB
+Day
+
+@@ 044A3FF
+Hit
+
+@@ 044A403
+Him
+
+@@ 044A407
+His
+
+@@ 044A40B
+Mmm
+
+@@ 044A40F
+Can
+
+@@ 044A413
+Off
+
+@@ 044A41B
+The
+
+@@ 044A41F
+Are
+
+@@ 044A423
+Far
+
+@@ 044A42B
+End
+
+@@ 044A42F
+Yay
+
+@@ 044A433
+Did
+
+@@ 044A437
+Get
+
+@@ 044A43B
+Lie
+
+@@ 044A43F
+Heh
+
+@@ 044A443
+Her
+
+@@ 044A447
+Hey
+
+@@ 044A44B
+Use
+
+@@ 044A453
+Age
+
+@@ 044A457
+Old
+
+@@ 044A45B
+Yet
+
+@@ 044A45F
+Sad
+
+@@ 044A463
+Top
+
+@@ 044A467
+Too
+
+@@ 044A46B
+Rpg
+
+@@ 044A46F
+Man
+
+@@ 044A473
+Eh?
+
+@@ 044A477
+Nap
+
+@@ 044A47B
+Hmm
+
+@@ 044A47F
+Lay
+
+@@ 044A483
+Aim
+
+@@ 044A487
+Try
+
+@@ 044A48F
+How
+
+@@ 044A497
+Who
+
+@@ 044A49B
+Our
+
+@@ 044A49F
+Why
+
+@@ 044A4A3
+Out
+
+@@ 044A4A7
+Eek
+
+@@ 044A4AB
+Big
+
+@@ 044A4AF
+Win
+
+@@ 044A4B3
+Cry
+
+@@ 044A4B7
+Own
+
+@@ 044A4BB
+Wow
+
+@@ 044A4BF
+Won
+
+@@ 044A4C3
+Son
+
+@@ 044A4C7
+Aww
+
+@@ 044A4CB
+Eat
+
+@@ 044A4CF
+Has
+
+@@ 044A4D3
+Hah
+
+@@ 044A4D7
+For
+
+@@ 044A4DB
+Mr.
+
+@@ 044A4DF
+Yup
+
+@@ 044A4E3
+New
+
+@@ 044A4E7
+Low
+
+@@ 044A4EB
+Lol
+
+@@ 044A4EF
+Tch
+
+@@ 044A4F3
+Got
+
+@@ 044A4F7
+Oh?
+
+@@ 044A4FB
+Way
+
+@@ 044A4FF
+Was
+
+@@ 044A503
+Bag
+
+@@ 044A507
+Bad
+
+@@ 044A50B
+See
+
+@@ 044A50F
+Run
+
+@@ 044A513
+Bug
+
+@@ 044A517
+But
+
+@@ 044A51B
+Not
+
+@@ 044A51F
+Now
+
+@@ 044A523
+And
+
+@@ 044A527
+Any
+
+@@ 044A52B
+Joy
+
+@@ 044A52F
+Ice
+
+@@ 044A533
+Kid
+
+@@ 044A537
+She
+
+@@ 044A53B
+All
+
+@@ 044A54F
+Oak
+
+@@ 044A5B7
+Sky
+
+@@ 044A5BF
+Mid
+
+@@ 044A5C3
+Set
+
+@@ 044A61F
+Buy
+
+@@ 044A9F5
+A mat designed with\nan attract image.\nPut items on top.
+
+@@ 044AA2D
+A yellow balloon\nfilled with water.\nPops if stepped on.
+
+@@ 044AA65
+A large desk made\nof steel. Put some\ndecorations on it.
+
+@@ 044AA9D
+A blue balloon filled\nwith water. Bursts\nif stepped on.
+
+@@ 044D5A6
+A Sableye cushion.\nPlace it on a mat\nor a desk.
+
+@@ 044D5D6
+A small desk built in\nthe shape of a Poké\nball.
+
+@@ 044D606
+A Jigglypuff doll.\nPlace it on a mat\nor a desk.
+
+@@ 044D636
+A Pikachu cushion.\nPlace it on a mat\nor a desk.
+
+@@ 044D666
+A mat that plays\na high c note when\nstepped on.
+
+@@ 044F0BD
 first
 
-@@ 04F595B
+@@ 044F474
 Type
 
-@@ 04F5972
+@@ 044F490
 second
 
-@@ 04F5984
-third
-
-@@ 04F5A0F
-Item
-
-@@ 04F5AAF
-Nature
-
-@@ 04F5F3D
-Snow
-
-@@ 04F5FEE
-Confused
-
-@@ 04F6212
-Accuracy
-
-@@ 04F69D9
+@@ 044F4A0
 Weak
 
-@@ 04F6AB3
+@@ 044F4B0
+third
+
+@@ 044F72D
+A mat designed with\na surf image.\nPut items on top.
+
+@@ 0451AD6
+Item
+
+@@ 0451B76
+Nature
+
+@@ 0451BE6
 Back
 
-@@ 04F7357
+@@ 0452028
+Snow
+
+@@ 04520E2
+Confused
+
+@@ 045231F
+Accuracy
+
+@@ 04527AF
 But nothing happened!
 
-@@ 04F736D
+@@ 04527C5
 {FD 0F} stole {FD 01}’s {FD 16}!
 
-@@ 04F737F
+@@ 04527D7
 {FD 13}’s {FD 00} made {FD 40} sleep!
 
-@@ 04F7481
+@@ 04528D9
 {FD 13}’s {FD 16} defrosted it!
 
-@@ 04F7497
+@@ 04528EF
 {FD 0F} ignored orders!
 
-@@ 04F74F6
+@@ 045294E
 {FD 0F}’s {FD 00} was disabled!
 
-@@ 04F754C
+@@ 04529A4
 {FD 0F} transformed into the {FD 00} type!
 
-@@ 04F75C5
+@@ 0452A1D
 But it failed!
 
-@@ 04F7603
+@@ 0452A5B
 But the uproar kept {FD 3F} awake!
 
-@@ 04F769B
+@@ 0452AF3
 {FD 13} became confused due to fatigue!
 
-@@ 04F775E
+@@ 0452BB6
 {FD 10} took the {FD 00} attack!
 
-@@ 04F7839
+@@ 0452C91
 {FD 11} was wrapped by {FD 41}!
 
-@@ 04F7889
+@@ 0452CE1
 No! There’s no running from a trainer battle!\p
 
-@@ 04F79ED
+@@ 0452E45
 {FD 10} fell in love!
 
-@@ 04F79FE
+@@ 0452E56
 {FC 10 49 00}Announcer: You’re out of safari balls! Game over!\p
 
-@@ 04F7A35
+@@ 0452E8D
 {FD 00} gained{FD 01} {FD 34} EXP. points!\p
 
-@@ 04F7ADC
+@@ 0452F34
 Fire’s power was weakened!
 
-@@ 04F7B8A
+@@ 0452FE2
 {FD 13}’s health is sapped by leech seed!
 
-@@ 04F7C3D
+@@ 0453095
 {FD 13}’s {FD 00} wore off!
 
-@@ 04F7CC4
+@@ 045311C
 The Pokémon hearing the flute awoke!
 
-@@ 04F7D5F
+@@ 04531B7
 {FD 0F}’s perish count fell to {FD 00}!
 
-@@ 04F80DB
+@@ 0453533
 {FD 00}’s attack!
 
-@@ 04F818E
+@@ 04535E6
 {FD 10}’s {FD 19} prevents romance!
 
-@@ 04F81A8
+@@ 0453600
 {FD 10}’s rage is building!
 
-@@ 04F81ED
+@@ 0453645
 {FD 10} was dragged out!\p
 
-@@ 04F82C1
+@@ 0453719
 A soothing aroma wafted through the area!
 
-@@ 04F837C
+@@ 04537CD
 {FD 0F} is storing energy!
 
-@@ 04F8392
+@@ 04537E3
 But it had no effect!
 
-@@ 04F843B
+@@ 045388C
 You throw a ball now, right? I… I’ll do my best!
 
-@@ 04F84CA
+@@ 045391B
 Use next Pokémon?
 
-@@ 04F854A
+@@ 045399B
 {FD 0F} must recharge!
 
-@@ 04F855C
+@@ 04539AD
 {FD 0F} kept going and crashed!
 
-@@ 04F8577
+@@ 04539C8
 {FD 0F} lost its focus and couldn’t move!
 
-@@ 04F862D
+@@ 0453A7E
  a boosted
 
-@@ 04F875A
+@@ 0453BAB
 {FD 00}’s wish came true!
 
-@@ 04F8794
+@@ 0453BE5
 HM moves can’t be forgotten now.\p
 
-@@ 04F87CF
+@@ 0453C20
 {FD 13} copied {FD 40}’s stat changes!
 
-@@ 04F87EC
+@@ 0453C3D
 {FD 13}’s {FD 1A} prevents {FD 3F}’s {FD 19} from working!
 
-@@ 04F8813
+@@ 0453C64
 was too sweet!
 
-@@ 04F8822
+@@ 0453C73
 {FD 0F}’s {FD 14} is disabled!\p
 
-@@ 04F894A
+@@ 0453D9B
 {FD 10}’s {FD 19} prevents {FD 3E} from using {FD 14}!
 
-@@ 04F899A
+@@ 0453DEB
 {FD 0F} fell in love!
 
-@@ 04F89AB
+@@ 0453DFC
 {FD 0F} learned {FD 00}!
 
-@@ 04F89BA
+@@ 0453E0B
 {FD 06} is angry!
 
-@@ 04F89E2
+@@ 0453E33
 {FD 0F} snatched {FD 41}’s move!
 
-@@ 04F8A08
+@@ 0453E59
 {FD 0F} stockpiled {FD 00}!
 
-@@ 04F8B0C
+@@ 0453F5D
 {FD 10} was subjected to torment!
 
-@@ 04F8BC5
+@@ 0454016
 {FD 10} is unaffected!
 
-@@ 04F8BD7
+@@ 0454028
 {FD 11} was burned!
 
-@@ 04F8C23
+@@ 0454074
 {FD 13}’s {FD 16} cured its {FD 00} problem!
 
-@@ 04F8C41
+@@ 0454092
 {FD 0F} whipped up a whirlwind!
 
-@@ 04F8C8E
+@@ 04540DF
 {FD 10} transformed into the {FD 00} type!
+
+@@ 0454100
+There’s no PP left for this move!\p
+
+@@ 0454198
+{FD 00} grew to Lv. {FD 01}!{FC 0A}\p
+
+@@ 0454260
+It’s not very effective…
+
+@@ 04542CB
+{FD 10} fell for the taunt!
+
+@@ 0454385
+Aargh! Almost had it!
+
+@@ 045440E
+{FD 13}’s {FD 1A} cured its {FD 00} problem!
+
+@@ 04544DB
+Final
+
+@@ 0454532
+Ghost: Get out…… Get out……
+
+@@ 04545E2
+{FD 10}’s HP is full!
+
+@@ 045460D
+{FD 23} played the {FD 16}.
+
+@@ 0454670
+{FD 0F} began to nap!
+
+@@ 045469F
+{FD 00} learned {FD 01}!{FC 0A}\p
+
+@@ 04546B1
+{FD 23} threw a rock\nat the {FD 06}!
+
+@@ 04547D3
+was too sour!
+
+@@ 0454976
+Gotcha! {FD 39} was caught!{FC 0A}{FC 0B 60 01}\p
+
+@@ 0454AD4
+{FD 0F} absorbed nutrients with its roots!
+
+@@ 0454AFA
+It doesn’t affect {FD 41}…
+
+@@ 0454B10
+{FD 10} became the center of attention!
+
+@@ 0454B33
+{FD 13} is already paralyzed!
+
+@@ 0454B4C
+{FD 13} had its energy drained!
+
+@@ 0454BCD
+{FD 0F} is afflicted by the curse!
+
+@@ 0455063
+{FD 0F} can’t use {FD 14} after the taunt!\p
+
+@@ 0455085
+{FD 13} fainted!\p
+
+@@ 0455100
+{FD 0F} protected itself!
+
+@@ 045514A
+{FD 0F} foresaw an attack!
+
+@@ 0455160
+It doesn’t affect {FD 3F}…
+
+@@ 0455340
+{FC 10 11 00}{FD 0F} fled using its {FD 16}!\p
+
+@@ 045538D
+{FD 0F} is too scared to move!
+
+@@ 04553A7
+{FD 0F} fled from battle!
+
+@@ 0455464
+{FD 0F} flew up high!
+
+@@ 0455661
+{FD 11} was frozen solid!
+
+@@ 0455676
+{FD 0F} took aim at {FD 3F}!
+
+@@ 04556B3
+{FD 13}’s {FD 00} burned {FD 40}!
+
+@@ 0455751
+{FD 0F} is loafing around!
+
+@@ 045598D
+{FD 0F} is in love with {FD 41}!
+
+@@ 0455A3B
+{FD 13} is already asleep!
+
+@@ 0455A51
+{FD 0F} is immobilized by love!
+
+@@ 0455A6C
+Don’t be a thief!
+
+@@ 0455AA6
+{FD 0F} already has a substitute!
+
+@@ 0455B2B
+All stat changes were eliminated!
+
+@@ 0455B4D
+Magnitude {FD 00}!
+
+@@ 0455B71
+It’s super effective!
+
+@@ 0455C04
+{FD 0F} sprang up!
+
+@@ 0455CEC
+{FD 13} protected itself!
+
+@@ 0455D1E
+{FD 13}’s {FD 1A} made it rain!
+
+@@ 0455DAE
+{FD 13} was poisoned!
+
+@@ 0455F63
+{FD 10} avoided the attack!
+
+@@ 0455FD9
+{FD 0F} went to sleep!
+
+@@ 0456046
+{FD 0F} found one {FD 16}!
+
+@@ 0456057
+{FD 0F} braced itself!
+
+@@ 0456086
+{FD 10} was seeded!
+
+@@ 0456095
+{FD 10}’s {FD 00} was disabled!
 

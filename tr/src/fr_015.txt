@@ -1,279 +1,276 @@
-@@ 0425346
-In a battle of equals, the one\nwith the stronger will wins.\pIf you wish to beat Sabrina, focus\nand will yourself to victory.
-
-@@ 04253C3
-Does our unseen power scare you?
-
-@@ 04253E4
-I never foresaw this!
-
-@@ 04253FA
-Psychic Pokémon fear only ghosts\nand bugs!
-
-@@ 0425425
+@@ 03C2A58
 Pokémon take on the appearance of\ntheir trainers.\pYour Pokémon must be tough, then!
 
-@@ 0425484
+@@ 03C2AB7
 I have much to learn still…\pI must master psychic and teach it\nto my Pokémon…
 
-@@ 04254D2
+@@ 03C2B05
 You understand, don’t you?\pThat power alone isn’t enough to\nwin in the world of Pokémon?
 
-@@ 042552B
+@@ 03C2B5E
 I don’t believe this!
 
-@@ 0425541
+@@ 03C2B74
 Sabrina just wiped out the karate\nmaster next door.
 
-@@ 0425575
+@@ 03C2BA8
 You and I, our Pokémon shall\nbattle!
 
-@@ 042559A
+@@ 03C2BCD
 I lost after all!
 
-@@ 04255AC
+@@ 03C2BDF
 I knew that this was going to take\nplace.
 
-@@ 04255D6
+@@ 03C2C09
 Sabrina is young, but she’s also\nour highly skilled leader.\pYou won’t reach her easily!
 
-@@ 042562E
+@@ 03C2C61
 Ow!\nDown and out!
 
-@@ 0425640
+@@ 03C2C73
 There used to be two Pokémon gyms\nin Saffron.\pThe fighting dojo next door lost\nits gym status, though.\pWe simply creamed them when we\ndecided to have just one gym.
 
-@@ 04256E4
+@@ 03C2D17
 Saffron Pokémon Gym is famous for\ntraining psychics.\pYou want to see Sabrina, don’t\nyou? I can tell!
 
-@@ 0425749
+@@ 03C2D7C
 Arrrgh!
 
-@@ 0425751
+@@ 03C2D84
 That’s right! I used telepathy to\nread your mind!
 
-@@ 0425783
+@@ 03C2DB6
 Yo!\nChamp in the making!\pSabrina’s Pokémon use psychic\npower instead of force.\pFighting Pokémon are especially\nweak against psychic Pokémon.\pThey’ll get destroyed before they\ncan even aim a punch!
 
-@@ 0425848
+@@ 03C2E7B
 Psychic power, huh?\pIf I had that, I’d make a bundle\nat the slots!
 
-@@ 042588B
+@@ 03C2EBE
 Saffron Pokémon Gym\nleader: Sabrina\pWinning trainers:\n{FD 06}
 
-@@ 04258C4
+@@ 03C2EF7
 Saffron Pokémon Gym\nleader: Sabrina\pWinning trainers:\n{FD 06}, {FD 01}
 
-@@ 0425C7C
+@@ 03C32AF
 The copycat is cute!\nI’m getting her a Poké doll.
 
-@@ 0425CAE
+@@ 03C32E1
 I was given a PP up as a gift.\pIt’s used to increase the PP of\na Pokémon’s move.\pI should use it on a powerful move\nwith only a few PP.
 
-@@ 0425DEE
+@@ 03C3422
 Revive is costly, but it revives\nfainted Pokémon!
 
-@@ 0425EA0
+@@ 03C34D4
 Silph Co. Is widely known to all.\pIt’s a victim of its own fame - it\nattracted Team Rocket.
 
-@@ 0425EFC
+@@ 03C3530
 Sigh…\nWouldn’t this be great?\pIf the Elite Four came and\nstomped Team Rocket?
 
-@@ 0425F4A
+@@ 03C357E
 Team Rocket took off!\nWe can go out safely again!\lThat’s great!
 
-@@ 04260E9
+@@ 03C371D
 …Wait! Don’t say a word!\pYou wanted this!
 
-@@ 0426113
+@@ 03C3747
 {FD 01} received TM29\nfrom Mr. Psychic.
 
-@@ 0426136
+@@ 03C376A
 You already know, don’t you?\nTM29 is psychic.\pIt’s an attack that may also lower\nthe target’s special stats.
 
-@@ 04261A3
+@@ 03C37D7
 Where do you plan to put this?\nYou’ve no room.
 
-@@ 04266EA
+@@ 03C3D1E
 Are you maybe…\n… …\pYou are!\nYou are {FD 01}!\pWe were just talking about you!\pWe were talking about how an\nincredibly good trainer appeared.\pAnd that someone is you!\nYou’re so cool!\pSo, we decided that we’ll become\nyour fan club!\pWe all hope you’ll keep battling\nand show us how cool you are.\pThat way, maybe other people will\nbecome fans just like me.
 
-@@ 0426845
+@@ 03C3E79
 I’ll always be cheering for you!\pGo, {FD 01}, go!
 
-@@ 0426872
+@@ 03C3EA6
 I’ll always believe in you,\n{FD 01}.\pPlease show the others what you’re\nlike when you battle seriously.
 
-@@ 04268D5
+@@ 03C3F09
 I’m sorry.\nI was your fan before.\pBut now, you seem to have lost\nthe drive you had before.\pLately, I think {FD 02} has been\na lot cooler.
 
-@@ 042695A
+@@ 03C3F8E
 Oh!\n{FD 01}!\pEveryone’s been all excited about\nyou recently.\pI can understand why.\nI know that you’re strong.\pBut, do you know what?\pOnce I became {FD 02}’s fan,\nI can’t just stop being a fan.
 
-@@ 0426A11
+@@ 03C4045
 I think trainers are so cool when\nthey’re battling.\pDon’t you think so, too?
 
-@@ 0426A5E
+@@ 03C4092
 Oh! It’s {FD 01}!\nToo cool!\pOh!\nOh, yeah!\pCan you autograph something?\nHow about my shorts?
 
-@@ 0426AB5
+@@ 03C40E9
 However hot it’s been…\pAnd however cold it may get…\pI’ve always believed in, and worn,\nshorts!\pI’m counting on you to keep\nwinning!\pI believe in you just as much as\nI believe in shorts!
 
-@@ 0426B6F
+@@ 03C41A3
 Brock’s my hero!\nHe’s a man among men!\pHeheh, I got my mom to do\nsomething for me.\pI got her to embroider “Brock”\non my shorts!
 
-@@ 0426BEF
+@@ 03C4223
 …  …\p…  …\nI’m Brock’s fan!\pEven if I were his only fan,\nI swear it on my rock-hard will,\land on my shorts!\pI’ll be his fan to the bitter end!
 
-@@ 0426C7D
+@@ 03C42B1
 Brock’s the last word on cool,\nend of story!\pNow there’s a guy who I want to\nbe like!
 
-@@ 0426CD3
+@@ 03C4307
 {FD 01}, I’ve had the pleasure of\nwatching you battle.\pIt brings back sweet memories of\nmy own long-lost youth.\pMay you continue to find success.\nYou have a fan in me!
 
-@@ 0426D76
+@@ 03C43AA
 I have journeyed far and wide\nacross the lands.\pBut never have I seen a trainer\nof your magnificence.\pTake courage in your abilities\nand keep battling on!\pMake that a promise to me,\nmy young idol!
 
-@@ 0426E3B
+@@ 03C446F
 Hmm…\nAnd you are?\pWere you hoping to sign up for\na membership in our fan club?
 
-@@ 0426E8A
+@@ 03C44BE
 Ah, so you are the much-\ntalked-about {FD 01}.\pYou certainly do have the look of\na winner.\pBut for me to accept you as\na true Pokémon great…\p… …\pYou’ve still a ways to go!
 
-@@ 0426F31
+@@ 03C4565
 All of us gathered here are fans\nof Pokémon trainers.\pThe way they look in battle…\nThey are the picture of coolness.\pPerhaps you will be talked about\nhere, too, if you keep winning.
 
-@@ 0426FE7
+@@ 03C461B
 It’s {FD 01}!\nIt’s {FD 01}!\pI want to be like {FD 01} one day!
 
-@@ 0427017
+@@ 03C464B
 Everyone stopped being {FD 01}’s\nfan…\pBut that means I can have {FD 01}\nall to myself!\pYay! Go for it!\nMy one and only {FD 01}!
 
-@@ 0427088
+@@ 03C46BC
 Do you know what?\nI want to be like Sabrina!\pI want to be a psychic girl just\nlike her!
 
-@@ 04270E0
+@@ 03C4714
 Even if I’m the only one, I won’t\nstop being Sabrina’s fan.\pMy dream is to be like Sabrina,\ncute, but cool.\pI want to be a psychic girl just\nlike her!
 
-@@ 0427177
+@@ 03C47AB
 I wonder if I can become a cool\ntrainer one day?
 
-@@ 04271A8
+@@ 03C47DC
 Oh, man, oh, man!\nCool! Too cool!\p…Huh?\nNo, not you.\pJust the way you battle.\nThat’s cool.
 
-@@ 0427203
+@@ 03C4837
 Yo, {FD 01}!\pLooks like I’m the only one left\nout of your fans.\pBut, you know, I like being an only\nfan… It’s less stressful.\pKeep up and at it!
 
-@@ 042728F
+@@ 03C48C3
 {FD 02}’s cool, huh?\nI love the way he talks.\pI’d really relish a chance to meet\nhim in person once.
 
-@@ 04272EF
+@@ 03C4923
 Huh, can you believe it?\nEveryone turned into your fans.\pSo after all we’ve been through,\nI’m the lone {FD 02} fan?\pEh, being the one and only\n{FD 02} fan’s my style, anyway.
 
-@@ 0427394
+@@ 03C49C8
 Oh, my goodness!\nIs it really you, {FD 01}?\pI have to tell you, I adore the\nway you battle.\pI hope you’ll keep at it.\nI’ll be your number one fan!
 
-@@ 0427422
+@@ 03C4A56
 Oh, my goodness!\nIf it isn’t {FD 01}!\pIt’s so disappointing… I realized\nI’m your number-one-and-only fan!\pWell, it can’t be helped!\nLet me cheer you on, at least!\pHurray, hurray, {FD 01}!
 
-@@ 04274D4
+@@ 03C4B08
 Recently, {FD 02} has been on\nfire.\pThe way he battles… It’s just \nthe way that I like it!
 
-@@ 042752A
+@@ 03C4B5E
 Oh, hello!\nIf it isn’t {FD 01}!\pLately, all everyone talks about\nis you.\pI’m feeling lonesome because I\nprefer {FD 02}.
 
-@@ 0427598
+@@ 03C4BCC
 Amazing!\n{FD 01}, you really are amazing!\pInstead of just watching, maybe\nI should become a trainer, too.
 
-@@ 04275FD
+@@ 03C4C31
 I’m your only fan…\nSigh… This is lonely…\pCan’t you try harder and make the\nothers take notice of you?
 
-@@ 0427663
+@@ 03C4C97
 Master {FD 02} is so dignified…\nHe is so my type.\pWhy can’t the others see the\ndignity he simply oozes?
 
-@@ 04276C6
+@@ 03C4CFA
 I believe in master {FD 02}\nwith all my heart.\pEven if I am the only one to\nbelieve in him.\pI won’t ever feel lonesome, though.\pNot if I keep thinking about master\n{FD 02}.
 
-@@ 0427769
+@@ 03C4D9D
 Hiyah!\pYour battling style is most\neducational.\pI hope that you will keep plugging\naway at success, hiyah!
 
-@@ 04277D4
+@@ 03C4E08
 Instead of just watching others\nbattle, battle yourself!\p…My dojo’s master chewed me out\nlike that…\pBut I won’t let that stop me from\nbeing your fan!\pI can’t stop being your fan!
 
-@@ 0427887
+@@ 03C4EBB
 Hiyah! There is but one trainer\nwho has my respect.\pAnd that is none other than my\nmaster at the fighting dojo.\pYou should become a fan of my\nmaster like me! Hiyah!
 
-@@ 042792C
+@@ 03C4F60
 Hiyah! I respect my master at the\nfighting dojo.\pI will never become a fan of\nanyone other than my master!\pI will even sneak out of the dojo\nto spread word of his greatness.\pHiyah!
 
-@@ 0427A53
+@@ 03C5087
 Rattata may be small, but don’t\nunderestimate its wicked bite.\pHave you caught one already?
 
-@@ 0427C25
+@@ 03C5259
 Have you noticed the skinny trees\non the roadside?\pThey can be cut down by a special\nPokémon move, I hear.
 
-@@ 0427C90
+@@ 03C52C4
 Do you know the evolution-cancel\ntechnique?\pWhen a Pokémon is evolving, you\ncan stop the process.\pIt’s a technique for raising\nPokémon the way they are.
 
-@@ 0427F61
+@@ 03C5595
 Team Rocket attacks Cerulean\ncitizens…\pNot a day goes by without team\nRocket being in the news.
 
-@@ 0427FC1
+@@ 03C55F5
 Man: Hello there, laddie!\nHave I got a deal just for you!\pI’ll let you have a secret Pokémon\n- a Magikarp - for just ¥500!\pSo, you’ll buy it, am I right?
 
-@@ 042805B
+@@ 03C568F
 Man: Hello there, sweetie pie!\nHave I got a deal just for you!\pI’ll let you have a secret Pokémon\n- a Magikarp - for just ¥500!\pSo, you’ll buy it, am I right?
 
-@@ 04280FA
+@@ 03C572E
 {FD 01} paid an outrageous ¥500\nand bought the Magikarp…
 
-@@ 042812E
+@@ 03C5762
 No? You say no? I’m only doing this\nas a favor to you!
 
-@@ 0428165
+@@ 03C5799
 There’s no more room for any more\nPokémon, it looks like.
 
-@@ 042819F
+@@ 03C57D3
 You’ll need more money than that!
 
-@@ 04281C1
+@@ 03C57F5
 Man: Well, I don’t give refunds.\nYou knew what you were getting!
 
-@@ 0428202
+@@ 03C5836
 Sometimes, you’ll have too many\nPokémon with you to add any more.\pIn that case, you should just\nstore some using any PC.
 
-@@ 042827B
+@@ 03C58AF
 It’s a newspaper.
 
-@@ 0428537
+@@ 03C5B6B
 Come again.
 
-@@ 0428543
+@@ 03C5B77
 Which Pokémon should I raise?
 
-@@ 0428561
+@@ 03C5B95
 Fine.\nCome anytime you like.
 
-@@ 042857E
+@@ 03C5BB2
 Fine, I’ll look after your\n{FD 02} for a while.
 
-@@ 04285A9
+@@ 03C5BDD
 Come see me in a while.
 
-@@ 04285C1
+@@ 03C5BF5
 You’re back already?\pYour {FD 02} needs to spend\nsome more time with me.
 
-@@ 0428605
+@@ 03C5C39
 You owe me ¥{FD 03} for the return\nof this Pokémon.
 
-@@ 0428634
+@@ 03C5C68
 Thank you!\nHere’s your Pokémon.
 
-@@ 0428654
+@@ 03C5C88
 {FD 01} got {FD 02} back\nfrom the day-care man.
 
-@@ 042867A
+@@ 03C5CAE
 Oh? You only have one Pokémon\nwith you.
 
-@@ 04286A2
+@@ 03C5CD6
 If you leave me that Pokémon,\nwhat will you battle with?
+
+@@ 03C5D0F
+Your {FD 02} has grown a lot.\nYes, quite a lot, I’d say.\pLet me see…\nBy level, it’s grown by {FD 03}.\pAren’t I great?
+
+@@ 03C5D7B
+You can’t take this Pokémon back\nif you’ve got no room for it.
+
+@@ 03C62BA
+A nugget is totally useless.\nSo I sold it for ¥5000.
 

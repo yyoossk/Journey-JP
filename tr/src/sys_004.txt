@@ -1,741 +1,609 @@
-@@ 04BC58D
+@@ 044C445
+It’s not the same type as\nthe one before--good!{FC 08 0F}{FC 08 0F}{FC 08 0F}{FC 08 0F}
+
+@@ 044C481
+It moved back in line once\nfor the next appeal.{FC 08 0F}{FC 08 0F}{FC 08 0F}{FC 08 0F}
+
+@@ 044C4BD
+It stood out much more\nthan the Pokémon before.{FC 08 0F}{FC 08 0F}{FC 08 0F}{FC 08 0F}
+
+@@ 044C4F9
 It’s the same type as the\nPokémon before--good!{FC 08 0F}{FC 08 0F}{FC 08 0F}{FC 08 0F}
 
-@@ 04BC731
+@@ 044C8F5
 Owned Pokémon are listed from the\nheaviest to the lightest.
 
-@@ 04BC76D
+@@ 044C931
 Owned Pokémon are listed from the\nlightest to the heaviest.
 
-@@ 04CBC18
-It appears to be\nunsuitable for\nthe soil.
-
-@@ 04CD6BC
-Extends hail or\nsnow when the\nholder summons it.
-
-@@ 04CEA1D
-A small desk built\nfor one.
-
-@@ 04CEF41
-Burns the foe when damaged.
-
-@@ 04CF1C5
-However much it is watered,
-
-@@ 04CF1E1
-Weak against wind and cold.
-
-@@ 04CF1FD
-Berries grow in half a day.
-
-@@ 04CF235
-The bursting flames hit {FD 40}!
-
-@@ 04CF251
-A heavy rain began to fall!
-
-@@ 04CF26D
-Pointed stones dug into {FD 41}!
-
-@@ 04CF289
-{FD 0F} is buffeted by the hail!
-
-@@ 04CF2A5
-Sleep clause kept {FD 3F} awake!
-
-@@ 04CF2C1
-{FD 10} can’t use items anymore!
-
-@@ 04CF2F9
-You gave ¥{FD 00} to the winner…
-
-@@ 04CF315
-{FD 13}’s {FD 00} won’t go any lower!
-
-@@ 04CF331
-{FD 11} was poisoned by {FD 41}’s {FD 00}!
-
-@@ 04CF385
-{FD 3A} side’s reflect wore off!
-
-@@ 04CF3A1
-Gravity returned to normal!
-
-@@ 04CF3BD
-It’s super effective on {FD 3F}!
-
-@@ 04CF3F5
-{FD 06} is curious about the {FD 00}!
-
-@@ 04CF411
-{FD 06} is enthralled by the {FD 00}!
-
-@@ 04CF42D
-{FD 10} was hurled into the air!
-
-@@ 04D7899
-Fires three types of beams.\nMay burn/paralyze/freeze.
-
-@@ 04DB1B1
-Rich Boy
-
-@@ 04F27D5
-Ups fire-type moves.
-
-@@ 04F2B8B
-Normal moves turn dragon.
-
-@@ 04F2DD6
-Levitate and beast boost.
-
-@@ 04F2E24
-Ups Sp. Atk with plus.
-
-@@ 04F3588
-Unimplemented.
-
-@@ 04F3600
-Acts like under sun.
-
-@@ 04F3985
-Stats
-
-@@ 04F45DC
-Swamp
-
-@@ 04F47D2
-Semifinal
-
-@@ 04F4C8C
-Rain
-
-@@ 04F4D2D
-fourth
-
-@@ 04F5035
+@@ 044CD35
 {FD 13} basked in the sunlight, sending its ancient pulse into a frenzy!
 
-@@ 04F5079
+@@ 044CD79
 The rest of your team gained EXP. points thanks to the EXP. share!\p
 
-@@ 04F5994
+@@ 044D2D6
+{FD 0F} is hoping to take its attacker down with it!
+
+@@ 044D306
+An electric current ran across the battlefield!
+
+@@ 044D336
+{FD 0F} regained its true power through ultra burst!
+
+@@ 044D366
+The mysterious strong winds blow on regardless!
+
+@@ 044D396
+The weirdness disappeared from the battlefield!
+
+@@ 044D3F6
+{FD 02} tripped over\nout of distraction.{FC 08 0F}{FC 08 0F}{FC 08 0F}{FC 08 0F}
+
+@@ 044D456
+{FD 02}’s appeal did\nnot work very well.{FC 08 0F}{FC 08 0F}{FC 08 0F}{FC 08 0F}
+
+@@ 044D486
+It tried to jam Pokémon\ndoing well.{FC 08 0F}{FC 08 0F}{FC 08 0F}{FC 08 0F}
+
+@@ 044D4B6
+{FD 02} can’t make an\nappeal after this.{FC 08 0F}{FC 08 0F}{FC 08 0F}{FC 08 0F}
+
+@@ 044D4E6
+Causes the user to move\nlater on the next turn.
+
+@@ 044D516
+Badly startles Pokémon\nthat made tough appeals.
+
+@@ 044D546
+Slightly startles those\nthat have made appeals.
+
+@@ 044D576
+Badly startles Pokémon\nthat made smart appeals.
+
+@@ 044D726
+Charges the foe\nwith speed to climb\nwaterfalls.
+
+@@ 044F525
+{FD 0F} can no longer escape because it used no retreat!
+
+@@ 044F559
+{FD 05} lost to the opponent {FD 06} in a referee’s decision!
+
+@@ 044F58D
+{FD 0F}’s ability is protected by the effects of its {FD 16}!
+
+@@ 044F5C1
+The fire-type attack fizzled out in the heavy rain!
+
+@@ 044F5F5
+{FD 02}’s hot status\nmade it a great appeal!{FC 08 0F}{FC 08 0F}{FC 08 0F}{FC 08 0F}
+
+@@ 044F629
+It worked as much as\nPokémon before it.{FC 08 0F}{FC 08 0F}{FC 08 0F}{FC 08 0F}
+
+@@ 044F65D
+Startles the Pokémon that\nappealed before the user.
+
+@@ 044F691
+Works well if it’s the same\ntype as the one before.
+
+@@ 044F6C5
+An appeal that excites the\naudience in any contest.
+
+@@ 044F6F9
+Startles all of the Pokémon\nto act before the user.
+
+@@ 0451A5B
 Field
 
-@@ 04F5CBA
+@@ 0451D90
 Heavy rain
 
-@@ 04F62F7
-it blackens the mouth when eaten.
-
-@@ 04F631E
-world’s edge. Considered a mirage.
-
-@@ 04F634A
-A berry from an ancient era. May not
-
-@@ 04F6381
-hair. It is quite bitter.
-
-@@ 04F639B
-People once worked top-shaped pieces
-
-@@ 04F63C0
-The berry, which looks chewed up,
-
-@@ 04F63E2
-The fruit is spicy and the skin, sour.
-
-@@ 04F6409
-Loves water. Grows strong even in
-
-@@ 04F642B
-grow unless planted in quantity.
-
-@@ 04F644C
-bubbles that keep it afloat in water.
-
-@@ 04F6477
-care, it may grow two berries.
-
-@@ 04F6496
-Tiny hooks on the surface latch onto
-
-@@ 04F64BB
-Quite sour. Just one bite makes it
-
-@@ 04F64DE
-A rare variety that is overgrown with
-
-@@ 04F6504
-If the leaves grow long and curly,
-
-@@ 04F6527
-inches discovered. Exceedingly sweet.
-
-@@ 04F654D
-The berry is blue on the outside, but
-
-@@ 04F6573
-The berry is said to have grown lumpy
-
-@@ 04F6599
-it boasts an intensely hot spiciness.
-
-@@ 04F65BF
-Brilliant green on the outside, inside
-
-@@ 04F65E6
-dry flavor. Sometimes eaten raw.
-
-@@ 04F660C
-Pokémon to reach far-off places.
-
-@@ 04F6630
-grows vivid when exposed to the sun.
-
-@@ 04F6655
-contain the power of the sky.
-
-@@ 04F6673
-Also very tender - handle with care.
-
-@@ 04F6698
-A rare variety shaped like a root.
-
-@@ 04F66C7
-was used to make medicine in the past.
-
-@@ 04F66EE
-Bug Pokémon with its stringy petals.
-
-@@ 04F6713
-what may happen or how it can be used.
-
-@@ 04F673A
-Holding it supposedly brings joy.
-
-@@ 04F675C
-Berry has a well-rounded flavor.
-
-@@ 04F677D
-Said to grow in the tropics once,
-
-@@ 04F679F
-juice. It is quite sour.
-
-@@ 04F67B8
-The berry is lip-bendingly spicy.
-
-@@ 04F67DA
-ability to grow without light.
-
-@@ 04F67F9
-It is thought to grow elsewhere.
-
-@@ 04F681A
-shape, the berry is unimaginably sour.
-
-@@ 04F6846
-contain the power of the sea.
-
-@@ 04F6864
-it is packed with black-colored flesh.
-
-@@ 04F688B
-It can be made into a whistle that
-
-@@ 04F68AE
-a hard-edged and fragrant bite to it.
-
-@@ 04F68D4
-A completely enigmatic berry.
-
-@@ 04F68F7
-Berry’s skin is sweet and creamy soft.
-
-@@ 04F691E
-It makes other food eaten at the
-
-@@ 04F693F
-rarely seen. It is very delicious.
-
-@@ 04F6962
-The sweet pulp has just the hint of a
-
-@@ 04F6988
-In nature, they grow in wide rings
-
-@@ 04F69B4
-A mysterious berry. It is rumored to
-
-@@ 04F69E5
-of this berry free to use as toys.
-
-@@ 04F6A08
-inside tastes like a sweet drink.
-
-@@ 04F6A2A
-Despite its tenderness and round
-
-@@ 04F6A4B
-It takes at least a day to grow.
-
-@@ 04F6A6C
-The drupelets that make up this berry
-
-@@ 04F6A92
-it only grows up to six berries.
-
-@@ 04F6AB8
-Blooms with delicate pretty flowers.
-
-@@ 04F6ADD
-same time taste sweet.
-
-@@ 04F6AF4
-It takes time to grow.
-
-@@ 04F6B0B
-Its warts secrete a spicy substance.
-
-@@ 04F6B3A
-The red berry tastes slightly spicy.
-
-@@ 04F6B5F
-to help Pokémon grip it.
-
-@@ 04F6B78
-Bitter to even look at. It is so
-
-@@ 04F6B99
-roundly when a person approaches.
-
-@@ 04F6BBB
-contain the power of the land.
-
-@@ 04F6BDA
-the berry seems to grow very bitter.
-
-@@ 04F6BFF
-a finely balanced flavor.
-
-@@ 04F6C19
-brims with spicy substances.
-
-@@ 04F6C3F
-Drifts on the sea from somewhere.
-
-@@ 04F6C61
-produces an indescribable sound.
-
-@@ 04F6C82
-first, then extremely bitter.
-
-@@ 04F6CA0
-locations with constant rainfall.
-
-@@ 04F6CC2
-So strong, it was abandoned at the
-
-@@ 04F6CF1
-This berry was the seventh
-
-@@ 04F6D0C
-It is glossy and looks delicious, but
-
-@@ 04F6D32
-Very sweet and delicious.
-
-@@ 04F6D55
-The berry’s thick skin and fruit are
-
-@@ 04F6D7A
-power. A popular good-luck charm.
-
-@@ 04F6D9C
-The curvier, the sweeter and tastier.
-
-@@ 04F6DC2
-Often used for pickles because of its
-
-@@ 04F6DE8
-but is rich in health-promoting fiber.
-
-@@ 04F6E0F
-It grows quickly in just four hours.
-
-@@ 04F6E34
-Its flesh is dotted with many tiny
-
-@@ 04F6E61
-Said to be a legendary berry.
-
-@@ 04F6E7F
-Closely related to oran. The large
-
-@@ 04F6EA2
-is boiled down. Makes a good jam.
-
-@@ 04F6ED3
-heat. Can even fire up a chilly heart.
-
-@@ 04F6EFA
-The vividly red berry is very spicy.
-
-@@ 04F6F1F
-delicate balance of bitter and sour.
-
-@@ 04F6F44
-Loves sunlight. The berry’s color
-
-@@ 04F6F66
-A berry that is very valuable and
-
-@@ 04F6F88
-Grows a very large flower.
-
-@@ 04F6FA3
-discovered in the world. It is sweet.
-
-@@ 04F6FC9
-The berry turns curvy as it grows.
-
-@@ 04F6FEC
+@@ 0452404
 The Pokémon was hit {FD 00} time{FD 01}!
 
-@@ 04F700B
+@@ 0452423
 {FD 13} cured its infatuation status using its {FD 16}!
 
-@@ 04F7039
+@@ 0452451
 {FD 0F} swapped the battle effects affecting each side of the field!
 
-@@ 04F7079
+@@ 0452491
 {FD 13} used the electric terrain to energize its futuristic engine!
 
-@@ 04F7339
+@@ 0452791
 {FD 13} is protected by safeguard!
 
-@@ 04F7396
+@@ 04527EE
 {FD 13} can only use {FD 14}!\p
 
-@@ 04F73AB
+@@ 0452803
 {FD 10} began having a nightmare!
 
-@@ 04F73C8
+@@ 0452820
 {FD 13} cannot be confused!
 
-@@ 04F73DF
+@@ 0452837
 It traced {FD 00}’s {FD 01}!
 
-@@ 04F73F2
+@@ 045284A
 Gah! It was so close, too!
 
-@@ 04F740D
+@@ 0452865
 {FD 13} was swallowed by {FD 00} and became {FD 00}’s commander!
 
-@@ 04F743F
+@@ 0452897
 {FD 13} is not affected thanks to its {FD 16}!
 
-@@ 04F7464
+@@ 04528BC
 It doesn’t affect {FD 3F} and {FD 3C}…
 
-@@ 04F74AA
+@@ 0452902
 {FD 0F} slept and restored its HP!
 
-@@ 04F74C8
+@@ 0452920
 {FD 10} surrounds itself with electrified terrain!
 
-@@ 04F750C
+@@ 0452964
 {FD 00} had its status healed!
 
-@@ 04F7526
+@@ 045297E
 All stat changes on {FD 3F} were inverted!
 
-@@ 04F756D
+@@ 04529C5
 {FD 13} returned its decreased stats to normal using its Z-power!
 
-@@ 04F75AA
+@@ 0452A02
 {FD 13} was hurt by the spikes!
 
-@@ 04F75D4
+@@ 0452A2C
 {FD 11} is anchored in place with its suction cups!
 
-@@ 04F7621
+@@ 0452A79
 {FD 0F} cured its burn through sheer determination so you wouldn’t worry!
 
-@@ 04F7666
+@@ 0452ABE
 {FD 11} got frostbite!
 
-@@ 04F767A
+@@ 0452AD2
 Waggling a finger let it use {FD 14}!
 
-@@ 04F76BE
+@@ 0452B16
 {FD 0F} can’t use its sealed {FD 14}!\p
 
-@@ 04F76DB
+@@ 0452B33
 {FD 00} type was added to {FD 3F}!
 
-@@ 04F76F4
+@@ 0452B4C
 {FD 0F} lost all of {FD 00}’s PP due to the grudge!
 
-@@ 04F771E
+@@ 0452B76
 {FD 0F} absorbed electricity!
 
-@@ 04F7737
+@@ 0452B8F
 However, {FD 00} already knows four moves.\p
 
-@@ 04F7775
+@@ 0452BCD
 {FD 0F} is hurt by G-max vine lash’s ferocious beating!
 
-@@ 04F77A8
+@@ 0452C00
 The pointed stones disappeared from {FD 38} side!
 
-@@ 04F77D5
+@@ 0452C2D
 {FD 23} can’t get any closer!
 
-@@ 04F77EE
+@@ 0452C46
 A bizarre area was created in which defense and Sp. Def stats are swapped!
 
-@@ 04F784F
+@@ 0452CA7
 But it does not have enough HP left to make a substitute!
 
-@@ 04F78B8
+@@ 0452D10
 {FD 0F} is going all out for this attack!
 
-@@ 04F78DD
+@@ 0452D35
 {FD 13} is radiating a fairy aura!
 
-@@ 04F78FB
+@@ 0452D53
 {FD 23} crept closer to {FD 06}!
 
-@@ 04F7912
+@@ 0452D6A
 The harsh sunlight activated {FD 41}’s protosynthesis!
 
-@@ 04F7944
+@@ 0452D9C
 The sticky web has disappeared from the ground on {FD 38} side!
 
-@@ 04F797F
+@@ 0452DD7
 {FD 13} was badly poisoned!
 
-@@ 04F7996
+@@ 0452DEE
 {FD 0F} burrowed its way under the ground!
 
-@@ 04F79BC
+@@ 0452E14
 {FD 13} is no longer tormented!
 
-@@ 04F79D7
+@@ 0452E2F
 {FD 10} must do an encore!
 
-@@ 04F7A52
+@@ 0452EAA
 {FD 13} shared its {FD 16} with {FD 40}!
 
-@@ 04F7A6C
+@@ 0452EC4
 The healing wish came true for {FD 41}!
 
-@@ 04F7A8F
+@@ 0452EE7
 {FD 10} lost {FD 01} PP from {FD 00}!
 
-@@ 04F7AA6
+@@ 0452EFE
 {FD 14} now protects {FD 38} side!
 
-@@ 04F7ABF
+@@ 0452F17
 {FD 13} is protected by the mist!
 
-@@ 04F7AF7
+@@ 0452F4F
 {FD 13}’s burn was cured!
 
-@@ 04F7B0C
+@@ 0452F64
 {FD 10} followed {FD 3E}’s instructions!
 
-@@ 04F7B2B
+@@ 0452F83
 {FD 0F} became cloaked in a freezing light!
 
-@@ 04F7B52
+@@ 0452FAA
 Coins were scattered everywhere!
 
-@@ 04F7B73
+@@ 0452FCB
 A sandstorm kicked up!
 
-@@ 04F7BAF
+@@ 0453007
 {FD 13}’s frostbite was cured!
 
-@@ 04F7BC9
+@@ 0453021
 {FD 18} only allows the use of {FD 14}!\p
 
-@@ 04F7BE8
+@@ 0453040
 {FD 13} got over its infatuation!
 
-@@ 04F7C05
+@@ 045305D
 {FD 10}’s move was postponed!
 
-@@ 04F7C1E
+@@ 0453076
 {FD 13} was cured of its poisoning!
 
-@@ 04F7C4F
+@@ 04530A7
 {FD 13} began growling deeply!
 
-@@ 04F7C69
+@@ 04530C1
 {FD 13}’s HP was restored by the Z-power!
 
-@@ 04F7C8E
+@@ 04530E6
 Reflect made {FD 38} side stronger against physical moves!
 
-@@ 04F7CE9
+@@ 0453141
 {FD 13} restored its health using its {FD 16}!
 
-@@ 04F7D0E
+@@ 0453166
 Tidying up complete!
 
-@@ 04F7D23
+@@ 045317B
 You can’t escape!\p
 
-@@ 04F7D36
+@@ 045318E
 There is no relief from this heavy rain!
 
-@@ 04F7D7D
+@@ 04531D5
 It created a bizarre area in which Pokémon’s held items lose their effects!
 
-@@ 04F80C1
+@@ 0453519
 {FD 10} became weaker to fire!
 
-@@ 04F80E8
+@@ 0453540
 {FD 0F} flinched and couldn’t move!
 
-@@ 04F8107
+@@ 045355F
 Mist swirled around the battlefield!
 
-@@ 04F812C
+@@ 0453584
 It’s mostly ineffective on {FD 3F} and {FD 3C}.
 
-@@ 04F8152
+@@ 04535AA
 {FD 11} fell for the feint!
 
-@@ 04F8169
+@@ 04535C1
 {FD 0F} can’t use {FD 14} because of gravity!\p
 
-@@ 04F81BF
+@@ 0453617
 {FD 11} is paralyzed, so it may be unable to move!
 
-@@ 04F8202
+@@ 045365A
 The fog is deep…
 
-@@ 04F8213
+@@ 045366B
 But {FD 3E} can’t use it the way it is now!
 
-@@ 04F823A
+@@ 0453692
 The effects of water sport have faded.
 
-@@ 04F8261
+@@ 04536B9
 No one will be able to leave the battlefield during the next turn!
 
-@@ 04F82A4
+@@ 04536FC
 {FD 0F}’s item cannot be removed!
 
-@@ 04F82EB
+@@ 0453743
 {FD 10} is protected by an aromatic veil!
 
-@@ 04F8317
+@@ 0453768
 {FD 10} is already burned!
 
-@@ 04F832D
+@@ 045377E
 {FD 0F} chose doom desire as its destiny!
 
-@@ 04F8352
+@@ 04537A3
 Bright light is about to burst out of {FD 3E}!
 
-@@ 04F83A8
+@@ 04537F9
 {FD 0F} was hurt by its poisoning!
 
-@@ 04F83C6
+@@ 0453817
 The poisoning healed {FD 3E} a little bit!
 
-@@ 04F83EC
+@@ 045383D
 {FD 13} restored a little HP using its {FD 16}!
 
-@@ 04F8412
+@@ 0453863
 {FD 10} fell from the sky due to the gravity!
 
-@@ 04F846C
+@@ 04538BD
 {FD 0F} can’t use the same move twice in a row due to the torment!\p
 
-@@ 04F84AB
+@@ 04538FC
 Fog crept up as thick as soup!
 
-@@ 04F84DC
+@@ 045392D
 The mysterious strong winds have dissipated!
 
-@@ 04F8509
+@@ 045395A
 {FD 10} fell in love because of the {FD 16}!
 
-@@ 04F852C
+@@ 045397D
 {FD 13} used the {FD 16} to get pumped!
 
-@@ 04F859C
+@@ 04539ED
 {FD 13}’s {FD 16} snapped it out of its confusion!
 
-@@ 04F85C5
+@@ 0453A16
 It’s mostly ineffective on {FD 3F}.
 
-@@ 04F85E4
+@@ 0453A35
 {FD 0F}’s nature power turned into {FD 14}!
 
-@@ 04F8606
+@@ 0453A57
 Being hit by {FD 14} charged {FD 40} with power!
 
-@@ 04F8638
+@@ 0453A89
 Neither Pokémon can run away!
 
-@@ 04F8656
+@@ 0453AA7
 {FD 0F} is preparing to tell a chillingly bad joke!
 
-@@ 04F8685
+@@ 0453AD6
 {FD 0F} terastallized into the {FD 00} type!
 
-@@ 04F86A8
+@@ 0453AF9
 {FD 13}’s {FD 00} was not lowered!
 
-@@ 04F86C1
+@@ 0453B12
 {FD 13} restored its HP using its Z-power!
 
-@@ 04F86E7
+@@ 0453B38
 It created a bizarre area in which defense and Sp. Def stats are swapped!
 
-@@ 04F8731
+@@ 0453B82
 {FD 0F}’s {FD 18} transformed it into the {FD 00} type!
 
-@@ 04F876F
+@@ 0453BC0
 {FD 13}’s {FD 16} lessened the damage it took!
 
-@@ 04F87B6
+@@ 0453C07
 {FD 0F} blew away sticky web!
 
-@@ 04F8838
+@@ 0453C89
 {FD 0F} was hurt by its burn!
 
-@@ 04F8851
+@@ 0453CA2
 The {FD 16} attached itself to {FD 3E}!
 
-@@ 04F886F
+@@ 0453CC0
 {FD 46} Pokémon became surrounded by rocks!
 
-@@ 04F8896
+@@ 0453CE7
 {FD 11} drank down all the matcha that {FD 41} made!
 
-@@ 04F88C1
+@@ 0453D12
 {FD 10} is tormented!
 
-@@ 04F88D2
+@@ 0453D23
 {FD 13} has two abilities!
 
-@@ 04F88E8
+@@ 0453D39
 {FD 11} flung its {FD 16}!
 
-@@ 04F88F9
+@@ 0453D4A
 {FD 0F} gathered all its energy to break through its paralysis so you wouldn’t worry!
 
-@@ 04F896D
+@@ 0453DBE
 {FD 11} was squeezed by {FD 41}!
 
-@@ 04F8984
+@@ 0453DD5
 {FC 10 11 00}The wild {FD 00} fled!
+
+@@ 0453E18
+{FD 00} was cured of paralysis!
+
+@@ 0453E4A
+{FD 13} found a {FD 16}!
+
+@@ 0453E6B
+A swamp enveloped {FD 47} side!
+
+@@ 0453E86
+{FD 0F} sealed any moves its target shares with it!
+
+@@ 0453EB5
+The extremely harsh sunlight was not lessened at all!
+
+@@ 0453EEB
+It’s extremely effective on {FD 3F} and {FD 3C}!
+
+@@ 0453F12
+You used {FD 16}!
+
+@@ 0453F1F
+{FD 13}’s {FD 14} cured its frostbite!
+
+@@ 0453F3C
+A sea of fire enveloped {FD 47} side!
+
+@@ 0453F7A
+{FD 13} is slow to get going!
+
+@@ 0453F93
+{FD 0F} can act faster than normal, thanks to its {FD 00}!
+
+@@ 0453FC4
+The spikes disappeared from the ground around {FD 38} side!
+
+@@ 0453FFB
+{FD 0F} and {FD 41} switched places!
+
+@@ 0454037
+The toxic spikes disappeared from the ground around {FD 38} side!
+
+@@ 04540AD
+The sandstorm is raging!
+
+@@ 04540C6
+The sandstorm is raging.
+
+@@ 0454123
+When the flame touched the powder on the Pokémon, it exploded!
+
+@@ 0454162
+{FD 0F} managed to expel the poison so you wouldn’t worry!
+
+@@ 04541AE
+{FD 10} couldn’t fully protect itself and got hurt!
+
+@@ 04541DD
+{FD 0F} became ash-greninja!\p
+
+@@ 04541F6
+{FD 13}’s {FD 1A} {FD 01}raised its {FD 00}!
+
+@@ 045420F
+{FD 0F} became fully charged due to its {FD 16}!
+
+@@ 0454236
+You have no more Pokémon that can fight!\p
+
+@@ 0454279
+{FD 10} was cured of paralysis!
+
+@@ 0454294
+{FD 35}’s fervent wish has reached {FD 3E}!
+
+@@ 04542B6
+Gravity intensified!
+
+@@ 04542E2
+{FD 0F} became the same type as {FD 3F}!
+
+@@ 0454301
+You were overwhelmed by your defeat!
+
+@@ 0454326
+{FD 10} is covered in powder!
+
+@@ 045433F
+{FD 0F} melted the ice with its fiery determination so you wouldn’t worry!
+
+@@ 045439B
+{FD 0F} cured its frostbite through sheer determination so you wouldn’t worry!
+
+@@ 04543E5
+{FD 13} became cloaked in mystical moonlight!
+
+@@ 045442C
+{FD 0F} switched stat changes with its target!
+
+@@ 0454456
+{FD 0F}’s {FD 18} {FD 01}raised its {FD 00}!
+
+@@ 045446F
+{FD 0F} shared its guard with the target!
+
+@@ 0454494
+{FD 00} thawed out!
+
+@@ 04544A3
+Neutralizing gas filled the area!
+
+@@ 04544C5
+{FD 10}’s HP was restored.
+
+@@ 04544E1
+Should another move be forgotten and replaced with {FD 01}?
+
+@@ 0454518
+The {FD 16}{FD 01} lowered {FD 41}’s {FD 00}!
+
+@@ 045454D
+The match was forfeited.
+
+@@ 0454566
+{FD 00} was cured of its poisoning!
+
+@@ 0454585
+{FD 13} was cured of paralysis!
+
+@@ 04545A0
+{FD 13}’s attack was not lowered!
+
+@@ 04545BD
+{FD 0F} stole the target’s boosted stats!
+
+@@ 04545F3
+{FD 1A} alerted {FD 41} to {FD 40}’s {FD 00}!
+
+@@ 045461F
+{FD 37} side became cloaked in a mystical veil!
+
+@@ 045464A
+Referee: {FD 05} VS {FD 06}! Commence battling!
+
+@@ 0454681
+{FD 06} completely ignored the {FD 00}!
+
+@@ 04546CC
+The water-type attack evaporated in the extremely harsh sunlight!
+
+@@ 045470E
+{FD 0F} was freed from leech seed!
+
+@@ 045472C
+{FD 10} is too heavy to be lifted!
+
+@@ 045474A
+{FD 10}’s moves have been electrified!
+
+@@ 045476C
+{FD 42} is about to send out {FD 01}. Will you switch your Pokémon?
+
+@@ 04547A6
+It’s raining!
+
+@@ 04547B4
+{FD 11} was caught in a sticky web!
 

@@ -1,1047 +1,1023 @@
-@@ 05109B6
-Store Pokémon in your party in boxes.
-
-@@ 0510B9D
-Select
-
-@@ 0510E4F
-Debug
-
-@@ 0510ED3
-defeat 
-
-@@ 0510EEB
-out of 
-
-@@ 0510EFB
-Not day
-
-@@ 0510F13
-Trading
-
-@@ 0510F1B
- in bag
-
-@@ 0510F23
-Evening
-
-@@ 05111C3
-Round 2
-
-@@ 05111CB
-Round 1
-
-@@ 0511223
-Power: 
-
-@@ 051122B
-Emerald
-
-@@ 051124B
-Confirm
-
-@@ 0511723
-100 pts
-
-@@ 051179B
-Tristan
-
-@@ 05117A3
-Roberto
-
-@@ 05117B3
-Matchup
-
-@@ 05117C3
-Neither
-
-@@ 05117D3
-Dewford
-
-@@ 05117DB
-I lost!
-
-@@ 05117EB
-Not yet
-
-@@ 051182B
-Valeria
-
-@@ 051183B
-Pyramid
-
-@@ 0511843
-Golden 
-
-@@ 051185B
-Stellar
-
-@@ 0511891
-amped natures
-
-@@ 051189F
-{F9 00}friendship
-
-@@ 05118CF
- that hold 
-
-@@ 05118DB
-, in battle
-
-@@ 05118E7
- recoil dmg
-
-@@ 05118FF
-Not evening
-
-@@ 051190B
-Not morning
-
-@@ 0511C2F
-Cooltrainer
-
-@@ 051243F
-Poké Maniac
-
-@@ 0512A33
-+ All Stats
-
-@@ 0512B2F
-Friendship:
-
-@@ 0512E2F
-Jagged Pass
-
-@@ 0512E47
-Island Cave
-
-@@ 0512EB3
-Pretty desk
-
-@@ 0512FC7
-Enter code:
-
-@@ 051301B
-Flower shop
-
-@@ 0513027
-Trick house
-
-@@ 0513033
-Not so good
-
-@@ 051303F
-How to ride
-
-@@ 051304B
-Glass chair
-
-@@ 0513057
-Plant berry
-
-@@ 0513063
-How to turn
-
-@@ 051306F
-Same number
-
-@@ 051307B
-Elderly men
-
-@@ 05130AB
-Change form
-
-@@ 05130E7
-The old man
-
-@@ 05130F3
-{FD 03} is used
-
-@@ 05130FE
-End battle
-
-@@ 0513109
+@@ 0478DBD
  critical hits
 
-@@ 051312C
+@@ 0478DE0
  current dmg
 
-@@ 051313F
+@@ 0478DF3
 random %
 
-@@ 051314F
+@@ 0478E03
  steps
 
-@@ 0513162
+@@ 0478E16
  in party
 
-@@ 0513198
-Spe
-
-@@ 05131A4
-Atk
-
-@@ 05131B0
-Fog
-
-@@ 05131B4
-Def
-
-@@ 0513294
-Hot
-
-@@ 0513364
-Mom
-
-@@ 05133A8
-Dry
-
-@@ 05133AC
-Vwx
-
-@@ 05133B0
-Stu
-
-@@ 05133B4
-Abc
-
-@@ 05133B8
-Jkl
-
-@@ 05133BC
-Mno
-
-@@ 05133C0
-Pqr
-
-@@ 05133C4
-Ghi
-
-@@ 05133CC
-Dad
-
-@@ 05133D8
-Leo
-
-@@ 05133E4
-Zoe
-
-@@ 0513438
+@@ 0478E20
 Spin 
 
-@@ 051343E
+@@ 0478E26
 Atk = Def
 
-@@ 0513448
+@@ 0478E30
 -type in party
 
-@@ 0513457
-low-key natures
-
-@@ 0513957
-{FD 10} grew drowsy!
-
-@@ 0513967
-{FD 13}’s {FD 00} {FD 01}fell!
-
-@@ 0513977
-The fog lifted.
-
-@@ 05139A7
-{FD 13} is drowsing!
-
-@@ 05139D7
-{FD 0F} acquired {FD 18}!
-
-@@ 0513A17
-{FD 10} acquired {FD 19}!
-
-@@ 0513A27
-{FD 13}’s {FD 00} rose{FD 01}!
-
-@@ 0513E07
-Seafloor Cavern
-
-@@ 0513EE7
-Petalburg Woods
-
-@@ 0513EF7
-Battle Frontier
-
-@@ 0513F07
-Southern Island
-
-@@ 0513F47
-Mud-slap{FC 13 4E}24BP
-
-@@ 0513F57
-Icy wind{FC 13 4E}24BP
-
-@@ 0513F67
-Psych up{FC 13 4E}48BP
-
-@@ 0514067
-Slateport beach
-
-@@ 05140A7
-Pokénav and bag
-
-@@ 0514117
-Washing machine
-
-@@ 0514147
+@@ 0478E3F
 holds 
 
-@@ 05141A3
+@@ 0478EB0
 traded with 
 
-@@ 05141B7
+@@ 0478EC4
 Hisui
 
-@@ 05141D5
+@@ 0478EE2
 Splits from 
 
-@@ 05141E2
+@@ 0478EEF
 use move 
 
-@@ 069E588
-This form excels in both attack\nand defense. It ceaselessly unleashes\nmoves like a spring gushes water.
+@@ 0486BD4
+Ups fire-type moves.
 
-@@ 0B2EDF8
+@@ 048DE10
+Normal moves turn dragon.
+
+@@ 0491445
+Levitate and beast boost.
+
+@@ 0491732
+Ups Sp. Atk with plus.
+
+@@ 049FD78
+Unimplemented.
+
+@@ 04A0BA0
+Acts like under sun.
+
+@@ 04A6617
+{F8 04} Shiny\n{F8 01} Exit  {F8 00} Anims and bg
+
+@@ 04A663A
+Move bg:
+
+@@ 04A6643
+{F8 04} Shiny {F8 05} Gender\n{F8 01} Back  {F8 00} Sprite coords
+
+@@ 04A6671
+{F8 04} Shiny\n{F8 01} Back  {F8 00} Move bgs
+
+@@ 04A6690
+{F8 04} Shiny\n{F8 01} Back
+
+@@ 04A66A2
+X coords:\nY coords:\nSize:
+
+@@ 04A66BC
+{F8 04} Shiny {F8 05} Gender\n{F8 01} Back  {F8 00} Shadow coords
+
+@@ 04A66EA
+{F8 04} Shiny {F8 05} Gender\n{F8 01} Exit  {F8 00} Anims and bg
+
+@@ 04A6815
+Champion
+
+@@ 04A6874
+{PKMN} Prof.
+
+@@ 04A69B7
+Faraway Island
+
+@@ 04A6A1E
+Cave of Origin
+
+@@ 04A6A2D
+{FD 08} Hideout
+
+@@ 04A6B63
+Underwater
+
+@@ 04A6D64
+Magma Hideout
+
+@@ 04A6DCC
+Slateport City
+
+@@ 04A6F85
+Lilycove City
+
+@@ 04A703F
+Battle pts
+
+@@ 04A7050
+TM29{FC 13 48}3,500 coins
+
+@@ 04A7083
+Pyramid: Maze
+
+@@ 04A709F
+Battle bag
+
+@@ 04A70C0
+Multi-link
+
+@@ 04A70EA
+Fertilize
+
+@@ 04A70F4
+Pyramid: Pokémon
+
+@@ 04A714F
+Pokémon order
+
+@@ 04A7176
+TM32{FC 13 48}1,500 coins
+
+@@ 04A71AB
+About g-mode
+
+@@ 04A71E9
+Saw it
+
+@@ 04A7238
+I won’t tell.
+
+@@ 04A7246
+Dissatisfied
+
+@@ 04A7259
+E-mode
+
+@@ 04A7278
+Link contest
+
+@@ 04A72BA
+Bunny-hops
+
+@@ 04A72DD
+Ranks
+
+@@ 04A7335
+About e-mode
+
+@@ 04A7358
+Red tent
+
+@@ 04A7361
+{PKMN} Type & No.
+
+@@ 04A736F
+Open level
+
+@@ 04A737A
+Sandy slopes
+
+@@ 04A73CA
+Types of contests
+
+@@ 04A7427
+Record
+
+@@ 04A7442
+Glass desk
+
+@@ 04A744D
+I’ll battle now!
+
+@@ 04A7487
+Petalburg
+
+@@ 04A74C8
+Tower info
+
+@@ 04A7536
+Hold items
+
+@@ 04A7551
+Pyramid: Trainers
+
+@@ 04A7568
+Elderly ladies
+
+@@ 04A7584
+What’s a contest?
+
+@@ 04A7596
+Blue tent
+
+@@ 04A75A5
+Tourney tree
+
+@@ 04A75FC
+Wheelies
+
+@@ 04A760B
+Two styles
+
+@@ 04A7637
+I won!
+
+@@ 04A763E
+They will cost more.
+
+@@ 04A7692
+Same price
+
+@@ 04A76CE
+Held items
+
+@@ 04A76E3
+They will cost less.
+
+@@ 04A7734
+Don’t remember
+
+@@ 04A7743
+Torchic doll 1,000 coins
+
+@@ 04A7762
+Multi
+
+@@ 04A776B
+Battle salon
+
+@@ 04A7790
+G-mode
+
+@@ 04A7797
+Double KO
+
+@@ 04A77A1
+Slateport
+
+@@ 04A77AB
+Acro
+
+@@ 04A77B0
+Mudkip doll   1,000 coins
+
+@@ 04A77E7
+Treecko doll 1,000 coins
+
+@@ 04A789B
+Grant
+
+@@ 04A78A6
+Clara
+
+@@ 04A78C7
+Mateo
+
+@@ 04A78FF
+Helena
+
+@@ 04A7947
+Marcus
+
+@@ 04A794E
+Julian
+
+@@ 04A797E
+Nadia
+
+@@ 04A798A
+Elena
+
+@@ 04A79A7
+Arthur
+
+@@ 04A7A90
+Gavin
+
+@@ 04A7AFD
+Miles
+
+@@ 04A7B9B
+Damian
+
+@@ 04A7BBA
+Nora
+
+@@ 04A7BCB
+Jade
+
+@@ 04A7CB7
+Diego
+
+@@ 04A7CBD
+Anya
+
+@@ 04A7D5E
+Hana
+
+@@ 04A7D63
+Dante
+
+@@ 04A7D8B
+Rafael
+
+@@ 04A7DC1
+Sofia
+
+@@ 04A7E16
+Stella
+
+@@ 04A7E93
+Change Ability
+
+@@ 04A7EE5
+Lawn mower
+
+@@ 04A7EF6
+amount
+
+@@ 04A7F33
+Index
+
+@@ 04A7F4B
+index
+
+@@ 04A7F51
+Amount
+
+@@ 04A7F90
+Very hard
+
+@@ 04A7F9A
+Electric fan
+
+@@ 04A7FC6
+Very soft
+
+@@ 04A7FD9
+Microwave oven
+
+@@ 04A7FE8
+Soft
+
+@@ 04A8022
+Refrigerator
+
+@@ 04A8038
+Super hard
+
+@@ 04A8049
+Light bulb
+
+@@ 04A8138
+You have no POKéMON.
+
+@@ 04A826F
+Return to the previous menu.
+
+@@ 04A8353
+Move items held by any Pokémon\nin a box or your party.
+
+@@ 04A83B4
+Select
+
+@@ 04A8411
+Organize the Pokémon in boxes and\nin your party.
+
+@@ 04A8447
+Store Pokémon in your party in boxes.
+
+@@ 04A84E5
+Dennis
+
+@@ 04A84EC
+Philip
+
+@@ 04B243D
+Debug
+
+@@ 04B66DC
+Back:\nFront:\nBg:
+
+@@ 04B66F0
+Back:\nFront:\nBg:\nForms:
+
+@@ 04BAA70
 Alann
 
-@@ 0B2EE00
+@@ 04BAA78
 Alain
 
-@@ 0B2EE08
+@@ 04BAA80
 Adelfo
 
-@@ 0B2EE10
+@@ 04BAA88
 Claus
 
-@@ 0B2EE18
+@@ 04BAA90
 Teo
 
-@@ 0B2EF60
-Amelie
+@@ 04BAF96
+  Arturo
 
-@@ 0BE1880
-Battle{FC 13 38}bag\nPokémon{FC 13 38}run
+@@ 052816C
+CAT: 
 
-@@ 0C2C664
-What will\nWally do?
-
-@@ 0C2C6C4
-This move can’t be used.\nIts effect is in development.
-
-@@ 0C464C8
-Battle tourney
-
-@@ 0C485C4
-Are these three Pokémon OK?
-
-@@ 0C485EC
-Quit swapping?
-
-@@ 0C48651
-   Rent
-
-@@ 0C48654
-Rent
-
-@@ 0C48690
-Can’t select same {PKMN}.
-
-@@ 0C486C4
-Rechoose
-
-@@ 0C4874C
-Same {PKMN} in party already.
-
-@@ 0C48768
-Select Pokémon to accept.
-
-@@ 0C48954
-Rental Pokémon
-
-@@ 0C48AB8
-Select Pokémon to swap.
-
-@@ 0C48AD0
-Pokémon swap
-
-@@ 0C48F38
-Select the third Pokémon.
-
-@@ 0C48F54
-Select the second Pokémon.
-
-@@ 0C48F70
-Select the first Pokémon.
-
-@@ 0C686A0
-Enigma
-
-@@ 0C6881C
-Would you like to record your battle\non your frontier pass?
-
-@@ 0C68858
-{FD 23}’s battle result was recorded\non the frontier pass.
-
-@@ 0C68ACC
-You are challenged by {FD 20} and {FD 21}!
-
-@@ 0C68B00
-You are challenged by {FD 20}!
-
-@@ 0C68B1C
-You are challenged by {FD 20}!\p
-
-@@ 0C68B38
-You are challenged by {FD 42}!\p
-
-@@ 0C68B64
-You are challenged by {FD 42} and {FD 43}!\p
-
-@@ 0C68BD4
-You encountered a wild {FD 06}!\p
-
-@@ 0C68BF0
-Oh! A wild {FD 06} and {FD 08} appeared!\p
-
-@@ 0C68C10
-You encountered a wild {FD 06}!{FC 08 7F}
-
-@@ 0C68C4C
-Good job, {FD 00}! Come back!
-
-@@ 0C68C68
-{FD 1F} sent out {FD 0B}! Go, {FD 09}!
-
-@@ 0C68C80
-{FD 1F} sent out {FD 09}! Go, {FD 0B}!
-
-@@ 0C68C98
-{FD 44} sent out {FD 07}! Go, {FD 05}!
-
-@@ 0C68CB0
-{FD 44} sent out {FD 05}! Go, {FD 07}!
-
-@@ 0C68CC8
-Be careful, {FD 05}!
-
-@@ 0C68D98
-OK, {FD 00}! Come back!
-
-@@ 0C68DAC
-You battled to a draw against {FD 20} and {FD 21}!
-
-@@ 0C68DF0
-Your opponent’s weak! Get ’em, {FD 00}!
-
-@@ 0C68EB0
-You’re in charge, {FD 00}!
-
-@@ 0C68F40
-{FC 10 11 00}You got away safely!\p
-
-@@ 0C68F80
-You lost to {FD 20} and {FD 21}!
-
-@@ 0C68F98
-You defeated {FD 42} and {FD 43}!\p
-
-@@ 0C68FB4
-You defeated {FD 20} and {FD 21}!
-
-@@ 0C69190
+@@ 0530394
 the opposing 
 
-@@ 0C691A0
+@@ 05303A4
 the wild 
 
-@@ 0C691AC
+@@ 05303B0
 The opposing 
 
-@@ 0C691BC
+@@ 05303C0
 The wild 
 
-@@ 0C695F0
-severely 
+@@ 0530418
+Opposing
 
-@@ 0C695FC
- drastically
+@@ 053045C
+the opposing
 
-@@ 0C69630
-{FD 0F} surrounds itself with a protective mist!
+@@ 053046C
+The opposing
 
-@@ 0C6965C
-You battled to a draw against {FD 20}!
+@@ 0530508
+You defeated {FD 20} and {FD 21}!
 
-@@ 0C69680
-You lost against {FD 20}!
+@@ 0530520
+You are challenged by {FD 42}!\p
 
-@@ 0C69698
-You defeated {FD 20}!
+@@ 053053C
+You are challenged by {FD 42} and {FD 43}!\p
 
-@@ 0C696AC
+@@ 0530590
+You are challenged by {FD 20}!
+
+@@ 05305BC
+You are challenged by {FD 20}!\p
+
+@@ 05305E8
+You defeated {FD 42} and {FD 43}!\p
+
+@@ 0530614
+You are challenged by {FD 20} and {FD 21}!
+
+@@ 0530638
+Your opponent’s weak! Get ’em, {FD 00}!
+
+@@ 053065C
+You encountered a wild {FD 06}!\p
+
+@@ 0530678
+You encountered a wild {FD 06}!{FC 08 7F}
+
+@@ 0530698
+Oh! A wild {FD 06} and {FD 08} appeared!\p
+
+@@ 053074C
+You’re in charge, {FD 00}!
+
+@@ 0530764
+You battled to a draw against {FD 20} and {FD 21}!
+
+@@ 0530790
+{FD 1F} sent out {FD 09}! Go, {FD 0B}!
+
+@@ 05307A8
+{FD 44} sent out {FD 07}! Go, {FD 05}!
+
+@@ 05307E8
+Be careful, {FD 05}!
+
+@@ 05307F8
+{FD 44} sent out {FD 05}! Go, {FD 07}!
+
+@@ 0530860
+OK, {FD 00}! Come back!
+
+@@ 0530874
+Good job, {FD 00}! Come back!
+
+@@ 05308E4
+{FC 10 11 00}You got away safely!\p
+
+@@ 0530910
+You lost to {FD 20} and {FD 21}!
+
+@@ 0530D68
+{FD 23}’s battle result was recorded\non the frontier pass.
+
+@@ 0530DA0
+Would you like to record your battle\non your frontier pass?
+
+@@ 0530DDC
 You battled to a draw against {FD 42}!
 
-@@ 0C696D0
+@@ 0530E00
 You lost to {FD 42}!
 
-@@ 0C696E0
-You defeated {FD 42}!\p
-
-@@ 0C784A4
-Expert tag match
-
-@@ 0C784B8
-Unique tag match
-
-@@ 0C784CC
-Variety tag match
-
-@@ 0C784E0
-Normal tag match
-
-@@ 0C79994
-Mind
-
-@@ 0C799AC
+@@ 0530E3C
 {FD 00}{FC 11 0D}judgment{FC 11 0D}{FD 01}
 
-@@ 0CA0D18
-1, {FC 08 0F}2, and{FC 08 0F}… {FC 08 0F}… {FC 08 0F}… {FC 08 0F}{FC 10 38 00}Poof!\p{FD 02} forgot how to\nuse {FD 03}.\pAnd…{FC 09}
+@@ 0530E50
+Body
 
-@@ 0CAB650
-Announcing the results!
+@@ 0530E60
+Mind
 
-@@ 0CAB668
-The preliminary results!
+@@ 0530F0C
+Battle tourney
 
-@@ 0CAB684
-Round 2 results!
+@@ 05310C0
+Battle{FC 13 38}bag\nPokémon{FC 13 38}run
 
-@@ 0CAB698
-{FD 02}’s {FD 03} won!
+@@ 05310F0
+What will\nWally do?
 
-@@ 0CAC9F0
-Toughness contest
+@@ 0531F6C
+ drastically
 
-@@ 0CACA04
-Smartness contest
+@@ 0531FC4
+You defeated {FD 42}!\p
 
-@@ 0CACA18
-Cuteness contest
+@@ 0531FD8
+You battled to a draw against {FD 20}!
 
-@@ 0CACA2C
-Beauty contest
+@@ 0531FFC
+You lost against {FD 20}!
 
-@@ 0CACA3C
-Coolness contest
+@@ 0532014
+You defeated {FD 20}!
 
-@@ 0CB78DC
-Not defined!!!
+@@ 0532054
+{FD 00} is preventing switching out with its {FD 17} ability!\p
 
-@@ 0CE5A04
-Place it here?
+@@ 05320A4
+{FD 0F} surrounds itself with a protective mist!
 
-@@ 0CE5A14
-It can’t be placed here.
+@@ 0560C10
+Reset lowered stats
 
-@@ 0CE5A30
-Cancel decorating?
+@@ 0560C24
++ All stats
 
-@@ 0CE5A44
-The decoration was returned to the PC.
+@@ 0560C30
++ Critical hit chance
 
-@@ 0CE5A6C
-Return this decoration to the PC?
+@@ 0560C60
+Heal replacement HP
 
-@@ 0CE5A90
-There is no decoration item here.
+@@ 0560C7C
+++ All stats
 
-@@ 0CE5AB4
-Stop putting away decorations?
-
-@@ 0CE5B24
-This decoration can’t be placed in\nyour own room.
-
-@@ 0CE5B58
-No more decorations can be placed.\nThe most that can be placed are {FD 02}.
-
-@@ 0CE5CC0
-There are no decorations.{FC 09}
-
-@@ 0CE5CDC
-There are no decorations in use.{FC 09}
-
-@@ 0CEC3DC
-Cushion
-
-@@ 0CEC3E4
-Doll
-
-@@ 0CEC3EC
-Poster
-
-@@ 0CEC3F4
-Mat
-
-@@ 0CEC3F8
-Ornament
-
-@@ 0CEC404
-Plant
-
-@@ 0CEC40C
-Chair
-
-@@ 0CEC414
-Desk
-
-@@ 0CEC41C
-Throw away unwanted decorations.
-
-@@ 0CEC440
-Store the chosen decoration in the PC.
-
-@@ 0CEC468
-Put out the selected decoration item.
-
-@@ 0CEC498
-Put away
-
-@@ 0CEEFD4
-This {FD 02} will be discarded.\nIs that okay?
-
-@@ 0CEF000
-This decoration is in use.\nIt can’t be thrown away.
-
-@@ 0CEF034
-The decoration item was thrown away.
-
-@@ 0D15C70
-Player: {FC 11 10}{FC 01 04}{FC 03 05}{FD 01}{FC 01 02}{FC 03 03}\n\nthis document certifies\nthat you have successfully\ncompleted your\n{FD 02} Pokédex.\n\n{FC 13 42}{FC 01 04}{FC 03 05}Game freak
-
-@@ 0D1AA48
-This section must be completed.
-
-@@ 0D1AA68
-You cannot quit here.
-
-@@ 0D1AA80
-Combine two words or phrases.
-
-@@ 0D1AAA0
-The lyrics can’t be deleted.
-
-@@ 0D1AAC0
-The original song will be used.
-
-@@ 0D1AAE0
-Only one phrase may be changed.
-
-@@ 0D1AB10
-Create a quiz!
-
-@@ 0D1AB50
-Select the answer!
-
-@@ 0D1AE84
-{F7} ’s quiz
-
-@@ 0D1B0FC
-{FC 11 0B}A{FC 11 06}B{FC 11 06}C{FC 11 1A}D{FC 11 06}E{FC 11 06}F{FC 11 1A}others
-
-@@ 0D1C510
-Quiz
-
-@@ 0D1C524
-Del. All
-
-@@ 0D1CBEC
-The image:
-
-@@ 0D1CBF8
-Fan’s question
-
-@@ 0D1CC08
-to teach her a good saying.
-
-@@ 0D1CC44
-Good saying
-
-@@ 0D1CC50
-Apprentice’s phrase:
-
-@@ 0D1CC68
-the trainer’s image.
-
-@@ 0D1CC80
-Find words which fit
-
-@@ 0D1CC98
-Apprentice’s phrase
-
-@@ 0D1CCAC
-set the quiz answer.
-
-@@ 0D1CCC4
-Pick a word or phrase and
-
-@@ 0D1CCE0
-Is this quiz OK?
-
-@@ 0D1CCF4
-and create a quiz!
-
-@@ 0D1CD08
-The answer:
-
-@@ 0D1CD14
-select the answer to the quiz!
-
-@@ 0D1CD34
-Out of the listed choices,
-
-@@ 0D1CD50
-The quiz answer is?
-
-@@ 0D1CD64
-question, press the A button.
-
-@@ 0D1CD84
-After you have read the quiz
-
-@@ 0D1CEB0
-Let’s reply to the interview!
-
-@@ 0D1CFD4
-Combine six words or phrases
-
-@@ 0E1AF9C
-Your Pokémon is staring spellbound\nat the night sky!
-
-@@ 0E1AFD4
-{FD 02} is looking up at the\nsky.
-
-@@ 0E1AFF4
-{FD 02} is happy to see what’s\noutdoors!
-
-@@ 0E1B018
-{FD 02} is touching the ice.
-
-@@ 0E1B030
-{FD 02} is gnawing at the ice.
-
-@@ 0E1B04C
-{FD 02} is looking at the\nsurging sea.
-
-@@ 0E1B070
-Your Pokémon is staring intently at\nthe sea!
-
-@@ 0E1B0A0
-{FD 02} is staring at the sea.
-
-@@ 0E1B0BC
-{FD 02} seems somehow sad…
-
-@@ 0E1B0D4
-{FD 02} is trembling with fear.
-
-@@ 0E1B0F0
-Your Pokémon seems surprised to\ntouch ice.
-
-@@ 0E1B11C
-Your Pokémon almost slipped and fell\nover!
-
-@@ 0E1B148
-A cold wind suddenly blew by!
-
-@@ 0E1B168
-{FD 02} is cautious about the\nconfined area!
-
-@@ 0E1B190
-{FD 02} is feeling nervous and a\ntouch claustrophobic.
-
-@@ 0E1B1C4
-{FD 02} doesn’t want to get off\nthe boat yet!
-
-@@ 0E1B1F0
-{FD 02} is dancing along with\nthe rolling of the ship.
-
-@@ 0E1B224
-{FD 02} is swaying with the\nboat!
-
-@@ 0E1B244
-{FD 02} is listening to the\nsound of the machines.
-
-@@ 0E1B274
-{FD 02} seems to want to touch\nthe machines!
-
-@@ 0E1B29C
-{FD 02} is staring intently at\nthe shelves.
-
-@@ 0E1B2C4
-Your Pokémon is surveying the\nshelves restlessly.
-
-@@ 0E1B2F8
-{FD 02} is vigorously breathing\nfire!
-
-@@ 0E1B31C
-{FD 02} spat fire!
-
-@@ 0E1B32C
-{FD 02} is vigorously producing\nfire!
-
-@@ 0E1B350
-{FD 02} emitted fire and shouted.
-
-@@ 0E1B370
-{FD 02} danced beautifully.
-
-@@ 0E1B388
-{FD 02} danced happily.
-
-@@ 0E1B39C
-{FD 02} is shivering with the\neffects of being poisoned.
-
-@@ 0E1B3D0
+@@ 05856E8
 {FD 02} is very happy about the\nrain.
 
-@@ 0E1B3F4
+@@ 058570C
 Your Pokémon seems to be smelling a\nnostalgically familiar scent…
 
-@@ 0E1B438
+@@ 0585750
 {FD 02} is jumping around in a\ncarefree way!
 
-@@ 0E1B460
+@@ 0585778
 {FD 02} is cheerful!
 
-@@ 0E1B470
+@@ 0585788
 Whoa! {FD 02} suddenly danced in\nhappiness!
 
-@@ 0E1B498
+@@ 05857B0
 {FD 02} is working hard to show\noff its mighty power!
 
-@@ 0E1B4CC
+@@ 05857E4
 {FD 02} turns around and looks\nat you.
 
-@@ 0E1B4F0
+@@ 0585808
 {FD 02} is nipping at your feet!
 
-@@ 0E1B50C
+@@ 0585824
 {FD 02} is singing and humming.
 
-@@ 0E1B528
+@@ 0585840
 {FD 02} is happy skipping about.
 
-@@ 0E1B544
+@@ 058585C
 {FD 02} seems to want to play\nwith you.
 
-@@ 0E1B568
+@@ 0585880
 {FD 02} is steadily keeping up\nwith you!
 
-@@ 0E1B58C
+@@ 05858A4
 Woah! {FD 02} suddenly started\ndancing in happiness!
 
-@@ 0E1B5BC
+@@ 05858D4
 {FD 02} is moving around\nhappily!
 
-@@ 0E1B5DC
+@@ 05858F4
 {FD 02} is showing off its\nagility!
 
-@@ 0E1B5FC
+@@ 058594C
 {FD 02} seems to be a little\nhesitant…
 
-@@ 0E1B620
+@@ 0585970
 {FD 02} is sniffing at you.
 
-@@ 0E1B638
+@@ 0585988
 {FD 02} is wandering around and\nsearching for something.
 
-@@ 0E1B66C
+@@ 05859BC
 {FD 02} is rolling a pebble\naround playfully.
 
-@@ 0E1B698
+@@ 05859E8
 Sniff, sniff! Is there something\nnearby?
 
-@@ 0E1B6C4
+@@ 0585A14
 Your Pokémon wasn’t watching where\nit was going and ran into you!
 
-@@ 0E1B708
+@@ 0585A58
 Your Pokémon is looking around\nrestlessly for something.
 
-@@ 0E1B744
+@@ 0585B3C
 {FD 02} seems to be very\nsurprised that it is raining!
 
-@@ 0E1B778
+@@ 0585B70
 {FD 02} is getting tense with\nnervous energy.
 
-@@ 0E1B7A4
+@@ 0585B9C
 {FD 02} is feeling an unusual\npresence…
 
-@@ 0E1B7C8
+@@ 0585BC0
 {FD 02} is scared and snuggled\nup to you!
 
-@@ 0E1B7F0
+@@ 0585BE8
 {FD 02} sensed something strange\nand was surprised!
 
-@@ 0E1B84C
+@@ 0585C44
 {FD 02} is walking along\ncautiously.
 
-@@ 0E1B86C
+@@ 0585C64
 {FD 02} is in danger of falling\nover.
 
-@@ 0E1B890
+@@ 0585C88
 {FD 02} is wobbling and seems\nabout to fall over.
 
-@@ 0E1B8C0
+@@ 0585CB8
 {FD 02} feels refreshed.
 
-@@ 0E1B8D4
+@@ 0585CCC
 Sniff sniff, something smells really\ngood!
 
-@@ 0E1B900
+@@ 0585CF8
 Your Pokémon was surprised that you\nsuddenly spoke to it!
 
-@@ 0E1B93C
+@@ 0585D34
 {FD 02} suddenly turned around!
 
-@@ 0E1B958
+@@ 0585D50
 {FD 02} suddenly turned around\nand started barking!
 
-@@ 0E1B988
+@@ 0585D80
 {FD 02} seems refreshed!
 
-@@ 0E1B99C
+@@ 0585D94
 {FD 02} feels something and is\nhowling!
 
-@@ 0E1B9C0
+@@ 0585DB8
 Your Pokémon stumbled and nearly\nfell!
 
-@@ 0E1B9E8
+@@ 0585DE0
 {FD 02} is peering down.
 
-@@ 0E1B9FC
+@@ 0585DF4
 {FD 02} doesn’t seem to be used\nto its own name yet.
 
-@@ 0E1BA2C
+@@ 0585E24
 {FD 02} bumped into you!
 
-@@ 0E1BA40
+@@ 0585E38
 {FD 02} is in danger of falling\nover!
 
-@@ 0E1BA64
+@@ 0585EAC
 {FD 02} is keeping close to your\nfeet.
 
-@@ 0E1BA88
+@@ 0585ED0
 {FD 02} got closer to you.
 
-@@ 0E1BAA0
+@@ 0585EE8
 {FD 02} is regarding you with\nadoration!
 
-@@ 0E1BAC4
+@@ 0585F0C
 Ah! {FD 02} cuddles you!
 
-@@ 0E1BAD8
+@@ 0585F20
 {FD 02} blushes.
 
-@@ 0E1BAE4
+@@ 0585F2C
 {FD 02} is rubbing against your\nlegs!
 
-@@ 0E1BB08
+@@ 0585F50
 Woah! {FD 02} is suddenly\nplayful!
 
-@@ 0E1BB28
+@@ 0585F70
 Woah! {FD 02} suddenly hugged\nyou!
 
-@@ 0E1BB48
+@@ 0585F90
 {FD 02} cheeks are becoming\nrosy!
 
-@@ 0E1BB68
+@@ 0585FB0
 {FD 02} suddenly started walking\ncloser!
 
-@@ 0E1BB8C
+@@ 0586074
 {FD 02} is staring straight into\nyour eyes.
 
-@@ 0E1BBB4
+@@ 058609C
 {FD 02} is looking at your\nfootprints.
 
-@@ 0E1BBD8
+@@ 05860C0
 {FD 02} seems a bit nervous…
 
-@@ 0E1BBF0
+@@ 05860D8
 {FD 02} faced this way and\nnodded.
 
-@@ 0E1BC10
+@@ 05860F8
 {FD 02} is concentrating.
 
-@@ 0E1BC28
+@@ 0586110
 {FD 02} focused with a sharp\ngaze!
 
-@@ 0E1BC48
+@@ 0586130
 Your Pokémon is staring intently at\nnothing.
 
-@@ 0E1BC78
+@@ 0586160
 {FD 02} is sniffing at the\nground.
 
-@@ 0E1BC98
+@@ 0586180
 {FD 02} is staring into the\ndepths.
 
-@@ 0E1BCB8
+@@ 05861A0
 {FD 02} is focusing its\nattention on you.
 
-@@ 0E1BCE0
+@@ 05861C8
 {FD 02} is staring intently at\nyour face.
 
-@@ 0E1BD08
+@@ 05861F0
 {FD 02} is staring steadfastly\nat your face.
 
-@@ 0E1BD30
+@@ 0586218
 {FD 02} is relaxing comfortably.
 
-@@ 0E1BD4C
+@@ 0586234
 {FD 02} yawned very loudly!
 
-@@ 0E1BD64
+@@ 058624C
 {FD 02} is looking around\nabsentmindedly.
 
-@@ 0E1BD8C
+@@ 0586274
 {FD 02} seems to be wandering\naround.
 
-@@ 0E1BDB0
+@@ 0586298
 {FD 02} is somehow fighting off\nsleep…
 
-@@ 0E1BDE8
+@@ 05862D0
 {FD 02} is surveying the area.
 
-@@ 0E1BE04
+@@ 05862EC
 {FD 02} is looking down\nsteadily.
 
-@@ 0E1BE24
+@@ 0586334
 {FD 02} cried out.
 
-@@ 0E1BE34
+@@ 0586344
 Your Pokémon turned to face the\nother way, showing a defiant face.
 
-@@ 0E1BE78
+@@ 0586388
 {FD 02} seems to be angry for\nsome reason.
 
-@@ 0E1BEA0
+@@ 05863B0
 {FD 02} is making a face like\nit’s angry!
 
-@@ 0E1BEC8
+@@ 05863D8
 {FD 02} let out a roar!
 
-@@ 0E1BEDC
+@@ 058640C
 {FD 02} is taking shelter in the\ngrass from the rain.
 
-@@ 0E1BF10
+@@ 0586440
 …Your Pokémon seems a little\ncold.
 
-@@ 0E1BF34
+@@ 0586464
 {FD 02} is making an unhappy\nface.
+
+@@ 0586484
+{FD 02} seems unhappy somehow…
+
+@@ 05864E0
+{FD 02} is nervous.
+
+@@ 05864F0
+{FD 02} is trying very hard to\nkeep up with you…
+
+@@ 058651C
+{FD 02} seems to be about to\nfall over!
+
+@@ 0586540
+{FD 02} is going to fall down!\n
+
+@@ 058655C
+{FD 02} is not happy.
+
+@@ 0586570
+{FD 02} seems a little tired.
+
+@@ 058658C
+{FD 02} is stepping on your\nfeet!
+
+@@ 05865AC
+{FD 02} is dizzy.
+
+@@ 0586658
+{FD 02} is on the lookout!
+
+@@ 0586670
+{FD 02} is staring intently into\nthe distance.
+
+@@ 058669C
+{FD 02} is very eager.
+
+@@ 05866B0
+{FD 02} danced a wonderful\ndance!
+
+@@ 05866D0
+{FD 02} let out a battle cry.
+
+@@ 05866EC
+{FD 02} is gazing around\nrestlessly.
+
+@@ 058670C
+{FD 02} is looking this way and\nsmiling.
+
+@@ 0586730
+Your Pokémon is looking around\nrestlessly.
+
+@@ 058675C
+Your Pokémon yawned loudly!
+
+@@ 0586778
+{FD 02} is wandering around.
+
+@@ 0586790
+{FD 02} is staring patiently at\nnothing at all.
+
+@@ 05867BC
+{FD 02} is standing guard.
+
+@@ 05867D4
+{FD 02} is steadily poking at\nthe ground.
+
+@@ 0586904
+{FD 02} is very composed and\nsure of itself!
+
+@@ 058692C
+Your Pokémon seems happy about the\ngreat weather.
+
+@@ 0586960
+{FD 02} happily cuddled up to\nyou!
+
+@@ 0586980
+{FD 02} faced this way and\ngrinned.
+
+@@ 05869A0
+{FD 02} seems very happy to see\nyou!
+
+@@ 05869C0
+Your Pokémon is smelling the scent\nof flowers.
+
+@@ 05869F0
+{FD 02} gives you a happy look\nand a smile.
+
+@@ 0586A18
+{FD 02} gave you a sunny look!
+
+@@ 0586A34
+{FD 02} is somehow forcing\nitself to keep going.
+
+@@ 0586A60
+{FD 02} looks very interested.
+
+@@ 0586A7C
+{FD 02} is wandering around and\nlistening to the different sounds.
+
+@@ 0586ABC
+{FD 02} is very eager!
+
+@@ 0586AD0
+{FD 02} nodded slowly.
+
+@@ 0586AE4
+{FD 02} is so happy that it\ncan’t stand still!
+
+@@ 0586B10
+{FD 02} seems to be very happy!
+
+@@ 0586B2C
+{FD 02} is full of life!
+
+@@ 0586B40
+{FD 02} is happily cuddling up\nto you!
+
+@@ 0586B64
+{FD 02} is doing its best to\nkeep up with you.
+
+@@ 0586B90
+{FD 02} looks like it wants to\nlead!
+
+@@ 0586BB0
+Your Pokémon stretched out its body\nand is relaxing.
+
+@@ 0586BE8
+{FD 02} is poking at your belly.
+
+@@ 0586C04
+Your Pokémon has caught the scent of\nsmoke.
+
+@@ 0586C30
+{FD 02} is still feeling great!
+
+@@ 0586C4C
+{FD 02} is jumping for joy!
+
+@@ 0586C64
+{FD 02} is smelling the scents\nof the surrounding air.
+
+@@ 0586C98
+{FD 02} put in extra effort.
+
+@@ 0586CB0
+{FD 02} looks very happy.
+
+@@ 0586CC8
+{FD 02} is glowing with health.
+
+@@ 0586CE4
+{FD 02} seems to be feeling\ngreat about walking with you!
+
+@@ 0586D1C
+{FD 02} is composed.
+
+@@ 0586D2C
+{FD 02} is coming along happily.
+
+@@ 0586D48
+{FD 02} is happy but shy.
+
+@@ 0586D60
+{FD 02} began poking you in the\nstomach.
+
+@@ 06FEC88
+{FD 01} scurried back home, to regroup\nand reconsider the battle strategy…\p
+
+@@ 06FECD0
+{FD 01} scurried to a Pokémon Center,\nto regroup and reconsider the battle\nstrategy…\p
+
+@@ 06FF6A0
+Samplecode
+
+@@ 06FFFF4
+Not defined!!!
+
+@@ 0700034
+Sunny
+
+@@ 07000D8
+    Fog diagonal
+
+@@ 07106A8
+Oh! A bite!
+
+@@ 0717DDC
+{FD 02} is disturbed by the\nabnormal weather!
+
+@@ 0717E14
+Your Pokémon is happily gazing at\nthe beautiful, starry sky!
+
+@@ 0717E54
+Your Pokémon is staring spellbound\nat the night sky!
+
+@@ 0717E98
+{FD 02} is looking up at the\nsky.
+
+@@ 0717EB8
+{FD 02} is happy to see what’s\noutdoors!
+
+@@ 0717EDC
+{FD 02}’s burn looks painful!
+
+@@ 0717F08
+{FD 02} is touching the ice.
+
+@@ 0717F20
+{FD 02} is gnawing at the ice.
+
+@@ 0717F3C
+{FD 02} seems to relax as it\nhears the sound of rustling leaves…
+
+@@ 0717F78
+{FD 02} is staring at its\nreflection in the water.
 

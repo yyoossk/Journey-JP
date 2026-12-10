@@ -1,0 +1,501 @@
+@@ 0543EB8
+{FC FC}      {FC FC}      {FC FC}      {FC 00}  {FC 00}  {FC 00}  {FC 00}  {FC 00} {FC 00}   {FC 00}  {FC 00}  {FC 00}  {FC 00}  {FC FC}      {FC FC}      {FC 00} {FC 00}   {FC FC}      {FC FC}      {FC FC}      {FC 00} {FC 00}   {FC 00} {FC 00}   ª   Brady
+
+@@ 0543EC0
+{FC FC}      {FC FC}      {FC 00}  {FC 00}  {FC 00}  {FC 00}  {FC 00} {FC 00}   {FC 00}  {FC 00}  {FC 00}  {FC 00}  {FC FC}      {FC FC}      {FC 00} {FC 00}   {FC FC}      {FC FC}      {FC FC}      {FC 00} {FC 00}   {FC 00} {FC 00}   ª   Brady
+
+@@ 0543EC8
+{FC FC}      {FC 00}  {FC 00}  {FC 00}  {FC 00}  {FC 00} {FC 00}   {FC 00}  {FC 00}  {FC 00}  {FC 00}  {FC FC}      {FC FC}      {FC 00} {FC 00}   {FC FC}      {FC FC}      {FC FC}      {FC 00} {FC 00}   {FC 00} {FC 00}   ª   Brady
+
+@@ 0543ED0
+{FC 00}  {FC 00}  {FC 00}  {FC 00}  {FC 00} {FC 00}   {FC 00}  {FC 00}  {FC 00}  {FC 00}  {FC FC}      {FC FC}      {FC 00} {FC 00}   {FC FC}      {FC FC}      {FC FC}      {FC 00} {FC 00}   {FC 00} {FC 00}   ª   Brady
+
+@@ 0543EE8
+{FC 00}  {FC 00}  {FC 00}  {FC 00}  {FC FC}      {FC FC}      {FC 00} {FC 00}   {FC FC}      {FC FC}      {FC FC}      {FC 00} {FC 00}   {FC 00} {FC 00}   ª   Brady
+
+@@ 0543F00
+{FC FC}      {FC 00} {FC 00}   {FC FC}      {FC FC}      {FC FC}      {FC 00} {FC 00}   {FC 00} {FC 00}   ª   Brady
+
+@@ 0543F08
+{FC 00} {FC 00}   {FC FC}      {FC FC}      {FC FC}      {FC 00} {FC 00}   {FC 00} {FC 00}   ª   Brady
+
+@@ 0543F10
+{FC FC}      {FC FC}      {FC FC}      {FC 00} {FC 00}   {FC 00} {FC 00}   ª   Brady
+
+@@ 0543F18
+{FC FC}      {FC FC}      {FC 00} {FC 00}   {FC 00} {FC 00}   ª   Brady
+
+@@ 0543F20
+{FC FC}      {FC 00} {FC 00}   {FC 00} {FC 00}   ª   Brady
+
+@@ 0543F28
+{FC 00} {FC 00}   {FC 00} {FC 00}   ª   Brady
+
+@@ 0577754
+This item cannot be used\nfor crafting.
+
+@@ 0577788
+There is not enough room in the Bag.\nYour materials were kept.
+
+@@ 0579C58
+You crafted {FD 02} {FD 03}!\nPut away in the {FD 04} pocket.
+
+@@ 0579E18
+Would you like to craft\n{FD 02} {FD 03}?
+
+@@ 0579F38
+Swap Slot
+
+@@ 0579F44
+Adjust Qty
+
+@@ 0579F50
+Swap Item
+
+@@ 057C400
+Study the Master Ball prototype\nfrom Silph Co. to unlock this.
+
+@@ 057C440
+Needs Silph data
+
+@@ 057C454
+Earn {FD 02} Gym badges and study\nSilph’s Master Ball prototype.
+
+@@ 057C490
+Earn {FD 02} Gym badges to\nunlock this recipe.
+
+@@ 057C4BC
+Needs {FD 02} badge
+
+@@ 057C4CC
+Needs {FD 02} badges
+
+@@ 057C570
+{F8 05} Show list
+
+@@ 057C5A8
+Close recipe book
+
+@@ 057C5BC
+No recipes
+
+@@ 057C5D4
+Craft how many\n{FD 02}?
+
+@@ 05854F8
+special move
+
+@@ 05B0170
+Mus-
+
+@@ 05B3F2C
+    FISK
+
+@@ 05B4350
+    SCORCHER
+
+@@ 05B4774
+    AIR BISCUIT
+
+@@ 05B4B98
+    REUBEN
+
+@@ 05B9F94
+Loot
+
+@@ 05BA118
+Trees
+
+@@ 061C02D
+   Ô   Ô                                                                                                                                                                                                              l  :j  ki :ji :zi :zz        zÓ  iyÔ ii{FD 00}iiyÔiizÔzzzÔ                                                                 :zz ?yz ?ki 
+
+@@ 06A5724
+  Vi VSA SAAVBAAVAAASBAASAAQSRQAiÒ  BhÒ QQi ARhÒQQSÒARh{FD CB}Rh{FD BC}RS{FD CD}BBRSSRQiRhRiSSS:iih:kii 
+
+@@ 0710718
+Use {F8 0B} to keep the POKéMON\ninside the fishing bar!
+
+@@ 071078C
+Oh, no!\nThe POKéMON got away…{FC 09}
+
+@@ 0710C28
+Aw!\nYou almost had it.
+
+@@ 0710C40
+It sure is a fighter!
+
+@@ 0710C58
+Uh oh!\nIt’s about to escape!
+
+@@ 0710C78
+Just a little bit more!
+
+@@ 0710C90
+That’s it!\nKeep it up!
+
+@@ 0710CA8
+Whew!\nThat was close!
+
+@@ 079CD2C
+Your current\nbet is ¥0.
+
+@@ 079CD44
+You do not have\nenough Coins.
+
+@@ 079CD64
+BUST!
+
+@@ 079CD6C
+You lose!
+
+@@ 079CD78
+PUSH!
+
+@@ 079CD80
+You win!
+
+@@ 079CD8C
+Your current\nbet is ¥{FD 02}.
+
+@@ 079CDA8
+BLACKJACK!
+
+@@ 07A6520
+NEW POKéMON : {FD 02}%
+
+@@ 07A698C
+You got {FD 02}!
+
+@@ 0864400
+    RRRRRRRRRRRRRRRRRRRR
+
+@@ 08D6CB4
+{FD 01} received {FD 04} {FD 03}\nand ¥{FD 02}!
+
+@@ 08D6CD0
+{FD 01} received {FD 03}\nand ¥{FD 02}!
+
+@@ 08D6CE8
+{FD 01} received {FD 02} {FD 03}!
+
+@@ 08D6CFC
+{FD 01} received {FD 03}!
+
+@@ 08D6E3C
+The fire crackles. The woods are\nstill, and a tale comes back…\pA giant once slept across the\nold road, and no one could pass.\pA girl played a flute so gentle\nthat it woke up smiling.\pSince then, every Snorlax naps\nby a road, waiting for that song.
+
+@@ 08D6F34
+The fire crackles. Over the sound\nof the waves, a tale comes back…\pLong ago, a Lapras carried a lost\nchild across the sea at night.\pIt sang the whole way, so the fog\nwould not swallow them.\pSailors still hum its song when\nthe fog rolls in.
+
+@@ 08D7980
+Clue
+
+@@ 08D7990
+Visited
+
+@@ 08D79A0
+Caught
+
+@@ 0947084
+be loaded.
+
+@@ 097F9DC
+Ò           This move can’t be used.\nIts effect is in development.
+
+@@ 09C5118
+available\nat this time.
+
+@@ 0B4BA6F
+Uh
+
+@@ 0B6D5E8
+    A×AAAAA×AAAA×A{F9}
+
+@@ 0D00B28
+  ::  Uk :Uh kC{FC 00}:i\p UhE :RU       
+
+@@ 0D00D28
+      ::  Uk :Uh kC{FC 00}:i\p UhE           
+
+@@ 0D00D2C
+  ::  Uk :Uh kC{FC 00}:i\p UhE           
+
+@@ 0DA0019
+Ô  R{FC 0F} RR{FC 00}RRRÔRRRÔ                                                   :             U
+
+@@ 0F792B0
+ Á  A call can’t be made from here.
+
+@@ 0F85938
+Reward
+
+@@ 0F85940
+Active
+
+@@ 0F85978
+Quest complete!
+
+@@ 0F85994
+Close the Quest Menu and return to your journey.
+
+@@ 0F859C8
+Return to the quest list.
+
+@@ 0F859E4
++1 more place
+
+@@ 0F859F4
++{FD 02} more places
+
+@@ 0F85A04
+Not done yet.
+
+@@ 0F85A14
+Objective complete!
+
+@@ 0F85A90
+A quest is offered
+
+@@ 0F8685C
+STOP!
+
+@@ 0F86864
+FAST!\n+150
+
+@@ 0F86870
+GOOD!\n+100
+
+@@ 0F8687C
+WRONG!\n-50
+
+@@ 0F86888
+TOO SLOW!\n+0
+
+@@ 0F86898
+PERFECT!\nBONUS ROUND!
+
+@@ 0F868B0
+GAME OVER\n\nFINAL SCORE: 
+
+@@ 0F86914
+REACTION TEST!\n\nA BUTTON = GO\nB BUTTON = STOP\n\nRespond before time runs out.\n\nRapid response for extra points!\n\nPRESS A TO START
+
+@@ 0F91BF0
+iii RRhÒ                                                                                                  :E  :
+
+@@ 0F930F0
+iii RRhÒ                                  :E  :
+
+@@ 0F99380
+Oh, and we’ve just gotten some\nnew items in stock!
+
+@@ 0FA09D0
+Stat
+
+@@ 0FA1FD8
+Forestbadge
+
+@@ 0FA7C8C
+Inverse
+
+@@ 0FA9350
+Place how many\n{FD 02}?
+
+@@ 0FA93F8
+Throw away {FD 03} {FD 02}?
+
+@@ 0FA9578
+{FD 02} cannot learn\n{FD 03}.{FC 09}
+
+@@ 0FA9598
+How many do you want to use?
+
+@@ 0FAAEAC
+Your party
+
+@@ 0FAAEC0
+Boxes
+
+@@ 0FAAEC8
+{FD 02}’s party
+
+@@ 0FAB1FC
+This Pokémon can’t breed.
+
+@@ 0FAB218
+These Pokémon can’t breed together.\nPlease choose another Pokémon.
+
+@@ 0FAB3AC
+Send {FD 02} to the PC?
+
+@@ 0FAB3CC
+that mon to the box,\nbecause it knows a HM move.{FC 09}
+
+@@ 0FAFCFB
+ Hatched from an egg\nsomewhere.
+
+@@ 0FAFCFC
+Hatched from an egg\nsomewhere.
+
+@@ 0FAFDB8
+Met in a trade
+
+@@ 0FB0324
+View Stats
+
+@@ 0FB1F14
+Hates to lose
+
+@@ 0FB1F24
+Strongly defiant
+
+@@ 0FB1F38
+Somewhat vain
+
+@@ 0FB1F48
+Strong willed
+
+@@ 0FB1F58
+Very finicky
+
+@@ 0FB1F68
+Often lost in thought
+
+@@ 0FB1F80
+Thoroughly cunning
+
+@@ 0FB1F94
+Mischievous
+
+@@ 0FB1FA0
+Highly curious
+
+@@ 0FB1FB0
+Quick to flee
+
+@@ 0FB1FC0
+Somewhat of a clown
+
+@@ 0FB1FD4
+Impetuous and silly
+
+@@ 0FB1FE8
+Alert to sounds
+
+@@ 0FB1FF8
+Likes to run
+
+@@ 0FB2008
+Good perseverance
+
+@@ 0FB201C
+Good endurance
+
+@@ 0FB202C
+Highly persistent
+
+@@ 0FB2040
+Capable of taking hits
+
+@@ 0FB2058
+Sturdy body
+
+@@ 0FB2064
+Quick tempered
+
+@@ 0FB2074
+Likes to fight
+
+@@ 0FB2084
+A little quick tempered
+
+@@ 0FB209C
+Likes to thrash about
+
+@@ 0FB20B4
+Proud of its power
+
+@@ 0FB20C8
+Likes to relax
+
+@@ 0FB20D8
+Scatters things often
+
+@@ 0FB20F0
+Nods off a lot
+
+@@ 0FB2100
+Takes plenty of siestas
+
+@@ 0FB2118
+Loves to eat
+
+@@ 0FBFCFE
+gii{FD}
+
+@@ 0FBFEFE
+giiCE\pi/AAi{FD BB}Ei{FD}
+
+@@ 0FC0008
+fCE\piCAAi{FD BB}Ei{FD}
+
+@@ 0FC003E
+giiCE\piCAA{FD FD}AE{FD DD}
+
+@@ 104DE0C
+what’s\nround the corner!\pThank you for showing m!
+
+@@ 10F1118
+AAAAzzzzzzzziiiiAAAA        iiii
+
+@@ 11C05EC
+Alolan 
+
+@@ 11C05F4
+Galarian 
+
+@@ 11C0600
+Hisuian 
+
+@@ 11C060C
+Paldean 
+
+@@ 11CB118
+TRAINER CARD
+
+@@ 11CB3BC
+Crafted
+
+@@ 11CB3CC
+Camps Used
+
+@@ 11CB3D8
+Dojo Streak
+
+@@ 11CB3E4
+Battle Losses
+
+@@ 11CB3F4
+Battle Wins
+
+@@ 11CB400
+Kanto Dex
+
+@@ 11E3D40
+     zzzl\n
+
+@@ 1243060
+Á mode\nwith these members?
+
+@@ 12668B0
+The wild {FD 04} dropped\n{FD 03}!
+
+@@ 12668C8
+The wild {FD 04} dropped\n{FD 02} {FD 03}!
+
+@@ 1CB4C09
+zjj
+
+@@ 1EE5038
+idgYoZRVCHPLbmtwww\l{FC FD}Â\p{F8 F5}{FD 02}À\niqsjvhIOPSVHQNPgUdmu{F8 EC}rry
+

@@ -59,3 +59,5 @@
 - Galarian／Hisuian／Paldean = ガラル／ヒスイ／パルデア
 - 確かめ済み（2026-12-09）：fr_023・fr_024 のナナシマの地名・アスカナのせきしつ7つは日本版ファイアレッドと同じ
 - あとで確かめる：jo_019 の % と ÀÁ の表示
+- v1.0.4 で足した言葉（2026-12-10）：Wild scaling = やせいの レベル　Trainer scaling = トレーナーの レベル　Egg hatch = タマゴ ふか　Region Map = タウンマップ（START メニュー）　Linking Cord = つながりのヒモ　Swap Slot／Adjust Qty／Swap Item = ならびかえ／かずを かえる／どうぐいれかえ
+- v1.0.4 では道具・わざの名前が大文字になった（Poké ball → Poké Ball）。訳は同じ

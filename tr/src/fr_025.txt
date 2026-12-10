@@ -1,885 +1,933 @@
-@@ 0CDE380
-Programmers\n\n\n\n\n
-
-@@ 0CDE394
-\nTetsuya watanabe\n\nKoji nishino\n\nTakao unno\n
-
-@@ 0CDE3C4
-Program leader\n\nplanning leader\n\ngraphic design leader\n\n
-
-@@ 0CDE400
-\n\nKen sugimori\n\nshigeki morimoto\n\n
-
-@@ 0CDE424
-\nArt director\n\nbattle director\n\n\n
-
-@@ 0CDE448
-\n\n\nJunichi masuda\n\n\n
-
-@@ 0CDE460
-\n\nDirector\n\n\n\n
-
-@@ 0CE5924
-Go back to the\nprevious menu.
-
-@@ 0CE5AEC
-Stop\n{FD 02}    \n{FD 03}
-
-@@ 0CE5BE8
-This is in use already.
-
-@@ 0D15F10
-Best score:
-
-@@ 0D15F1C
-Berries picked:
-
-@@ 0D1AA28
-Stop giving the Pokémon mail?
-
-@@ 0D1AB00
-Quit editing?
-
-@@ 0D1ABCC
-Want to play again?
-
-@@ 0D1AC0C
-Somebody dropped out.\nThe link will be canceled.
-
-@@ 0D1ACC4
-Announcing rankings!
-
-@@ 0D1ACE4
- points
-
-@@ 0D1AD28
-The first-place winner gets\nthis {F7} !
-
-@@ 0D1AD6C
-It filled its storage space.
-
-@@ 0D1CBDC
-Questionnaire
-
-@@ 0D1CC24
-Combine two words or phrases
-
-@@ 0D1CDA4
-The trendy saying
-
-@@ 0D1CDB8
-and make a trendy saying.
-
-@@ 0D1CDF4
-What’s hip and happening?
-
-@@ 0D1CE10
-feelings right now.
-
-@@ 0D1CE24
-Find words that describe your
-
-@@ 0D1CE44
-The new song
-
-@@ 0D1CE54
-and improve the bard’s song.
-
-@@ 0D1CE74
-Change just one word or phrase
-
-@@ 0D1CE94
-The bard’s song
-
-@@ 0D1CEA4
-The answer
-
-@@ 0D1CED0
-Interview
-
-@@ 0D1CEDC
-The mail message
-
-@@ 0D1CEF0
-and make a message.
-
-@@ 0D1CF04
-Combine nine words or phrases
-
-@@ 0D1CF24
-What you say if you lose a battle
-
-@@ 0D1CF48
-Upon losing a battle:
-
-@@ 0D1CF60
-What you say if you win a battle
-
-@@ 0D1CF84
-Upon winning a battle:
-
-@@ 0D1CF9C
-Your feeling at the battle’s start
-
-@@ 0D1CFF4
-At the battle’s start:
-
-@@ 0D1D00C
-is as shown. Okay?
-
-@@ 0D1D020
-Your profile
-
-@@ 0D1D030
-and make your profile.
-
-@@ 0D1D048
-Combine four words or phrases
-
-@@ 0D1D068
-Profile
-
-@@ 0D21B4C
-{FD 02} hatched from the egg!
-
-@@ 0D21B68
-Would you like to nickname the newly\nhatched {FD 02}?
-
-@@ 0E340E8
-What?\n{FD 02} is evolving!
-
-@@ 0E34100
-Congratulations! Your {FD 02}\nevolved into {FD 03}!{FC 0A}\p
-
-@@ 0E34140
-Huh? {FD 02}\nstopped evolving!\p
-
-@@ 0EEFEE0
-Big guy
-
-@@ 0EEFEE8
-Big girl
-
-@@ 0EEFEF4
-daughter
-
-@@ 0EEFEFD
-   son
-
-@@ 0EEFF00
-son
-
-@@ 0EF0230
-{FD 01} scurried back home, protecting\nthe exhausted and fainted Pokémon from\nfurther harm…\p
-
-@@ 0EF0288
-{FD 01} scurried to a Pokémon Center,\nprotecting the exhausted and fainted\nPokémon from further harm…\p
-
-@@ 0EF03BC
-Volcanobadge
-
-@@ 0EF03CC
-Marshbadge
-
-@@ 0EF03D8
-Soulbadge
-
-@@ 0EF03E4
-Rainbowbadge
-
-@@ 0EF03F4
-Thunderbadge
-
-@@ 0EF0404
-Cascadebadge
-
-@@ 0EF0414
-Boulderbadge
-
-@@ 0EF056C
-Rooftop
-
-@@ 0F00E38
-A Pokémon’s on the hook!{FC 09}
-
-@@ 0F012EC
-{FD 01} found one\n{FD 03}!
-
-@@ 0F01300
-Too bad!\nThe BAG is full…
-
-@@ 0F2F7B4
-{FD 02}’s HP was restored\nby {FD 03} point(s).{FC 09}
-
-@@ 0F57D98
-{FD 02} link
-
-@@ 0F57DB0
-{FD 02} double
-
-@@ 0F57DBC
-{FD 02} single
-
-@@ 0F5A3E4
-{F8 0A}Pick {F8 00}Next {F8 01}Cancel
-
-@@ 0F5A3FC
-No. 
-
-@@ 0F5A404
-Lv. 
-
-@@ 0F60610
-But the effects of a repel\nlingered from earlier.{FC 09}
-
-@@ 0F606C8
-The Poké flute awakened sleeping\nPokémon.{FC 09}
-
-@@ 0F606FC
-Played the Poké flute.
-
-@@ 0F60714
-Played the Poké flute.\pNow, that’s a catchy tune!{FC 09}
-
-@@ 0F608AC
-You can’t dismount your bike here.{FC 09}
-
-@@ 0F608FC
-{FD 01} used the\n{FD 03}.{FC 09}
-
-@@ 0F60910
-{FD 01} used the\n{FD 03}.\pWild Pokémon will be lured.{FC 09}
-
-@@ 0F60940
-{FD 01} used the\n{FD 03}.\pWild Pokémon will be repelled.{FC 09}
-
-@@ 0F60974
-The box is full.{FC 09}
-
-@@ 0F60A1C
-It won’t have any effect.{FC 09}
-
-@@ 0F60A50
-Your coins:\n{FD 02}{FC 09}
-
-@@ 0F60A64
-Powder qty: {FD 02}{FC 09}
-
-@@ 0F60AD8
-You have no more room for this\nitem.{FC 09}
-
-@@ 0F81360
-Communication error…\nPlease check all connections,\nthen turn the power off and on.
-
-@@ 0F813B4
-A button: Title screen
-
-@@ 0F813CC
-A button: Registration counter
-
-@@ 0F81E3C
-The wireless adapter is not\nconnected.
-
-@@ 0F81E64
-Mystery gift can’t be used while\nthe wireless adapter is attached.
-
-@@ 0F81EF0
-From 
-
-@@ 0F82044
+@@ 094704C
 The save file is corrupted. The\nprevious save file will be loaded.
 
-@@ 0F85920
-moves
+@@ 0947104
+New Game
 
-@@ 0FB834C
+@@ 097FD58
 This data can’t be used in\nthis version.
 
-@@ 0FB8378
-Obtained a {FD 03} berry!\nDad has it at Petalburg gym.
-
-@@ 0FB83AC
-The {FD 02} berry transformed into\none {FD 03} berry.
-
-@@ 0FB83D8
-The {FD 02} berry has already been\nobtained.
-
-@@ 0FB8400
-A special ribbon was awarded to\nyour party Pokémon.
-
-@@ 0FB8434
-The Pokédex has been upgraded\nwith the national mode.
-
-@@ 0FB846C
-A rare word has been added.
-
-@@ 0FB84C0
-Data will be saved.\nPlease wait.
-
-@@ 0FB84E4
-Save completed.\nPlease press the A button.
-
-@@ 0FB8528
-What would you like to do\nwith the wonder cards?
-
-@@ 0FB860C
-Teach {FD 03}?
-
-@@ 0FB863C
-Give up trying to teach a new\nmove to {FD 02}?
-
-@@ 0FB87D8
-{FD 02} was sent over!
-
-@@ 0FB87EC
+@@ 097FDB8
 A new trainer has arrived in\nHoenn.
 
-@@ 0FB8848
-{F8 0A}Pick {F8 00}OK {F8 01}Exit
+@@ 097FDDC
+Your party is full.\n{FD 02} could not be sent over.
 
-@@ 0FB88F0
-A new trainer has arrived.
+@@ 097FE0C
+{FD 02} was sent over!
 
-@@ 0FB890C
-A wonder news item has been\nreceived from {FD 02}.
+@@ 097FE20
+A rare word has been added.
 
-@@ 0FB893C
-A new wonder news item has been\nreceived.
+@@ 097FE3C
+The Pokédex has been upgraded\nwith the national mode.
 
-@@ 0FB8968
-A wonder card has been received\nfrom {FD 02}.
+@@ 097FE74
+A special ribbon was awarded to\nyour party Pokémon.
 
-@@ 0FB8994
-A new wonder card has been\nreceived.
+@@ 097FEA8
+The {FD 02} berry has already been\nobtained.
 
-@@ 0FB89BC
-A new stamp has been received.
+@@ 097FED0
+The {FD 02} berry transformed into\none {FD 03} berry.
 
-@@ 0FB89DC
-Communication error.
+@@ 097FEFC
+Obtained a {FD 03} berry!\nDad has it at Petalburg gym.
 
-@@ 0FB89F4
-You can’t accept wonder news\nfrom this trainer.
-
-@@ 0FB8A24
-You can’t accept a wonder card\nfrom this trainer.
-
-@@ 0FB8A58
-Communication has been canceled.
-
-@@ 0FB8A7C
-There’s no more room for adding\nstamps.
-
-@@ 0FB8AA4
-You already had that\nwonder news item.
-
-@@ 0FB8ACC
-You already had that\nstamp.
-
-@@ 0FB8AE8
-You already had that\nwonder card.
-
-@@ 0FB8B0C
-Your record has been uploaded via\nwireless communication.
-
-@@ 0FB8B48
-Nothing was sent over…
-
-@@ 0FB8B60
-Your wonder card has been sent\nto {FD 02}.
-
-@@ 0FB8B88
-Your wonder news item has been\nsent to {FD 02}.
-
-@@ 0FB8BB4
-A gift has been sent to {FD 02}.
-
-@@ 0FB8BD0
-You can’t send a mystery gift to\nthis trainer.
-
-@@ 0FB8C00
-The other trainer canceled\ncommunication.
-
-@@ 0FB8C2C
-The other trainer has the same\nwonder news already.
-
-@@ 0FB8C60
-The other trainer has the same\nstamp already.
-
-@@ 0FB8C90
-The other trainer has the same\nwonder card already.
-
-@@ 0FB8CC4
-A stamp has been sent to {FD 02}.
-
-@@ 0FB8CE4
-You don’t have a wonder card,\nso a new card will be input.
-
-@@ 0FB8D20
-You don’t have any wonder news,\nso new news will be input.
-
-@@ 0FB8D5C
-Where should the wonder card\nbe accessed?
-
-@@ 0FB8D88
-Where should the wonder news\nbe accessed?
-
-@@ 0FB8DB4
-Communicating…
-
-@@ 0FB8DE4
-Throw away the wonder card\nand input a new card?
-
-@@ 0FB8E18
-You haven’t received the card’s gift\nyet. Input a new card anyway?
-
-@@ 0FB8E5C
-Communication completed.
-
-@@ 0FB8F18
-If you throw away the card,\nits event won’t happen. Okay?
-
-@@ 0FB8F54
-Is it okay to discard this\nnews item?
-
-@@ 0FB8F7C
-You haven’t received the\ngift. Is it okay to discard?
-
-@@ 0FB8FB4
-The wonder card was thrown away.
-
-@@ 0FB8FD8
-The wonder news was thrown away.
-
-@@ 0FB8FFC
-Sending your wonder card…
-
-@@ 0FB910C
+@@ 09806DC
 Canceled reading\nthe card.
 
-@@ 0FBA2FC
-Send
+@@ 0981E2C
+Rival’s name?
 
-@@ 0FBA30C
-Receive
+@@ 09BB390
+Mailbox
 
-@@ 0FBC8A4
-{F8 0C}Move  {F8 00}OK  {F8 01}Back
-
-@@ 0FBEDD7
- Let’s
-
-@@ 0FBEDEA
-  Yay{F9 F9}
-
-@@ 0FBEDFE
-  Bye-bye!
-
-@@ 0FBEE00
-Bye-bye!
-
-@@ 0FD20E0
-Copper
-
-@@ 0FDA15C
-The message will be lost.\nIs that okay?
-
-@@ 0FDA1B4
-There is no\nPokémon.
-
-@@ 0FDA33C
-There are no items.{FC 09}
-
-@@ 0FDA378
-There’s no mail here.{FC 09}
-
-@@ 0FDA390
-The bag is full.{FC 09}
-
-@@ 0FDA3A4
-The mail was returned to the bag\nwith its message erased.{FC 09}
-
-@@ 0FDA3EC
-Withdraw item
-
-@@ 0FDA3FC
-What would you like to do with\n{FD 02}’s mail?
-
-@@ 0FDA44C
+@@ 09BB474
 There is no more\nroom in the bag.
 
-@@ 0FED50C
-{F8 0A} Day
+@@ 09BB4C4
+Withdraw item
 
-@@ 0FEDE64
-{F8 0A} Night
+@@ 09BB4D4
+Deposit item
 
-@@ 0FEDE7C
+@@ 09BE988
+Area Unknown
+
+@@ 09BEA04
 {F8 0A} Morning
 
-@@ 0FF6428
-Bad egg
+@@ 09C0A2C
+Water {F9 0A}
 
-@@ 104B31C
-Awesome score! You’ve\nwon {F7}À {F7} !
+@@ 09C0A64
+Water {F9 0C}
 
-@@ 104B360
-You can’t hold any more!
+@@ 09C0A84
+Water {F9 0B}
 
-@@ 104B66C
-Jumps in a row:
+@@ 09C50B4
+This is a newly discovered Pokémon.\nIt is currently under investigation.\nNo detailed information is available\nat this time.
 
-@@ 104E698
-No. {F7} 
-
-@@ 1050002
-  Strategy
-
-@@ 1067E9C
-Save failed. Checking the backup\nmemory… Please wait.\n{FC 01 04}“Time required: About 1 minute”
-
-@@ 1067F4C
-Save completed.\n{FC 01 04}“Please press the A button.”
-
-@@ 1068080
-Player
-
-@@ 1068088
-Badges
-
-@@ 1068154
-Victories
-
-@@ 1068160
-Eggs
-
-@@ 1068168
-Quit
-
-@@ 10681E0
-Vermilion
-
-@@ 10681EC
-Sevii Islands
-
-@@ 10682B4
-Option
-
-@@ 10682E0
-Berry crush
-
-@@ 10682FC
-Colosseum
-
-@@ 1068308
-Trade center
-
-@@ 106A59C
-Someone’s PC
-
-@@ 106C0D8
-Quit shopping.
-
-@@ 106EB28
-You’ve run out of coins.\nGame over!
-
-@@ 106EBEC
-You don’t have enough money.{FC 09}
-
-@@ 106EC40
-{FD 02}? Certainly.\nHow many would you like?
-
-@@ 106ECBC
-In bag: {FD 02}
-
-@@ 10766F0
-Aqua
-
-@@ 10766F8
-Magma
-
-@@ 1076700
-Archie
-
-@@ 1076708
-Maxie
-
-@@ 1076AF0
+@@ 0F77AB4
 Box
 
-@@ 1078880
-You can’t write\nmail here.
+@@ 0F77F28
+No. 
 
-@@ 107889C
-The {FD 02} can’t be held.
+@@ 0F78050
+No. {F7} 
 
-@@ 10788B4
-The {FD 02} can’t be held\nhere.
+@@ 0F95B18
+Victories
 
-@@ 10788D0
-I can pay ¥{FD 02}.\nWould that be okay?
+@@ 0F95B24
+Eggs
 
-@@ 10788F4
-{FD 03}? Oh, No.\nI can’t buy that.{FC 09}
+@@ 0F95F4C
+Vermilion
 
-@@ 1078914
-{FD 03}?\nHow many would you like to sell?
+@@ 0F95F80
+Sevii Islands
 
-@@ 1078AB8
-There’s no room to\nstore items.
+@@ 0F964F0
+Berry crush
 
-@@ 1079E28
-{FD 02} was cured of its\npoisoning.{FC 09}
+@@ 0F9656C
+Colosseum
 
-@@ 1079E4C
-{FD 02} woke up.{FC 09}
+@@ 0F96578
+Trade center
 
-@@ 1079E5C
-{FD 02}’s burn was healed.{FC 09}
+@@ 0F9BAB8
+You’ve run out of coins.\nGame over!
 
-@@ 1079E74
-{FD 02} was thawed out.{FC 09}
-
-@@ 1079EAC
-{FD 02} was cured of\nparalysis.{FC 09}
-
-@@ 1079ECC
-{FD 02} snapped out of its\nconfusion.{FC 09}
-
-@@ 1079EF0
-{FD 02} got over its\ninfatuation.{FC 09}
-
-@@ 1079F10
-{FD 02} became healthy.{FC 09}
-
-@@ 1079F28
-{FD 02}’s base {FD 03}\nstat was raised.{FC 09}
-
-@@ 1079F48
-{FD 02}’s PP increased.{FC 09}
-
-@@ 1079F60
-PP was restored.{FC 09}
-
-@@ 1079FB0
-{FD 02} learned\n{FD 03}!
-
-@@ 107A074
-{FD 02} transformed!{FC 09}
-
-@@ 107A0F4
-The {FD 03} was taken and\nreplaced with the {FD 02}.{FC 09}
-
-@@ 107A15C
-This Pokémon is holding an\nitem. It cannot hold mail.{FC 09}
-
-@@ 107A194
-{FD 02} was given the\n{FD 03} to hold.{FC 09}
-
-@@ 107A1B4
-{FD 02} is already holding\none {FD 03}.\pWould you like to switch the\ntwo items?
-
-@@ 107A628
-Cancel participation?
-
-@@ 107A65C
-Cancel the battle?
-
-@@ 107A7DC
-{FD 02} was elevated to\nLv. {FD 03}.
-
-@@ 107A830
-{FD 02} gained {FD 03} EXP. points!{FC 09}
-
-@@ 107A88C
-Your party’s full!{FC 09}
-
-@@ 107A95C
-This can’t be used on\nthat Pokémon.{FC 09}
-
-@@ 107A984
-Mail was transferred from\nthe mailbox.{FC 09}
-
-@@ 107A9B0
-Mail must be removed before\nholding an item.{FC 09}
-
-@@ 107A9E0
-That Pokémon can’t participate.{FC 09}
-
-@@ 107ACF8
-Learned
-
-@@ 107AD00
-Not able!
-
-@@ 107AD0C
-Able!
-
-@@ 107AD14
-Not able
-
-@@ 107AD20
-Able
-
-@@ 107AD30
-Third
-
-@@ 107AD38
-Second
-
-@@ 107BB10
-Send the removed mail to\nyour PC?
-
-@@ 107BB34
-The mail was sent to your PC.{FC 09}
-
-@@ 107BB54
-Your pc’s mailbox is full.{FC 09}
-
-@@ 107BB74
-If the mail is removed, the\nmessage will be lost. Okay?
-
-@@ 107BC60
-{FD 02} isn’t holding\nanything.{FC 09}
-
-@@ 107BC80
-Received the {FD 03}\nfrom {FD 02}.{FC 09}
-
-@@ 107BCCC
-Mail was taken from the\nPokémon.{FC 09}
-
-@@ 107BCF0
-An egg can’t be traded now.
-
-@@ 107BD2C
-That Pokémon can’t be traded\nnow.
-
-@@ 107BD50
-That’s your only\nPokémon for battle.
-
-@@ 107BD94
-Can’t use that here.
-
-@@ 107BDAC
-Want to return to the healing spot\nused last in {FD 02}?
-
-@@ 107BDE0
-Want to escape from here and return\nto {FD 02}?
-
-@@ 107BE0C
-You’re already surfing.
-
-@@ 107BF30
-You can’t switch {FD 02}’s\nPokémon with one of yours!{FC 09}
-
-@@ 107BF64
-{FD 02} has no energy\nleft to battle!{FC 09}
-
-@@ 107BF88
-{FD 02} is already\nin battle!{FC 09}
-
-@@ 107BFA4
-An egg can’t battle!{FC 09}
-
-@@ 107BFBC
-{FD 02} has already been\nselected.{FC 09}
-
-@@ 107C014
-{FD 02} can’t be switched\nout!{FC 09}
-
-@@ 107C060
-You can’t trade with that\ntrainer now.
-
-@@ 107C088
-The other trainer can’t accept\nthat Pokémon now.
-
-@@ 107C0BC
-The other trainer’s Pokémon\ncan’t be traded now.
-
-@@ 107C0F0
-That isn’t the type of Pokémon\nthat the other trainer wants.
-
-@@ 107C130
-That isn’t an egg.
-
-@@ 107C224
-Do what with the mail?
-
-@@ 107C23C
-Do what with an item?
-
-@@ 107C26C
-Restore which move?
-
-@@ 107C280
-Do what with this {PKMN}?
-
-@@ 107C2E8
-Not enough HP…
-
-@@ 107C2F8
-Choose a Pokémon.
-
-@@ 107C324
-Let’s enjoy cycling!
-
-@@ 107C33C
-The current is much too fast!
-
-@@ 107C35C
-There’s nothing to cut.
-
-@@ 107C374
-Give to which Pokémon?
-
-@@ 107C38C
-Use on which Pokémon?
-
-@@ 107C3A4
-Teach which Pokémon?
-
-@@ 107C3BC
-Move to where?
-
-@@ 107C3CC
-Choose Pokémon and confirm.
-
-@@ 107C3E8
-Choose Pokémon or cancel.
-
-@@ 107C788
-Oak: It’s important to get to know\nyour Pokémon thoroughly.\p
-
-@@ 107C974
+@@ 0FA1EF8
 This is a list of your Pokémon,\n{FD 01}.\pOpen this to check the skills\nand moves of your Pokémon.\pYou also choose Pokémon here if\nyou want to use an item on one.{FC 09}
 
-@@ 10F4938
-Is this trade okay?
+@@ 0FA1F98
+Oak: It’s important to get to know\nyour Pokémon thoroughly.\p
 
-@@ 1138F44
-{FD 03} will be\nsent to {FD 02}.
+@@ 0FA1FE4
+Volcanobadge
 
-@@ 1138F5C
-Bye-bye, {FD 03}!
+@@ 0FA1FF4
+Marshbadge
 
-@@ 1138FE8
-{FD 02} sent over {FD 04}.
+@@ 0FA2000
+Soulbadge
 
-@@ 1138FFC
+@@ 0FA200C
+Rainbowbadge
+
+@@ 0FA201C
+Thunderbadge
+
+@@ 0FA202C
+Cascadebadge
+
+@@ 0FA203C
+Boulderbadge
+
+@@ 0FA2178
+Refused the battle.{FC 08 3C}
+
+@@ 0FA2190
+The battle was refused.{FC 08 3C}
+
+@@ 0FA21AC
+Communication standby…\nAwaiting another player to choose.
+
+@@ 0FA2214
+Clearing data…\nPlease wait.
+
+@@ 0FA2230
+Clear all save data areas?
+
+@@ 0FA22E4
+Give up trying to teach a new\nmove to {FD 02}?
+
+@@ 0FA2444
+Teach {FD 03}?
+
+@@ 0FA249C
+Time board
+
+@@ 0FA24B8
+The two prefer to play with other\nPokémon than each other.
+
+@@ 0FA24F4
+The two don’t seem to like\neach other much.
+
+@@ 0FA2520
+The two seem to get along.
+
+@@ 0FA253C
+The two seem to get along\nvery well.
+
+@@ 0FA257C
+{FC 13 53}Win{FC 13 80}lose{FC 13 B0}draw
+
+@@ 0FA2594
+Total record w:{FD 02} L:{FD 03} d:{FD 04}
+
+@@ 0FA25B0
+{FD 01}’s battle results
+
+@@ 0FA25C4
+{F8 0A}Pick {F8 00}OK {F8 01}Cancel
+
+@@ 0FA25DC
+{F8 0A}Pick {F8 00}OK {F8 01}Exit
+
+@@ 0FA25F0
+Mystery gift
+
+@@ 0FA2600
+The wonder news was thrown away.
+
+@@ 0FA2624
+The wonder card was thrown away.
+
+@@ 0FA2648
+Save completed.\nPlease press the A button.
+
+@@ 0FA2674
+Data will be saved.\nPlease wait.
+
+@@ 0FA2698
+You haven’t received the\ngift. Is it okay to discard?
+
+@@ 0FA26D0
+Is it okay to discard this\nnews item?
+
+@@ 0FA26F8
+If you throw away the card,\nits event won’t happen. Okay?
+
+@@ 0FA2734
+You can’t send a mystery gift to\nthis trainer.
+
+@@ 0FA2764
+The other trainer canceled\ncommunication.
+
+@@ 0FA2790
+The other trainer has the same\nstamp already.
+
+@@ 0FA27C0
+The other trainer has the same\nwonder news already.
+
+@@ 0FA27F4
+The other trainer has the same\nwonder card already.
+
+@@ 0FA2828
+A gift has been sent to {FD 02}.
+
+@@ 0FA2844
+A stamp has been sent to {FD 02}.
+
+@@ 0FA2864
+Your wonder news item has been\nsent to {FD 02}.
+
+@@ 0FA2890
+Your wonder card has been sent\nto {FD 02}.
+
+@@ 0FA28B8
+Sending your wonder news item…
+
+@@ 0FA28D8
+Sending your wonder card…
+
+@@ 0FA28F4
+What would you like to do\nwith the wonder news?
+
+@@ 0FA2924
+What would you like to do\nwith the wonder cards?
+
+@@ 0FA2958
+Nothing was sent over…
+
+@@ 0FA2970
+You can’t accept wonder news\nfrom this trainer.
+
+@@ 0FA29A0
+You can’t accept a wonder card\nfrom this trainer.
+
+@@ 0FA29D4
+Your record has been uploaded via\nwireless communication.
+
+@@ 0FA2A10
+There’s no more room for adding\nstamps.
+
+@@ 0FA2A38
+You already had that\nstamp.
+
+@@ 0FA2A54
+You already had that\nwonder news item.
+
+@@ 0FA2A7C
+You already had that\nwonder card.
+
+@@ 0FA2AA0
+A new trainer has arrived.
+
+@@ 0FA2ABC
+A new stamp has been received.
+
+@@ 0FA2ADC
+A new wonder news item has been\nreceived.
+
+@@ 0FA2B08
+A new wonder card has been\nreceived.
+
+@@ 0FA2B30
+A wonder news item has been\nreceived from {FD 02}.
+
+@@ 0FA2B60
+A wonder card has been received\nfrom {FD 02}.
+
+@@ 0FA2B8C
+You haven’t received the card’s gift\nyet. Input a new card anyway?
+
+@@ 0FA2BD0
+Throw away the wonder card\nand input a new card?
+
+@@ 0FA2C04
+Communication has been canceled.
+
+@@ 0FA2C28
+Communication error.
+
+@@ 0FA2C40
+Communication completed.
+
+@@ 0FA2C5C
+Communicating…
+
+@@ 0FA2C94
+Where should the wonder news\nbe accessed?
+
+@@ 0FA2CC0
+Where should the wonder card\nbe accessed?
+
+@@ 0FA2CEC
+You don’t have any wonder news,\nso new news will be input.
+
+@@ 0FA2D28
+You don’t have a wonder card,\nso a new card will be input.
+
+@@ 0FA2E14
+Send
+
+@@ 0FA2E1C
+Receive
+
+@@ 0FA2E33
+ Wireless communication
+
+@@ 0FA2E34
+Wireless communication
+
+@@ 0FA2E4C
+Wonder news
+
+@@ 0FA2E58
+Wonder cards
+
+@@ 0FA2E9C
+{F7}  players
+
+@@ 0FA2EA8
+People communicating:
+
+@@ 0FA2EC0
+People in the union room:
+
+@@ 0FA2EDC
+People battling:
+
+@@ 0FA2EF0
+People trading:
+
+@@ 0FA2F00
+Wireless communication status
+
+@@ 0FA3058
+Deselect
+
+@@ 0FA315C
 Take good care of {FD 04}!
 
-@@ 1139134
-{FD 02}’s trainer card
+@@ 0FA3174
+{FD 02} sent over {FD 04}.
 
-@@ 11392F8
-Name: 
+@@ 0FA3188
+Bye-bye, {FD 03}!
 
-@@ 113931C
-NAME
+@@ 0FA3198
+{FD 03} will be\nsent to {FD 02}.
 
-@@ 1139350
+@@ 0FA3258
+National
+
+@@ 0FA3400
+Option
+
+@@ 0FA3488
+Copper
+
+@@ 0FA3498
+{FD 02}p link
+
+@@ 0FA34A4
+A button: Title screen
+
+@@ 0FA34BC
+A button: Registration counter
+
+@@ 0FA34DC
+Move closer to your link partner(s).\nAvoid obstacles between partners.
+
+@@ 0FA3524
+Communication error…
+
+@@ 0FA353C
+Communication error…\nPlease check all connections,\nthen turn the power off and on.
+
+@@ 0FA3AFC
+Somebody dropped out.\nThe link will be canceled.
+
+@@ 0FA3B30
+Want to play again?
+
+@@ 0FA3B44
+You can’t hold any more!
+
+@@ 0FA3B60
+It filled its storage space.
+
+@@ 0FA3B80
+Awesome score! You’ve\nwon {F7}À {F7} !
+
+@@ 0FA3BA4
+Excellents in a row:
+
+@@ 0FA3BBC
+Best score:
+
+@@ 0FA3BC8
+Jumps in a row:
+
+@@ 0FA3BD8
+Pokémon jump records
+
+@@ 0FA3BFC
+ points
+
+@@ 0FA3CA8
+The first-place winner gets\nthis {F7} !
+
+@@ 0FA3CE4
+Announcing prizes!
+
+@@ 0FA3CF8
+Announcing rankings!
+
+@@ 0FA3D2C
+Announcing berry-picking results!
+
+@@ 0FA3D50
+Berries picked in a row with\nfive players:
+
+@@ 0FA3D88
+Berries picked:
+
+@@ 0FA3D98
+Dodrio berry-picking records
+
+@@ 0FA41B4
+{FD 02} players
+
+@@ 0FA41C0
+Pressing-speed rankings
+
+@@ 0FA41E4
+Pressing-power rankings
+
+@@ 0FA41FC
+Cooperative rankings
+
+@@ 0FA4214
+Neatness rankings
+
+@@ 0FA4228
+Crushing results
+
+@@ 0FA423C
+No. of presses rankings
+
+@@ 0FA4258
+ Times/sec.
+
+@@ 0FA426C
+ sec.
+
+@@ 0FA427C
+ min. 
+
+@@ 0FA4288
+Silkiness:
+
+@@ 0FA4294
+Pressing speed:
+
+@@ 0FA42A4
+Time:
+
+@@ 0FA42AC
+{FD 02} berry
+
+@@ 0FA42F7
+ Time’s up.\pGood berry powder could not be\nmade…\p
+
+@@ 0FA42F8
+Time’s up.\pGood berry powder could not be\nmade…\p
+
+@@ 0FA432C
+A member dropped out.\nThe game will be canceled.
+
+@@ 0FA4360
+You have no berries.\nThe game will be canceled.
+
+@@ 0FA4390
+Want to play berry crush again?
+
+@@ 0FA43B0
+Recording your game results in the\nsave file.\lPlease wait.
+
+@@ 0FA43EC
+{FC 17}{FC 0B 6F 01}You ended up with {FD 02} units of\nsilky-smooth berry powder.{FC 18}\pYour total amount of berry powder\nis {FD 03}.\p
+
+@@ 0FA4458
+Please wait while each member\nchooses a berry.
+
+@@ 0FA4488
+Are you ready to berry-crush?\nPlease pick a berry for use.\p
+
+@@ 0FA44C4
+Would you like to nickname the newly\nhatched {FD 02}?
+
+@@ 0FA44F8
+{FD 02} hatched from the egg!
+
+@@ 0FA4514
+Bye-bye!
+
+@@ 0FA452C
+Yay{F9 F9}
+
+@@ 0FA4568
+If the leader leaves, the chat\nwill end. Is that okay?
+
+@@ 0FA45A0
+{F7}  saved the game.
+
+@@ 0FA4614
+The registered text has been changed.\nIs it okay to save the game?
+
+@@ 0FA4658
+The leader, {F7} , has\nleft, ending the chat.
+
+@@ 0FA4684
+Exiting the chat…
+
+@@ 0FA46B4
+{F7}  left the chat.
+
+@@ 0FA46C8
+{F7}  joined the chat!
+
+@@ 0FA46DC
+Input text.
+
+@@ 0FA46E8
+Register text here?
+
+@@ 0FA46FC
+Register text where?
+
+@@ 0FA4714
+Quit chatting?
+
+@@ 0FA4748
+lower
+
+@@ 0FA4750
+Upper
+
+@@ 0FA480C
+{FD 02} link
+
+@@ 0FA4820
+{FD 02} double
+
+@@ 0FA482C
+{FD 02} single
+
+@@ 0FA492C
 Waiting for the other trainer to\nfinish reading your trainer card.
 
-@@ 1139418
+@@ 0FA497C
+Union trades & battles
+
+@@ 0FA4994
 Pokémon trades
+
+@@ 0FA49C8
+Link cable battles
+
+@@ 0FA49DC
+Link battles
+
+@@ 0FA49EC
+Hall of Fame debut  
+
+@@ 0FA4A04
+{FD 02}’s trainer card
+
+@@ 0FA4A54
+Name: 
+
+@@ 0FA4AB0
+Mixed
+
+@@ 0FA4C44
+Save completed.\n{FC 01 04}“Please press the A button.”
+
+@@ 0FA4DAC
+Save failed. Checking the backup\nmemory… Please wait.\n{FC 01 04}“Time required: About 1 minute”
+
+@@ 0FA4E08
+Toughness 
+
+@@ 0FA4E14
+Smartness 
+
+@@ 0FA4E20
+Cuteness 
+
+@@ 0FA4E2C
+Beauty 
+
+@@ 0FA4E34
+Coolness 
+
+@@ 0FA4E40
+Pokémon Center
+
+@@ 0FA4F88
+Questionnaire
+
+@@ 0FA4FD4
+Interview
+
+@@ 0FA4FE0
+What’s hip and happening?
+
+@@ 0FA4FFC
+The bard’s song
+
+@@ 0FA500C
+Upon losing a battle:
+
+@@ 0FA5024
+Upon winning a battle:
+
+@@ 0FA503C
+At the battle’s start:
+
+@@ 0FA5054
+Profile
+
+@@ 0FA51D0
+be deleted. Is that okay?
+
+@@ 0FA51EC
+All the text being edited will
+
+@@ 0FA522C
+and fill out the questionnaire.
+
+@@ 0FA524C
+Stop giving the Pokémon mail?
+
+@@ 0FA526C
+Quit editing?
+
+@@ 0FA5388
+Combine two words or phrases
+
+@@ 0FA53A8
+is as shown. Okay?
+
+@@ 0FA53BC
+The trendy saying
+
+@@ 0FA53D0
+and make a trendy saying.
+
+@@ 0FA540C
+The new song
+
+@@ 0FA5430
+The mail message
+
+@@ 0FA5444
+The answer
+
+@@ 0FA5450
+What you say if you lose a battle
+
+@@ 0FA5474
+What you say if you win a battle
+
+@@ 0FA5498
+Your feeling at the battle’s start
+
+@@ 0FA54BC
+Your profile
+
+@@ 0FA54CC
+and improve the bard’s song.
+
+@@ 0FA54EC
+Change just one word or phrase
+
+@@ 0FA550C
+and make a message.
+
+@@ 0FA5520
+Combine nine words or phrases
+
+@@ 0FA5554
+feelings right now.
+
+@@ 0FA5568
+Find words that describe your
+
+@@ 0FA55BC
+and make your profile.
+
+@@ 0FA55D4
+Combine four words or phrases
+
+@@ 0FA567C
+Your party’s full!{FC 09}
+
+@@ 0FA56D4
+Now on:
+
+@@ 0FA56DC
+Rooftop
+
+@@ 0FA5874
+Log off
+
+@@ 0FA5894
+Bill’s PC
+
+@@ 0FA58B0
+Someone’s PC
+
+@@ 0FA59A8
+The mail was returned to the bag\nwith its message erased.{FC 09}
+
+@@ 0FA59E4
+The bag is full.{FC 09}
+
+@@ 0FA59F8
+The message will be lost.\nIs that okay?
+
+@@ 0FA5A20
+What would you like to do with\n{FD 02}’s mail?
+
+@@ 0FA5A4C
+There’s no mail here.{FC 09}
+
+@@ 0FA5A64
+There are no items.{FC 09}
+
+@@ 0FA5CB4
+This is in use already.
+
+@@ 0FA60EC
+HM moves can’t be\nforgotten now.
+
+@@ 0FA62D8
+That isn’t an egg.
+
+@@ 0FA62EC
+That isn’t the type of Pokémon\nthat the other trainer wants.
+
+@@ 0FA632C
+You can’t trade with that\ntrainer now.
+
+@@ 0FA6354
+The other trainer can’t accept\nthat Pokémon now.
+
+@@ 0FA6388
+The other trainer’s Pokémon\ncan’t be traded now.
+
+@@ 0FA63BC
+An egg can’t be traded now.
+
+@@ 0FA63F8
+That Pokémon can’t be traded\nnow.
+
+@@ 0FA641C
+That’s your only\nPokémon for battle.
+
+@@ 0FA6464
+Want to return to the healing spot\nused last in {FD 02}?
+
+@@ 0FA6498
+Want to escape from here and return\nto {FD 02}?
+
+@@ 0FA64F8
+Cancel the battle?
+
+@@ 0FA650C
+Cancel participation?
+
+@@ 0FA6524
+That Pokémon can’t participate.{FC 09}
+
+@@ 0FA6564
+Learned
+
+@@ 0FA656C
+Not able!
+
+@@ 0FA6578
+Able!
+
+@@ 0FA6580
+Not able
+
+@@ 0FA658C
+Able
+
+@@ 0FA6594
+Third
+
+@@ 0FA659C
+Second
+
+@@ 0FA660C
+Let’s enjoy cycling!
+
+@@ 0FA6680
+Choose Pokémon and confirm.
+
+@@ 0FA669C
+Choose Pokémon or cancel.
+
+@@ 0FA66B8
+Do what with the mail?
+
+@@ 0FA66D0
+The current is much too fast!
+
+@@ 0FA6740
+Not enough HP…
+
+@@ 0FA6750
+Choose a Pokémon.
+
+@@ 0FA677C
+Do what with an item?
+
+@@ 0FA67AC
+Restore which move?
+
+@@ 0FA67C0
+Can’t use that here.
+
+@@ 0FA67D8
+You’re already surfing.
+
+@@ 0FA6808
+There’s nothing to cut.
+
+@@ 0FA6820
+Do what with this {PKMN}?
+
+@@ 0FA6838
+Give to which Pokémon?
+
+@@ 0FA6850
+Use on which Pokémon?
+
+@@ 0FA6868
+Teach which Pokémon?
+
+@@ 0FA6880
+Move to where?
+
+@@ 0FA68EC
+{FD 02} transformed!{FC 09}
+
+@@ 0FA6900
+{FD 02} got over its\ninfatuation.{FC 09}
+
+@@ 0FA6920
+{FD 02} snapped out of its\nconfusion.{FC 09}
+
+@@ 0FA69C0
+{FD 02}’s base {FD 03}\nstat was raised.{FC 09}
+
+@@ 0FA6A18
+{FD 02} gained {FD 03} EXP. points!{FC 09}
+
+@@ 0FA6A34
+{FD 02} was elevated to\nLv. {FD 03}.
+
+@@ 0FA6A50
+{FD 02}’s PP increased.{FC 09}
+
+@@ 0FA6A68
+{FD 02} became healthy.{FC 09}
+
+@@ 0FA6A98
+PP was restored.{FC 09}
+
+@@ 0FA6AAC
+{FD 02} was thawed out.{FC 09}
+
+@@ 0FA6AE4
+{FD 02}’s burn was healed.{FC 09}
+
+@@ 0FA6AFC
+{FD 02} woke up.{FC 09}
+
+@@ 0FA6B0C
+{FD 02} was cured of\nparalysis.{FC 09}
+
+@@ 0FA6B2C
+{FD 02} was cured of its\npoisoning.{FC 09}
+
+@@ 0FA6B50
+{FD 02}’s HP was restored\nby {FD 03} point(s).{FC 09}
+
+@@ 0FA6B78
+{FD 02} already knows\n{FD 03}.{FC 09}
+
+@@ 0FA6BD8
+Which move should be forgotten?{FC 09}
+
+@@ 0FA6BFC
+{FD 02} did not learn the\nmove {FD 03}.{FC 09}
+
+@@ 0FA6C1C
+Stop trying to teach\n{FD 03}?
 

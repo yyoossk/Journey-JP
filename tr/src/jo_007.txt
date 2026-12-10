@@ -1,654 +1,597 @@
-@@ 04B193E
-Might is right!\nAnd you’ve still got the might.
+@@ 0448ABC
+Evasion {FD 03}: foes land {FD 04} as\noften. Gone when it switches out.
 
-@@ 04B196E
-Okay. I’ll just sit here and\nwatch the flowers.
+@@ 0448AFA
+Status move: deals no damage.
 
-@@ 04B199E
-Then go search for the winged\nmirages yourself!
+@@ 0448B18
+Future attack
 
-@@ 04B19CE
-This road’s ours, man.\nYou can ride it, though.
+@@ 0448B26
+Fire moves fail. Water moves\ndeal x1.5 damage.
 
-@@ 04B19FE
-{FD 02} ate the Curry!\nEffect active for 24 hours!{FC 09}
+@@ 0448B55
+Moves {FD 02} when moves have the same\npriority. Priority moves go before.
 
-@@ 04B1A50
-Apple Curries
+@@ 0448B9B
+Pow 
 
-@@ 04B1CA7
-A damaging buzz.\nMay lower Sp. Def.
+@@ 0448BA0
+Added effects of moves are\ntwice as likely.
 
-@@ 04B1CCB
-Hook 10 Pokémon\nwith a fishing rod.
+@@ 0448BCC
+Foes can’t land critical\nhits on this side.
 
-@@ 04B1CEF
-Ride a Pokémon with\nthe Ride Pager.
+@@ 04490F4
+Draws power from\nnature. May lower\nSp. Def.
 
-@@ 04B1D5B
-Unlock every other\ntrophy in Kanto.
+@@ 044914C
+A psychic wave that\nhits the foe’s\nDefense.
 
-@@ 04B1EC3
-Flying types lose their\nweaknesses.
+@@ 0449330
+Restores the HP of\na Pokémon by\n120 points.
 
-@@ 04B1EE7
-Loses 1/4 of its max HP\nevery turn.
+@@ 04493B4
+Slams the foe with\na barrage of hard\nseeds.
 
-@@ 04B253B
-Every TM was added to your\nTM CASE!
+@@ 04494BC
+Blasts the foe with\na huge volume of\nwater.
 
-@@ 04B2583
-Level up a friendly\nEevee at night.
+@@ 044956C
+A tough horn rams\nthe foe with great\npower.
 
-@@ 04B25A7
-Ask the worker by the\nkitchen door.
+@@ 0449598
+A reckless charge\nthat also hurts the\nuser.
 
-@@ 04B25CB
-Scale IVs from 7 to 31 with badges.
+@@ 04495F0
+Charms the foe to\nharshly lower its\nAttack.
 
-@@ 04B25EF
-Megas revert after battle as usual.
+@@ 04496CC
+Doubles in power if\nthe user was hit\nfirst.
 
-@@ 04B2613
-Fainted Pokémon go to the\ncemetery.
+@@ 0449800
+Revive a Mt. Moon fossil\nand the old amber.
 
-@@ 04B2637
-Start the journey\nwith these rules?
+@@ 044982C
+Another one roams the\n2nd floor after dark.
 
-@@ 04B265B
-Trainers pay the usual prize\nmoney.
+@@ 0449858
+The fish are back!\nI simply looove fishing!
 
-@@ 04B267F
-Give 30 or 31 IVs for Hidden Power.
+@@ 0449884
+Type matchups are reversed in\nevery battle.
 
-@@ 04B26A3
-Give trainers 31 IVs in every stat.
+@@ 0449A3C
+Evades damage and\nlowers attack on contact.
 
-@@ 04B26C7
-Travel without a following Pokémon.
+@@ 0449BC8
+Water weakens fire-\ntype moves for 5 turns.
 
-@@ 04B26EB
-Don’t like bug Pokémon?\nYou bug me!
+@@ 0449C78
+G-max Urshifu attack.\nCan ignore max guard.
 
-@@ 04B270F
-I’m going to swim somewhere\nwarmer.
+@@ 0449EB4
+Chinchou’s light is even\nprettier at night.
 
-@@ 04B2733
-Good. One less bad thing\nto forget.
+@@ 0449EE0
+No? Too bad.\nI’ll be here, comfy as always!
 
-@@ 04B2757
-No workout? I’ll do push-ups,\nthen!
+@@ 0449F0C
+Good. I came here for some\npeace and quiet.
 
-@@ 04B277B
-Then go home!\nIt’s off-limits here!
+@@ 0449F38
+That’s okay. We needed a quick\nrest anyway.
 
-@@ 04B279F
-Smart. The wind’s on my side\ntoday.
+@@ 0449F64
+Hmm… Suspicious.\nI’m keeping an eye on you!
 
-@@ 04B27C3
-Still don’t trust me?\nI understand…
+@@ 0449F90
+Whoa! Then quit shocking me\nlike that, kid!
 
-@@ 04B27E7
-Afraid of the plank, matey?\nHarhar!
+@@ 0449FBC
+I did my best again.\nNo regrets… maybe one.
 
-@@ 04B280B
-Okay. I’ll go fish for sea\nPokémon.
+@@ 0449FE8
+Stretching won’t help me beat\nyou, will it?
 
-@@ 04B282F
-Still in a hurry, huh?\nGo on, then!
+@@ 044A014
+Oh, okay. I’ll draw them from\nmemory, then.
 
-@@ 04B2853
-Stop! You were mean to my\nClefairy!
+@@ 044A040
+I’ll raise them even more.\nYou’ll see, kid.
 
-@@ 04B2877
-No spark today?\nBack to work, then.
+@@ 044A06C
+Then leave! There shouldn’t be\nanyone here.
 
-@@ 04B289B
-Tch!\nYou’re still better than I am.
+@@ 044A098
+Then why did you barge in?\nOut! Out, I say!
 
-@@ 04B28BF
-My strategy fell\napart. Impressive.
+@@ 044A0C4
+Not looking for adventure today?\nLame, man.
 
-@@ 04B28E3
-Only true masters\nsurvive this far.
+@@ 044A0F0
+I’ll let them rest before\nwe fly off again.
 
-@@ 04B2B30
-Sprays a hide-melting acid.\nMay lower Sp. Def.
+@@ 044A11C
+No? More time for just the\ntwo of us, then!
 
-@@ 04B32EB
-Kanto Fisher
+@@ 044A148
+Afraid of a little chemistry?\nI understand.
 
-@@ 04B32F8
-Damages all\ntypes except Ice\nfor 5 turns.
+@@ 044A174
+Okay. I’ll go look for more\nelement stones.
 
-@@ 04B332F
-Trophies
+@@ 044A1A0
+Next time, I’ll eat first and\nbattle later.
 
-@@ 04B33D7
-Looses a powerful\nblast of light that\ncuts accuracy.
+@@ 044A1CC
+Great! Now we can finally go\nhome and rest!
 
-@@ 04B358C
-Don’t you dare patronize me\nagain!\pI’ve trained hard.\nWill you battle me seriously?
+@@ 044A1F8
+Fine. My studies will continue\nwithout you.
 
-@@ 04B35E0
-I found a Moon Stone at last!\pMy Pokémon evolved, just like I\nsaid. Want to battle?
+@@ 044A224
+No? I’ll get back to my\ntriathlon training.
 
-@@ 04B3634
-You sank my sailor’s pride!\nI’ve been patching it up since.\pWill you face me again?
+@@ 044A250
+{FD 03} contains\n{FD 02}.\pTurn up the heat in battle!
 
-@@ 04B3688
-What! You snuck up on me again!\pFine. I found stronger Pokémon.\nWill you test them?
+@@ 044A27C
+Then I’ll whistle for my birds\nand go home.
 
-@@ 04B36DC
-Ah, a familiar face…\pMy Pokémon friends remember you.\nWill you battle us once more?
+@@ 044A2A8
+Still nothing…\nThis has to be a giant pool.
 
-@@ 04B3730
-How’s your chemistry grade now?\pMine’s perfect. So is my strategy.\nWant to test it?
+@@ 044A2DF
+Non-Fire Pokémon lose 1/8 HP\nevery turn.
 
-@@ 04B3784
-Remember the Pokémon I had just\ncaught? I trained them since!\pWant to battle again?
+@@ 044A308
+No effect on 
 
-@@ 04B37D8
-Whoa! You startled me!\pYou’re no kid lost in the dark\nanymore, huh? Care to battle?
+@@ 044A316
+Copied the target’s look,\nstats, type and moves.
 
-@@ 04B4F5E
-Our chairman is very vocal about\nPokémon.\pHe only adores Pokémon that\nadore their trainers.\pCome back with a Pokémon that\nloves you with all its heart!
+@@ 044A354
+Electric moves deal less\ndamage.
 
-@@ 04B4FF6
-…“Sleep, little one, the stars\nkeep watch. Mother is near.”\pCubone… is asleep. It’s smiling.\pThank you. This tag kept me\nsafe in the tower. It’s yours.
+@@ 044A375
+No ability
 
-@@ 04B525C
-Hits harder if the\nfoe has a status\nproblem.
+@@ 044A393
+FRB
 
-@@ 04B562A
-Raise a party\nPokémon to Lv. 50.
+@@ 044A3EF
+Tan
 
-@@ 04B6A7D
-Rookie Trainer
+@@ 044A53F
+Tim
 
-@@ 04B6B61
-A device for tuning\nyour Pokémon’s\nstats and traits.
+@@ 044A543
+Lea
 
-@@ 04B6C6F
-Weakens all attacks if\nused in hail or snow.
+@@ 044A547
+Eli
 
-@@ 04B6FB6
-Walk 100,000 steps.
+@@ 044A54B
+Mae
 
-@@ 04B7006
-Smoked-Tail Curries
+@@ 044A553
+Jes
 
-@@ 04B70CE
-Super effective on 
+@@ 044A557
+Jed
 
-@@ 04B72D6
-Infinite Rare Candy
+@@ 044A55B
+Eve
 
-@@ 04B734E
-MUS-LITTLEROOT-TEST
+@@ 044A567
+Gia
 
-@@ 04B7362
-MUS-VICTORY-TRAINER
+@@ 044A597
+Dex
 
-@@ 04B7376
-MUS-OBTAIN-B-POINTS
+@@ 044A5FF
+Emi
 
-@@ 04B738A
-MUS-EVOLUTION-INTRO
+@@ 044A603
+Ren
 
-@@ 04B739E
-MUS-ENCOUNTER-MAGMA
+@@ 044A60F
+Kai
 
-@@ 04B73B2
-MUS-RG-MYSTERY-GIFT
+@@ 044A613
+Mei
 
-@@ 04B73C6
-MUS-WEATHER-GROUDON
+@@ 044A617
+Aoi
 
-@@ 04B73DA
-MUS-RG-VICTORY-WILD
+@@ 044A61B
+Sho
 
-@@ 04B73EE
-MUS-PETALBURG-WOODS
+@@ 044A623
+Thi
 
-@@ 04B7402
-MUS-ENCOUNTER-HIKER
+@@ 044A627
+eye
 
-@@ 04B7416
-MUS-RG-POKE-MANSION
+@@ 044A62B
+pro
 
-@@ 04B742A
-MUS-RG-CAUGHT-INTRO
+@@ 044A62F
+ing
 
-@@ 04B743E
-MUS-ENCOUNTER-TWINS
+@@ 044A633
+mon
 
-@@ 04B7452
-MUS-CONTEST-RESULTS
+@@ 044A637
+dow
 
-@@ 04B7466
-MUS-LILYCOVE-MUSEUM
+@@ 044A63B
+Sha
 
-@@ 04B747A
-MUS-RG-VICTORY-ROAD
+@@ 044A63F
+Thu
 
-@@ 04B748E
-MUS-RG-HALL-OF-FAME
+@@ 044A643
+Sat
 
-@@ 04B74A2
-SE-RG-CARD-FLIPPING
+@@ 044A64B
+Tue
 
-@@ 04B74B6
-MUS-LINK-CONTEST-P3
+@@ 044A64F
+Fri
 
-@@ 04B74CA
-MUS-LINK-CONTEST-P4
+@@ 044A653
+Wed
 
-@@ 04B74DE
-MUS-LINK-CONTEST-P1
+@@ 044A657
+Mon
 
-@@ 04B74F2
-MUS-LINK-CONTEST-P2
+@@ 044A65B
+Grass moves x1.3. Grounded\nPokémon heal 1/16 every turn.
 
-@@ 04B75CE
-the fan club worker
+@@ 044A694
+It isn’t holding an item.
 
-@@ 04B75E2
-the chef in Celadon
+@@ 044A6AE
+Stomp, Body Slam and similar\nmoves deal double damage.
 
-@@ 04B75F6
-the old storyteller
+@@ 044A6E5
+Loses 1/8 HP every turn and\nthe seeder heals that much.
 
-@@ 04B760A
-the man in Viridian
+@@ 044A71D
+Grounded Pokémon can’t get a\nstatus. Dragon moves x0.5.
 
-@@ 04B761E
-The wall collapsed!
+@@ 044A755
+Grounded Pokémon get poisoned\non switch-in (x2: badly).
 
-@@ 04B7646
-Play audio in mono.
+@@ 044A78D
+Critical hit chance raised:\n1 in 2 (normal is 1 in 24).
 
-@@ 04B7696
-Kaboom! What a hit!
+@@ 044A7C5
+Critical hit chance raised:\n1 in 8 (normal is 1 in 24).
 
-@@ 04B76AA
-Ayah! Knocked flat!
+@@ 044AC95
+A held item that\nboosts the Atk and\nSp. Atk of Pikachu.
 
-@@ 04B76BE
-Ack! Wings clipped!
+@@ 044AE55
+Slashes with a claw\nof shadow. High\ncritical-hit ratio.
 
-@@ 04B76D2
-What! Unbelievable!
+@@ 044AF6D
+Savory soup bones.\nGreat for making\nBone Curry at camp.
 
-@@ 04B76E6
-Meeeeyow!\nMeeeeyow!
+@@ 044AFA5
+Spicy camp curry.\nSets Ability to Super\nLuck for a day.
 
-@@ 04B76FA
-Wimpy! Still wimpy!
+@@ 044B085
+A brutal snow-and-\nwind attack that\nmay freeze the foe.
 
-@@ 04B770E
-Dang! Blast it all!
+@@ 044B245
+A whirlwind that\ndoubles the party’s\nSpeed for 4 turns.
 
-@@ 04B7722
-Gah! I got whipped!
+@@ 044B2B5
+Savory bone curry.\nSets Ability to Rock\nHead for a day.
 
-@@ 04B7736
-Ooh! How traumatic!
+@@ 044B405
+Sets floating rocks\nthat hurt foes when\nthey switch in.
 
-@@ 04B774A
-That’s it? Already?
+@@ 044B475
+Fishing is a way of life!\nIt is like the finest poetry.
 
-@@ 04B775E
-Hey! Go easy on us!
+@@ 044B4AD
+{FD 02} bites out of {FD 03} so far!\nKeep your line in the water!
 
-@@ 04B7772
-Tch! Still no wins!
+@@ 044B4E5
+Cubone sleeps every night now.\nThe tower is quiet, too.
 
-@@ 04B8492
-Itemfinder Ace
+@@ 044B51D
+Business is booming again!\nCome back for lunch anytime!
 
-@@ 04B88ED
-For 4 turns, prevents foe\nfrom using last used move.
+@@ 044B555
+A spirit drifts on the 1st\nfloor of the tower at night.
 
-@@ 04B8922
-Bites the foe and\neats its held\nBerry.
+@@ 044B58D
+{FD 02} ate the Bone Curry!\nRock Head active for 24 hours!{FC 09}
 
-@@ 04B9B26
-If the foe is ko’d, attack\nis drastically raised.
+@@ 044B5C5
+NPCs and recipes ignore badges.\nMarts still check them.
 
-@@ 04B9B58
-Copies a move used\nby the foe during\none battle.
+@@ 044B5FD
+Copy trainer/double teams;\nrestore your team afterward.
 
-@@ 04B9CCC
-Hits harder if the\nfoe is about to\nswitch out.
+@@ 044B635
+Deals more damage to a foe\nwith an item and removes it.
 
-@@ 04B9F72
-Creamy coconut curry.\nSets Ability to Shell\nArmor for a day.
+@@ 044B715
+Bad joke summons snowstorm.\nThe user also switches out.
 
-@@ 04BA7C6
-Seasoned Curry
+@@ 044BCC5
+Shoots psychic power from\nthe eyes. May freeze the foe.
 
-@@ 04BACC2
-Allures the foes to harshly\nlower evasiveness.
+@@ 044BEF5
+Run without holding {F8 01} once you\nhave the Running Shoes.
 
-@@ 04BADA7
-Have six Pokémon\nin your party.
+@@ 044BF2D
+I’m not possessed anymore.\nJust a little scared of you.
 
-@@ 04BADC7
-Cut down 25 trees\nin the field.
+@@ 044BF65
+I still wish I had a bike!\nMy birds fly for me, though.
 
-@@ 04BADE7
-Slaps away the foe’s\nheld item.
+@@ 044BF9D
+Raising Pokémon is still a drag,\nman. But I kept at it.
 
-@@ 04BAE07
-Fires a ray of\nglittering gems.
+@@ 044BFD5
+Haha-ha-choo!\nSnort! Snivel!\pIt’s the mountain flowers…
 
-@@ 04BAE27
-Take part in your\nfirst battle.
+@@ 044C00D
+Hey, there!\nThe fun guy is back!\pReady for a good time?
 
-@@ 04BAEE7
-Attack and Defense are\nswapped.
+@@ 044C045
+Still conducive to my studies.\nYou were good data, too.
 
-@@ 04BB307
-Evolve Eevee with an\nIce Stone.
+@@ 044C07D
+My Corsola’s branches grew\nback!\pDo you want to battle?
 
-@@ 04BB327
-Evolve Eevee with a\nFire Stone.
+@@ 044C0B5
+My hair is fine, thank you.\nIt was a malevolent spirit!
 
-@@ 04BB347
-Evolve Eevee with a\nLeaf Stone.
+@@ 044C0ED
+Hah! Getting cold feet?\nCome back when you’re fired up!
 
-@@ 04BB367
-Press {F8 00} to go to the next tab.
+@@ 044C125
+We caught new Pokémon together!\nTwin power never quits!
 
-@@ 04BB387
-Use the standard button layout.
+@@ 044C15D
+{FD 03} contains\n{FD 02}.\pI foresaw you would put it to\ngood use.
 
-@@ 04BB3A7
-Play the normal battle opening.
+@@ 044C195
+Magikarp, Magikarp, Magikarp…\nOne day, one will evolve!
 
-@@ 04BB3C7
-Where is the dream?\nWhere am I?
+@@ 044C1CD
+Want to float with me now?\nThe waves are perfect today.
 
-@@ 04BB3E7
-Argh!\nBeaten by that kid again!
+@@ 044C205
+Oh, okay. I’ll keep trying to\nget stronger without you.
 
-@@ 04BB407
-Guess I still can’t measure up…
+@@ 044C23D
+Take the trail below if you’re in\na hurry for Cerulean.
 
-@@ 04BB427
-Ha-haha!\nHa-ha-choo! It’s back!
+@@ 044C275
+Aww… My bugs wanted to show you\nhow much they’ve grown.
 
-@@ 04BB447
-Okay, okay!\nYou’re not a crook!
+@@ 044C2AD
+{FD 03} contains\n{FD 02}.\pWield it with discipline and\nprecision!
 
-@@ 04BB467
-Oh, fine. Keep your ride,\nthen!
+@@ 044C2E5
+Someday I’ll find a rock big\nenough for my biggest bug.
 
-@@ 04BB487
-Ke… Ke…\nVery well. Go in peace.
+@@ 044C31D
+Still watching out for Onix?\nThe big ones squeeze hard!
 
-@@ 04BB4A7
-Good! My pearls are safe today.
-
-@@ 04BB4C7
-The rumors are true, all right!
-
-@@ 04BB4E7
-Aww… Chinchou wanted to battle.
-
-@@ 04BB507
-Then what do you want?\nBeat it!
-
-@@ 04BB527
-Oh, goodness! Dropped the ball!
-
-@@ 04BB547
-See? You are gentle!\nI knew it!
-
-@@ 04BB567
-Not bad at all.\nNot bad at all.
-
-@@ 04BB587
-That tempo was\ntoo fast for me!
-
-@@ 04BB5A7
-Fascinating…\nTruly fascinating.
-
-@@ 04BB7EC
-Jump down ledges\n50 times.
-
-@@ 04BB807
-Catch a Pokémon at\nunder 5% odds.
-
-@@ 04BBC4E
-Magnificent! An ancient shell\nand the king of the old skies!\pThis stone resonates with\nAerodactyl. Please, take it!
-
-@@ 04BBEDE
-Battle Legend
-
-@@ 04BC029
-A blazing dash that\nalways strikes first.
-
-@@ 04BC053
-Cook all 10 Curries\nat a campfire.
-
-@@ 04BC209
-A crisp, juicy apple.\nGreat for making\nApple Curry at camp.
-
-@@ 04BC245
-Thick, creamy milk.\nGreat for making\nCoconut Curry at camp.
-
-@@ 04BC2F9
-Fruity apple curry.\nSets Ability to Natural\nCure for a day.
-
-@@ 04BC335
+@@ 044C355
 Speed tie with the next one: the\norder is random each turn.
 
-@@ 04BC371
+@@ 044C391
 Slower Pokémon move first\namong moves of the same priority.
 
-@@ 04BC3AD
+@@ 044C3CD
 Loses 1/16 HP every turn and\nits physical damage is halved.
 
-@@ 04BC425
-Your Bag’s full, soldier!\nClear a spot for this Mega Stone!
+@@ 044C535
+A crisp, juicy apple.\nGreat for making\nApple Curry at camp.
 
-@@ 04BC461
-You don’t have room for this.\nMake space in your Bag first.
+@@ 044C571
+Thick, creamy milk.\nGreat for making\nCoconut Curry at camp.
 
-@@ 04BC49D
-At ease, kid! Come back when\nyou’re ready for a real shock!
+@@ 044C5AD
+Fruity apple curry.\nSets Ability to Natural\nCure for a day.
 
-@@ 04BC5C9
+@@ 044C5E9
 You’ve read {FD 02} of the {FD 03} diaries?\nThe mansion has the rest!
 
-@@ 04BC605
+@@ 044C625
 Someone at the Pokémon Center\nby Mt. Moon may have seen it…
 
-@@ 04BC641
+@@ 044C661
 Mewtwo’s story is coming along.\nIt’s kind of sad, isn’t it?
 
-@@ 04BC67D
-Block all EV gains for your\nPokémon from battles and items.
-
-@@ 04BC6B9
-A cap using the next Gym ace.\nFoes trail your best Pokémon.
-
-@@ 04BC6F5
-Show and enable the {F8 03} battle\ninfo screen against trainers.
-
-@@ 04BC7A9
-There’s still stuff lying around.\nThe residents left a lot.
-
-@@ 04BC7E5
-I still pick Pokémon for their\nlooks. But I train them now!
-
-@@ 04BC821
-I still haven’t caught that fat\nPokémon from the mountains.
-
-@@ 04BC85D
-I’m beat! And I still have the\nbike race and marathon left!
-
-@@ 04BC899
-I made a new Clefairy costume.\nIt’s even cuter than before!
-
-@@ 04BC8D5
-That Zubat bite finally healed.\nNow my pride needs to heal.
-
-@@ 04BC911
-Hey, kid! Outlaws never quit\nthe road!\pC’mon! Want a fight?
-
-@@ 04BC94D
-I won’t go easy this time!\nReady for another Pokémon fight?
-
-@@ 04BC989
-Keep an eye on the waves.\nJellyfish Pokémon drift by often.
-
-@@ 04BC9C5
-This cave is full of surprises.\nYou’re the biggest one yet!
-
-@@ 04BCA01
-Not playing? That’s not win, lose,\nor draw! That’s nothing!
-
-@@ 04BCA3D
-Okay. I’ll go back to the forest\nand find even better bugs.
-
-@@ 04BCA79
+@@ 044C69D
 {FD 02} ate the Sweet Curry!\nSerene Grace active for 24 hours!{FC 09}
 
-@@ 04BCAB5
+@@ 044C6D9
 {FD 02} ate the Herb Curry!\nCompound Eyes active for 24 hours!{FC 09}
 
-@@ 04BCAF1
+@@ 044C715
 {FD 02} ate the Apple Curry!\nNatural Cure active for 24 hours!{FC 09}
 
-@@ 04BCD3D
-League Bound
+@@ 044C751
+Block all EV gains for your\nPokémon from battles and items.
 
-@@ 04BCE34
-Super effective on water-\ntypes. May cause freezing.
+@@ 044C78D
+Wild Pokémon scale 3-5 levels\nbelow your strongest Pokémon.
 
-@@ 04BCF8B
-The foe can only\nuse attack moves\nfor 3 turns.
+@@ 044C7C9
+Wild Pokémon scale 1-3 levels\nabove your strongest Pokémon.
 
-@@ 04BD2DF
-Hatch a Pokémon\nfrom an Egg.
+@@ 044C805
+Wild Pokémon scale 1-3 levels\nbelow your strongest Pokémon.
 
-@@ 04BD58D
-Pokémon Master
+@@ 044C8B9
+Show and enable the {F8 03} battle\ninfo screen against trainers.
 
-@@ 04BDC49
-Oak’s Aide
+@@ 044C96D
+There’s still stuff lying around.\nThe residents left a lot.
 
-@@ 04BDE92
-A loud voice that\nhits all foes.
+@@ 044C9A9
+I still pick Pokémon for their\nlooks. But I train them now!
 
-@@ 04BDEF5
-Take part in\n500 battles.
+@@ 044C9E5
+Your Bag’s full, soldier!\nClear a spot for this Mega Stone!
 
-@@ 04BE07D
-Uses a random move\nwhile the user is\nasleep.
+@@ 044CA21
+You don’t have room for this.\nMake space in your Bag first.
 
-@@ 04BE90E
-A pager that calls\na party Pokémon to\nlet you ride on it.
+@@ 044CA5D
+I still haven’t caught that fat\nPokémon from the mountains.
 
-@@ 04BEA93
-Eats the dream of a\nsleeping foe to\nheal.
+@@ 044CA99
+I’m beat! And I still have the\nbike race and marathon left!
 
-@@ 04BEE44
-5 tutors! You walked the same\nroad I did long ago.\pThese help Pokémon remember\nmoves they’ve forgotten.
+@@ 044CAD5
+I made a new Clefairy costume.\nIt’s even cuter than before!
 
-@@ 04BEEAC
-I swam out here with my friends…\nWhew, I’m tired…\pMaybe a battle will wake me up.\nWill you help me out?
+@@ 044CB11
+That Zubat bite finally healed.\nNow my pride needs to heal.
 
-@@ 04BEF57
-Binds and squeezes the foe\nfor 4 or 5 turns.
+@@ 044CB4D
+Hey, kid! Outlaws never quit\nthe road!\pC’mon! Want a fight?
 
-@@ 04BF160
-A focused headbutt.\nMay make the foe\nflinch.
+@@ 044CB89
+At ease, kid! Come back when\nyou’re ready for a real shock!
 
-@@ 04BF2B1
-A kick that inflicts more\ndamage on heavier foes.
+@@ 044CBC5
+I won’t go easy this time!\nReady for another Pokémon fight?
 
-@@ 04BF60C
-Uses the foe’s own\nAttack stat to hit\nit.
+@@ 044CC01
+Keep an eye on the waves.\nJellyfish Pokémon drift by often.
 
-@@ 04BF9F5
-Does double damage\nto a poisoned foe.
+@@ 044CC3D
+This cave is full of surprises.\nYou’re the biggest one yet!
 
-@@ 04C0038
-A scorching wind\nthat may burn the\nfoes.
+@@ 044CC79
+Not playing? That’s not win, lose,\nor draw! That’s nothing!
 
-@@ 04C018F
-Traps the foe in a cage of\nelectricity for 4 or 5 turns.
+@@ 044CCB5
+Okay. I’ll go back to the forest\nand find even better bugs.
 
-@@ 04C0406
-A ghost’s curse or a\nstat-shifting move.
+@@ 044CCF1
+Accuracy {FD 03}: its moves land {FD 04}\nas often. Gone when it switches out.
 
-@@ 04C1A40
-according to reports. But for some reason\nits droppings have never been found.
+@@ 044CDBD
+My birds just landed here\nafter a long flight.\pWant to battle them?
 
-@@ 04C1B9D
-Bites with cold-\ncloaked fangs. May\nfreeze or flinch.
+@@ 044CE01
+Ahoy, there!\nNot seasick this time, I see!\pReady to battle on deck?
 
-@@ 04C1E66
-Weakens damage for\nfive turns. Only in\nhail or snow.
+@@ 044CE45
+Hey, you bumped into me!\pYou know what that means.\nUp for a battle?
 
-@@ 04C21FE
-Traps the foe in a raging\nvortex for 4 to 5 turns.
+@@ 044CE89
+Oh! I was deep in prayer.\pMy mind is clear now.\nWill you battle me?
 
-@@ 04C252C
-A special gold-and-silver\nPoké Ball.
+@@ 044CECD
+This is STILL a private\nconversation!\pWill you battle me and leave?
 
-@@ 04C259C
-Traps and hurts the foe in\nquicksand for 4 or 5 turns.
+@@ 044CF11
+I found the prettiest seashell\ntoday!\pDo you want to battle for it?
 
-@@ 04C26EA
-Emits a blast of\ndazzling light at\nall foes.
+@@ 044CF55
+I said I’d train hard, and I did!\pWatch me now!\nWill you battle me?
 
-@@ 04C2717
-A frenetic dance\nthat sharply raises\nAttack.
+@@ 044CF99
+Yo! I caught stronger ones,\njust like I said!\pYou ready to jam out?
 
-@@ 04C2ACE
-Encounter a shiny\nPokémon in the wild.
+@@ 044CFDD
+I got a better rod, just like\nI wanted!\pBe patient… Want to battle?
 
-@@ 04C2F9C
-Route Walker
+@@ 044D021
+The sea cleanses my body and soul!\pWant to cleanse yours in battle?
 
-@@ 04C3037
-Sharply raises the\nSp. Def stat\nduring one battle.
+@@ 044D065
+I came back here just to\nbattle you!\pWill you face my tiny Pokémon?
 
-@@ 04C3207
-Sharply raises\ndefensive stats\nduring one battle.
+@@ 044D0A9
+Win, lose, or draw!\nThat’s still my motto!\pReady for the next game?
 
-@@ 04C32F9
-Boosts the Defense of Ice-\ntype Pokémon for 5 turns.
+@@ 044D0ED
+Hi, kid!\nThink you’re still better than me?\pWant to see my Pokémon?
 
-@@ 04C3372
-Stabs with sharp\nstones. High\ncritical-hit ratio.
+@@ 044D131
+Hurts on switch-in; more if\nweak to Steel.
 
-@@ 04C33D1
-Fires an electric\nbeam. May raise the\nuser’s Sp. Atk.
+@@ 044D15C
+Can’t use sound-based moves.
 
-@@ 04C3407
-Wraps the foe in a\nfierce wind. May\nconfuse.
+@@ 044D179
+Priority 
 
-@@ 04C3573
-Poké Rider
+@@ 044D183
+Its held item has no effect\nand items can’t be used on it.
 
-@@ 04C357E
-Traps and squeezes the\nfoe for 4 or 5 turns.
+@@ 044D1CD
+Loses more HP every turn:\n1/16, then 2/16, 3/16...
 
-@@ 04C35B2
-Hits harder if the\nfoe is at half HP\nor less.
+@@ 044D200
+Its Fire moves deal x1.5\ndamage.
 
-@@ 04C404A
-A punch that heals\nthe user by half the\ndamage dealt.
+@@ 044D221
+A delayed attack will hit\nthis spot.
 
-@@ 04C4080
-Swings the tail like\na crashing wave.
+@@ 044D246
+Type immunities and evasion\nboosts are ignored.
 
-@@ 04C44E1
-Forces the body to grow and\nraises attack and Sp. Atk.
+@@ 044D276
+Protected from status\nconditions and confusion.
+
+@@ 044D2A6
+33% chance to hurt itself\ninstead of attacking.
+
+@@ 044D3C6
+{FD 02} activated!\nEvery POKé BALL catches for sure!
+
+@@ 044D816
+Fires an icy cold\nbeam that may\nfreeze the foe.
+
+@@ 044D876
+Snaps Pokémon out\nof move-binding\neffects once.
+
+@@ 044D8D6
+Raises Attack and\nSp. Atk by getting\npumped up.
+
+@@ 044D906
+Plays rough with the\nfoe. May lower its\nAttack.
+
+@@ 044DAB6
+A bitter powder\nthat restores HP\nby 120 points.
+
+@@ 044DBD6
+Rampages for 2-3\nturns, then confuses\nthe user.
+
+@@ 044DD86
+Erupts the ground.\nMay lower the foe’s\nSp. Def.
+
+@@ 044DF66
+Confuses the foe but\nsharply raises its\nAttack.
+
+@@ 044DF96
+Hook 15 Pokémon for the\nfishing guru’s brother.
+
+@@ 044DFC6
+The restaurant reopened\nwith a full drink menu!
+
+@@ 044DFF6
+The quiet town under\nthe night sky, after 7 PM.
+
+@@ 044E026
+Find the Clefairy that ran\noff toward Mt. Moon.
 

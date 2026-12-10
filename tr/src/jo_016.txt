@@ -1,552 +1,528 @@
-@@ 050D3D8
+@@ 04AE34F
+Rock-type Pokémon are all over\nthese mountains. Train with them!
+
+@@ 04AE390
+I give!\nYou’re still good at this!
+
+@@ 04AE3B3
+I’m still looking for the stuff\nI dropped. Help me look?
+
+@@ 04AE3EC
+Oops! Guess I bugged you!
+
+@@ 04AE406
+Maybe I’ll swim in the shade\nfor a while.
+
+@@ 04AE430
+M-my legs! Cramped up!\nGlub, glub…
+
+@@ 04AE453
+My offer stands. I’d still make\nyou my assistant in a heartbeat!
+
+@@ 04AE494
+Oh, your Bag is full.\nPlease make room for this stone.
+
+@@ 04AE4CB
+Hello again, stranger!\pMy sea Pokémon have grown.\nWill you stop for a battle?
+
+@@ 04AE519
+Go heal your Pokémon at a\nPokémon Center. Mine need it, too!
+
+@@ 04AE556
+Bwahaha! Then I’ll stay bored,\neh!
+
+@@ 04AE579
+Aw! My sandwiches got sandy!
+
+@@ 04AE596
+Whoa! I’m all out!
+
+@@ 04AE5A9
+Our twin power got even more\nfantastic!\pWant to see it in action?
+
+@@ 04AE5EB
+Whoa! You hammered me!
+
+@@ 04AE602
+Every Pokémon I have came from\nthe sea. So did my pride!
+
+@@ 04AE63B
+Friends battle each other,\nright? Let’s do it again!
+
+@@ 04AE670
+Have you seen the winged mirages\nyet? The legendary birds?\pCare to tell me after a battle?
+
+@@ 04AE6CB
+I’m free of possession now.\nI only battle for myself.
+
+@@ 04AE701
+Still no getting rich quick in\nbattling kids…\pBut I’ll give it a shot.\nCare for a match?
+
+@@ 04AE75A
+You again! And STILL no shorts!\pI’ll make you see the light!\nReady to battle?
+
+@@ 04AE7A8
+Unlucky as always.\nBut I’ll keep playing!
+
+@@ 04AE7D2
+I drew your Pokémon after our\nbattle!\pMay I see them again, up close?
+
+@@ 04AE818
+That’s okay. I’ve got plenty of\ntime. No work, remember?
+
+@@ 04AE851
+D-don’t leave me alone here!
+
+@@ 04AE86E
+I dreamed of you after we\nbattled…\pWas that a dream, too?\nShall we find out?
+
+@@ 04AE8BB
+Ack! Grounded out!
+
+@@ 04AE8CE
+Some of my Magikarp evolved!\nI’m not just a Magikarp guy now.
+
+@@ 04AE90C
+Okay, kid. Watch out for Onix\nin the dark.
+
+@@ 04AE937
+Ack! I was careless!
+
+@@ 04AE94C
+I trained with weaker people,\nlike I said.\pNow I’m stronger! Want to play\nwith my Pokémon?
+
+@@ 04AE9A7
+Now I have another bad thing to\nforget. Thanks a lot.
+
+@@ 04AE9DD
+Oh, and please take these!\nI found them for you.
+
+@@ 04AEA0E
+Aww, bummer.\nWell, check out those TMs, then!
+
+@@ 04AEA3C
+I still can’t change their\nnicknames. I like them anyway!
+
+@@ 04AEA76
+That’s okay. I need to catch\nmy breath anyway.
+
+@@ 04AEAA5
+The Pokémon kid backs down?\nThe fishing fool wins by default!
+
+@@ 04AEAE3
+Okay! More sandwiches for me!
+
+@@ 04AEB01
+It still isn’t about winning\nfor me.
+
+@@ 04AEB26
+Whoa! You really got me!
+
+@@ 04AEB3F
+My friends and I traded more.\nNothing beats trading Pokémon!
+
+@@ 04AEB7C
+My Pokémon are even more\nferocious now. Still not enough!
+
+@@ 04AEBB6
+I’ll let Corsola rest in the\nreef for a while.
+
+@@ 04AEBE5
+You’re staring at me again!\nYou know what that means.\pYou want another battle, right?
+
+@@ 04AEC3B
+Wait! Take this Mega Stone!\pMy partner used it against you,\nand you totally earned it!
+
+@@ 04AEC92
+The gatekeeper at Saffron still\nseems so strict. Kinda mean, huh?
+
+@@ 04AECD4
+This cave is tough, but you’re\neven tougher!
+
+@@ 04AED01
+Comfy clothes, comfy battles.\nThat’s how I keep my cool!
+
+@@ 04AED3A
+Hahaha! Not so tough today,\nare you?
+
+@@ 04AED5F
+What?! Why not?!
+
+@@ 04AED70
+Oh, no! Not in front of my love!
+
+@@ 04AED91
+Team Rocket promised I’d get to\nstudy rare Pokémon here.\pUntil then, I’ll study yours.\nWill you battle me?
+
+@@ 04AEDFC
+We still rule the roads, man!\pLooking for some adventure?\nHow about a battle?
+
+@@ 04AEE4A
+Hey, don’t scare away the fish!\pOh, fine. Want to battle while\nI wait?
+
+@@ 04AEE91
+Suit yourself. Us sailors don’t\ngo anywhere fast.
+
+@@ 04AEEC3
+I still lose at Pokémon Gyms…\pBut I’ve kept training!\nWill you battle me?
+
+@@ 04AEF0D
+Okay. Watch that slope on your\nway down.
+
+@@ 04AEF36
+W-w-waah! You startled me!\nI thought you were a ghost!\pWant to battle? Please?
+
+@@ 04AEF85
+I still can’t get out!\nThis old place is one big puzzle.\pCare to battle while I think?
+
+@@ 04AEFDC
+I’m still better at school than\nthis. Much better!
+
+@@ 04AF00F
+Type advantages still work.\nYou just use them better.
+
+@@ 04AF045
+Your Bag is packed tight!\nMake room for this TM!
+
+@@ 04AF076
+Take these.\nThey will amplify your power.
+
+@@ 04AF0A0
+Oh… My tiny Pokémon are a little\nsad now.
+
+@@ 04AF0CA
+No fight? You’re no rebel!
+
+@@ 04AF0E5
+Maybe it’s not about new Pokémon.\nMaybe it’s about training them.
+
+@@ 04AF127
+The child prodigy from the rumors\nis back!\pWill you prove them true?
+
+@@ 04AF16C
+Whoa! Unplugged!
+
+@@ 04AF17D
+{FD 06} came through here, too.\nYou two are really something.
+
+@@ 04AF1B6
+Oh, your Bag is full…\nMake room for this Mega Stone!
+
+@@ 04AF1EB
+Greatness remains elusive…\nbut we’ll keep chasing it.
+
+@@ 04AF221
+No good time today?\nDon’t make me mad!
+
+@@ 04AF248
+Tch! Not enough!
+
+@@ 04AF259
+Back in Mt. Moon already?\pThen you’ve got time for\nanother battle, right?
+
+@@ 04AF2A3
+Okay, you’re better\nthan not bad.
+
+@@ 04AF2C5
+After I swam all the way here?\nSo disappointing!
+
+@@ 04AF2F6
+Bikers still scare me.\nYou’re scary in a nice way.
+
+@@ 04AF329
+Whoa! You’re way too good!
+
+@@ 04AF344
+I’m still mighty proud of my bod,\nkiddo!\pCome on, want another round?
+
+@@ 04AF38A
+Then watch where you’re going!
+
+@@ 04AF3A9
+You again? There still shouldn’t\nbe anyone here.\pWant to battle me anyway?
+
+@@ 04AF3F4
+Well, better get back to work.\nThese wires won’t fix themselves.
+
+@@ 04AF435
+You’re really something.
+
+@@ 04AF454
+I raised my Pokémon to beat yours,\nkid, just like I said!\pHit me with your best shot?
+
+@@ 04AF4AA
+No time? Okay. Cerulean’s that\nway, if you forgot.
+
+@@ 04AF4DD
+My conditioning\nstill isn’t the best…
+
+@@ 04AF503
+We still look silly standing here,\ndon’t we?\pCare to battle to pass the time?
+
+@@ 04AF551
+I still don’t like you.\nNot one bit!
+
+@@ 04AF576
+Ugh! I’m furious!
+
+@@ 04AF588
+I caught more Pokémon at sea!\pDid you catch yours somewhere\nnew? Care to show me?
+
+@@ 04AF5DA
 Hmm?\nThat was really me?
 
-@@ 050D3F1
+@@ 04AF5F3
 There! Are you satisfied now?
 
-@@ 050D40F
+@@ 04AF611
 I give!\nRespect, kid!
 
-@@ 050D425
+@@ 04AF627
 I still need to burn some time.\pYou know the drill.\nHow about a quick battle?
 
-@@ 050D473
+@@ 04AF675
 Afraid your luck ran out?\nFwahaha!
 
-@@ 050D49C
+@@ 04AF698
 Then this was only a dream…\nWasn’t it?
 
-@@ 050D4C3
+@@ 04AF6BF
 Then stop staring at me!\nHmph!
 
-@@ 050D4E2
+@@ 04AF6DE
 I got more Pokémon in trades!\pCan I try them out on you?
 
-@@ 050D51B
+@@ 04AF717
 Ah! This mountain air is still\ndelicious!\pCare for a battle with your\nbreakfast?
 
-@@ 050D56C
+@@ 04AF768
 There goes more of my allowance…\nI’ll save up and come back!
 
-@@ 050D5A9
+@@ 04AF7A5
 What? After I got up so early?\nSuch a waste of time!
 
-@@ 050D5DE
+@@ 04AF7DA
 You’re still not tired, are you?\nI wish I could ride my Pokémon.
 
-@@ 050D61F
+@@ 04AF81B
+Hah! That was a scorching match!\nHere, take this TM, too!
+
+@@ 04AF855
 Ah, well. An old man must learn\npatience.
 
-@@ 050D649
+@@ 04AF87F
 So many rare Pokémon…\nI ought to start a collection!
 
-@@ 050D67E
+@@ 04AF8B4
 I’ve been training in the\nmountains to steady my mind.\pWill you test my focus?
 
-@@ 050D6CD
+@@ 04AF903
 You came back!\nYou ARE a PokéManiac, too!\pWant to see my new collection?
 
-@@ 050D716
+@@ 04AF94C
 Whoa! No mercy at all!
 
-@@ 050D72D
+@@ 04AF963
 Still fishing, still no work.\pBut a battle beats waiting.\nWill you take me on?
 
-@@ 050D77C
+@@ 04AF9B2
 Ahoy, there! These waters are\nas treacherous as ever!\pCare to battle on the waves?
 
-@@ 050D7CF
+@@ 04AFA05
 Very well. I shall return to\nmy prayers.
 
-@@ 050D7F8
+@@ 04AFA2E
 One day, I’ll travel the world like\nthose S.S. Anne trainers.
 
-@@ 050D836
+@@ 04AFA6C
 I’m still too tired for this…
 
-@@ 050D854
+@@ 04AFA8A
 Stronger Pokémon…\nand they still won’t do!
 
-@@ 050D87F
+@@ 04AFAB5
 The fishing fool versus the\nPokémon kid, round two!\pAre you ready?
 
-@@ 050D8C2
+@@ 04AFAF8
 You still like bug Pokémon,\nright? You’d better!
 
-@@ 050D8F3
+@@ 04AFB29
 Eek! Oh, it’s just you!\pYou didn’t try anything funny\nlast time. Will you battle me?
 
-@@ 050D948
+@@ 04AFB7E
 Your spirit sank me\nonce more!
 
-@@ 050D967
+@@ 04AFB9D
 Look, they’re still happy!\nThey love battling you.
 
-@@ 050D99A
+@@ 04AFBD0
 Brr! My teeth are chattering!
 
-@@ 050D9B8
+@@ 04AFBEE
 It’s too dark to see!
 
-@@ 050D9CE
+@@ 04AFC04
 Did you meet the fishing guru in\nVermilion? Talk to him, mate!
 
-@@ 050DA0D
+@@ 04AFC43
+Please, wait a moment.\nI would like you to have this.\pIt is the Mega Stone my partner\nheld in our battle.
+
+@@ 04AFCAD
 A true trainer never refuses\nthe final test! Hmph!
 
-@@ 050DA40
+@@ 04AFCE0
 Hey! I said trade, not lose!
 
-@@ 050DA5D
+@@ 04AFCFD
 Oof! Total knockout!
 
-@@ 050DA72
+@@ 04AFD12
 Heh! You got me!
 
-@@ 050DA83
+@@ 04AFD23
 So I’ll never know if I’m\nbetter… Come back, okay?
 
-@@ 050DAB6
+@@ 04AFD56
 Still no pink Pokémon with a\nfloral pattern up here…
 
-@@ 050DAEB
+@@ 04AFD8B
 Oh, too bad! I messed up!
 
-@@ 050DB05
+@@ 04AFDA5
 Whoa! We need to focus more!
 
-@@ 050DB22
+@@ 04AFDC2
 My mentor’s notes are still here.\pI’ve learned much from them.\nWill you battle me?
 
-@@ 050DB75
+@@ 04AFE1C
 Don’t love swimming yet?\nYou will!
 
-@@ 050DB98
+@@ 04AFE3F
 Still no hit…\pA battle burns time nicely.\nKeep me company for a match?
 
-@@ 050DBDF
+@@ 04AFE86
 Oh! I was too impatient!
 
-@@ 050DBF8
+@@ 04AFE9F
 Whew! All warmed up!
 
-@@ 050DC0D
+@@ 04AFEB4
 Then quit listening in!\nWhisper… whisper…
 
-@@ 050DC57
+@@ 04AFEFE
 Oh, no! Now what do I do?
 
-@@ 050DC71
+@@ 04AFF1D
 Hey! Don’t you dare laugh!
 
-@@ 050DC8C
+@@ 04AFF3F
 I’ve been hiking more lately.\nI don’t feel faint anymore!\pWant to battle me?
 
-@@ 050DCD9
+@@ 04AFF8C
 Okay. Keep my spot a secret!
 
-@@ 050DCF6
+@@ 04AFFA9
 We both did our best, right?\nNext time we’ll win together!
 
-@@ 050DD31
+@@ 04AFFE4
 You worked real hard!
 
-@@ 050DD47
+@@ 04AFFFA
 Ouch! What a wallop!
 
-@@ 050DD5C
+@@ 04B000F
 I can still beat marine Pokémon\nat swimming. Not you, though.
 
-@@ 050DD9A
+@@ 04B004D
 Saving yourself from tears?\nWise choice, kid.
 
-@@ 050DDC8
+@@ 04B007B
 My senses are sharp now.\nYours are even sharper.
 
-@@ 050DDF9
+@@ 04B00AC
 A pity. I’ll seek another strong\nopponent, then.
 
-@@ 050DE2A
+@@ 04B00DD
 Then help me get out of here!\n…No? Fine.
 
-@@ 050DE53
+@@ 04B0106
 I fished for sea Pokémon, like\nyou’d expect!\pNo more diving. Want to battle?
 
-@@ 050DEA0
+@@ 04B0153
 You never told me your secret.\nIs it just hard work?
 
-@@ 050DEE0
+@@ 04B0188
 What? I lost?
 
-@@ 050DEEE
+@@ 04B0196
 Hmph. Then I’ll study my\nPokémon instead.
 
-@@ 050DF18
+@@ 04B01C0
 Then go home, child!\nThis is no place for you!
 
-@@ 050DF47
+@@ 04B01EF
 Losing still stinks!\nIt’s so uncool!
 
-@@ 050DF6C
+@@ 04B0214
 I swam all the way from Cinnabar!\pIt wasn’t easy, I tell you.\nWill you battle me?
 
-@@ 050DFBE
+@@ 04B0266
 Hey! What was that for?!
 
-@@ 050DFD7
+@@ 04B027F
 We’re getting stronger every day.\nThanks for battling us.
 
-@@ 050E011
+@@ 04B02B9
 Don’t step on the flowers!\nThe bugs need them.
 
-@@ 050E040
+@@ 04B02E8
 What’s catching today?\pYou never know what you’ll reel in!\nCare to find out?
 
-@@ 050E093
+@@ 04B0335
+You and your Pokémon are so strong!\nUm… please take this TM, too!
+
+@@ 04B0377
 Battling toughens them up.\nThat’s why I came back!
 
-@@ 050E0C6
+@@ 04B03AA
 It’s still my fave area.\nI’ll share it, I guess.
 
-@@ 050E0F7
+@@ 04B03DB
 Those PokéManiacs are still\nprowling around up here!
 
-@@ 050E12C
+@@ 04B0410
 That’s fine…\nI should rest anyway.
 
-@@ 050E14F
+@@ 04B0433
 You again!\nClear the way this time!\pOr do I have to run you down?
 
-@@ 050E191
+@@ 04B0475
 Keep it coming, eh!\pOh, wait. I’m out of Pokémon!
 
-@@ 050E1C3
+@@ 04B04A7
 I buffed up my Pokémon this time,\nnot just me!\pWant to check them out?
 
-@@ 050E20A
+@@ 04B04EE
 Keee! What power!
 
-@@ 050E21C
+@@ 04B0500
 Be nice to me\nnext time!
 
-@@ 050E235
+@@ 04B0519
 If I follow you, will I find the\nway out? Please say yes!
 
-@@ 050E26F
+@@ 04B0553
 I must salute you, friend!
 
-@@ 050E28A
-Let’s Go
-
-@@ 050E293
+@@ 04B056E
 The tide’s coming in, so the\nfish are biting!\pWant to see what I caught?
 
-@@ 050E2DC
+@@ 04B05B7
 My super bug Pokémon are even\nmore super now!\pAre you ready for them?
 
-@@ 050E322
+@@ 04B05FD
 Told you us sailors have Pokémon!\pAnd ours got tougher at sea.\nWant to find out?
 
-@@ 050E373
+@@ 04B064E
 You still look cute and harmless.\nI won’t fall for it next time!
-
-@@ 050E3B4
-No battle AND no shorts?\nYou’re hopeless!
-
-@@ 050E3DE
-Wait! Don’t leave me alone in\nthis huge cave!
-
-@@ 050E40C
-My bike’s fixed now, man.\nNo more grass in the spokes.\pYou up for a ride?
-
-@@ 050E456
-My pa said 100 kinds of Pokémon.\nYou must have seen more by now!
-
-@@ 050E497
-I spent all day by the flowers\nwatching bug Pokémon!\pNow I’m fired up!\nCare for a battle?
-
-@@ 050E4F1
-I lost to a younger kid once.\nIt won’t happen twice.\pAre you good enough for me?
-
-@@ 050E549
-Ah, well. More mountain air for\nme, then!
-
-@@ 050E573
-No? Guess I’ll stay unplugged.
-
-@@ 050E592
-Fine! Just don’t block my sun.
-
-@@ 050E5B1
-No? Are you planning to cheat?\nI’m watching you!
-
-@@ 050E5E2
-Oh, boo.\nNothing went right again.
-
-@@ 050E605
-You still look gentle…\pBut I know better now.\nWill you battle me anyway?
-
-@@ 050E64E
-Aw, it got away!
-
-@@ 050E65F
-Competition!\nI still can’t get enough!\pOne more round?
-
-@@ 050E696
-I got another big haul!\nMore than just Magikarp!\pWanna go for it?
-
-@@ 050E6D8
-Aaaargh! Beaten!
-
-@@ 050E6E9
-Then don’t sneak up on me if you\ndon’t want to battle!
-
-@@ 050E720
-What, what, what?\nThen get lost, get lost!
-
-@@ 050E74B
-I still wonder where my partner\nwent. Have you seen him?
-
-@@ 050E784
-Okay. I’ll keep training them\nuntil you’re ready.
-
-@@ 050E7B6
-No jamming? That totally stinks!
-
-@@ 050E7D7
-Pokémon is life!\nAnd life gives rematches!
-
-@@ 050E802
-That’s okay. We’ll keep\npracticing together.
-
-@@ 050E82F
-Off to Fuchsia, then?\nWatch the downhill!
-
-@@ 050E866
-This place is still, like, huge!\pAnd my partner’s still missing.\nWant to battle?
-
-@@ 050E8B7
-I knew you were good.\nNow I want to know how good.\pWill you show me?
-
-@@ 050E8FC
-Ohh! I still couldn’t win!
-
-@@ 050E917
-Too impatient to play?\nI know how that feels.
-
-@@ 050E945
-You’re more than decent!
-
-@@ 050E95E
-Aww! Then quiet down.\nYou’ll scare the bugs!
-
-@@ 050E98B
-Did you stock up on Potions?\nThe tunnel is still full of trainers.
-
-@@ 050E9CE
-Well, that burned some time!
-
-@@ 050E9EB
-Hahaha!\nYou’re one tough kid, all right!
-
-@@ 050EA14
-No! You’ve got to be kidding!
-
-@@ 050EA39
-Hey! The wind turned!
-
-@@ 050EA4F
-I caught new sea Pokémon over the\nweekend. The sea’s right there!
-
-@@ 050EA91
-They’re exhausted all over again.\nLooks like I’m staying a while.
-
-@@ 050EAD3
-Then quit lookin’ at me!
-
-@@ 050EAEC
-Beat Giovanni and now this…\nYou really are a prodigy.
-
-@@ 050EB22
-I still love racing downhill!\nLosing, not so much.
-
-@@ 050EB55
-No game today?\nThings just don’t work for me.
-
-@@ 050EB83
-The slope’s still hard to steer.\nYou handle it fine, though.
-
-@@ 050EBC0
-I never wanted to lose to anybody.\nLosing to you twice stings.
-
-@@ 050EBFF
-You’re back with your Pokémon!\pLet’s have a heated match!\nAre you ready?
-
-@@ 050EC48
-Did you check the Celadon Dept.\nStore? New TMs come in often.
-
-@@ 050EC86
-You’re obviously still talented.\nGood luck to you, again!
-
-@@ 050ECC0
-Okay. More sun for me!
-
-@@ 050ECD7
-Oh… I guess I’ll keep training\non my own.
-
-@@ 050ED01
-Huhuhu…\nYou came back to the tower.\pThink you can beat me?
-
-@@ 050ED3C
-My bird Pokémon learned better\nmoves, just like I wanted!\pAre you ready for them?
-
-@@ 050ED8E
-That’s okay. I’ll float with the\nfishes alone.
-
-@@ 050EDBD
-Afraid of a little shock?\nHeh.
-
-@@ 050EDDC
-Strong and rare, my friend.\nYour Pokémon are clearly both.
-
-@@ 050EE17
-We’ll keep swimming until we\nget stronger.
-
-@@ 050EE42
-You can run, but I’ll be here\nwhen you come back!
-
-@@ 050EE74
-Not so feisty today, huh?\nCome back when you are!
-
-@@ 050EEA6
-Awooh! You got me!
-
-@@ 050EEB9
-Losing really doesn’t bug me now.\nFishing taught me patience.
-
-@@ 050EEF7
-The wind’s blowing my way today!\pThis time it won’t turn.\nReady to battle?
-
-@@ 050EF42
-Okay! Corsola and I will rest.
-
-@@ 050EF61
-Diver down!!
-
-@@ 050EF6E
-More Pokémon didn’t help.\nMaybe I need stronger ones.
-
-@@ 050EFA4
-Taking a vacation out here, too?\pThen we have time for a battle,\ndon’t we?
-
-@@ 050EFEF
-Still not good enough!
-
-@@ 050F006
-The ultimate Poké Ball…\nWe’re still working on it.
-
-@@ 050F039
-Maybe I’ll just take a boat\nnext time.
-
-@@ 050F060
-I know where you got those Badges.\nI’ll get some, too!
-
-@@ 050F097
-Too hot for you?\nI understand. Stay hydrated!
-
-@@ 050F0C5
-Then get off my turf!
-
-@@ 050F0DB
-My friends still haven’t found me…\pWhile I wait, how about\nanother battle?
-
-@@ 050F126
-Too much bod for you, kiddo?
-
-@@ 050F143
-Eek!\nOh, it’s just you again.\pIf you won’t leave me alone,\nwill you battle me?
-
-@@ 050F192
-May the departed Pokémon rest\nin peace… and yours stay strong.
-
-@@ 050F1D1
-Brr… I’ll just keep shivering.
-
-@@ 050F1F6
-You again, outsider!\pYou earned my respect last time.\nWill you earn it twice?
-
-@@ 050F244
-Oh! My poor, cute Pokémon!
-
-@@ 050F25F
-Male or female Pokémon…\nWhichever, yours are strong!
-
-@@ 050F294
-A pity. The question of strong\nor rare remains unsettled.
-
-@@ 050F2E8
-Meowth is still so cute!\nMeow, meow, meow!\pWant to battle, meow?
-
-@@ 050F329
-Aw, my bugs…
-
-@@ 050F336
-I’m still little, but I’ve been\ntraining every day!\pDon’t go easy on me, okay?
-
-@@ 050F385
-We’re learning so much together.\nThanks for being our rival.
-
-@@ 050F3C2
-No rumble? Lame!
-
-@@ 050F3D3
-Hey, wait up!\nStill in a hurry, I see.\pSlow down and battle me,\nwon’t you?
-
-@@ 050F41E
-I’m still the best in my class!\nI train every morning, remember?\pWant to see the results?
-
-@@ 050F478
-Ease up!\nWhich way is out, again?
-
-@@ 050F49A
-Okay. I’ll keep looking for\nseashells.
-
-@@ 050F4C1
-Okay. I’ll go check the grass for\nnew Pokémon.
-
-@@ 050F4F0
-Then I’ll keep up my training\nin silence.
-
-@@ 050F51A
-Earthquake still won’t hit my birds.\nNot that you needed it!
-
-@@ 050F557
-Right. I should get back to my\nschoolwork, anyway.
-
-@@ 050F58A
-Aw! I lost the race!
-
-@@ 050F59F
-Darn!\nMy Pokémon still need more!
-
-@@ 050F5C1
-It’s cloudy today, so Chinchou\nis glowing.\pDo you want to battle?
-
-@@ 050F603
-Heheh, my haul still doesn’t\nmake the grade, does it?
-
-@@ 050F64B
-Not even my shorts\ncould save me!
-
-@@ 050F66D
-No? Then you’ll never make it\nas a sailor, mate!
-
-@@ 050F69E
-My bugs and I will keep training.\nNext time, you’ll see!
-
-@@ 050F6D7
-I’ve been learning about Pokémon\nsince we battled!\pWill you battle me again?
-
-@@ 050F724
-Okay! I’ll go tell my boyfriend\nyou chickened out!
 

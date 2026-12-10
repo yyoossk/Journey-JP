@@ -1,7 +1,8 @@
 # Journey の ROM から、ポインタで指されている英語の文字列を探して一覧にする
 import os, struct, json, collections
 HERE = os.path.dirname(os.path.abspath(__file__))
-d = open(os.path.join(HERE, '..', 'roms', 'journey.gba'), 'rb').read()
+# 環境変数 JOURNEY_SRC で別の版の ROM を指定できる（なしなら roms/journey.gba）
+d = open(os.environ.get('JOURNEY_SRC') or os.path.join(HERE, '..', 'roms', 'journey.gba'), 'rb').read()
 ptr = collections.Counter()
 for o in range(0, len(d) - 3, 4):
     v = struct.unpack_from('<I', d, o)[0]

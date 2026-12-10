@@ -1,579 +1,579 @@
-@@ 035A58D
+@@ 02F7A95
 {FD 01} switched shoes with the\nrunning shoes.
 
-@@ 035A9EB
+@@ 02F7EF3
 {FD 01}’s house
 
-@@ 0375B26
+@@ 031302E
 Which Pokémon needs tutoring?
 
-@@ 0375B44
+@@ 031304C
 Which move should I teach?
 
-@@ 0375C18
+@@ 0313120
 Hunh? There isn’t a single move that\nI can teach an egg.
 
-@@ 037E212
+@@ 031B71A
 Which Pokémon’s nickname should\nI critique?
 
-@@ 037E2B7
+@@ 031B7BF
 Ah, good. Then, what shall the new\nnickname be?
 
-@@ 037E2E7
+@@ 031B7EF
 Done! From now on, this Pokémon\nshall be known as {FD 02}!\pIt is a better name than before!\nHow fortunate for you!
 
-@@ 037E355
+@@ 031B85D
 I see.\nDo come visit again.
 
-@@ 037E371
+@@ 031B879
 Done! From now on, this Pokémon\nshall be known as {FD 02}!\pIt looks no different from before,\nand yet, this is vastly superior!\pHow fortunate for you!
 
-@@ 037E487
+@@ 031B98F
 Now, now.\nThat is merely an egg!
 
-@@ 037F613
+@@ 031CB1B
 Please enjoy yourself.
 
-@@ 0384CD1
+@@ 03221D9
 Which prize would you like?
 
-@@ 038884C
+@@ 0325D54
 Which topic do you want to read?
 
-@@ 0393328
+@@ 0330830
 Which Pokémon should forget a move?
 
-@@ 039334C
+@@ 0330854
 Which move should be forgotten?
 
-@@ 039339D
+@@ 03308A5
 Hm! {FD 02}’s {FD 03}?\nThat move should be forgotten?
 
-@@ 03933C9
+@@ 03308D1
 It worked to perfection!\p{FD 02} has forgotten\n{FD 03} completely.
 
-@@ 039343B
+@@ 0330943
 What?\nNo egg should know any moves.
 
-@@ 0395B4F
+@@ 0333057
 I surrender!
 
-@@ 039C854
+@@ 0339D5C
 The match ended up a draw.
 
-@@ 03AD4A4
+@@ 034A9AC
 The door is open.
 
-@@ 03B6D6E
+@@ 0354276
 Which heading do you want to read?
 
-@@ 03BEF8E
+@@ 035C496
 Link standby…
 
-@@ 03D524A
+@@ 0372752
 A large poster with a Smoochum print.
 
-@@ 03D5270
+@@ 0372778
 A Smoochum cushion.\nPlace it on a mat or a desk.
 
-@@ 03D52A1
+@@ 03727A9
 A Smoochum doll.\nPlace it on a mat or a desk.
 
-@@ 03D52CF
+@@ 03727D7
 A Togepi doll.\nPlace it on a mat or a desk.
 
-@@ 03D52FB
+@@ 0372803
 A Meowth doll.\nPlace it on a mat or a desk.
 
-@@ 03D5327
+@@ 037282F
 A Clefairy doll.\nPlace it on a mat or a desk.
 
-@@ 03D5355
+@@ 037285D
 A Ditto doll.\nPlace it on a mat or a desk.
 
-@@ 03D5380
+@@ 0372888
 A Cyndaquil doll.\nPlace it on a mat or a desk.
 
-@@ 03D53AF
+@@ 03728B7
 A Chikorita doll.\nPlace it on a mat or a desk.
 
-@@ 03D53DE
+@@ 03728E6
 A Totodile doll.\nPlace it on a mat or a desk.
 
-@@ 03D540C
+@@ 0372914
 A large doll.\nPlace it on a mat or a desk.
 
-@@ 03DD1EC
+@@ 037A6F4
 Would you like to challenge the\nwaiting trainers?
 
-@@ 03DD263
+@@ 037A76B
 Please do visit us again!
 
-@@ 03DD27D
+@@ 037A785
 That was too bad.\pI think you put in a tremendous\neffort in your battling.\pPlease come back and try again!
 
-@@ 03DD2E8
+@@ 037A7F0
 I hope you give it your best.
 
-@@ 03DD306
+@@ 037A80E
 When the trainers switch places,\nthe movement can be hectic.\pTo avoid the stampede, we moved\nthe reception counter here.\pI’m sorry for the inconvenience.
 
-@@ 03DD93B
+@@ 037AE43
 {FD 02} min. {FD 03}.{FD 04} sec.
 
-@@ 03E5223
+@@ 038272B
 You got me!
 
-@@ 03E64CA
+@@ 03839D2
 Hey! You have Pokémon!\nCome on!\lLet’s battle ’em!
 
-@@ 03E64FC
+@@ 0383A04
 No!\nCaterpie can’t hack it!
 
-@@ 03E6518
+@@ 0383A20
 Ssh! You’ll scare the bugs away.\nAnother time, okay?
 
-@@ 03E654D
+@@ 0383A55
 Yo!\nYou can’t jam out if you’re a\lPokémon trainer!
 
-@@ 03E6580
+@@ 0383A88
 Huh?\nI ran out of Pokémon!
 
-@@ 03E659B
+@@ 0383AA3
 That totally stinks! I’m going to\ncatch some stronger ones!
 
-@@ 03E65D7
+@@ 0383ADF
 Hey, wait up!\nWhat’s the hurry? Why the rush?
 
-@@ 03E6605
+@@ 0383B0D
 I give!\nYou’re good at this!
 
-@@ 03E6622
+@@ 0383B2A
 Sometimes, you can find stuff on\nthe ground.\pI’m looking for the stuff I\ndropped. Can you help me?
 
-@@ 03E6685
+@@ 0383B8D
 I might be little, but I won’t like\nit if you go easy on me!
 
-@@ 03E66C2
+@@ 0383BCA
 Oh, boo.\nNothing went right.
 
-@@ 03E66DF
+@@ 0383BE7
 I lost some of my allowance…
 
-@@ 03E66FC
+@@ 0383C04
 Did you know that Pokémon evolve?
 
-@@ 03E671E
+@@ 0383C26
 Oh!\nI lost!
 
-@@ 03E672A
+@@ 0383C32
 Bug Pokémon evolve quickly.\nThey’re a lot of fun!
 
-@@ 03E675C
-I was throwing Poké balls to\ncatch Pokémon, and I ran out.\pThat’s why you can never have too\nmany Poké balls.
+@@ 0383C64
+I was throwing Poké Balls to\ncatch Pokémon, and I ran out.\pThat’s why you can never have too\nmany Poké Balls.
 
-@@ 03E67CA
+@@ 0383CD2
 Trainer tips\pIf your Pokémon are weak and you\nwant to avoid battles, stay away\lfrom grassy areas!
 
-@@ 03E682C
+@@ 0383D34
 For poison, use antidote!\nGet it at Pokémon marts!
 
-@@ 03E685F
+@@ 0383D67
 Trainer tips\pContact Prof. Oak via a PC to\nget your Pokédex evaluated!
 
-@@ 03E68A6
-Trainer tips\pYou can’t catch a Pokémon that\nbelongs to someone else.\pThrow Poké balls only at wild\nPokémon to catch them!
+@@ 0383DAE
+Trainer tips\pYou can’t catch a Pokémon that\nbelongs to someone else.\pThrow Poké Balls only at wild\nPokémon to catch them!
 
-@@ 03E6920
+@@ 0383E28
 Trainer tips\pWeaken Pokémon before attempting\ncapture!\pWhen healthy, they may escape!
 
-@@ 03E6976
+@@ 0383E7E
 Leaving Viridian Forest\nPewter City ahead
 
-@@ 03E6B3F
+@@ 0384047
 Wow!\nShocked again!
 
-@@ 03E6B53
+@@ 038405B
 Kids like you shouldn’t be\nwandering around here in the dark.
 
-@@ 03E6B91
+@@ 0384099
 Did you come to explore the cave,\ntoo?
 
-@@ 03E6BB8
+@@ 03840C0
 Losing stinks!\nIt’s so uncool.
 
-@@ 03E6BD7
+@@ 03840DF
 I came all the way down here to\nshow off to girls.
 
-@@ 03E6C0A
+@@ 0384112
 Wow! It’s way bigger in here than\nI thought!
 
-@@ 03E6C37
+@@ 038413F
 Oh!\nI lost it!
 
-@@ 03E6C46
+@@ 038414E
 How do you get out of here?\nIt’s so big, I may get lost.
 
-@@ 03E6C7F
+@@ 0384187
 What!\nDon’t sneak up on me!
 
-@@ 03E6C9B
+@@ 03841A3
 My Pokémon won’t do!
 
-@@ 03E6CB0
+@@ 03841B8
 I have to find stronger Pokémon.\nWhere might they be?
 
-@@ 03E6CE6
+@@ 03841EE
 What?\nI’m waiting for my friends to find\lme here.
 
-@@ 03E6D18
+@@ 0384220
 I lost?
 
-@@ 03E6D20
+@@ 0384228
 I came because I heard there are\nsome very rare fossils here.
 
-@@ 03E6D5E
+@@ 0384266
 Suspicious men are in the cave.\nWhat about you?
 
-@@ 03E6D9A
+@@ 03842A2
 I saw them!\nI’m sure they’re from Team Rocket!
 
-@@ 03E6DC9
+@@ 03842D1
 You need to go through this cave\nto get to Cerulean City.
 
-@@ 03E6E03
+@@ 038430B
 I lost.
 
-@@ 03E6E0B
+@@ 0384313
 Zubat is tough!\nBut if you can catch one, you’ll\lbe able to count on it.
 
-@@ 03E6E54
+@@ 038435C
 Beware!\nZubat is a bloodsucker!
 
-@@ 03E6E74
+@@ 038437C
 Hi, I’m excavating for fossils here\nunder Mt. Moon.\pSometimes, Brock of Pewter gym\nlends me a hand.
 
-@@ 03E764D
+@@ 0384B55
 The passengers are restless from\nthis long voyage.\pYou might be challenged by the\nmore bored ones!
 
-@@ 03E785F
+@@ 0384D67
 Whew!\nScrubbing decks is hard work!
 
-@@ 03E7883
+@@ 0384D8B
 Urf… I feel ill…\pI got seasick, so I stepped out to\nget some air…
 
-@@ 03E78C5
+@@ 0384DCD
 Hey, matey!\pLet’s do a little jig!
 
-@@ 03E78E8
+@@ 0384DF0
 You’re impressive!
 
-@@ 03E78FB
+@@ 0384E03
 How many kinds of Pokémon do you\nthink there are in this big world?
 
-@@ 03E793F
+@@ 0384E47
 Ahoy, there!\nAre you seasick?
 
-@@ 03E795D
+@@ 0384E65
 I was just careless!
 
-@@ 03E7972
+@@ 0384E7A
 My pa said there are 100 kinds of\nPokémon. I think there are more.
 
-@@ 03E7A6D
+@@ 0384F75
 I saw an odd berry in the trash.\nI wonder what that was?
 
-@@ 03E7AA6
+@@ 0384FAE
 I’m so busy I’m getting dizzy!\nYou have to give me room here!
 
-@@ 03E7AE4
+@@ 0384FEC
 Hum-de-hum-de-ho…\pI peel spuds every day!\nHum-hum…
 
-@@ 03E7B17
+@@ 038501F
 Did you hear about Snorlax?\nIt’s a glutton.\pNo other Pokémon eats and sleeps\nthe way Snorlax can and does!
 
-@@ 03E7B82
+@@ 038508A
 Snivel… Sniff…\pI only get to peel onions…\nSnivel…
 
-@@ 03E7BB4
+@@ 03850BC
 Er-hem!\nIndeed I am le chef!\pLe main course is
 
-@@ 03E7BE3
+@@ 03850EB
 Salmon du salad!\pLes guests may gripe it’s fish\nagain, however!
 
-@@ 03E7C23
+@@ 038512B
 Eels au barbecue!\pLes guests will mutiny, I fear.
 
-@@ 03E7C55
+@@ 038515D
 Prime beefsteak!\pBut, have I enough fillets du\nbeef?
 
-@@ 03E7DAE
+@@ 03852B6
 {FD 01} rubbed the captain’s\nback!\pRub-rub…\nRub-rub…
 
-@@ 03E8011
+@@ 0385519
 Oh, no!\nYou have no room for this!
 
-@@ 03E8034
+@@ 038553C
 Yuck!\nShouldn’t have looked!
 
-@@ 03E8051
+@@ 0385559
 How to conquer seasickness…\nThe captain’s reading this!
 
-@@ 03E8177
+@@ 038567F
 Wow! \nYou’re great!
 
-@@ 03E818B
+@@ 0385693
 Listen, listen!\nLet me be your friend, okay?\pThen we can trade Pokémon and\ndo stuff.
 
-@@ 03E81E0
+@@ 03856E8
 I collected these Pokémon\nfrom all around the world!
 
-@@ 03E8215
+@@ 038571D
 Oh, no!\nI went around the world for these!
 
-@@ 03E8240
+@@ 0385748
 You hurt my poor Pokémon!\pI demand that you heal them at a\nPokémon Center!
 
-@@ 03E828B
+@@ 0385793
 We are cruising around the world,\nmy children and I.
 
-@@ 03E8305
+@@ 038580D
 I always travel with Wigglytuff.\nI never leave home without it.
 
-@@ 03E83AB
+@@ 03858B3
 Waitress, I would like a cherry\npie, please!
 
-@@ 03E8434
+@@ 038593C
 Humph! You rude child!\nYou have no sense of courtesy!
 
-@@ 03E846A
+@@ 0385972
 I wish to be left alone!\nGet out!
 
-@@ 03E8521
+@@ 0385A29
 My, my friends…
 
-@@ 03E8531
+@@ 0385A39
 You should be nice to friends!
 
-@@ 03E867E
+@@ 0385B86
 Good match!\nAh, I feel young again!
 
-@@ 03E86A2
+@@ 0385BAA
 Fifteen years ago, I would\nhave won!
 
-@@ 03E86C7
+@@ 0385BCF
 Check out what I fished up!
 
-@@ 03E86E3
+@@ 0385BEB
 I’m all out!
 
-@@ 03E86F0
+@@ 0385BF8
 Party?\pThe cruise ship’s party should be\nover by now.
 
-@@ 03E877A
+@@ 0385C82
 Small trees can be chopped down\nusing the move cut.\pBut remember this!\nCut is an HM technique.\pOnce learned, it is not so easily\ndiscarded.
 
-@@ 03E88A6
+@@ 0385DAE
 I must salute you!
 
-@@ 03E88B9
+@@ 0385DC1
 Personally, I prefer strong and\nrare Pokémon.
 
-@@ 03E88E7
+@@ 0385DEF
 I don’t believe I saw you at the\nparty?
 
-@@ 03E890F
+@@ 0385E17
 Take it easy!
 
-@@ 03E891D
+@@ 0385E25
 Oh, I adore your strong Pokémon!\nOh, how I envy you for them!
 
-@@ 03E89C6
+@@ 0385ECE
 Me and my daddy think the safari\nzone is awesome!\lI wish we could go there again.
 
-@@ 03E8A60
+@@ 0385F68
 I hear many people get seasick.
 
-@@ 03E8B12
+@@ 038601A
 Argh!\nBeaten by a kid!
 
-@@ 03E8B29
+@@ 0386031
 When we’re out at sea, jellyfish\nPokémon sometimes drift by.
 
-@@ 03E8B66
+@@ 038606E
 Hello, stranger!\pI can’t tell if you’re from the seas\nor mountains, but stop and chat.\pAll my Pokémon are from the sea.
 
-@@ 03E8BDE
+@@ 03860E6
 Darn!\nI let that one get away!
 
-@@ 03E8BFD
+@@ 0386105
 I was going to make you my\nassistant, too!
 
-@@ 03E8C7E
+@@ 0386186
 Okay, you’re not bad.
 
-@@ 03E8C94
+@@ 038619C
 We caught all our Pokémon while\nwe were out at sea.
 
-@@ 03E8D18
+@@ 0386220
 Argh!\nLost it!
 
-@@ 03E8D27
+@@ 038622F
 Sea Pokémon live in deep water.\nYou’ll need a rod to fish them up!
 
-@@ 03E8E02
+@@ 038630A
 Right!\nGood battle, mate!
 
-@@ 03E8E1C
+@@ 0386324
 Hahaha!\nWant to be a sailor, mate?
 
-@@ 03E8E3F
+@@ 0386347
 Come on, then!\nMy sailor’s pride is at stake!
 
-@@ 03E8E6D
+@@ 0386375
 Your spirit sank me!
 
-@@ 03E8E82
+@@ 038638A
 Did you see the fishing guru in\nVermilion City?
 
-@@ 03E8FA5
+@@ 03864AD
 I’m glad to see that everyone is\nlooking refreshed and chipper.
 
-@@ 03E8FE5
+@@ 03864ED
 Oh, I’m sorry for fussing over you.\nYou look like my little brother…
 
-@@ 03E902A
+@@ 0386532
 Oh, I’m sorry for fussing over you.\nYou look like my little sister…
 
-@@ 03E9388
+@@ 0386890
 I lost out…
 
-@@ 03E9394
+@@ 038689C
 I never wanted to lose to anybody,\nespecially to a younger kid…
 
-@@ 03E93D4
+@@ 03868DC
 I can see you’re good.\nLet me see exactly how good!
 
-@@ 03E9408
+@@ 0386910
 I had a chance…
 
-@@ 03E9418
+@@ 0386920
 Tch!\nI concede, you are better than I!
 
-@@ 03E961B
+@@ 0386B23
 No!\nUnbelievable!
 
-@@ 03E962D
+@@ 0386B35
 I can beat you when it comes to\nknowledge about Pokémon!
 
-@@ 03E9666
+@@ 0386B6E
 This here is Victory Road.\nIt’s the final test for trainers!
 
-@@ 03E96A3
+@@ 0386BAB
 Atcho!
 
-@@ 03E96AA
+@@ 0386BB2
 If you get stuck, try moving some\nboulders around.
 
-@@ 03E96DD
+@@ 0386BE5
 Ah, so you wish to challenge the\nElite Four?
 
-@@ 03E9716
+@@ 0386C1E
 {FD 06} also came through here.
 
-@@ 03E9731
+@@ 0386C39
 Come on!\nI’ll whip you!
 
-@@ 03E9749
+@@ 0386C51
 I got whipped!
 
-@@ 03E9758
+@@ 0386C60
 You earned the right to be on\nVictory Road…
 
-@@ 03E9784
+@@ 0386C8C
 Is Victory Road too tough?
 
-@@ 03E979F
+@@ 0386CA7
 Well done!
 
-@@ 03E97AA
+@@ 0386CB2
 Many trainers give up their\nchallenge here and go home.
 
-@@ 03E9A30
+@@ 0386F38
 I’ll teach you the technique\nanytime.
 
-@@ 03E9A56
+@@ 0386F5E
 Which Pokémon should I teach\ndouble-edge?
 
-@@ 03E9A80
+@@ 0386F88
 Keep that drive going for the\nPokémon League!\pTake a run at them and knock ’em\nout!
 
-@@ 03E9AD4
+@@ 0386FDC
 I heard rumors of a child prodigy.
 
-@@ 03E9AF7
+@@ 0386FFF
 The rumors were true!
 
-@@ 03E9B0D
+@@ 0387015
 So, it was you who beat Giovanni\nof Team Rocket?
 
-@@ 03E9B3E
+@@ 0387046
 Trainers live to seek stronger\nopponents.
 
-@@ 03E9B68
+@@ 0387070
 Oh!\nSo strong!
 
-@@ 03E9B77
+@@ 038707F
 By fighting tough battles, you get\nstronger.
 
-@@ 03E9BA4
+@@ 03870AC
 I’ll show you just how good you\nare. Not!
 
-@@ 03E9BCE
+@@ 03870D6
 I’m furious!
 
-@@ 03E9BDB
+@@ 03870E3
 You showed me just how good\nI was…
 
-@@ 03E9BFE
+@@ 0387106
 Only the chosen can pass here!
 
-@@ 03E9C1D
+@@ 0387125
 I don’t believe it!
 
-@@ 03E9C31
+@@ 0387139
 All trainers here are headed to\nthe Pokémon League.\pDon’t let down your guard.
 
-@@ 03E9C80
+@@ 0387188
 Ray: Together, the two of us are\ndestined for greatness!
 
-@@ 03E9CB9
+@@ 03871C1
 Ray: Ludicrous!\nThis can’t be!
 
-@@ 03E9CD8
+@@ 03871E0
 Ray: You’ve beaten us.\nGreatness remains elusive…
 
-@@ 03E9D0A
+@@ 0387212
 Ray: Together, the two of us are\nstriving for the pinnacle.\pWe need you to bring two Pokémon\ninto battle with us.
 
-@@ 03E9D7C
+@@ 0387284
 Tyra: We’re trying to become\nchampions together.
 
-@@ 03E9DAD
+@@ 03872B5
 Tyra: Oh, but…
 
-@@ 03E9DBC
+@@ 03872C4
 Tyra: You’ve taught me that power\ncan be infinite in shape and form.
 
-@@ 03E9E01
+@@ 0387309
 Tyra: You can’t battle with us if\nyou have only one Pokémon.
 
-@@ 03EA02A
+@@ 0387532
 Silph Co. Head office\n1f
 
-@@ 03EA14F
+@@ 0387657
 How did you know\nI was a Rocket?
 
-@@ 03EA170
+@@ 0387678
 I work for both Silph and team\nRocket.
 

@@ -1,0 +1,33 @@
+@@ 1244794
+If you want to do something with\nme, just give me a shout!\p
+
+@@ 1244818
+Huh? My trainer card…\nWhere’d it go now?\lSorry! I’ll show you another time!\p
+
+@@ 12448BC
+Sorry! My Pokémon don’t seem to\nbe feeling too well right now.\lLet me battle you another time.\p
+
+@@ 1244C20
+Oh, hey! We’re in a chat right now.\nWant to join us?
+
+@@ 1244C78
+Awaiting a response from\nthe other trainer…
+
+@@ 1244CC0
+Somebody has contacted you.{FC 08 3C}
+
+@@ 1244D74
+Hiya! Is there something that you\nwanted to do?
+
+@@ 1244EC4
+The other trainer appears\nunavailable…\p
+
+@@ 1245028
+1 player\nneeded.
+
+@@ 1245A38
+Nothing changed!
+
+@@ 1245B28
+It won’t eat anymore…
+
