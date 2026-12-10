@@ -1,6 +1,7 @@
 """タイプの絵（32x16 を 26 こ：タイプ 21 こ＋コンテスト 5 こ）を日本語にする。
-・ずかんなど（expansion の gMoveTypes_Gfx、0xC66EF8）：白い字（F）とかげ（E）
-・能力の画面（Journey の 3 文字の絵、0xD19DEC）：左に印、右に白い字（かげなし）。字は 3 字まで
+・ずかんなど（expansion の gMoveTypes_Gfx、0x80132C）：白い字（F）とかげ（E）
+・能力の画面（Journey の 3 文字の絵、0xFA80E4。同じ中身の 0xFA0C94 もあり、両方とも新しい絵へ）：左に印、右に白い字（かげなし）。字は 3 字まで
+（場所は v1.0.4）
 元の絵はゲームの展開の関数で展開（gfx_cache）し、字を消して日本語を描き、LZ77 で入れなおす。"""
 import struct
 import gfx_cache
@@ -8,8 +9,10 @@ from lz77 import compress
 from summary_labels import glyph
 
 SIZE = 26 * 256
-DEX = 0xC66EF8
-SUMMARY = 0xD19DEC
+DEX = 0x80132C
+SUMMARY = 0xFA80E4
+SUMMARY_COPY = 0xFA0C94     # SUMMARY と同じ圧縮データ（v1.0.1 の 0x1076E60 にあたる）
+COPY_LEN = 2340             # SUMMARY の圧縮データの長さ
 DEX_NAMES = ['？？？', 'ノーマル', 'かくとう', 'ひこう', 'どく', 'じめん', 'いわ', 'むし', 'ゴースト', 'はがね',
              '？？？', 'ほのお', 'みず', 'くさ', 'でんき', 'エスパー', 'こおり', 'ドラゴン', 'あく', 'フェアリー', 'ステラ',
              'かっこよさ', 'うつくしさ', 'かわいさ', 'かしこさ', 'たくましさ']
@@ -82,11 +85,18 @@ def patch(r, enc, alloc_raw, tw):
             out += pack(px)
         z = alloc_raw(tw, compress(bytes(out)))
         # この絵を指している所（CompressedSpriteSheet など）を全部新しい絵へ
-        old = struct.pack('<I', 0x08000000 + src)
-        i = d.find(old)
-        while i >= 0:
-            if i % 4 == 0:
-                r.put(i, struct.pack('<I', 0x08000000 + z))
-                n += 1
-            i = d.find(old, i + 1)
+        olds = [src]
+        if summary:
+            # 同じ圧縮データの写し（英語版で中身が同じときだけ）
+            if bytes(r.src[SUMMARY_COPY:SUMMARY_COPY + COPY_LEN]) == bytes(r.src[src:src + COPY_LEN]):
+                olds.append(SUMMARY_COPY)
+        for o in olds:
+            old = struct.pack('<I', 0x08000000 + o)
+            i = d.find(old)
+            while i >= 0:
+                if i % 4 == 0 and bytes(r.src[i:i + 4]) == old:
+                    r.put(i, struct.pack('<I', 0x08000000 + z), old)
+                    n += 1
+                i = d.find(old, i + 1)
     return n
+

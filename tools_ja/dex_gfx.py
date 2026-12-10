@@ -1,8 +1,8 @@
 """ずかん（HGSS ふう）の絵の中の英語を日本語に。"""
 import sprite_text as S
 
-# ずかんの一覧の右の箱（OBJ の絵 0x11FC568 と 0x11FC1C0。2 つは同じ並び）
-SHEETS = (0x11FC568, 0x11FC1C0)
+# ずかんの一覧の右の箱（OBJ の絵 0x9C39C0 と 0x9C3618。2 つは同じ並び）（v1.0.4 の場所）
+SHEETS = (0x9C39C0, 0x9C3618)
 
 
 def patch(r, enc, alloc_raw, tw):
@@ -54,18 +54,18 @@ def bg_text(d, codes, px, x0, x1, y0, y1, ytop, fg, shadow, erase, bgrow, adv=No
 def patch_bg(r, enc, alloc_raw, tw):
     import bg_relabel
     d = r.d
-    # 一覧の下の START→MENU・SELECT→SEARCH（字の絵 0x11FC930、配置図 0x11FAAC8 の 17〜19 行・14〜23 列）
+    # 一覧の下の START→MENU・SELECT→SEARCH（字の絵 0x9C3D88、配置図 0x9C1F20 の 17〜19 行・14〜23 列）
     def menu_search(px):
         bgrow = lambda y: 4 if y == 16 else 1
         bg_text(d, enc('メニュー'), px, 4, 27, 14, 23, 10, 0xF, 4, (0xF, 4), bgrow, adv=6)
         bg_text(d, enc('けんさく'), px, 37, 76, 14, 23, 10, 0xF, 4, (0xF, 4), bgrow, adv=7)
-    # START のメニュー（配置図 0x11FAC88 の 1〜8 行・18〜28 列、1 つ 2 行）
+    # START のメニュー（配置図 0x9C20E0 の 1〜8 行・18〜28 列、1 つ 2 行）
     def item(word):
         return lambda px: bg_text(d, enc(word), px, 0, 87, 2, 13, 1, 0xF, 3, set(range(16)) - {1}, lambda y: 1, adv=8, align='left')
     menu = [(18, 1 + 2 * k, 11, 2, item(w)) for k, w in
             enumerate(['いちらんに もどる', 'いちばん うえ', 'いちばん した', 'ずかんを とじる'])]
-    return bg_relabel.relabel(r, alloc_raw, tw, 0x11FC930,
-                              {0x11FAAC8: [(14, 17, 10, 3, menu_search)], 0x11FAC88: menu})
+    return bg_relabel.relabel(r, alloc_raw, tw, 0x9C3D88,
+                              {0x9C1F20: [(14, 17, 10, 3, menu_search)], 0x9C20E0: menu})
 
 
 def pill(d, enc, word, x0, x1, y0, y1, fg=3, border=6):
@@ -95,5 +95,5 @@ def patch_search(r, enc, alloc_raw, tw):
     ]
     for k, w in enumerate(['なまえ', 'いろ', 'タイプ', 'ならび', 'モード', 'けってい']):
         regions.append((0, 2 + 2 * k, 5, 2, pill(d, enc, w, 4, 35, 1, 14)))
-    spec = {m: regions for m in (0x11FA09C, 0x11FA228, 0xFF4DD4)}
-    return bg_relabel.relabel(r, alloc_raw, tw, 0x11FAD28, spec)
+    spec = {m: regions for m in (0x9C14F4, 0x9C1680, 0x7C7F94)}
+    return bg_relabel.relabel(r, alloc_raw, tw, 0x9C2180, spec)

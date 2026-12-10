@@ -10,11 +10,18 @@ from summary_labels import glyph
 
 LABELS = ['せつめい', 'ぶんぷ', 'のうりょく', 'しんか', 'なきごえ', 'おおきさ']
 # 字の絵 → [(配置図, 今のページ)]
+# （場所は v1.0.4）
 PAGES = {
-    0x11FBAB0: [(0x11FA944, 0), (0xFED534, 1), (0x11FA740, 2)],
-    0x11FB784: [(0x11FA69C, 3)],
-    0x11FB304: [(0x11FA4E8, 4), (0x11FA3C0, 5)],
+    0x9C2F08: [(0x9C1D9C, 0), (0x9BE998, 1), (0x9C1B98, 2)],
+    0x9C2BDC: [(0x9C1AF4, 3)],
+    0x9C275C: [(0x9C1940, 4), (0x9C1818, 5)],
 }
+# ぶんぷ（1）の配置図 0x9BE998 はポインタで指されず、0x81DF1AC で 0x89BE978（文の表）＋ 0x20 として読まれる：
+#   mov r1,r9 ; movs r3,#0 ; movs r2,#0 ; adds r1,#0x20 ; movs r0,#1 ; bl CopyToBgTilemapBuffer
+AREA_MAP = 0x9BE998
+AREA_CODE = 0x1DF1AC
+AREA_CODE_EN = bytes.fromhex('4946002300222031')
+AREA_POOL = (0x1DF228, 0x089BE978)
 X0, X1, Y0, Y1 = 18, 221, 1, 12        # 字を消す所
 BG = 7
 STYLE = {False: (6, 9), True: (1, 0xF)}   # (字, ふち)
@@ -129,7 +136,10 @@ def patch(r, enc, alloc_raw, tw):
         nrep += repoint(r, tsrc, z)
         for m, _ in pages:
             zm = alloc_raw(tw, compress(bytes(maps[m])))
-            nrep += repoint(r, m, zm)
+            if m == AREA_MAP:
+                nrep += repoint_area(r, zm)
+            else:
+                nrep += repoint(r, m, zm)
     return nrep, added
 
 
@@ -138,8 +148,27 @@ def repoint(r, old, new):
     n = 0
     i = r.d.find(o)
     while i >= 0:
-        if i % 4 == 0:
-            r.put(i, struct.pack('<I', 0x08000000 + new))
+        if i % 4 == 0 and bytes(r.src[i:i + 4]) == o:
+            r.put(i, struct.pack('<I', 0x08000000 + new), o)
             n += 1
         i = r.d.find(o, i + 1)
     return n
+
+
+def repoint_area(r, new):
+    """ぶんぷの配置図を新しい場所から読むように、0x81DF1AC の 8 バイトを飛び先へ（r0 は次で入れなおすので使ってよい）"""
+    from asm import assemble
+    pool, val = AREA_POOL
+    if bytes(r.src[AREA_CODE:AREA_CODE + 8]) != AREA_CODE_EN or struct.unpack_from('<I', r.src, pool)[0] != val \
+            or val + 0x20 != 0x08000000 + AREA_MAP:
+        raise SystemExit('dex_tabs: ぶんぷの配置図を読むプログラムがちがう')
+    stub = r.add_code('''
+        ldr r1, =0x%X
+        movs r3, #0
+        movs r2, #0
+        ldr r0, =0x%X
+        bx r0
+        .ltorg
+    ''' % (0x08000000 + new, 0x08000000 + AREA_CODE + 8 + 1))
+    r.put(AREA_CODE, assemble('ldr r1, [pc, #0]\nbx r1\n.word 0x%X' % (0x08000001 + stub), AREA_CODE), AREA_CODE_EN)
+    return 1
