@@ -1190,6 +1190,8 @@ def main():
     print('ずかんの すがた・コンテストわざの見出しの直し %d' % form_fixes.patch(r, enc, alloc_raw, tw))
     import summary_fixes2
     print('能力の画面の Exp.・Sheen・コンテストの部門・コンテストわざの説明の直し %d' % summary_fixes2.patch(r, enc, alloc_raw, tw))
+    import summary_fixes3
+    print('能力の画面の わざの PP・下の帯の直し %d' % summary_fixes3.patch(r, enc, alloc_raw, tw))
     open(OUT, 'wb').write(r.d)
     print('できた: work/journey_jp.gba  CRC32 %08X  プログラム %X まで' % (zlib.crc32(r.d), r.code))
 
