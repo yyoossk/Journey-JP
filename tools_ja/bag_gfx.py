@@ -1,7 +1,7 @@
 """バッグの「きのみ」「わざマシン」のポケットの左上の「SEL INFO」の札を「SEL データ」にする。
 
-札はスプライトではなく BG2 の字の絵（バッグの BG の字の絵、tANS で圧縮、0x1079654、展開して 0x2000 = 256 枚、
-指しているのは 0x27B518 の 1 か所）の 0xB0〜0xB8 番（3x3 枚 = 24x24 ドット）。この 2 つのポケットのときだけ、
+札はスプライトではなく BG2 の字の絵（バッグの BG の字の絵、tANS で圧縮、0xFA9F8C（v1.0.1 は 0x1079654）、
+展開して 0x2000 = 256 枚、指しているのは 0x24A86C の 1 か所）の 0xB0〜0xB8 番（3x3 枚 = 24x24 ドット）。この 2 つのポケットのときだけ、
 ゲームが配置図の 0〜2 行・10〜12 列にこの 9 枚を並べる。
 SELECT をおすと、下の説明のまどが かわる（きのみ：あじ・おおきさ・かたさ、
 わざマシン：せつめい → タイプ・いりょく・PP・めいちゅう → コンテストの せつめい）。
@@ -14,11 +14,13 @@ SEL の札はそのまま残し、11〜23 行目を黒でぬって、白い字�
 
 ついでに 2 つ（patch の中でいっしょにする）:
 ・たたかいの てもちの画面（いれかえ など）の右の わざの一覧：名前を まど の x=10 から書き、右の x=72 あたりに
-  タイプの しるしがある。英語は名前の はばが 62 ドットまでになるように字体をえらんでいる（0x8299FB4〜）が、
+  タイプの しるしがある。英語は名前の はばが 62 ドットまでになるように字体をえらんでいる
+  （v1.0.4 は 0x825510E の GetFontIdToFit(名前, 字体, 0, 62)）が、
   日本語の字は どの字体でも 8 ドットなので、8 字の「だんがいのつるぎ」（64 ドット）が しるしに かかる。
-  → 名前を書く前（0x8299FD8）に字の数 n を数え、x = 70 − 8n（10 より大きければ 10、2 より小さければ 2）にする。
+  → 名前を書く前（0x8255120：ldr r3,=色−0x3F ; adds r3,#0x3F ; ands r1,r0（字体）; movs r2,#10（x））に
+    字の数 n を数え（名前は r9）、x = 70 − 8n（10 より大きければ 10、2 より小さければ 2）にする。
     7 字までは今までどおり x=10、8 字は x=6。
-・日本語の小さいフォント（0x10BEC34、2bpp、能力の画面の わざの名前 など）の小さい「ョ」（0x86）の字は
+・日本語の小さいフォント（0x74D63C（v1.0.1 は 0x10BEC34）、2bpp、能力の画面の わざの名前 など）の小さい「ョ」（0x86）の字は
   左の 0〜4 列（字 0〜3・かげ 4）にあり、ほかの小さい字（ャ・ュ・ょ など 0〜5 列）より 1 ドット左に よっている。
   そのため「ガリョウテンセイ」の ョ と ウ の間が あいて見える。→ ョ の絵を 1 ドット右へ（1〜5 列）。
 
@@ -29,9 +31,9 @@ build.py から（more_gfx.patch などの後に）:
 import struct
 import sprite_text as S
 
-SRC = 0x1079654          # バッグの BG2 の字の絵（tANS）
+SRC = 0xFA9F8C           # バッグの BG2 の字の絵（tANS）
 SIZE = 0x2000
-SLOT = 0x27B518          # 指している所
+SLOT = 0x24A86C          # 指している所
 HEADER = bytes.fromhex('0680540a')
 FIRST = 0xB0             # SEL INFO の 9 枚
 BLACK, WHITE = 5, 4
@@ -65,25 +67,27 @@ EXPECT = [
 ]
 
 
-PARTY_MOVE_X = 0x299FD8                     # ldr r3,=色 ; movs r2,#10（x）; mov r1,r11 ; str r3,[sp]
-PARTY_MOVE_X_EN = bytes.fromhex('514b0a2259460093')
-PARTY_COLORS = 0x29A120                     # ldr r3 の先（0x0907A917）
-FONT = 0x10BEC34
+PARTY_MOVE_X = 0x255120                     # ldr r3,=色−0x3F ; adds r3,#0x3F ; ands r1,r0 ; movs r2,#10（x）
+PARTY_MOVE_X_EN = bytes.fromhex('484b3f3301400a22')
+PARTY_COLORS = 0x255244                     # ldr r3 の先（0x08FAAD4C。＋0x3F の 0x8FAAD8B が 色の表）
+PARTY_NAME_EN = bytes.fromhex('07983e23002200218146')   # 0x8255104：ldr r0,[sp,#0x1C] ; movs r3,#0x3E ; movs r2,#0 ; movs r1,#0 ; mov r9,r0（名前）
+FONT = 0x74D63C
 SMALL_YO = 0x86
 SMALL_YO_EN = (bytes.fromhex('000000000000000000000000805580a9'), bytes.fromhex('805580a9805580aa0000000000000000'))
 
 
 def patch_party_move_x(r):
     """手持ちの画面の わざの名前の x を 字の数で決める（8 字以上は左へ）"""
-    if bytes(r.src[PARTY_MOVE_X:PARTY_MOVE_X + 8]) != PARTY_MOVE_X_EN:
+    if bytes(r.src[PARTY_MOVE_X:PARTY_MOVE_X + 8]) != PARTY_MOVE_X_EN or \
+            bytes(r.src[0x255104:0x255104 + len(PARTY_NAME_EN)]) != PARTY_NAME_EN:
         print('  bag_gfx: 手持ちの画面の わざの名前の所が英語版とちがうので書かない')
         return 0
-    colors = struct.unpack_from('<I', r.src, PARTY_COLORS)[0]
+    colors = struct.unpack_from('<I', r.src, PARTY_COLORS)[0] + 0x3F
+    #   もどり先（0x8255128）は str r3,[sp]（r3 ＝ 色）; ldr r0,[sp,#0xC] ; movs r3,#1 ; bl … なので、
+    #   とび先に r0 を使い、r3 に 色を入れて もどる
     r.hook(PARTY_MOVE_X, PARTY_MOVE_X_EN, '''
-        ldr r3, =0x%X
-        str r3, [sp]
-        mov r1, r11
-        mov r0, r8                  @ r8 = わざの名前
+        ands r1, r0                 @ r1 = 字体
+        mov r0, r9                  @ r9 = わざの名前
         movs r2, #0
     1:
         ldrb r3, [r0, r2]
@@ -103,8 +107,9 @@ def patch_party_move_x(r):
         bge 4f
         movs r2, #2
     4:
-        ldr r3, =RET
-        bx r3
+        ldr r3, =0x%X
+        ldr r0, =RET
+        bx r0
         .ltorg
     ''' % colors)
     return 1

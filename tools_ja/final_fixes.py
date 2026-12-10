@@ -1,22 +1,27 @@
-"""のこりの こまかい直し（はじめの ボックスの名前・たたかいの じょうほうの画面の「+」）。
+"""のこりの こまかい直し（はじめの ボックスの名前・たたかいの じょうほうの画面の「+」）。場所は Journey v1.0.4。
 
   build.py から  final_fixes.patch(r, enc, alloc_raw, tw)  で呼ぶ（misc_fixes の あと、ROM を書き出す前）。
 
   1. はじめから あそぶと ボックスの名前が「Box1」〜「Box14」になる
-     （0x8222A40 の ResetPokemonStorageSystem：1 字目「B」を movs r3,#0xBC で書き、
-       2 字目からは 0x8222AEC の値（0x0904B2A8）＋0x65 の「ox」を写して、そのあと 数）
-     → 1 字目を「ボ」、2 字目からを 新しく置いた「ックス」に（0x8222AEC を「ックス」−0x65 に）
+     （0x81FED44 の ResetPokemonStorageSystem：StringCopy(名前, 0x8F77AB4「Box」) のあとに 数。
+       「Box」は 0x81FEDE0 の 定数で 指している（ほかに 指している所は ない））
+     → 0x81FEDE0 を 新しく置いた「ボックス」に
   2. たたかいの じょうほうの画面の「+」（2E ＝ 日本語の字で「ん」）→ 日本語の字の ＋（F9 04、2 バイト）
-     a. のうりょくの 段階「+2」（0x80983B0：わくの +0x18 に「+」、+0x19 から 数）
-     b. 同じ 段階の文（0x8098400：gStringVar1（0x2003CB8）に「+」、0x2003CB9 から 数）
-     c. きゅうしょ の 段階「+1」（0x8099550：わくの +0x18 に「+」、+0x19 から 数）
-     どれも F9 04 を書き、数を 1 バイト うしろから書く（わくの +0x18〜+0x2B は 20 バイトの文の場所）
+     a・b. のうりょくの 段階「+2」（0x8086476 からの、段階が プラスの ときだけの ところ）
+        わく（r11）の +0x18 に「+」、+0x19 から 数（ConvertIntToDecimalStringN、0x823FA4C）、
+        +0x9F に 色の番号 2。そのあと 名前を 0x203BF54 に写し（StringCopy、0x823F938）、
+        gStringVar1（0x203BE54）に「+」、0x203BE55 から 数
+        → この ところ（0x8086476〜0x80864B1）を まるごと あき領域の プログラムにして、
+          「+」の かわりに F9 04 を書き、数を 1 バイト うしろから書く
+     c. きゅうしょ の 段階「+1」（0x8087604：わくの +0x18 に「+」、+0x19 から 数）
+     わくの +0x18〜+0x2B は 20 バイトの文の場所
 英語版と同じ中身か（r.src）を確かめてから書く。ちがうときは書かずに知らせる（skipped）。
 """
 import struct
 
 R = 0x08000000
-CONV = 0x0826DFBC          # ConvertIntToDecimalStringN
+CONV = 0x0823FA4C          # ConvertIntToDecimalStringN
+STRCPY = 0x0823F938        # StringCopy（写した文の FF の場所を返す）
 
 
 def patch(r, enc, alloc_raw, tw):
@@ -29,91 +34,97 @@ def patch(r, enc, alloc_raw, tw):
         return bytes(src[off:off + len(b)]) == b and bytes(r.d[off:off + len(b)]) == b
 
     # ---------------------------------------------------------------- 1. ボックスの名前
-    if same(0x222A76, b'\xbc\x23') and same(0x222AEC, struct.pack('<I', 0x0904B2A8)) \
-            and same(0x104B30C, enc('Box') + b'\xff'):
-        jp = enc('ボックス')
-        rest = tw.alloc(jp[1:])
-        r.put(0x222A76, bytes([jp[0], 0x23]))                       # movs r3,#ボ
-        r.put(0x222AEC, struct.pack('<I', R + rest - 0x65))
+    BOX_LIT, BOX_EN = 0x1FEDE0, 0xF77AB4
+    #   0x81FED72 ldr r7,=「Box」 ; ldr r0,[r6] ; movs r1,r7 ; adds r0,r0,r5 ; bl StringCopy ; movs r1,r4 ; movs r3,#2 …
+    if same(BOX_LIT, struct.pack('<I', R + BOX_EN)) and same(BOX_EN, enc('Box') + b'\xff') \
+            and same(0x1FED72, bytes.fromhex('1b4f30683900')) and src.count(struct.pack('<I', R + BOX_EN)) == 1:
+        r.put(BOX_LIT, struct.pack('<I', R + tw.alloc(enc('ボックス'))))
         n += 1
     else:
-        skipped.append('222A76 box name')
+        skipped.append('%07X box name' % BOX_LIT)
 
-    # ---------------------------------------------------------------- 2a. 段階「+2」（わく）
-    #   0x80983B0  adds r0,#0x19 ; mov r3,r8 は前 ; cmp r3,#0 ; bgt ; b 0x8098A08（負）; movs r3,#0x2E ; movs r2,#2
-    #   0x80983BC から（負の道も ここへ もどる）ldr r1,[sp,#8] ; strb r3,[r1,#0x18] ; movs r3,#0x9F ; strb r2,[r1,r3]
-    A = 0x983B0
-    A_EN = bytes.fromhex('1930002b00dc27e32e230222')
-    if same(A, A_EN) and same(0x983BC, bytes.fromhex('02990b769f23ca54')) and same(0x98A08, bytes.fromhex('ae230122d6e4')):
+    # ---------------------------------------------------------------- 2a・2b. 段階「+2」（わく と gStringVar1）
+    #   0x8086524 adds r0,#0x19（r0 ＝ わく＋0x19）; cmp r7,#0 ; bgt 0x8086476（プラス）
+    #   0x8086476 movs r3,#0x2E ; mov r10,r3 ; … ; strb（わく+0x18 に「+」）; … ; strb（わく+0x9F に 2）;
+    #             bl ConvertInt(r0, r8, 0, 2) ; movs r7,#0xFF ; strb r7,[r0] ;
+    #             ldr r0,=0x203BF54 ; mov r1,r9 ; bl StringCopy ;
+    #             ldr r3,[sp,#0x14]（＝0x203BE54）; strb「+」; ldr r0,=0x203BE55 ; bl ConvertInt(r0, r8, 0, 2) ;
+    #             strb r7,[r0] ; 0x80864B2 へ（ここから先は マイナスの ところと 同じ）
+    A, A_END = 0x86476, 0x864B2
+    A_EN = bytes.fromhex('2e239a465b46524659461a769f232c3aca5400229d3b4146b9f1ddfa'
+                         'ff27494607706248b9f14dfa5246059b41461a70604802230022b9f1cefa0770')
+    assert len(A_EN) == A_END - A
+    lits_ok = (struct.unpack_from('<I', src, 0x86620)[0] == 0x0203BE54 and          # [sp,#0x14]
+               struct.unpack_from('<I', src, 0x86624)[0] == 0x0203BF54 and
+               struct.unpack_from('<I', src, 0x86628)[0] == 0x0203BE55 and
+               src[0x86524:0x8652A] == bytes.fromhex('1930002fa5dc'))           # adds r0,#0x19 ; cmp r7,#0 ; bgt
+    if lits_ok and same(A, A_EN):
         stub = r.add_code('''
-            adds r0, #0x19
-            mov r3, r8
-            cmp r3, #0
-            bgt 1f
-            ldr r3, =0x08098A09
-            bx r3
-        1:
-            ldr r1, [sp, #8]
-            movs r3, #0xF9
-            strb r3, [r1, #0x18]
-            movs r3, #4
-            strb r3, [r1, #0x19]
-            adds r0, #1
+            mov r3, r11                 @ わく
+            movs r2, #0xF9
+            strb r2, [r3, #0x18]
+            movs r2, #4
+            strb r2, [r3, #0x19]
             movs r2, #2
-            movs r3, #0x9F
-            strb r2, [r1, r3]
-            ldr r3, =0x080983C5
+            movs r1, #0x9F
+            strb r2, [r3, r1]
+            adds r0, #1                 @ わく＋0x1A
+            mov r1, r8
+            movs r2, #0
+            movs r3, #2
+            ldr r7, =0x%X
+            bl 9f
+            movs r7, #0xFF
+            strb r7, [r0]
+            mov r1, r9
+            ldr r0, =0x0203BF54
+            ldr r7, =0x%X
+            bl 9f
+            ldr r3, [sp, #0x14]         @ gStringVar1
+            movs r2, #0xF9
+            strb r2, [r3]
+            movs r2, #4
+            strb r2, [r3, #1]
+            adds r0, r3, #2
+            mov r1, r8
+            movs r2, #0
+            movs r3, #2
+            ldr r7, =0x%X
+            bl 9f
+            movs r7, #0xFF
+            strb r7, [r0]
+            movs r3, #0x2E
+            mov r10, r3
+            ldr r3, =0x%X
             bx r3
+        9:
+            bx r7
             .ltorg
-        ''')
-        r.put(A, assemble('ldr r3, [pc, #0]\nbx r3\n.word 0x%X\nnop\nnop' % (R + stub + 1), A))
+        ''' % (CONV + 1, STRCPY + 1, CONV + 1, R + A_END + 1))
+        #   0x8086476 は 4 の倍数でないので、ldr r3 の 定数は 0x808647C に置く
+        assert A % 4 == 2
+        jump = assemble('ldr r3, [pc, #4]\nbx r3\nnop\n.word 0x%X' % (R + stub + 1), A)
+        assert len(jump) == 10
+        r.put(A, jump + assemble('nop\n' * ((A_END - A - len(jump)) // 2), A + len(jump)))
         n += 1
     else:
         skipped.append('%07X stage' % A)
 
-    # ---------------------------------------------------------------- 2b. 段階の文（gStringVar1）
-    #   0x8098400  movs r3,#0x2E ; ldr r2,[sp,#0x18] ; mov r1,r10 ; strb r3,[r2] ; ldr r0,=0x2003CB9 ; subs r3,#0x2C ;
-    #              movs r2,#0 ; bl ConvertIntToDecimalStringN ; 0x8098412 へ
-    B = 0x98400
-    B_EN = bytes.fromhex('2e23069a51461370ae482c3b0022')
-    if same(B, B_EN) and same(0x9840E, bytes.fromhex('d5f1d5fd')):
-        stub = r.add_code('''
-            ldr r2, [sp, #0x18]
-            movs r3, #0xF9
-            strb r3, [r2]
-            movs r3, #4
-            strb r3, [r2, #1]
-            adds r0, r2, #2
-            ldr r3, =0x08098413
-            mov lr, r3
-            ldr r3, =0x%X
-            mov r12, r3
-            mov r1, r10
-            movs r2, #0
-            movs r3, #2
-            bx r12
-            .ltorg
-        ''' % (CONV + 1))
-        r.put(B, assemble('ldr r3, [pc, #0]\nbx r3\n.word 0x%X\nnop\nnop\nnop\nnop\nnop' % (R + stub + 1), B))
-        n += 1
-    else:
-        skipped.append('%07X stage text' % B)
-
     # ---------------------------------------------------------------- 2c. きゅうしょの 段階
-    #   0x8099550  movs r3,#0x2E ; mov r8,r0 ; strb r3,[r0,#0x18] ; movs r2,#0 ; movs r1,r7 ; adds r0,#0x19 ;
-    #              subs r3,#0x2C ; bl ConvertIntToDecimalStringN ; 0x8099562 へ
-    C = 0x99550
-    C_EN = bytes.fromhex('2e2380460376002239001930')
-    if same(C, C_EN) and same(0x9955C, bytes.fromhex('2c3bd4f12dfd')):
+    #   0x8087604  movs r3,#0x2E ; movs r5,r0 ; strb r3,[r0,#0x18] ; movs r2,#0 ; subs r3,#0x2C ; mov r1,r9 ;
+    #              adds r0,#0x19 ; bl ConvertIntToDecimalStringN ; 0x8087616 へ
+    C, C_END = 0x87604, 0x87616
+    C_EN = bytes.fromhex('2e230500037600222c3b49461930')
+    if same(C, C_EN) and same(C + len(C_EN), bytes.fromhex('b8f11bfa')):
         stub = r.add_code('''
-            mov r8, r0
+            movs r5, r0
             movs r3, #0xF9
             strb r3, [r0, #0x18]
             movs r3, #4
             strb r3, [r0, #0x19]
             adds r0, #0x1A
-            movs r1, r7
-            ldr r3, =0x08099563
+            mov r1, r9
+            ldr r3, =0x%X
             mov lr, r3
             ldr r3, =0x%X
             mov r12, r3
@@ -121,8 +132,9 @@ def patch(r, enc, alloc_raw, tw):
             movs r3, #2
             bx r12
             .ltorg
-        ''' % (CONV + 1))
-        r.put(C, assemble('ldr r3, [pc, #0]\nbx r3\n.word 0x%X\nnop\nnop\nnop\nnop\nnop' % (R + stub + 1), C))
+        ''' % (R + C_END + 1, CONV + 1))
+        jump = assemble('ldr r3, [pc, #0]\nbx r3\n.word 0x%X' % (R + stub + 1), C)
+        r.put(C, jump + assemble('nop\n' * ((C_END - C - len(jump)) // 2), C + len(jump)))
         n += 1
     else:
         skipped.append('%07X crit stage' % C)

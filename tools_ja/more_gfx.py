@@ -1,22 +1,23 @@
 """絵として描かれた英語の見出しを日本語にする（たたかい・パソコンのボックス・おかねのまど）。
+（場所は Journey v1.0.4。絵の中身は v1.0.1 と同じ）
 
 ・たたかいの「R B-INFO」（コマンドをえらぶときの左下。R でたたかいの ようす の画面）→「ようす」
-    スプライトの絵 0x11E9554（tANS、展開して 0x200 = 32x32 1 枚。指している所は表 0x11AB400）
+    スプライトの絵 0x568014（tANS、展開して 0x200 = 32x32 1 枚。指している所は表 0x567C6C）
 ・たたかいの「L M-INFO」（わざをえらぶときの左下。L で わざの ぶんるい・いりょく・めいちゅう・せつめい）→「わざ」
-    スプライトの絵 0x11E96C4（tANS、0x200。表 0x11AB3F8）
+    スプライトの絵 0x568184（tANS、0x200。表 0x567C64）
   どちらも字は 2〜25 列・15〜19 行目（地 9 の帯は 14〜20 行目）に白（1）で描いてある。
   日本語の字（4〜10 行目に絵、濁点は 2・3 行目）は 7 行あるので、下の点の模様（21・22 行目）も帯にして
   15〜21 行目（濁点があるときは 16〜22 行目）に白で描く（かげはなし）。横は 24 ドットなので 3 字まで。
   （「せつめい」は 4 字で入らないので「わざ」にした）
 ・おかねのまど（じどうはんばいき など、フィールドの左上）の「MONEY」→「おかね」
-    スプライトの絵 0x106A670（tANS、0x100 = 32x16。指している所 0x106A5B4）
+    スプライトの絵 0x7FED50（tANS、0x100 = 32x16。指している所 0x96F684）
     字は黄色の上から下へ E→C→D の色、まわりを 6 でふちどり。同じ描き方で描く。
-    （ショップの MONEY 0x10790F8 は build.py の patch_shop_money が別に直している）
+    （ショップの MONEY は build.py の patch_shop_money が別に直している）
 ・パソコンのボックスの右上「START INFO」（START でポケモンの つよさ の小さいまど）→ START「つよさ」
-    BG1：字の絵 0x107EFF4（tANS、0xC00 = 96 枚）・配置図 0x107EE8C（tANS、0x800 = BG1 の 32x32）の
+    BG1：字の絵 0xFAF864（tANS、0xC00 = 96 枚）・配置図 0xFAF6FC（tANS、0x800 = BG1 の 32x32）の
     0 行目 23〜29 列。START の札（6〜8 番）は残し、INFO（9・10 番）と右はしの 5 番（23 列目と同じ字の絵）に描く。
     右はしの 5 番は 23 列目と中身がちがってしまうので、あいている 95 番（何もない絵）を使う。
-・その小さいまど（BG0：字の絵 0x107ED0C（tANS、0x600 = 48 枚）・配置図 0x107EBB0（tANS、0x1000 = 32x64））の
+・その小さいまど（BG0：字の絵 0xFAF57C（tANS、0x600 = 48 枚）・配置図 0xFAF420（tANS、0x1000 = 32x64））の
     見出し Atk・Def・Spe・Ability・Item → こう・ぼう・すば・とくせい・どうぐ
     （HP・SpA・SpD は、たたかいの ようす の画面の日本語版と同じく そのまま）
     まどは配置図に 2 つ（27〜38 行・0〜12 列と 47〜58 行・17〜29 列）あるので両方かえる。
@@ -34,10 +35,13 @@ from lz77 import compress
 from dex_tabs import tile_px, to_bytes, orient, repoint
 from summary_labels import glyph
 
-B_INFO, M_INFO, INFO_SIZE = 0x11E9554, 0x11E96C4, 0x200
-MONEY, MONEY_SIZE = 0x106A670, 0x100
-BOX_TILES, BOX_MAP = 0x107EFF4, 0x107EE8C
-POP_TILES, POP_MAP = 0x107ED0C, 0x107EBB0
+B_INFO, M_INFO, INFO_SIZE = 0x568014, 0x568184, 0x200
+MONEY, MONEY_SIZE = 0x7FED50, 0x100
+BOX_TILES, BOX_MAP = 0xFAF864, 0xFAF6FC
+POP_TILES, POP_MAP = 0xFAF57C, 0xFAF420
+# 英語版の 圧縮した絵の頭（確かめ用。v1.0.1 と同じ中身）
+EXPECT_HEAD = {B_INFO: '05088c01', M_INFO: '05087c01', MONEY: '0504c800', BOX_TILES: '06306c04',
+               BOX_MAP: '08809c01', POP_TILES: '05180803', POP_MAP: '08004901'}
 
 
 def _size(d, src, tilemap=False):
@@ -138,6 +142,11 @@ def _fill(px, x0, x1, y0, y1, colors, bg):
 def patch(r, enc, alloc_raw, tw, b_info='ようす', m_info='わざ', money='おかね', box_info='つよさ'):
     d = r.d
     n = 0
+    bad = ['%07X' % a for a, h in EXPECT_HEAD.items()
+           if bytes(r.src[a:a + 4]).hex() != h or struct.pack('<I', 0x08000000 + a) not in r.src]
+    if bad:
+        print('  more_gfx: 絵が英語版とちがうので書かない', bad)
+        return 0
 
     # たたかいの B-INFO・M-INFO（32x32、使っているのは上の 24 行）
     def info(word):
