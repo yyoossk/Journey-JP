@@ -291,7 +291,8 @@ def load_names():
     X = json.load(open(os.path.join(ROOT, 'tr', 'names_extra.json')))
     kinds, merged, bad = {}, {}, set()
     for k in D:
-        kinds[k] = {nk(e): j for e, j in D[k].items()}
+        # 「?????」のような字のない英語は、ほかの文（きのみの表の頭など）を指すポインタまで付けかえてしまうので外す
+        kinds[k] = {nk(e): j for e, j in D[k].items() if any(c.isalpha() for c in e)}
     for k in X:
         kinds[k].update({nk(e): j for e, j in X[k].items()})
     for k in kinds:
@@ -1206,6 +1207,8 @@ def main():
     print('クラフト・わざを おもいださせる画面・ずかんの種族値・ボックスの小さいまど の直し %d' % misc_fixes.patch(r, enc, alloc_raw, tw))
     import final_fixes
     print('ボックスの名前・たたかいの じょうほうの画面の「+」の直し %d' % final_fixes.patch(r, enc, alloc_raw, tw))
+    import bag_info_fixes
+    print('バッグの SELECT の じょうほう（きのみ・わざマシン）と「?????」の ポインタの直し %d' % bag_info_fixes.patch(r, enc, alloc_raw, tw))
     open(OUT, 'wb').write(r.d)
     print('できた: work/journey_jp.gba  CRC32 %08X  プログラム %X まで' % (zlib.crc32(r.d), r.code))
 
