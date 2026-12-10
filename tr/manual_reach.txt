@@ -934,8 +934,6 @@
 この てで しょうりを\nつかみとって みせる！
 @@ …Huh?\pI was envisioning my house, but\nthis is where I teleport?
 …あれ？\pいえを おもいうかべたのに\nテレポートしたら ここ？
-@@  a part of my strategy!
- も さくせんの うち！
 @@ My conditioning’s in top form!
 ちょうしは さいこうだ！
 @@ Oh!\nA challenger…\pUm… Welcome to Viridian gym.\nMy name is Yellow.\pI grew up in Viridian Forest,\njust north of this city.\pThe bug Pokémon there taught me\neverything I know.\pThey may look small and weak…\nBut together, they’re strong!\pI don’t really like fighting.\nBut I won’t lose, either!{FC 0B 2A 02}

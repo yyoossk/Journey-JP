@@ -862,8 +862,6 @@ PTR_TEXT = [
     (0x107EAB0, 'Give', 'あげる'),
     (0x107EAB4, 'Give', 'あげる'),
     (0x11AB380, 'Friend', 'ともだち'),
-    (0x1E0CC1C, 'Pokémon', 'ポケモン'),
-    (0x1E13A48, 'Pokémon', 'ポケモン'),
 ]
 
 
@@ -1209,6 +1207,9 @@ def main():
     print('ボックスの名前・たたかいの じょうほうの画面の「+」の直し %d' % final_fixes.patch(r, enc, alloc_raw, tw))
     import bag_info_fixes
     print('バッグの SELECT の じょうほう（きのみ・わざマシン）と「?????」の ポインタの直し %d' % bag_info_fixes.patch(r, enc, alloc_raw, tw))
+    # 文でない所（データの頭として使うアドレス・音の波形・スクリプトの条件の表）への付けかえを英語版にもどす
+    import ptr_audit_fix
+    print('ポインタの点検の直し %d' % ptr_audit_fix.patch(r, enc, alloc_raw, tw))
     open(OUT, 'wb').write(r.d)
     print('できた: work/journey_jp.gba  CRC32 %08X  プログラム %X まで' % (zlib.crc32(r.d), r.code))
 
