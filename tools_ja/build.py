@@ -816,6 +816,13 @@ def patch_item_plural(r):
 
 # 表の中のポインタ（文の前が FF でないので取り出しから外れる）を、日本語の文へ付けかえる
 PTR_TEXT = [
+    (0xCA09B4, 'Brendan', 'ユウキ'),   # しんじんトレーナーの えらぶ画面
+    (0xCB8CE0, 'Brendan', 'ユウキ'),
+    (0x104F21C, 'Brendan', 'ユウキ'),
+    (0xCA09E4, 'May', 'ハルカ'),
+    (0xCB8CEC, 'May', 'ハルカ'),
+    (0x104F20C, 'May', 'ハルカ'),
+    (0x2719BC, 'Box', 'ボックス'),     # はじめの ボックスの名前（ボックス1 など）
     # わざの名前で英語のまま残っていたもの（ほかの文と同じ英語なので辞書の置きかえから外れていた）
     (0xB2085C, 'Bite', 'かみつく'),
     (0xB2129C, 'Thunderbolt', '10まんボルト'),
@@ -1192,6 +1199,9 @@ def main():
     print('能力の画面の Exp.・Sheen・コンテストの部門・コンテストわざの説明の直し %d' % summary_fixes2.patch(r, enc, alloc_raw, tw))
     import summary_fixes3
     print('能力の画面の わざの PP・下の帯の直し %d' % summary_fixes3.patch(r, enc, alloc_raw, tw))
+    import dexnav_fixes, misc_fixes
+    print('ポケトレ・たたかいの じょうほうの画面の直し %d' % dexnav_fixes.patch(r, enc, alloc_raw, tw))
+    print('クラフト・わざを おもいださせる画面・ずかんの種族値・ボックスの小さいまど の直し %d' % misc_fixes.patch(r, enc, alloc_raw, tw))
     open(OUT, 'wb').write(r.d)
     print('できた: work/journey_jp.gba  CRC32 %08X  プログラム %X まで' % (zlib.crc32(r.d), r.code))
 

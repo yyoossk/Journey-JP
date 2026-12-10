@@ -57,8 +57,8 @@ def patch_bg(r, enc, alloc_raw, tw):
     # 一覧の下の START→MENU・SELECT→SEARCH（字の絵 0x11FC930、配置図 0x11FAAC8 の 17〜19 行・14〜23 列）
     def menu_search(px):
         bgrow = lambda y: 4 if y == 16 else 1
-        bg_text(d, enc('メニュー'), px, 4, 27, 14, 23, 12, 0xF, 4, (0xF, 4), bgrow, adv=6)
-        bg_text(d, enc('けんさく'), px, 37, 76, 14, 23, 12, 0xF, 4, (0xF, 4), bgrow, adv=7)
+        bg_text(d, enc('メニュー'), px, 4, 27, 14, 23, 10, 0xF, 4, (0xF, 4), bgrow, adv=6)
+        bg_text(d, enc('けんさく'), px, 37, 76, 14, 23, 10, 0xF, 4, (0xF, 4), bgrow, adv=7)
     # START のメニュー（配置図 0x11FAC88 の 1〜8 行・18〜28 列、1 つ 2 行）
     def item(word):
         return lambda px: bg_text(d, enc(word), px, 0, 87, 2, 13, 1, 0xF, 3, set(range(16)) - {1}, lambda y: 1, adv=8, align='left')
