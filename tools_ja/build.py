@@ -550,6 +550,8 @@ INPLACE = [
     (0xFA5894, 'Bill’s PC', 'マサキの パソコン', 10),
     (0xFA588C, '{FD 01}’s PC', '{FD 01}のパソコン', 8),
     (0x9BB390, 'Mailbox', 'メールボックス', 8),
+    # スタッフロールの最初のページ（プログラムが 0x0857EC5C＋0x38 で指す。ポインタがないので tw.strings() に入らない）
+    (0x57EC94, 'Pokémon firered version\\nstaff', 'ポケットモンスター ファイアレッド\\nスタッフ'),
     # タイプの名前（gTypesInfo の中にじかに入っている。ずかんのけんさくなど）
     (0x52F810, 'Normal', 'ノーマル', 9),
     (0x52F838, 'Fighting', 'かくとう', 9),
@@ -1233,6 +1235,15 @@ def main():
         assert struct.unpack_from('<I', r.src, 0xF83D0)[0] == 0x08457B3F and r.src[0x457B3F:0x457B41] == b'\xb4\xff'
         r.put(0xF83D0, struct.pack('<I', 0x08000000 + tw.alloc(enc('の'))))
         r.put(0xF834C, b'\x02\xe0', b'\xcd\x2f')
+        # 帯の 2 行（AddTextPrinterParameterized4 0x2731C8、字体 14 → 日本語の FONT_SMALL）。英語の字体 14 はふちどりの字なので、
+        # 2 行目（とくせいの名前）が帯の線（スプライトの 18・25 行目）の上でも読めるが、日本語の字はふちがなく 帯の線が字に重なる。
+        # 色（0x08567AE0 の表の +8 の u32 = 背景 0・字 1・かげ 2）の背景を 2（ふちの色）にして英語のふちのように字の下を塗り、
+        # 2 行目の y を 11 → 13 にして、塗った所（12 ドット）が帯の下の線の上で終わるようにする（1 行目は 0〜11、2 行目は 13〜24）
+        assert struct.unpack_from('<I', r.src, 0xF83D4)[0] == 0x08567AE0 and r.src[0x567AE8:0x567AEC] == b'\x00\x01\x02\x00'
+        assert r.src[0xF835C:0xF835E] == b'\x9f\x68'        # ldr r7, [r3, #8]（この表はここで色を読むだけ）
+        r.put(0xF83D4, struct.pack('<I', 0x08000000 + alloc_raw(tw, bytes(r.src[0x567AE0:0x567AE8]) + b'\x02\x01\x02\x00')),
+              struct.pack('<I', 0x08567AE0))
+        r.put(0xF8392, b'\x0d\x23', b'\x0b\x23')            # movs r3, #0xb（2 行目の y）→ #0xd
     import naming_kb, naming_labels
     if step('naming_labels'):
         naming_labels.patch(r)
