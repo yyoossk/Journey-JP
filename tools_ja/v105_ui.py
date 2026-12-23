@@ -25,6 +25,13 @@ AddTextPrinterParameterized4 = 0x081B0400   # (win, font, x, y, letterSpacing, l
 GetStringCenterAlignXOffset = 0x08185DE0    # (font, str, width)
 GetStringWidth = 0x08275224         # (font, str, letterSpacing)
 
+SetMainCallback2 = 0x081A79C4
+PlaySE = 0x08237D2C
+Memset = 0x08001F7C                 # (dst, value, size)
+FlagGet = 0x081391F0
+GetOption = 0x081801F0              # ゲーム中の せってい（id 0〜0x22）
+CB2_ReturnToFieldWithOpenMenu = 0x081C930D
+
 SM_VBLANK = 0x08293D79              # STARTメニューの VBlank（BG2 を横にスクロール）
 SM_VBLANK_LIT = 0x2955CC
 SM_BLDCNT_LIT = 0x2955C0            # STARTメニューを開く所の SetGpuReg(BLDCNT, 0x2642)
@@ -248,10 +255,588 @@ def startmenu(r, enc, alloc_raw, tw, T):
     return 1
 
 
+# ---------------------------------------------------------------- Journey Summary（STARTメニューで SELECT）
+# v1.0.5 は STARTメニューで SELECT を押すと、新しいゲームの せっていの画面を「見るだけ」で開く（0x2CE9AC）。
+# いまの せっていの値を読み（0x1BD6E4）、まとめのページから始まり、A で 1 ページ目（きのう）から見る・B でもどる。
+# 見るだけのときは 値を変えられず、B で まとめに もどり、まとめで B を押すと STARTメニューに もどる。
+# v1.0.4 の せっていの画面（0x0200A7A8 の入れ物、CB2 0x81973BD、毎フレーム 0x8197715）に
+# 「見るだけ」の印（VIEW）を足して同じ動きにする。
+RULES = 0x0200A7A8                  # せっていの画面の入れ物（0x6C バイト。+0 状態 0 ページ・1 まとめ・2 おわり、+4 ページ、+0x1E+id 値）
+RULES_SETUP_CB2 = 0x081973BD
+RULES_CATS_LIT = 0x197AEC           # ページの表（16 バイト×5：+0 名前、+4 項目、+8 項目の数）を指す定数
+RULES_DRAW_HEADER = 0x081969F0      # 上の帯（ページの名前と L・R）
+RULES_TO_SUMMARY = 0x08196F88       # 次のページへ（最後のページなら まとめへ）
+RULES_DRAW_TITLE = 0x08190040       # (win, str, 色)
+RULES_FILLRECT = 0x0819636C         # (win, 色, x, y, w, h)
+JRN = 0x03000AD8                    # Journey の設定の入れ物へのポインタ（+4 'JRN1'）
+VIEW = 0x0203FFF0                   # 見るだけの印（EWRAM の使っていない所。0x0203DC00 より後ろは どこも使っていない）
+
+
+def summary(r, enc, alloc_raw, tw, T):
+    cats = struct.unpack_from('<I', r.d, RULES_CATS_LIT)[0]
+    assert struct.unpack_from('<I', r.src, RULES_CATS_LIT)[0] == 0x08944570
+    s_title = 0x08000000 + tw.alloc(enc(T['Summary']))
+    s_bottom = 0x08000000 + tw.alloc(enc(T['Press {F8 00} to inspect rules.\\nPress {F8 01} to return.']))
+    colors = 0x08000000 + alloc_raw(tw, bytes([0, 9, 10, 0]))
+
+    # いまの値を読む（v1.0.5 の 0x1BD6E4 にあたる。v1.0.4 の 0x193F8C が書く所の逆）。r0 = id → r0（わからない id は 0xFF）
+    getrule = r.add_code('''
+        push {r4, lr}
+        ldr r1, =0x%X
+        ldr r4, [r1]
+        ldr r1, [r4, #4]
+        ldr r2, =0x314E524A
+        cmp r1, r2
+        beq 0f
+        b 99f
+    0:
+        cmp r0, #0x0F
+        bne 0f
+        b 80f
+    0:
+        cmp r0, #0x10
+        bne 0f
+        b 81f
+    0:
+        cmp r0, #0x21
+        bne 0f
+        b 82f
+    0:
+        cmp r0, #0x3B
+        bhs 1f
+        adds r0, r4, r0
+        ldrb r0, [r0, #0xC]
+        b 98f
+    1:
+        cmp r0, #0x3F
+        bhs 2f
+        subs r0, #0x3B
+        adds r0, r4, r0
+        ldr r1, =0x170
+        ldrb r0, [r0, r1]
+        b 98f
+    2:
+        ldr r1, =0x175
+        ldrb r2, [r4, r1]
+        cmp r0, #0x3F
+        bne 3f
+        movs r0, #1
+        ands r0, r2
+        b 98f
+    3:
+        cmp r0, #0x40
+        bne 4f
+        lsrs r0, r2, #1
+        movs r1, #1
+        ands r0, r1
+        b 98f
+    4:
+        ldr r1, =0x638
+        ldrb r2, [r4, r1]
+        cmp r0, #0x41
+        bne 5f
+        movs r0, #1
+        ands r0, r2
+        b 98f
+    5:
+        cmp r0, #0x42
+        bne 6f
+        lsrs r2, r2, #1
+        movs r0, #3
+        ands r2, r0
+        movs r0, #1
+        cmp r2, #0
+        bne 0f
+        b 98f
+    0:
+        movs r0, #0
+        cmp r2, #1
+        bne 0f
+        b 98f
+    0:
+        movs r0, #2
+        b 98f
+    6:
+        cmp r0, #0x44
+        bne 7f
+        lsrs r0, r2, #4
+        movs r1, #3
+        ands r0, r1
+        b 98f
+    7:
+        cmp r0, #0x45
+        bne 8f
+        lsrs r0, r2, #6
+        movs r1, #1
+        ands r0, r1
+        b 98f
+    8:
+        cmp r0, #0x46
+        bne 9f
+        lsrs r0, r2, #7
+        b 98f
+    9:
+        ldr r1, =0x639
+        ldrb r2, [r4, r1]
+        cmp r0, #0x47
+        bne 10f
+        movs r0, #7
+        ands r0, r2
+        b 98f
+    10:
+        cmp r0, #0x48
+        bne 11f
+        lsrs r0, r2, #3
+        movs r1, #7
+        ands r0, r1
+        b 98f
+    11:
+        cmp r0, #0x49
+        bne 12f
+        @ フラグ 0x4E9〜0x4EB の形 → 表 0x08943E98 の何番目か
+        ldr r0, =0x4E9
+        bl 70f
+        movs r4, r0
+        ldr r0, =0x4EA
+        bl 70f
+        lsls r0, r0, #1
+        orrs r4, r0
+        ldr r0, =0x4EB
+        bl 70f
+        lsls r0, r0, #2
+        orrs r4, r0
+        ldr r1, =0x08943E98
+        movs r0, #0
+    13:
+        ldrb r2, [r1, r0]
+        cmp r2, r4
+        bne 0f
+        b 98f
+    0:
+        adds r0, #1
+        cmp r0, #5
+        bne 13b
+        b 99f
+    12:
+        cmp r0, #0x4A
+        beq 0f
+        b 99f
+    0:
+        ldr r0, =0x4EC
+        bl 70f
+        movs r4, r0
+        ldr r0, =0x4ED
+        bl 70f
+        lsls r0, r0, #1
+        orrs r4, r0
+        ldr r0, =0x4EE
+        bl 70f
+        lsls r0, r0, #2
+        orrs r0, r4
+        subs r0, #1
+        bpl 0f
+        b 99f
+    0:
+        b 98f
+    80:
+        ldr r1, =0x639
+        ldrb r0, [r4, r1]
+        lsrs r0, r0, #6
+        b 98f
+    81:
+        ldr r1, =0x63A
+        ldrb r0, [r4, r1]
+        movs r1, #1
+        ands r0, r1
+        b 98f
+    82:
+        movs r0, #0x1B
+        ldr r3, =0x%X
+        bl 71f
+        b 98f
+    99:
+        movs r0, #0xFF
+    98:
+        pop {r4}
+        pop {r1}
+        bx r1
+    70:
+        ldr r3, =0x%X
+    71:
+        bx r3
+        .ltorg
+    ''' % (JRN, GetOption + 1, FlagGet + 1))
+
+    # SELECT で開く（STARTメニューの +0x14 に入れる。v1.0.5 の 0x2CE9AC）
+    opener = r.add_code('''
+        push {r4, r5, r6, r7, lr}
+        ldr r0, =0x%X
+        movs r1, #0
+        movs r2, #0x6C
+        ldr r3, =0x%X
+        bl 9f
+        ldr r4, =0x%X
+        movs r0, #0xFF
+        strb r0, [r4, #5]
+        ldr r5, =0x%X
+        movs r6, #5
+    1:
+        ldr r7, [r5, #4]
+        ldrb r0, [r5, #8]
+        lsls r0, r0, #2
+        movs r1, r0
+        lsls r0, r0, #2
+        adds r0, r0, r1
+        adds r0, r7, r0
+        mov r12, r0
+    2:
+        cmp r7, r12
+        beq 4f
+        ldrb r0, [r7, #0x10]
+        cmp r0, #0
+        beq 3f
+        ldr r0, [r7]
+        mov r1, r12
+        push {r1}
+        bl GETRULE
+        pop {r1}
+        mov r12, r1
+        ldrb r1, [r7, #0x10]
+        cmp r0, r1
+        blo 5f
+        ldrb r0, [r7, #0x11]
+    5:
+        ldr r1, [r7]
+        adds r1, r4, r1
+        strb r0, [r1, #0x1E]
+    3:
+        adds r7, #20
+        b 2b
+    4:
+        adds r5, #16
+        subs r6, #1
+        bne 1b
+        ldr r0, =0x%X
+        movs r1, #1
+        strb r1, [r0]
+        ldr r0, =0x%X
+        ldr r3, =0x%X
+        bl 9f
+        pop {r4, r5, r6, r7}
+        pop {r0}
+        bx r0
+    GETRULE:
+        ldr r3, =0x%X
+    9:
+        bx r3
+        .ltorg
+    ''' % (RULES, Memset + 1, RULES, cats, VIEW, RULES_SETUP_CB2, SetMainCallback2 + 1, 0x08000001 + getrule))
+
+    # STARTメニュー：SELECT（0x82944F4：B・START を見る前）。r3 = newKeys、r4 = メニューの入れ物を指す所、r8 = タスク
+    sel = r.add_code('''
+        movs r2, #4
+        tst r2, r3
+        bne 1f
+        movs r2, #0xA
+        tst r2, r3
+        beq 2f
+        ldr r2, =0x082946CB
+        bx r2
+    2:
+        ldr r2, =0x082944FD
+        bx r2
+    1:
+        ldr r3, [r4]
+        ldrb r2, [r3]
+        adds r2, r3, r2
+        ldrb r2, [r2, #2]
+        adds r2, #1
+        strb r2, [r4, #9]
+        ldr r2, =0x%X
+        str r2, [r3, #0x14]
+        movs r2, #0
+        strb r2, [r3, #0x18]
+        movs r2, #1
+        strb r2, [r3, #0x13]
+        movs r0, #5
+        ldr r3, =0x%X
+        bl 9f
+        ldr r2, =0x08294749
+        bx r2
+    9:
+        bx r3
+        .ltorg
+    ''' % (0x08000001 + opener, PlaySE + 1))
+    r.put(0x2944F4, struct.pack('<HHI', 0x4A00, 0x4710, 0x08000001 + sel), bytes.fromhex('0932 1a42 00d0 e6e0'.replace(' ', '')))
+
+    # 新しいゲームの せっていを開く所（0x197A98）では 印を消す（見るだけの途中でリセットしたとき）
+    r.hook(0x197A98, bytes.fromhex('f0b5 134c 6c22 0021'.replace(' ', '')), '''
+        ldr r0, =0x%X
+        movs r1, #0
+        strb r1, [r0]
+        push {r4, r5, r6, r7, lr}
+        ldr r4, =0x%X
+        movs r2, #0x6C
+        movs r1, #0
+        ldr r3, =RET
+        bx r3
+        .ltorg
+    ''' % (VIEW, RULES))
+
+    # 開き終わる所（0x8197698、BeginNormalPaletteFade の前）：見るだけなら まとめのページにする
+    r.hook(0x197698, bytes.fromhex('0023 0321 0120 1022'.replace(' ', '')), '''
+        ldr r0, =0x%X
+        ldrb r0, [r0]
+        cmp r0, #0
+        beq 1f
+        ldr r0, =0x%X
+        movs r1, #4
+        strb r1, [r0, #4]
+        ldr r3, =0x%X
+        bl 9f
+    1:
+        ldr r0, =RET
+        mov r12, r0
+        movs r3, #0
+        movs r1, #3
+        movs r0, #1
+        movs r2, #0x10
+        bx r12
+    9:
+        bx r3
+        .ltorg
+    ''' % (VIEW, RULES, RULES_TO_SUMMARY + 1))
+
+    # まとめのページの上の帯（0x8196FF0：最後のページから まとめへ）：「まとめ」だけにする（v1.0.5 は 新しいゲームの
+    # ときも 見るだけのときも「Summary」で、L・R の しるしは出さない）
+    r.hook(0x196FF0, bytes.fromhex('5a46 033b 1360 0023'.replace(' ', '')), '''
+        movs r0, #1
+        movs r1, #0
+        ldr r3, =0x%X
+        bl 9f
+        movs r0, #1
+        ldr r1, =0x%X
+        ldr r2, =0x%X
+        adds r2, #0x50
+        ldr r3, =0x%X
+        bl 9f
+        mov r2, r11
+        ldrb r3, [r2, #0x1c]
+        movs r1, #2
+        orrs r3, r1
+        strb r3, [r2, #0x1c]
+        mov r2, r11
+        movs r3, #1
+        str r3, [r2]
+        movs r3, #0
+        ldr r0, =RET
+        bx r0
+    9:
+        bx r3
+        .ltorg
+    ''' % (FillWindowPixelBuffer + 1, s_title, cats, RULES_DRAW_TITLE + 1))
+
+    # まとめのページの下（0x8196A5C）：見るだけなら「A で ルールを みる／B で もどる」（ボタンなし）
+    r.hook(0x196A5C, bytes.fromhex('f0b5 de46 4546 5746'.replace(' ', '')), '''
+        ldr r3, =0x%X
+        ldrb r3, [r3]
+        cmp r3, #0
+        bne 1f
+        push {r4, r5, r6, r7, lr}
+        mov lr, r11
+        mov r5, r8
+        mov r7, r10
+        ldr r3, =RET
+        bx r3
+    1:
+        push {r4, lr}
+        sub sp, #20
+        movs r0, #3
+        movs r1, #0
+        ldr r3, =0x%X
+        bl 9f
+        movs r3, #5
+        str r3, [sp]
+        movs r3, #0x16
+        str r3, [sp, #4]
+        movs r0, #3
+        movs r1, #6
+        movs r2, #5
+        movs r3, #5
+        ldr r4, =0x%X
+        bl 8f
+        movs r3, #3
+        str r3, [sp]
+        movs r3, #0x14
+        str r3, [sp, #4]
+        movs r0, #3
+        movs r1, #5
+        movs r2, #6
+        movs r3, #6
+        ldr r4, =0x%X
+        bl 8f
+        movs r3, #0
+        str r3, [sp]
+        str r3, [sp, #4]
+        ldr r3, =0x%X
+        str r3, [sp, #8]
+        movs r3, #0
+        mvns r3, r3
+        str r3, [sp, #12]
+        ldr r3, =0x%X
+        str r3, [sp, #16]
+        movs r0, #3
+        movs r1, #1
+        movs r2, #15
+        movs r3, #1
+        ldr r4, =0x%X
+        bl 8f
+        ldr r2, =0x%X
+        ldrb r3, [r2, #0x1c]
+        movs r1, #8
+        orrs r3, r1
+        strb r3, [r2, #0x1c]
+        add sp, #20
+        pop {r4}
+        pop {r0}
+        bx r0
+    8:
+        bx r4
+    9:
+        bx r3
+        .ltorg
+    ''' % (VIEW, FillWindowPixelBuffer + 1, RULES_FILLRECT + 1, RULES_FILLRECT + 1, colors, s_bottom,
+           AddTextPrinterParameterized4 + 1, RULES))
+
+    # まとめのページの ボタン（0x8197880）。r2 = newKeys を読む所。r4 = 2（B）、r3 = 1（A）、r5 = 入れ物
+    r.hook(0x197880, bytes.fromhex('714a d28d 1442 00d0'.replace(' ', '')), '''
+        ldr r2, =0x03006A18
+        ldrh r2, [r2, #0x2e]
+        ldr r0, =0x%X
+        ldrb r0, [r0]
+        cmp r0, #0
+        bne 1f
+        @ 新しいゲーム：B・「いいえ」で ページへ もどるときは 上の帯を ページのものに もどす
+        tst r4, r2
+        bne 5f
+        movs r3, #1
+        tst r3, r2
+        beq 2f
+        ldrb r3, [r5, #6]
+        cmp r3, #1
+        bne 2f
+    5:
+        push {r2}
+        ldr r3, =0x%X
+        bl 9f
+        pop {r2}
+    2:
+        movs r3, #1
+        tst r4, r2
+        beq 2f
+        ldr r0, =0x081979D3
+        bx r0
+    2:
+        ldr r0, =0x0819788B
+        bx r0
+    1:
+        tst r4, r2
+        bne 3f
+        movs r3, #1
+        tst r3, r2
+        bne 4f
+        ldr r0, =0x0819790B
+        bx r0
+    3:
+        @ B：STARTメニューへ（おわりの状態にして暗くする）
+        movs r0, #5
+        ldr r3, =0x%X
+        bl 9f
+        movs r4, #2
+        movs r6, #0
+        ldr r0, =0x081978A7
+        bx r0
+    4:
+        @ A：1 ページ目（きのう）から見る
+        movs r3, #0
+        strb r3, [r5, #4]
+        ldr r3, =0x%X
+        bl 9f
+        ldr r0, =0x081979D3
+        bx r0
+    9:
+        bx r3
+        .ltorg
+    ''' % (VIEW, RULES_DRAW_HEADER + 1, PlaySE + 1, RULES_DRAW_HEADER + 1))
+
+    # ページの ボタン（0x8197738）：見るだけなら 左右で値を変えない、B で まとめへ
+    r.hook(0x197738, bytes.fromhex('3023 1800 c249 0a8e'.replace(' ', '')), '''
+        ldr r1, =0x03006A18
+        ldrh r2, [r1, #0x30]
+        ldr r0, =0x%X
+        ldrb r0, [r0]
+        cmp r0, #0
+        beq 1f
+        ldrh r0, [r1, #0x2e]
+        movs r3, #2
+        tst r0, r3
+        bne 2f
+        movs r3, #0x30
+        bics r2, r3
+    1:
+        ldr r0, =RET
+        mov r12, r0
+        movs r3, #0x30
+        movs r0, #0x30
+        bx r12
+    2:
+        movs r3, #4
+        strb r3, [r5, #4]
+        ldr r3, =0x%X
+        bl 9f
+        ldr r0, =0x08197817
+        bx r0
+    9:
+        bx r3
+        .ltorg
+    ''' % (VIEW, RULES_TO_SUMMARY + 1))
+
+    # おわり（0x8197800）：見るだけなら 値を書かず、新しいゲームへ進まず STARTメニューへもどる
+    r.hook(0x197800, bytes.fromhex('2800 1e30 fcf7 b2fb'.replace(' ', '')), '''
+        ldr r0, =0x%X
+        ldrb r1, [r0]
+        cmp r1, #0
+        bne 1f
+        movs r0, r5
+        adds r0, #0x1e
+        ldr r3, =0x08193F6D
+        bl 9f
+        ldr r3, =RET
+        bx r3
+    1:
+        movs r1, #0
+        strb r1, [r0]
+        movs r0, r5
+        movs r1, #0
+        movs r2, #0x6C
+        ldr r3, =0x%X
+        bl 9f
+        ldr r0, =0x%X
+        ldr r3, =0x%X
+        bl 9f
+        ldr r3, =0x08197817
+    9:
+        bx r3
+        .ltorg
+    ''' % (VIEW, Memset + 1, CB2_ReturnToFieldWithOpenMenu, SetMainCallback2 + 1))
+    return 1
+
+
 def patch(r, enc, alloc_raw, tw):
     T = load_tr()
     n = 0
     n += startmenu(r, enc, alloc_raw, tw, T)
+    n += summary(r, enc, alloc_raw, tw, T)
     return n
 
 

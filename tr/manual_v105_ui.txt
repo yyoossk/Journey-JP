@@ -6,3 +6,8 @@
 そらをとぶ
 @@ Fly across Kanto & view map
 カントーの まちへ とぶ・ちずを みる
+# Journey Summary（STARTメニューで SELECT）
+@@ Summary
+まとめ
+@@ Press {F8 00} to inspect rules.\nPress {F8 01} to return.
+{F8 00}で ルールを みる\n{F8 01}で もどる
