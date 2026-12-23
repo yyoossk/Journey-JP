@@ -260,6 +260,30 @@ def patch_options(r, enc, alloc_raw, tw):
         bx r3
         .ltorg
     ''' % (ID_FRIEND, ID_EVIO, ID_AUTOSAVE, OPT_AUTOSAVE, R + SET_OPTION + 1, R + 0x19409E + 1))
+    # --- NewGameInitData（0x1C0318）は、はじめに ゲーム中の せってい（id 0〜0x22）を とっておき、0x193F8C で
+    #   新しいゲームの せっていを書いたあと（0x1C0548〜）に もどす。オートセーブ（0x1B）は もどさない
+    #   （新しいゲームの せっていで えらんだ値のまま。v1.0.5 も 0x23 は もどす表の外）
+    #   0x1C0548：bl 0x81934BC ; cmp r0,#0 ; beq 0x1C0560
+    f = code(r, """
+        cmp r4, #0x%X
+        beq 1f
+        ldr r3, =0x081934BD
+        bl 8f
+        cmp r0, #0
+        beq 2f
+        ldr r3, =0x081C0551
+        bx r3
+    2:
+        ldr r3, =0x081C0561
+        bx r3
+    1:
+        ldr r3, =0x081C0569
+        bx r3
+    8:
+        bx r3
+        .ltorg
+    """ % OPT_AUTOSAVE)
+    jump(r, 0x1C0548, bytes.fromhex('d2f7b8ff002807d0'), f)
     n += 1
     return n
 
