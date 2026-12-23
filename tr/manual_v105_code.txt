@@ -1,0 +1,49 @@
+# v1.0.5 の機能（tools_ja/v105_code.py）で足した文の訳（英語 → 日本語）。v1.0.4 の ROM にない英語なので、v105_code.py が読んで置く
+# 新しいゲームの せってい「きのう」：いろちがい かくりつ
+@@ 1/128
+1/128
+@@ 1/8
+1/8
+@@ A shiny rate of 1 in 128.
+いろちがいが 128ぶんの 1
+@@ A shiny rate of 1 in 8.
+いろちがいが 8ぶんの 1
+# なつきど
+@@ Friendship
+なつきど
+@@ Normal Pokémon friendship gain\nrate.
+なつきどは ふつうに あがる
+@@ Pokémon gain friendship twice as\nfast.
+なつきどが 2ばい はやく あがる
+@@ Pokémon gain friendship 4x\nfaster.
+なつきどが 4ばい はやく あがる
+@@ Pokémon gain friendship 8x\nfaster.
+なつきどが 8ばい はやく あがる
+# しんかのきせきで しんかを とめる
+@@ Eviolite lock
+きせきで しんかどめ
+@@ Eviolite only boosts defenses;\nPokémon still evolve normally.
+しんかのきせきは ぼうぎょを あげるだけ\nポケモンは ふつうに しんかする
+@@ Eviolite also prevents evolution\nlike an Everstone.
+しんかのきせきを もっていると\nかわらずのいしと おなじく しんかしない
+# オートセーブ
+@@ Auto-Save
+オートセーブ
+@@ 500 steps
+500ほ
+@@ 1000 steps
+1000ほ
+@@ 2000 steps
+2000ほ
+@@ Disables automatic saving. Save\nyour progress via the Start menu.
+じどうでは セーブしない\nセーブは メニューから する
+@@ Records your journey automatically\nevery 500 steps.
+500ほ あるく ごとに\nじどうで セーブする
+@@ Records your journey automatically\nevery 1000 steps.
+1000ほ あるく ごとに\nじどうで セーブする
+@@ Records your journey automatically\nevery 2000 steps.
+2000ほ あるく ごとに\nじどうで セーブする
+@@ Auto-Saving...
+オートセーブ ちゅう…
+@@ Auto-Saved!
+オートセーブ しました！
