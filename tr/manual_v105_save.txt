@@ -1,0 +1,89 @@
+# v1.0.5 の機能（tools_ja/v105_save.py）で足した文の訳（英語 → 日本語）。v1.0.4 の ROM にない英語なので、v105_save.py が読んで置く
+# わざマシン197〜226 の説明（バッグの説明の窓：2 行、1 行 14 字まで。tr/desc2.tsv の わざマシンの説明と同じ書き方）
+# TM197 けたぐり
+@@ Trips the foe.\nHeavier foes take\nmore damage.
+けって ころばせる\nおもい あいてほど つよい
+# TM198 すてゼリフ
+@@ Lowers foe’s stats,\nthen switches out\nof battle.
+あいての のうりょくを\nさげて てもちと いれかわる
+# TM199 クイックターン
+@@ Attacks and rushes\nback to switch\nwith an ally.
+こうげき したあと すぐに\nもどって いれかわる
+# TM200 ボディプレス
+@@ Attacks using the\nuser’s Defense\nstat for damage.
+ぼうぎょの たかさで\nダメージを あたえる
+# TM201 ヘビーボンバー
+@@ Slams the foe.\nHeavier users deal\nmore damage.
+からだで ぶつかる\nじぶんが おもいほど つよい
+# TM202 じだんだ
+@@ Power doubles if\nthe previous move\nfailed.
+まえの わざが しっぱい\nしていると いりょく ２ばい
+# TM203 サンダーダイブ
+@@ Drops onto the foe.\nMissing hurts the\nuser badly.
+とびおりて ぶつかる\nはずれると きずを おう
+# TM205 きゅうけつ
+@@ Drains half the\ndamage dealt to\nheal the user.
+あたえた ダメージの\nはんぶんを すいとる
+# TM206 じごくづき
+@@ Strikes the throat,\nblocking sound\nmoves for 2 turns.
+のどを ついて ２ターン\nおとの わざを ふうじる
+# TM207 ダブルウイング
+@@ Slams the target\nwith wings twice\nin a row.
+つばさで ２かい\nれんぞくで こうげきする
+# TM208 トリプルアクセル
+@@ A three-kick combo\nthat grows stronger\nwith each hit.
+３かい けりつける あたる\nたびに いりょくが あがる
+# TM209 スケイルショット
+@@ Fires scales 2-5x.\nBoosts Speed, but\nlowers Defense.
+２ー５かい うち すばやさ\nアップ ぼうぎょ ダウン
+# TM210 くさわけ
+@@ A sudden charge\nthat raises the\nuser’s Speed.
+くさむらから とびだして\nこうげき すばやさが あがる
+# TM211 つららばり
+@@ Launches sharp\nicicles at the foe\n2 to 5 times.
+するどい つららを\n２ー５かい れんぞくで うつ
+# TM212 ねっさのだいち
+@@ Hurls hot sand at\nthe foe. May leave\na burn.
+あつい すなを かける\nやけどに することが ある
+# TM213 ワイドフォース
+@@ Hits all foes and\ngains power on\nPsychic Terrain.
+サイコフィールドでは あいて\nぜんいんに つよく あたる
+# TM214 グラススライダー
+@@ Glides into the foe.\nGains priority on\nGrassy Terrain.
+グラスフィールドでは\nせんせいで すべりこむ
+# TM215 ライジングボルト
+@@ Attack power doubles\nfor grounded foes on\nElectric Terrain.
+エレキフィールドで じめんの\nあいてには いりょく ２ばい
+# TM216 メテオビーム
+@@ Gathers space power\nto raise Sp. Atk,\nthen attacks.
+うちゅうの ちからを ためて\nとくこうを あげ こうげき
+# TM217 みわくのボイス
+@@ Confuses foes whose\nstats rose during\nthe same turn.
+その ターンに のうりょくが\nあがった あいてを こんらん
+# TM218 サイコノイズ
+@@ Psychic waves that\nprevent healing for\ntwo turns.
+ふしぎな なみで ２ターン\nかいふくを ふうじる
+# TM219 しんくうは
+@@ Whirls a vacuum\nwave that always\nstrikes first.
+しんくうの なみを おこす\nかならず せんせいで あたる
+# TM220 ウェザーボール
+@@ Type and power\nchange depending\non the weather.
+てんきに よって わざの\nタイプと いりょくが かわる
+# TM221 アシストパワー
+@@ Power rises the\nmore the user’s\nstats are boosted.
+じぶんの のうりょくが\nあがっているほど つよい
+# TM222 アンコール
+@@ Forces the target\nto repeat its last\nused move.
+あいてに さいごに つかった\nわざを くりかえさせる
+# TM223 くろいきり
+@@ Creates a haze that\neliminates all\nstat changes.
+くろい きりで すべての\nのうりょくへんかを けす
+# TM224 クリアスモッグ
+@@ Throws a clump of\nspecial mud that\nresets stat changes.
+とくしゅな どろを なげつけ\nのうりょくへんかを けす
+# TM225 いたみわけ
+@@ Adds user and foe\nHP, then shares\nit equally.
+おたがいの HPを\nあわせて はんぶんに わける
+# TM226 いやしのすず
+@@ Chimes soothingly\nto heal all status\nin the party.
+すずの ねで みかたの\nどくや まひなどを なおす

@@ -853,7 +853,7 @@
 @@ So, you’re here. I’m Brock.\nI’m Pewter’s Gym Leader.\pMy rock-hard willpower is evident\neven in my Pokémon.\pMy Pokémon are all rock hard, and\nhave true-grit determination.\pThat’s right - my Pokémon are all\nthe rock type!\pFuhaha! You’re going to challenge\nme knowing that you’ll lose?\pThat’s the trainer’s honor that\ncompels you to challenge me.\pFine, then!\nShow me your best!
 きたか！ おれは タケシ\nニビジムの ジムリーダーだ\pおれの かたい いしは\nポケモンにも あらわれている\pおれの ポケモンは みんな いしの\nように かたく こんじょうが ある\pそうだ！ おれの ポケモンは\nみんな いわタイプ なのさ！\pフハハ！ まけると わかっていて\nおれに ちょうせん するのか？\pそれも トレーナーの ほこりが\nそうさせるんだろうな\pよし わかった！\nきみの ちからを みせてくれ！
 @@ Hi, you’re a new face!\pOnly those trainers who have a\npolicy about Pokémon can turn pro.\pWhat is your approach when you\ncatch and train Pokémon?\pMy policy is an all-out offensive\nwith water-type Pokémon!
-あら みない かおね！\pポケモンに たいする ポリシーを\nもつ トレーナーだけが プロに なれるの\pあなたは ポケモンを つかまえて\nそだてるとき なにを かんがえてる？\pわたしの ポリシーはね…\nみずタイプで ぜんりょく こうげき よ！
+やあ みない かおだね！\pポケモンに たいする ポリシーを\nもつ トレーナーだけが プロに なれる\pきみは ポケモンを つかまえて\nそだてるとき どう かんがえてる？\pぼくの ポリシーは みずタイプでの\nぜんりょく こうげき だよ！
 @@ I recently moved to this town.\pI hear that Mr. Fuji’s not from\nthese parts originally, either.
 さいきん この まちに ひっこして きたの\pフジろうじんも もともと この\nあたりの ひとじゃないって きいたわ
 @@ Won’t you admire my Pikachu’s\nadorable tail?
@@ -1107,7 +1107,7 @@
 @@ Wait a moment, {FD 01}!\pFive Badges already… Your bond\nwith your Pokémon is rock-solid.\pA trainer like you deserves this.\nTake it with you.
 まて {FD 01}！\pもう バッジ 5こ とは…\nポケモンとの きずなは いわの ように かたい\pきみの ような トレーナーに\nふさわしい ものだ もっていけ
 @@ So, you’re back in Pewter.\pFuhaha! Care to test your resolve\nagainst my rock-hard team again?
-ニビに もどって きたか\pふははは！ おれの いわポケモンと\nもう いちど ちからを ためすか？
+ニビに もどって きたか\pふははは！ わたしの いわポケモンと\nもう いちど ちからを ためすか？
 @@ Hey, {FD 01}!\nFive Badges already?!\pYou’re making waves all over Kanto!\nHere, you’ve earned this!
 ねえ {FD 01}！\nもう バッジ 5こ なの！？\pカントー じゅうで\nうわさに なってるわよ！\pはい これは あなたの ものよ！
 @@ Oh, it’s you!\nMy water Pokémon are raring to go!\pHow about an all-out rematch?
@@ -1115,9 +1115,9 @@
 @@ That Gyarados is lurking by the\npier right now!\pMy special bait will lure it out.\nAre you ready to face it?
 あの ギャラドスが いま\nさんばしの ちかくに いるんだ！\pおれの とくせい エサで\nおびきだす じゅんびは いいか？
 @@ Hey, kid! Hold it right there!\pFive Badges? Now that’s what I\ncall high voltage!\pTake this, soldier!
-ヘイ キッド！ ストップ！\pバッジ 5こ？ それは まさに\nハイボルテージ ネ！\pこれ うけとるヨ ソルジャー！
+おい ぼうず！ まちな！\pバッジ 5こ だと？\nそいつは しびれるぜ！\pこれを もっていけ！
 @@ Hey, kid!\nYou’ve got guts coming back here!\pReady to get zapped again?
-ヘイ キッド！\nまた くるとは ガッツ あるネ！\pもう いちど シビレる じゅんび\nオッケー？
+おい ぼうず！\nまた きたとは いい どきょうだ！\pもう いちど しびれる じゅんびは\nできてるか？
 @@ So your choice is\nthe {FD 02}?
 {FD 02}で\nいいですか？
 @@ You don’t have enough coins.
@@ -1129,7 +1129,7 @@
 @@ Our staff found this Silph scope.\pIt can identify ghosts in\nPokémon Tower. Please take it!
 スタッフが この シルフスコープを\nみつけました\pポケモンタワーの ゆうれいの\nしょうたいが わかります どうぞ！
 @@ Oh, {FD 01}…\nFive Badges already.\pYour bond with your Pokémon has\nbloomed so beautifully.\pPlease, accept this gift from me.
-あら {FD 01}…\nもう バッジ 5こ なのね\pポケモンとの きずなが\nとても きれいに さいたわ\pどうぞ わたくしからの\nおくりものを うけとって くださいな
+あら {FD 01}…\nもう バッジ 5こ なのね\pポケモンとの きずなが\nとても きれいに さいたわ\pどうぞ わたしからの\nおくりものを うけとって
 @@ Oh, hello.\nHow lovely to see you again.\pShall we have another match?
 あら こんにちは\nまた あえて うれしいわ\pもう いちど しょうぶ しましょうか？
 @@ Hey! I just got back from camping.\pOut in the wild, my Pokémon cut\ntrees, crossed seas, smashed rocks…\pI can teach any HM move.\nWant me to teach your Pokémon?
