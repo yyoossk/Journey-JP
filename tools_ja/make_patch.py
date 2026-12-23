@@ -1,47 +1,138 @@
-"""work/journey_jp.gba から .xdelta パッチ（work/journey_jp.xdelta）を作り、
-日本版ファイアレッドの初期版（rev0）・後期版（rev1）の両方に当てて同じ ROM になるか確かめる。
+"""work/journey_jp.gba から BPS パッチを2つ作り、確かめる。
+  work/journey_jp_rev0.bps：日本版ファイアレッドの初期版（rev0、CRC32 3B2056E9）に当てる
+  work/journey_jp_rev1.bps：日本版ファイアレッドの後期版（rev1、CRC32 BB640DF7）に当てる
 
-Journey の ROM は日本版ファイアレッドとほとんど同じ所がない（rev0 を元にしても 5% ほどしか小さくならない）ので、
-元の ROM を使わない形（ソースなし）で作る。こうすると、初期版・後期版のどちらに当てても同じ ROM になる。
-xdelta3 は ../xdelta（https://github.com/jmacd/xdelta）のソースからビルドする。"""
-import os, subprocess, sys, zlib
+BPS は元の ROM の CRC32 を持っているので、Flips や RomPatcher.js はほかの ROM に当てるのをことわる。
+そのうえ、元の ROM と同じ所は元の ROM から写す形（SourceRead / SourceCopy）で書くので、
+チェックを外して別の ROM に当てても正しい ROM にはならない。
+パッチは tools_ja/bps_encode.c（C で書いた BPS の作り手。ハッシュの鎖でいちばん長い一致を探す）で作る。
+
+確かめ方（作り手とは別の当て手を使う）：
+  - Flips（https://github.com/Alcaro/Flips、../flips にソースを取ってビルド）
+  - RomPatcher.js（https://github.com/marcrobledo/RomPatcher.js、../RomPatcher.js。node があるときだけ）
+  正しい版に当てる → work/journey_jp.gba と同じ CRC32
+  もう片方の版・英語版ファイアレッド・英語版 Journey・0 でうめたファイル（16MB と 32MB）→ ことわられる
+"""
+import os, subprocess, sys, zlib, shutil
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-XD = os.path.join(ROOT, 'work', 'xdelta3')
-SRC = os.path.join(ROOT, '..', 'xdelta', 'xdelta3')
+WORK = os.path.join(ROOT, 'work')
+ENC_SRC = os.path.join(ROOT, 'tools_ja', 'bps_encode.c')
+ENC = os.path.join(WORK, 'bps_encode')
+FLIPS_DIR = os.path.join(ROOT, '..', 'flips')
+FLIPS = os.path.join(FLIPS_DIR, 'flips')
+RP_DIR = os.path.join(ROOT, '..', 'RomPatcher.js')
+REVS = {'rev0': 0x3B2056E9, 'rev1': 0xBB640DF7}
+
+RP_JS = r"""
+const RomPatcher = require(process.argv[1] + '/rom-patcher-js/RomPatcher.js');
+const rom = new BinFile(process.argv[2]), p = RomPatcher.parsePatchFile(new BinFile(process.argv[3]));
+try {
+  const out = RomPatcher.applyPatch(rom, p, {requireValidation: true});
+  console.log('OK ' + out.hashCRC32().toString(16).toUpperCase().padStart(8, '0'));
+} catch (e) { console.log('ERR ' + e.message); }
+"""
 
 
-def build_xdelta3():
-    if os.path.exists(XD):
-        return
-    if not os.path.isdir(SRC):
-        subprocess.run(['git', 'clone', '-q', '--depth', '1', 'https://github.com/jmacd/xdelta',
-                        os.path.dirname(SRC)], check=True)
-    subprocess.run(['gcc', '-O2', '-DXD3_MAIN=1', '-DXD3_DEBUG=0', '-DSECONDARY_DJW=1', '-DSECONDARY_FGK=1',
-                    '-DEXTERNAL_COMPRESSION=0', '-DXD3_USE_LARGEFILE64=1', '-DSIZEOF_SIZE_T=8',
-                    '-DSIZEOF_UNSIGNED_LONG_LONG=8', '-DSHELL_TESTS=0', '-o', XD,
-                    os.path.join(SRC, 'xdelta3.c'), '-lm'], check=True)
+def crc(path):
+    return zlib.crc32(open(path, 'rb').read())
+
+
+def build_tools():
+    if not os.path.exists(ENC) or os.path.getmtime(ENC) < os.path.getmtime(ENC_SRC):
+        subprocess.run(['gcc', '-O2', '-Wall', '-o', ENC, ENC_SRC], check=True)
+    if not os.path.exists(FLIPS):
+        if not os.path.isdir(FLIPS_DIR):
+            subprocess.run(['git', 'clone', '-q', '--depth', '1', 'https://github.com/Alcaro/Flips', FLIPS_DIR], check=True)
+        subprocess.run(['make', 'TARGET=cli'], cwd=FLIPS_DIR, check=True, stdout=subprocess.DEVNULL)
+    if shutil.which('node') and not os.path.isdir(RP_DIR):
+        subprocess.run(['git', 'clone', '-q', '--depth', '1', 'https://github.com/marcrobledo/RomPatcher.js', RP_DIR],
+                       check=True)
+
+
+def flips_apply(patch, src, out):
+    """Flips で当てる。(終了コード, できた ROM の CRC32 または None, メッセージ)"""
+    if os.path.exists(out):
+        os.remove(out)
+    r = subprocess.run([FLIPS, '--apply', patch, src, out], capture_output=True, text=True)
+    got = crc(out) if os.path.exists(out) else None
+    if os.path.exists(out):
+        os.remove(out)
+    return r.returncode, got, (r.stdout + r.stderr).strip()
+
+
+def rp_apply(patch, src):
+    r = subprocess.run(['node', '-e', RP_JS, os.path.abspath(RP_DIR), src, patch], capture_output=True, text=True)
+    return (r.stdout + r.stderr).strip()
 
 
 def main():
-    build_xdelta3()
-    rom = os.path.join(ROOT, 'work', 'journey_jp.gba')
-    out = sys.argv[1] if len(sys.argv) > 1 else os.path.join(ROOT, 'work', 'journey_jp.xdelta')
-    want = zlib.crc32(open(rom, 'rb').read())
-    subprocess.run([XD, '-e', '-f', '-9', '-S', 'djw', '-B', str(32 << 20), rom, out], check=True)
-    print('パッチ: %s（%d バイト）  できる ROM の CRC32 %08X' % (out, os.path.getsize(out), want))
+    sys.stdout.reconfigure(line_buffering=True)
+    build_tools()
+    rom = os.path.join(WORK, 'journey_jp.gba')
+    want = crc(rom)
+    print('できる ROM：%s  CRC32 %08X' % (rom, want))
+    zero16 = os.path.join(WORK, '_zero16.gba')
+    zero32 = os.path.join(WORK, '_zero32.gba')
+    open(zero16, 'wb').write(bytes(16 << 20))
+    open(zero32, 'wb').write(bytes(32 << 20))
+    tmp = os.path.join(WORK, '_patched.gba')
+    use_rp = shutil.which('node') and os.path.isdir(RP_DIR)
     ok = True
-    for rev in ('rev0', 'rev1'):
+    for rev, rev_crc in REVS.items():
         src = os.path.join(ROOT, 'roms', 'fr_jp_%s.gba' % rev)
-        if not os.path.exists(src):
-            print(rev, 'の ROM がないので確かめていない')
-            continue
-        tmp = os.path.join(ROOT, 'work', '_patched_%s.gba' % rev)
-        subprocess.run([XD, '-d', '-f', '-B', str(32 << 20), '-s', src, out, tmp], check=True)
-        got = zlib.crc32(open(tmp, 'rb').read())
-        os.remove(tmp)
-        print('%s に当てた結果 CRC32 %08X %s' % (rev, got, 'OK' if got == want else 'ちがう！'))
-        ok &= got == want
+        if crc(src) != rev_crc:
+            print('%s の CRC32 が %08X ではない' % (src, rev_crc))
+            sys.exit(1)
+        patch = os.path.join(WORK, 'journey_jp_%s.bps' % rev)
+        subprocess.run([ENC, src, rom, patch], check=True)
+        print('パッチ：%s（%d バイト）' % (patch, os.path.getsize(patch)))
+
+        rc, got, _ = flips_apply(patch, src, tmp)
+        good = rc == 0 and got == want
+        print('  Flips：%s に当てる → %s %s' % (rev, '%08X' % got if got is not None else 'なし', 'OK' if good else 'ちがう！'))
+        ok &= good
+        if use_rp:
+            m = rp_apply(patch, src)
+            good = m == 'OK %08X' % want
+            print('  RomPatcher.js：%s に当てる → %s %s' % (rev, m, 'OK' if good else 'ちがう！'))
+            ok &= good
+
+        other = 'rev1' if rev == 'rev0' else 'rev0'
+        wrong = [('日本版 %s' % other, os.path.join(ROOT, 'roms', 'fr_jp_%s.gba' % other)),
+                 ('英語版ファイアレッド', os.path.join(ROOT, 'roms', 'fr_us.gba')),
+                 ('英語版 Journey v1.0.4', os.path.join(ROOT, 'roms', 'journey_v104.gba')),
+                 ('0 でうめた 16MB', zero16), ('0 でうめた 32MB', zero32)]
+        for name, path in wrong:
+            if not os.path.exists(path):
+                print('  %s がないので確かめていない' % name)
+                continue
+            rc, got, msg = flips_apply(patch, path, tmp)
+            good = rc != 0 and got is None
+            print('  Flips：%s → %s（%s）' % (name, 'ことわられた' if good else '当たってしまった！', msg))
+            ok &= good
+            if use_rp:
+                m = rp_apply(patch, path)
+                good = m.startswith('ERR')
+                print('  RomPatcher.js：%s → %s（%s）' % (name, 'ことわられた' if good else '当たってしまった！', m))
+                ok &= good
+
+        # チェックを外して、もう片方の版に当てても正しい ROM にならない（元の ROM のデータを使っている）
+        if os.path.exists(tmp):
+            os.remove(tmp)
+        subprocess.run([FLIPS, '--apply', '--ignore-checksum', patch,
+                        os.path.join(ROOT, 'roms', 'fr_jp_%s.gba' % other), tmp], capture_output=True)
+        got = crc(tmp) if os.path.exists(tmp) else None
+        good = got is not None and got != want
+        print('  Flips（チェックを外す）：日本版 %s → %s %s' % (
+            other, '%08X' % got if got is not None else 'なし',
+            '正しい ROM にならない（元の ROM のデータを使っている）OK' if good else 'ちがう！'))
+        ok &= good
+        if os.path.exists(tmp):
+            os.remove(tmp)
+    os.remove(zero16)
+    os.remove(zero32)
+    print('すべて OK' if ok else 'まちがいあり')
     sys.exit(0 if ok else 1)
 
 

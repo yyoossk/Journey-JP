@@ -2,7 +2,7 @@
 
 ## 方針（決定済み）
 - 中身は Journey v1.0.1 のまま、全部を日本語化した ROM を作る（エンジンは pokeemerald-expansion のまま）
-- パッチは .xdelta を1つ。日本版ファイアレッドの初期版・後期版のどちらに当てても同じ ROM ができるようにする（32MB なので .ips は使えない）
+- パッチは .bps を2つ（初期版用・後期版用）。日本版ファイアレッドに当てないと使えない形にする（BPS は元の ROM の CRC32 を持つ。32MB なので .ips は使えない）。2026-12-24 に .xdelta（元の ROM を使わない形）からかえた
 - 名前・日本語表示の道具は HeartSoul-JP（github.com/yyoossk/heartsoul-jp、expansion 1.15.2）から使う
   - src/data/pokemon/species_info/*.h：第1〜9世代のポケモン名（日本語済み）
   - src/data/moves_info.h・items.h・abilities.h：技・道具・特性の名前と説明（日本語済み）
@@ -15,7 +15,7 @@
   - Pokémon Journey v1.0.1：33,554,432 バイト、CRC32 E64F66A8（ゲームコード BPRE）
   - ポケットモンスター ファイアレッド 初期版：CRC32 3B2056E9
   - ポケットモンスター ファイアレッド 後期版：CRC32 BB640DF7
-  - Pokemon FireRed (USA)：CRC32 DD88761C（Journey の元。xdelta の元データとして使える）
+  - Pokemon FireRed (USA)：CRC32 DD88761C（Journey の元。パッチの確かめで「当てられない」ことを見るのに使う）
 - ソースはこのリポジトリ（github.com/yyoossk/Journey-JP）。改良ごとにプッシュする
 
 ## ROM を調べて分かったこと（Journey v1.0.1）
@@ -32,7 +32,7 @@
 3. ポケモン・技・特性・道具の名前と説明を HeartSoul-JP の日本語に差しかえる
 4. 会話・メニューの文章を取り出して翻訳 → 戻す（長いものはあき領域へ移してポインタを書きかえる）
 5. 画面の確認（新しいゲームから順に）
-6. 初期版・後期版の両方から同じ ROM ができる .xdelta を作って確かめる
+6. 初期版用・後期版用の .bps を作り、どちらも同じ ROM ができることと、ほかの ROM には当てられないことを確かめる
 
 ## このリポジトリの使い方
 - `roms/` に次の名前で ROM を置く（ROM は git に入れない）
@@ -42,6 +42,25 @@
   - `roms/fr_us.gba`（米国版 FireRed）
 - `python3 -I tools_ja/check_roms.py`：ROM がそろっていて CRC32 が正しいか確かめる
 - `python3 -I tools_ja/scan_text.py`：ROM の中の英語の文章を数えて `work/text_list.json` に書き出す
+
+## パッチ
+- `python3 -I tools_ja/make_patch.py` で work/journey_jp.gba から2つ作る
+  | ファイル | 当てる ROM | 元の ROM の CRC32 |
+  |---|---|---|
+  | `work/journey_jp_rev0.bps` | ポケットモンスター ファイアレッド 初期版（16MB） | 3B2056E9 |
+  | `work/journey_jp_rev1.bps` | ポケットモンスター ファイアレッド 後期版（16MB） | BB640DF7 |
+- どちらに当てても同じ 32MB の ROM ができる（CRC32 は work/journey_jp.gba と同じ）
+- 当て方
+  - Flips（Floating IPS）：「Apply Patch」を押す → .bps を選ぶ → 元の ROM を選ぶ → 保存する名前（.gba）を決める。コマンドなら `flips --apply journey_jp_rev0.bps 元.gba 出力.gba`
+  - RomPatcher.js（https://www.marcrobledo.com/RomPatcher.js/）：「ROM file」に元の ROM、「Patch file」に .bps を選んで「Apply patch」。ちがう ROM だと CRC32 の所が赤くなる（そのまま当てても正しい ROM にはならない）
+- 日本版にしか当てられないしくみ
+  - BPS には元の ROM の大きさと CRC32 が入っていて、Flips・RomPatcher.js（チェックあり）はちがう ROM をことわる
+  - そのうえ、日本版ファイアレッドと同じデータ（約 2.8MB）は元の ROM から写す形（SourceRead / SourceCopy）で書いているので、チェックを外して別の ROM に当てても正しい ROM にならない
+  - 作り手は tools_ja/bps_encode.c（C。6 バイトのハッシュの鎖で、元の ROM と、できる ROM の書いた所からいちばん長い一致を探す）
+- make_patch.py の確かめ：Flips（../flips に github.com/Alcaro/Flips を取ってビルド）と RomPatcher.js（../RomPatcher.js、node があるとき）で
+  - 正しい版に当てる → work/journey_jp.gba と同じ CRC32
+  - もう片方の版・英語版ファイアレッド・英語版 Journey・0 でうめたファイル（16MB・32MB）→ ことわられる
+  - チェックを外してもう片方の版に当てる → 正しい ROM にならない
 
 ## バグの方針
 - ファイアレッドのプログラムのバグは Journey に持ちこまれないので直さない
@@ -114,6 +133,7 @@
   - 文のつなげの展開（movs で1文字目＋文の2文字目から）：patch_inline_strcat。「The wild」と「The opposing」が同じ命令を使う所は ldrb で文から読む
   - 取り出しの決まりで外れる短い文（Go! {FD 05}! など）は tr/manual.txt（英語 → 日本語）
 - 済み：.xdelta（`python3 -I tools_ja/make_patch.py`）。xdelta3 は ../xdelta のソースからビルド。Journey の ROM は日本版ファイアレッドとほぼ共通の所がない（rev0 を元にしても 5% しか小さくならない）ので、元の ROM を使わない形で作る → 初期版・後期版のどちらに当てても同じ ROM（両方で CRC 一致を確かめる）。約 21MB
+  - → 2026-12-24 に .bps（初期版用・後期版用）へかえた。下の「パッチ」の節を見る
 - 道具：`tools_ja/disasm.py ROM 開始 長さ`（llvm-objdump で Thumb の逆アセンブル）、テスト道具に `watch 先頭 終わり` / `wlog ファイル`（メモリへの書きこみを PC つきで記録。どこで文字を書いているか探すのに使う）、`DEBUG_TP=1 python3 tools_ja/build.py`（スプライト用のテキストプリンタを 0x0203F000 に記録。0 ならウィンドウ用）
 
 ## 進み具合（2026-12-08 午後）
