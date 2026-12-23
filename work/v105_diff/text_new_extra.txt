@@ -1,0 +1,81 @@
+0x254131	{FC E5}sNO
+0x254767	{F9 D1}vsNO
+0x25C975	{F7}t\lNO
+0x274F2B	{F7}u{FD B1}s
+0x41B135	Form Items
+0x41B140	Plates & Memories
+0x41B152	So your choice is\n{FD 02}?
+0x41B185	You already own\nthe {FD 02} {FD 03}!
+0x41CB6B	Pick a wager with {F8 0C}, then\npress {F8 00} to draw a prize.\pEvery draw wins you a Pokémon,\nthough you may get duplicates.\pA higher bet improves your odds\nof pulling a brand-new species.\pRed (Hoppip) has 20 Paradox.\nBlue (Phanpy) has 10 Ultra Beasts.\pYellow (Teddiursa) has 22 Mythicals.\nPurple (Bellossom) has 69 Legendaries.\pPokémon arrive near your team’s\nhighest level.\pCosts: Red & Blue 2,500 Coins,\nYellow & Purple 4,500 Coins.\pAll four unlock after {FC 01 04}{FC 03 05}seven Gym\nBadges{FC 1D}.
+0x4A6804	Gathers space power\nto raise Sp. Atk,\nthen attacks.
+0x4A6EEC	Records your journey automatically\nevery 500 steps.
+0x4A6F20	Eviolite also prevents evolution\nlike an Everstone.
+0x4A6F54	NPCs, recipes, and marts\nignore badge requirements.
+0x4AA46B	Slams the target\nwith wings twice\nin a row.
+0x4AE7DE	A shiny rate of 1 in 8.
+0x4AFDDF	Throws a clump of\nspecial mud that\nresets stat changes.
+0x4B0D67	NPCs, recipes, and marts\nkeep their badge requirements.
+0x4B183E	Whirls a vacuum\nwave that always\nstrikes first.
+0x4B243E	Launches sharp\nicicles at the foe\n2 to 5 times.
+0x4B252E	Forces the target\nto repeat its last\nused move.
+0x4B25EE	Attacks and rushes\nback to switch\nwith an ally.
+0x4B270E	Type and power\nchange depending\non the weather.
+0x4B421D	Fly across Kanto & view map
+0x4BB9AE	Fires scales 2-5x.\nBoosts Speed, but\nlowers Defense.
+0x4BC498	Adds user and foe\nHP, then shares\nit equally.
+0x4BD305	Pokémon faint normally at 0 HP.
+0x4BE334	Attack power doubles\nfor grounded foes on\nElectric Terrain.
+0x4C0FF1	Glides into the foe.\nGains priority on\nGrassy Terrain.
+0x4C5073	Hits all foes and\ngains power on\nPsychic Terrain.
+0x4CEFEB	Strikes the throat,\nblocking sound\nmoves for 2 turns.
+0x4D312B	Slams the foe.\nHeavier users deal\nmore damage.
+0x4D7721	Power rises the\nmore the user’s\nstats are boosted.
+0x4D9AEA	Psychic waves that\nprevent healing for\ntwo turns.
+0x4DB33A	Trips the foe.\nHeavier foes take\nmore damage.
+0x4DC592	Confuses foes whose\nstats rose during\nthe same turn.
+0x4DE566	Power doubles if\nthe previous move\nfailed.
+0x4E3FF3	Chimes soothingly\nto heal all status\nin the party.
+0x4E42A3	A three-kick combo\nthat grows stronger\nwith each hit.
+0x4E78A3	A luxury ball that\nguarantees 3 max\nIVs upon capture.
+0x4EA427	A sudden charge\nthat raises the\nuser’s Speed.
+0x4EB81C	Drains half the\ndamage dealt to\nheal the user.
+0x4ED20B	Creates a haze that\neliminates all\nstat changes.
+0x4EED00	Drops onto the foe.\nMissing hurts the\nuser badly.
+0x4F00D9	Hurls hot sand at\nthe foe. May leave\na burn.
+0x4F047A	Attacks using the\nuser’s Defense\nstat for damage.
+0x4F1098	Lowers foe’s stats,\nthen switches out\nof battle.
+0x4F8848	Fainted Pokémon regress to a\npre-evolution instead of fainting.
+0x4FCE9A	{FD 13} devolved into\n{FD 00}!
+0x505728	Pokémon gain friendship 8x\nfaster.
+0x505786	Records your journey automatically\nevery 1000 steps.
+0x5057DF	Eviolite only boosts defenses;\nPokémon still evolve normally.
+0x505B46	Auto-Save
+0x505CD0	Press {F8 00} to inspect rules.\nPress {F8 01} to return.
+0x505FF1	1000 steps
+0x5060F7	Friendship
+0x5062AC	Pokémon keep their normal types.
+0x50632A	500 steps
+0x506384	Pokémon gain friendship 4x\nfaster.
+0x5063FE	Pokémon gain friendship twice as\nfast.
+0x5064C7	A shiny rate of 1 in 128.
+0x50655D	Records your journey automatically\nevery 2000 steps.
+0x506601	Normal Pokémon friendship gain\nrate.
+0x506641	Disables automatic saving. Save\nyour progress via the Start menu.
+0x5066B8	2000 steps
+0x506903	Press {F8 00} to return to the\nJourney summary.
+0x5069F8	Eviolite lock
+0x506B3A	Every Pokémon’s types become\nthe types of its first two moves.
+0x507208	Disable visible wild Pokémon\nin grass, caves, and water.
+0x507241	Rockruff Tempo
+0x50DE9A	Owned
+0x512CB4	{F8 05} Summary
+0x5150FA	Reverse evo
+0xF5BB66	Perfect!
+0xF5BB85	Average
+0xF5BB94	Pokémon Journey - v1.0.5
+0xF5BBAD	Performance: 
+0xFBA40E	ABCDEF .GHIJKL ,MNOPQRS TUVWXYZ 01234   56789   !?♂♀/-  …“”‘’   zi
+0xFBD0AB	Auto-Saved!
+0xFD6CA6	Mailbox
+0x10056F6	In progress
+0x101DA04	M There is no registry.{FC 09}

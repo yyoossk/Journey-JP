@@ -1,0 +1,97 @@
+0x279295	E{F7}a{FD BF}{F7}A
+0x3B7678	Each machine has its own prizes.\nHoppip has common Pokémon.\pPhanpy has uncommon Pokémon.\nTeddiursa has rare Pokémon.\pBellossom has ultra-rare Pokémon.\nIt needs {FC 01 04}{FC 03 05}seven gym badges{FC 1D}.\pPrizes arrive in their first form,\nat a level close to your team.\pYour bet and POKéDEX affect the\nchance of getting a new Pokémon.
+0x3B9486	Pick a wager with {F8 0C}, then\npress {F8 00} to draw a prize.\pEvery draw wins you a Pokémon,\nthough you may get duplicates.\pA higher bet improves your odds\nof pulling a brand-new species.\pHoppip has 80 common species.\nPhanpy has 60 uncommon ones.\pTeddiursa has 50 rare species.\nBellossom has 40 ultra-rare ones.\pPokémon arrive in their base form,\nnear your team’s highest level.\pCosts: Hoppip 50, Phanpy 250,\nTeddiursa 1,000, Bellossom 4,500.\pBellossom unlocks after {FC 01 04}{FC 03 05}seven Gym\nBadges{FC 1D}, revealing its full pool.
+0x3B95A4	Pokémon arrive in their base form,\nnear your team’s highest level.\pCosts: Hoppip 50, Phanpy 250,\nTeddiursa 1,000, Bellossom 4,500.\pBellossom unlocks after {FC 01 04}{FC 03 05}seven Gym\nBadges{FC 1D}, revealing its full pool.
+0x43FFA0	No bag: {FD 02}invalid value
+0x441B35	View the Kanto region map & fly
+0x443C3D	Stanley
+0x444A66	{F8 04} Shiny\n{F8 01} Back  {F8 00} Sprite coords
+0x444A8A	{F8 04} Shiny\n{F8 01} Back  {F8 00} Shadow coords
+0x4465DB	B coords:\nF coords:\nF elev:
+0x4465F7	{F8 04} Shiny {F8 05} Gender\n{F8 01} Back
+0x44B5C5	NPCs and recipes ignore badges.\nMarts still check them.
+0x457B17	Mister
+0x459D4A	No bag: {FD 02}VS trainers
+0x45A7DC	No bag: {FD 02}active
+0x45D91F	A cozy ball that\nmakes Pokémon\nquickly friendly.
+0x46C6B0	NPCs and recipes keep their\nusual badge requirements.
+0x46DA57	Lianna
+0x46DA5E	Milton
+0x46DA65	Landon
+0x46DA6C	Quincy
+0x46DA73	Reid
+0x46DA78	Nadine
+0x46DA86	Sara
+0x46DA8B	Darren
+0x46DA92	Jude
+0x46DA97	Monica
+0x46DA9E	Tanja
+0x46DAA4	Kimmy
+0x46DAAA	Johnny
+0x46DAB1	Aubree
+0x46DAB8	Jaxson
+0x46DABF	Jayla
+0x46DAC5	Nicola
+0x46DACC	Kenny
+0x46DAD2	Seth
+0x46DAD7	Yasmin
+0x46DADE	Ruthie
+0x46DAE5	Halie
+0x46DAEB	Casey
+0x46DAF1	Tiara
+0x46DAF7	Teru
+0x46DAFC	Hazel
+0x46DB08	Terra
+0x46DB0E	Lucy
+0x46DB13	Lillie
+0x46DB21	Collin
+0x46DB28	Easton
+0x46DB2F	Allie
+0x46DB35	Bella
+0x46DB3B	Brett
+0x4A6617	{F8 04} Shiny\n{F8 01} Exit  {F8 00} Anims and bg
+0x4A663A	Move bg:
+0x4A6643	{F8 04} Shiny {F8 05} Gender\n{F8 01} Back  {F8 00} Sprite coords
+0x4A6671	{F8 04} Shiny\n{F8 01} Back  {F8 00} Move bgs
+0x4A6690	{F8 04} Shiny\n{F8 01} Back
+0x4A66A2	X coords:\nY coords:\nSize:
+0x4A66BC	{F8 04} Shiny {F8 05} Gender\n{F8 01} Back  {F8 00} Shadow coords
+0x4A66EA	{F8 04} Shiny {F8 05} Gender\n{F8 01} Exit  {F8 00} Anims and bg
+0x4B22E3	Region Map
+0x4B66DC	Back:\nFront:\nBg:
+0x4B66F0	Back:\nFront:\nBg:\nForms:
+0x531078	Type/
+0x560C24	All stats
+0x560C30	Critical hit chance
+0x560C48	Follow me
+0x560C60	Heal replacement HP
+0x56217C	R Communication standby…
+0x579F2C	Pack Item
+0x579F38	Swap Slot
+0x579F44	Adjust Qty
+0x579F50	Swap Item
+0x8BF5C0	Welcome to Hall of Fame!
+0x946EF0	The internal battery has run dry.\nThe game can be played.\pHowever, clock-based events will\nno longer occur.
+0xF763D0	V squish and bounce
+0xF764D5	Rotate to sides twice
+0xF76896	Glow purple
+0xF76C27	H repeated spring slow
+0xF76C94	Circle into bg
+0xF76E48	Circle c clockwise slow
+0xF77481	Convex double arc twice
+0xF77558	H dip twice
+0xF77579	Shrink grow vibrate fast
+0xF77666	Shake flash yellow
+0xF777B8	Shake glow blue slow
+0xF77820	Shake glow purple slow
+0xF77897	H spring repeated
+0xF778B7	Shrink grow
+0xF859E4	1 more place
+0xF859F4	{FD 02} more places
+0xFA2E9C	{F7}  players
+0xFA4A64	{FD 02} survived the poisoning.\nThe poison faded away!\p
+0xFA60EC	HM moves can’t be\nforgotten now.
+0xFA74EC	Pokémon list
+0xFAB3C0	Cannot send that mon to the box,\nbecause it knows a HM move.{FC 09}
+0xFAB3CC	HM move.{FC 09}
+0xFEDD31	I can see\nthe clock again.\pI should remember though, timed\nevents won’t happen without the clock..\pThat’s a pitty.. Perhaps I should\nlook into the clock problem more..\pOr try another emulator..\pWell whatever the time is, I better\nget up!
