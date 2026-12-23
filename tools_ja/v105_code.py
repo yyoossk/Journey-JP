@@ -511,6 +511,53 @@ def patch_autosave(r, enc, alloc_raw, tw):
     return 1
 
 
+# ------------------------------------------------------------------ 6. てもちの画面で 持ち物を入れかえると まどの色・持ち物のアイコンがおかしくなる
+#   てもちの画面の 持ち物のアイコン（3 つ、タグ 0xD75B〜0xD75D）の パレットの番号は 0x251C74 で 1 回だけ AllocSpritePalette して
+#   てもちの画面の入れ物 +0x1B〜0x1D に入れ、すでに入っていれば（0xFF でなければ）そのまま使う。
+#   バッグから もどって「いれかえますか？」に なるときは、画面の パレットを読みこむ前に とったので 0〜2 になり、
+#   そのあと まど（パレット 0、タグ 0xD750）などが同じ番号に入る → まど・アイコンの色がこわれる（英語版 v1.0.4 も同じ）。
+#   v1.0.5 は 画面の パレットのあとに とるので 8〜10 になる。日本語版は「入っている番号の タグが 0xD75B でなければ とり直す」にする
+def patch_held_item_pal(r):
+    f = code(r, """
+        push {r4, r5, lr}
+        ldr r4, =0x0203C27C
+        ldr r3, [r4]
+        ldrb r3, [r3, #0x1b]
+        cmp r3, #0xF
+        bhi 1f
+        lsls r3, r3, #1
+        ldr r2, =0x03002170
+        ldrh r3, [r2, r3]
+        ldr r2, =0xD75B
+        cmp r3, r2
+        bne 1f
+        movs r3, #1
+        b 2f
+    1:
+        movs r3, #0
+    2:
+        cmp r3, r0
+        beq 3f
+        ldr r3, =0x08251C87
+        bx r3
+    3:
+        ldr r3, =0x08251CB5
+        bx r3
+        .ltorg
+    """)
+    jump(r, 0x251C74, bytes.fromhex('30b51c4c2368db7e'), f)
+    return 1
+
+
+# ------------------------------------------------------------------ 7. 赤い画面（assertf）で止まる
+#   v1.0.4 は 止まらない たしかめ（AssertF、0x879C）に ひっかかると 赤い画面を出して 待つ（たたかいの AI が とくせいを
+#   読むときの 合計 0 など）。v1.0.5 は この たしかめを 全部はずして作られている（「%s:%d: …」の文が 158 → 5 こ。
+#   のこったのは 止まる たしかめ 0x87BC の分だけ）。同じく 0x879C を すぐ もどるようにする
+def patch_assertf(r):
+    r.put(0x879C, b'\x70\x47', b'\x0e\xb4')       # push {r1-r3} → bx lr
+    return 1
+
+
 def patch(r, enc, alloc_raw, tw):
     n = 0
     n += patch_options(r, enc, alloc_raw, tw)
@@ -518,5 +565,7 @@ def patch(r, enc, alloc_raw, tw):
     n += patch_friendship(r)
     n += patch_eviolite(r)
     n += patch_autosave(r, enc, alloc_raw, tw)
+    n += patch_held_item_pal(r)
+    n += patch_assertf(r)
     print('  v105_code: プログラム %d バイト、データ %d バイト' % (USED['code'], USED['data']))
     return n
