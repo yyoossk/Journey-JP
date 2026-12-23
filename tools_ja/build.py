@@ -1337,6 +1337,14 @@ def main():
     if step('bag_info_fixes'):
         import bag_info_fixes
         print('バッグの SELECT の じょうほう（きのみ・わざマシン）と「?????」の ポインタの直し %d' % bag_info_fixes.patch(r, enc, alloc_raw, tw))
+    if step('v105_data'):
+        # v1.0.5 の機能のうち、データ・スクリプトだけで足せるもの
+        import v105_data
+        print('v1.0.5 の機能（データ・スクリプト） %d' % v105_data.patch(r, enc, alloc_raw, tw))
+    if step('v105_code'):
+        # v1.0.5 の機能と不具合の直しのうち、プログラムを足すもの
+        import v105_code
+        print('v1.0.5 の機能・直し（プログラム） %d' % v105_code.patch(r, enc, alloc_raw, tw))
     if step('ptr_audit_fix'):
         # 文でない所（データの頭として使うアドレス・音の波形・スクリプトの条件の表）への付けかえを英語版にもどす
         import ptr_audit_fix
