@@ -220,6 +220,9 @@ def patch_japanese_font(r):
     r.put(0x27451A, b'\xc0\x46', b'\xf8\xd0')
     for a in (0x19D422, 0x19D478):
         r.put(a, b'\x00', b'\x3a')
+    # GetGlyphWidth（0x2751DC）も isJapanese が 0 のとき CHAR_ZWS（＝げ）の幅を 0 にしていた（bne → b）。
+    # 自動の折り返し（道具を拾ったときの説明・戦闘の文など）が「げ」を 0 ドットと計り、窓の右で切れていた
+    r.put(0x2751EE, b'\x02\xe0', b'\x02\xd1')
     # StripLineBreaks（v1.0.4 は 0x19D0D0 の関数。v1.0.1 は 道具を拾ったときの窓の中に入っていた）：
     # 「ー」のあとの改行を CHAR_ZWS（＝げ）にするので、空白にする（movs r5,#0x3a → movs r5,#0）
     r.put(0x19D0DE, b'\x00\x25', b'\x3a\x25')
@@ -1237,13 +1240,14 @@ def main():
         r.put(0xF834C, b'\x02\xe0', b'\xcd\x2f')
         # 帯の 2 行（AddTextPrinterParameterized4 0x2731C8、字体 14 → 日本語の FONT_SMALL）。英語の字体 14 はふちどりの字なので、
         # 2 行目（とくせいの名前）が帯の線（スプライトの 18・25 行目）の上でも読めるが、日本語の字はふちがなく 帯の線が字に重なる。
-        # 色（0x08567AE0 の表の +8 の u32 = 背景 0・字 1・かげ 2）の背景を 2（ふちの色）にして英語のふちのように字の下を塗り、
-        # 2 行目の y を 11 → 13 にして、塗った所（12 ドット）が帯の下の線の上で終わるようにする（1 行目は 0〜11、2 行目は 13〜24）
-        assert struct.unpack_from('<I', r.src, 0xF83D4)[0] == 0x08567AE0 and r.src[0x567AE8:0x567AEC] == b'\x00\x01\x02\x00'
-        assert r.src[0xF835C:0xF835E] == b'\x9f\x68'        # ldr r7, [r3, #8]（この表はここで色を読むだけ）
-        r.put(0xF83D4, struct.pack('<I', 0x08000000 + alloc_raw(tw, bytes(r.src[0x567AE0:0x567AE8]) + b'\x02\x01\x02\x00')),
-              struct.pack('<I', 0x08567AE0))
-        r.put(0xF8392, b'\x0d\x23', b'\x0b\x23')            # movs r3, #0xb（2 行目の y）→ #0xd
+        # 英語のように 背景は すけたままで ふちどりの字にする（tools_ja/ability_outline.py）：
+        # ふちの色（色の 語 0x567AE8 = 背景 0・字 1・かげ 2 の 2）で 上下左右に 1 ドット ずらして 4 回 描いてから、
+        # もとの色で 描く。ふちが 帯の線に かからないよう 1 行目の y を 0 → 1、2 行目を 11 → 13 に（1〜12・13〜24）
+        import ability_outline
+        ability_outline.patch(r, alloc_raw, tw)
+        # 字体 12・13 で 入らない 説明（とくせいの説明など）は 小さい字（11）で 出す（tools_ja/desc_fit.py）
+        import desc_fit
+        desc_fit.patch(r, tw, enc, dec)
     import naming_kb, naming_labels
     if step('naming_labels'):
         naming_labels.patch(r)
