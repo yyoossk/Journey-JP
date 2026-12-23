@@ -1,0 +1,8 @@
+# v1.0.5 の画面（tools_ja/v105_ui.py）の訳。「@@ 英語」の次の行が日本語
+# STARTメニュー
+@@ {F8 05} Summary
+{F8 05} まとめ
+@@ Fly
+そらをとぶ
+@@ Fly across Kanto & view map
+カントーの まちへ とぶ・ちずを みる
