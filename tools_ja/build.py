@@ -1345,6 +1345,14 @@ def main():
         # v1.0.5 の機能と不具合の直しのうち、プログラムを足すもの
         import v105_code
         print('v1.0.5 の機能・直し（プログラム） %d' % v105_code.patch(r, enc, alloc_raw, tw))
+    if step('v105_save'):
+        # v1.0.5 の機能のうち、セーブの作りが変わるもの（ボックス 21・バッグ 220・わざマシン 226 と古いセーブの移しかえ）
+        import v105_save
+        print('v1.0.5 の機能（セーブ） %d' % v105_save.patch(r, enc, alloc_raw, tw))
+    if step('v105_ui'):
+        # v1.0.5 の画面の作りかえ（STARTメニュー・Journey Summary・殿堂入り・さかさ進化・そらをとぶの一覧）
+        import v105_ui
+        print('v1.0.5 の機能（画面） %d' % v105_ui.patch(r, enc, alloc_raw, tw))
     if step('ptr_audit_fix'):
         # 文でない所（データの頭として使うアドレス・音の波形・スクリプトの条件の表）への付けかえを英語版にもどす
         import ptr_audit_fix
