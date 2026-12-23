@@ -70,7 +70,7 @@ TM01 = 582                  # 道具 → わざマシンの番号・わざ の�
 SPECIES = 0x9C5278          # gSpeciesInfo（0x108 バイトおき）、+0x98 が teachableLearnset（FFFF で終わる）
 SPECIES_V105 = 0xACE38C
 N_SPECIES = 1575
-TEACH_LO, TEACH_HI = 0xA41716, 0xA5D094    # v1.0.4 の teachableLearnset が並んでいる所（ほかのデータは入っていない）
+TEACH_LO, TEACH_HI = 0xA416E4, 0xA5D094    # v1.0.4 の teachableLearnset が並んでいる所（ほかのデータは入っていない）
 
 
 def _tr():
