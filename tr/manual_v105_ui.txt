@@ -11,3 +11,18 @@
 まとめ
 @@ Press {F8 00} to inspect rules.\nPress {F8 01} to return.
 {F8 00}で ルールを みる\n{F8 01}で もどる
+# 殿堂入り
+@@ Pokémon Journey - v1.0.5
+ポケモン ジャーニー v1.0.5
+@@ Performance: 
+せいせき: 
+@@ Perfect!
+パーフェクト！
+@@ Excellent
+すばらしい
+@@ Good
+よい
+@@ Average
+ふつう
+@@ Bad
+いまいち

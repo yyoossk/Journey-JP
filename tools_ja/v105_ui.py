@@ -832,11 +832,215 @@ def summary(r, enc, alloc_raw, tw, T):
     return 1
 
 
+# ---------------------------------------------------------------- 殿堂入り（黒い背景・成績のランク）
+# v1.0.5 の殿堂入り（0x81B14CD）は v1.0.4（0x81841A1）と同じ作りで、ちがうのは
+#   ・背景の色（パレット 0 の 2・4 番：0x7716→0x18A5、0x76D4→0x1063）と、前のポケモンを暗くする色（0x7716→0x18A5）
+#   ・最後の 2 行：「Pokémon Journey - v1.0.5」「Performance: <ランク>」（0x1B2B40）。ランクは
+#     ゲームの記録 62（トレーナー戦の勝ち）・63（負け・引き分け・降参）から：負け 0 で Perfect!、
+#     勝ち×100 ≧ 合計×90 で Excellent、75 で Good、50 で Average、それより下は Bad。ランクの字の色は
+#     パレット 15 の 3 番に入れる（Perfect 0x135F・Excellent 0x7F6A・Good 0x33AA・Average 0x1A9F・Bad 0x253F）
+#   ・記録 62・63 は v1.0.5 で足したもの（ReturnFromBattleToOverworld 0x80ADBD8 の中。v1.0.4 は 0x808D380）
+HOF_PAL = 0x8BF594
+HOF_PAL_LIT = 0x183094
+HOF_DIM_LITS = (0x182C34, 0x18336C, 0x183E60, 0x18402C)
+AddTextPrinterParameterized3 = 0x081B0220   # (win, font, x, y, [sp]colors, [sp+4]speed, [sp+8]str)
+IncrementGameStat = 0x081C7004
+
+
+def halloffame(r, enc, alloc_raw, tw, T):
+    pal = bytearray(r.src[HOF_PAL:HOF_PAL + 32])
+    assert struct.unpack_from('<HH', pal, 4) == (0x7716, 0x109F) and struct.unpack_from('<H', pal, 8)[0] == 0x76D4
+    struct.pack_into('<H', pal, 4, 0x18A5)
+    struct.pack_into('<H', pal, 8, 0x1063)
+    r.put(HOF_PAL_LIT, struct.pack('<I', 0x08000000 + alloc_raw(tw, bytes(pal))), struct.pack('<I', 0x08000000 + HOF_PAL))
+    for a in HOF_DIM_LITS:
+        r.put(a, struct.pack('<I', 0x18A5), struct.pack('<I', 0x7716))
+
+    # 記録 62・63 を数える（ReturnFromBattleToOverworld の 0x808D394。r4 = gBattleTypeFlags を指す所）
+    r.hook(0x8D394, bytes.fromhex('2e4d 2368 2a79 0220'.replace(' ', '')), '''
+        ldr r0, [r4]
+        ldr r1, =0x01000002
+        tst r0, r1
+        bne 9f
+        movs r1, #8
+        tst r0, r1
+        beq 9f
+        ldr r1, =0x02002A28
+        ldrb r1, [r1]
+        movs r0, #62
+        cmp r1, #1
+        beq 8f
+        movs r0, #63
+        cmp r1, #2
+        beq 8f
+        cmp r1, #3
+        beq 8f
+        cmp r1, #9
+        bne 9f
+    8:
+        ldr r3, =0x%X
+        bl 7f
+    9:
+        ldr r5, =0x02002A24
+        ldr r3, [r4]
+        ldrb r2, [r5, #4]
+        movs r0, #2
+        ldr r1, =RET
+        bx r1
+    7:
+        bx r3
+        .ltorg
+    ''' % (IncrementGameStat + 1))
+
+    s1 = 0x08000000 + tw.alloc(enc(T['Pokémon Journey - v1.0.5']))
+    s2 = 0x08000000 + tw.alloc(enc(T['Performance: ']))
+    ranks = [(T[en], col) for en, col in (('Perfect!', 0x135F), ('Excellent', 0x7F6A), ('Good', 0x33AA),
+                                           ('Average', 0x1A9F), ('Bad', 0x253F))]
+    rtab = alloc_raw(tw, b''.join(struct.pack('<II', 0x08000000 + tw.alloc(enc(j)), c) for j, c in ranks))
+    cols = 0x08000000 + alloc_raw(tw, bytes([0, 1, 2, 0, 0, 3, 2, 0]))
+    # 最後の 2 行（0x8183A70：窓 0 に「ようこそ でんどういりへ！」「ポケモン ジャーニー v1.0.4」を書く所）
+    r.hook(0x183A70, bytes.fromhex('3900 0022 0831 0120'.replace(' ', '')), '''
+        push {r4, r5, r6, r7}
+        sub sp, #16
+        @ ランク：r7 = 表の行
+        ldr r0, =0x030054DC
+        ldr r0, [r0]
+        ldr r1, =0x030054D8
+        ldr r1, [r1]
+        adds r1, #0xAC
+        ldr r1, [r1]
+        ldr r2, =0x1688
+        ldr r4, [r0, r2]
+        eors r4, r1
+        adds r2, #4
+        ldr r5, [r0, r2]
+        eors r5, r1
+        ldr r7, =0x%X
+        cmp r5, #0
+        beq 1f
+        adds r5, r4, r5
+        movs r0, #100
+        muls r4, r0
+        movs r6, #4
+        ldr r3, =RATES
+    2:
+        adds r7, #8
+        subs r6, #1
+        beq 1f
+        ldrb r0, [r3]
+        adds r3, #1
+        muls r0, r5
+        cmp r4, r0
+        blo 2b
+    1:
+        @ パレット 15 の 3 番 = ランクの色
+        movs r0, r7
+        adds r0, #4
+        movs r1, #0xF3
+        movs r2, #2
+        ldr r3, =0x%X
+        bl 9f
+        movs r0, #0
+        movs r1, #0
+        ldr r3, =0x%X
+        bl 9f
+        movs r0, #0
+        ldr r3, =0x%X
+        bl 9f
+        @ 1 行目
+        movs r0, #1
+        ldr r1, =0x%X
+        movs r2, #0
+        ldr r3, =0x%X
+        bl 9f
+        movs r2, #0xD0
+        subs r2, r2, r0
+        asrs r2, r2, #1
+        bpl 3f
+        movs r2, #0
+    3:
+        ldr r3, =0x%X
+        str r3, [sp]
+        movs r3, #0
+        str r3, [sp, #4]
+        ldr r3, =0x%X
+        str r3, [sp, #8]
+        movs r0, #0
+        movs r1, #1
+        movs r3, #1
+        ldr r4, =0x%X
+        bl 8f
+        @ 2 行目：「せいせき: 」＋ランク（色つき）
+        movs r0, #1
+        ldr r1, =0x%X
+        movs r2, #0
+        ldr r3, =0x%X
+        bl 9f
+        movs r6, r0
+        movs r0, #1
+        ldr r1, [r7]
+        movs r2, #0
+        ldr r3, =0x%X
+        bl 9f
+        adds r0, r0, r6
+        movs r5, #0xD0
+        subs r5, r5, r0
+        asrs r5, r5, #1
+        bpl 3f
+        movs r5, #0
+    3:
+        ldr r3, =0x%X
+        str r3, [sp]
+        movs r3, #0
+        str r3, [sp, #4]
+        ldr r3, =0x%X
+        str r3, [sp, #8]
+        movs r0, #0
+        movs r1, #1
+        movs r2, r5
+        movs r3, #0x11
+        ldr r4, =0x%X
+        bl 8f
+        ldr r3, =0x%X
+        str r3, [sp]
+        movs r3, #0
+        str r3, [sp, #4]
+        ldr r3, [r7]
+        str r3, [sp, #8]
+        movs r0, #0
+        movs r1, #1
+        adds r2, r5, r6
+        movs r3, #0x11
+        ldr r4, =0x%X
+        bl 8f
+        movs r0, #0
+        movs r1, #3
+        ldr r3, =0x%X
+        bl 9f
+        add sp, #16
+        pop {r4, r5, r6, r7}
+        ldr r0, =0x08183AFF
+        bx r0
+    8:
+        bx r4
+    9:
+        bx r3
+    RATES:
+        .byte 90, 75, 50, 0
+        .ltorg
+    ''' % (0x08000000 + rtab, LoadPalette + 1, FillWindowPixelBuffer + 1, PutWindowTilemap + 1,
+           s1, GetStringWidth + 1, cols, s1, AddTextPrinterParameterized3 + 1,
+           s2, GetStringWidth + 1, GetStringWidth + 1, cols, s2, AddTextPrinterParameterized3 + 1,
+           cols + 4, AddTextPrinterParameterized3 + 1, CopyWindowToVram + 1))
+    return 1
+
+
 def patch(r, enc, alloc_raw, tw):
     T = load_tr()
     n = 0
     n += startmenu(r, enc, alloc_raw, tw, T)
     n += summary(r, enc, alloc_raw, tw, T)
+    n += halloffame(r, enc, alloc_raw, tw, T)
     return n
 
 
