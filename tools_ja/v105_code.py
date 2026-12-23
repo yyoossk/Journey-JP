@@ -558,6 +558,29 @@ def patch_assertf(r):
     return 1
 
 
+# ------------------------------------------------------------------ 8. 道具の ランダマイザーで いあいぎりの木から まき（Wood）が出ない
+#   道具を ランダムにする所（0x191C00）は 0・0x36A・0x2F3・大事なもの などを よける。v1.0.5（0x1B839C）は
+#   まき（0x3BF）も よける（木を切ると まきが出るように）。0x191C48：ldr r3,=0x2F3 ; cmp r11,r3 ; beq ; mov r0,r11
+def patch_wood(r):
+    f = code(r, """
+        ldr r3, =0x2F3
+        cmp r11, r3
+        beq 1f
+        ldr r3, =0x3BF
+        cmp r11, r3
+        beq 1f
+        mov r0, r11
+        ldr r3, =0x08191C51
+        bx r3
+    1:
+        ldr r3, =0x08191C1F
+        bx r3
+        .ltorg
+    """)
+    jump(r, 0x191C48, bytes.fromhex('434b9b45e7d05846'), f)
+    return 1
+
+
 def patch(r, enc, alloc_raw, tw):
     n = 0
     n += patch_options(r, enc, alloc_raw, tw)
@@ -567,5 +590,6 @@ def patch(r, enc, alloc_raw, tw):
     n += patch_autosave(r, enc, alloc_raw, tw)
     n += patch_held_item_pal(r)
     n += patch_assertf(r)
+    n += patch_wood(r)
     print('  v105_code: プログラム %d バイト、データ %d バイト' % (USED['code'], USED['data']))
     return n
