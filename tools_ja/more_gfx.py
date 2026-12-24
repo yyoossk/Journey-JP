@@ -13,7 +13,8 @@
     スプライトの絵 0x7FED50（tANS、0x100 = 32x16。指している所 0x96F684）
     字は黄色の上から下へ E→C→D の色、まわりを 6 でふちどり。同じ描き方で描く。
     （ショップの MONEY は build.py の patch_shop_money が別に直している）
-・パソコンのボックスの右上「START INFO」（START でポケモンの つよさ の小さいまど）→ START「つよさ」
+・パソコンのボックスの右上「START INFO」（START でポケモンの つよさ の小さいまど）→ START「みる」
+    （「つよさ」の 3 字は 右はしの「さ」が 画面の はし（239 ドット目）で 切れるので 2 字に）
     BG1：字の絵 0xFAF864（tANS、0xC00 = 96 枚）・配置図 0xFAF6FC（tANS、0x800 = BG1 の 32x32）の
     0 行目 23〜29 列。START の札（6〜8 番）は残し、INFO（9・10 番）と右はしの 5 番（23 列目と同じ字の絵）に描く。
     右はしの 5 番は 23 列目と中身がちがってしまうので、あいている 95 番（何もない絵）を使う。
@@ -139,7 +140,7 @@ def _fill(px, x0, x1, y0, y1, colors, bg):
                 px[y][x] = bg
 
 
-def patch(r, enc, alloc_raw, tw, b_info='ようす', m_info='わざ', money='おかね', box_info='つよさ'):
+def patch(r, enc, alloc_raw, tw, b_info='ようす', m_info='わざ', money='おかね', box_info='みる'):
     d = r.d
     n = 0
     bad = ['%07X' % a for a, h in EXPECT_HEAD.items()

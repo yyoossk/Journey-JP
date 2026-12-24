@@ -19,7 +19,12 @@
  },
  "items": {
   "Lure": "むしよせコロン", "Super Lure": "シルバーコロン", "Max Lure": "ゴールドコロン",
-  "GS Ball": "GSボール", "Pearl String": "おだんごしんじゅ", "Aux Evasion": "ヨクアタラーヌ"
+  "GS Ball": "GSボール", "Pearl String": "おだんごしんじゅ", "Aux Evasion": "ヨクアタラーヌ",
+  "A peculiar apple\\nthat makes certain\\nPokémon evolve.": "ふしぎな リンゴ\\nある ポケモンを\\nしんか させる",
+  "A peculiar teapot\\nthat makes certain\\nPokémon evolve.": "ふしぎな ポット\\nある ポケモンを\\nしんか させる",
+  "A peculiar teacup\\nthat makes certain\\nPokémon evolve.": "ふしぎな ちゃわん\\nある ポケモンを\\nしんか させる",
+  "A peculiar scroll\\nthat makes certain\\nPokémon evolve.": "ふしぎな かけじく\\nある ポケモンを\\nしんか させる",
+  "A set of armor\\nthat makes certain\\nPokémon evolve.": "ふしぎな よろい\\nある ポケモンを\\nしんか させる"
  },
  "moves": {
   "Menacing Moonraze Maelstrom": "ムーンライトブラスター"

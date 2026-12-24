@@ -16,7 +16,7 @@
 - sys_010 の短い文の枠の幅（0x11EBE04 の19文字がいちばん長い）
 - Poké Radar = ポケトレ　Achievements = じっせき　Free Evolution = じゆうしんか　Infinite Money = おかね むげん
 - 「〜 activated!」=「〜 はつどう！」
-- 主人公：Lucas = コウキ　Kris = クリス　Hilda = トウコ　Leaf = リーフ　Red = レッド　Nate = ネイト（幅4文字まで）
+- 主人公：Lucas = コウキ　Kris = クリス　Hilda = トウコ　Leaf = リーフ　Red = レッド　Nate = キョウヘイ（公式。キャラクターえらびの欄に 5 字 入る）
 - チートの合言葉（CATCH100 など）は入力と照らし合わせるので英語のまま
 - あとで確かめる：04FC9B9「 で しゅっぱつ」・04FCA73「 は まだ えらべない」（前に名前がつく断片）
 - Survival Dojo = サバイバルどうじょう　Ride Pager = ライドギア　Dowsing machine = ダウジングマシン　captain = せんちょう

@@ -1494,6 +1494,10 @@ def main():
         # v1.0.5 の画面の作りかえ（STARTメニュー・Journey Summary・殿堂入り・さかさ進化・そらをとぶの一覧）
         import v105_ui
         print('v1.0.5 の機能（画面） %d' % v105_ui.patch(r, enc, alloc_raw, tw))
+    if step('final_a_fixes'):
+        # 最終チェック A の直し（おやの ID・上の帯の ニックネームの位置、ショップの バッジの ルール（v1.0.5）、ずかんの わざの一覧（v1.0.5）・わざマシンの なまえ、「Leaf」）
+        import final_a_fixes
+        print('最終チェック A の直し %d' % final_a_fixes.patch(r, enc, alloc_raw, tw))
     if step('ptr_audit_fix'):
         # 文でない所（データの頭として使うアドレス・音の波形・スクリプトの条件の表）への付けかえを英語版にもどす
         import ptr_audit_fix
