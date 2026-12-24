@@ -125,6 +125,26 @@ class FreeList:
         return False
 
 
+def _low_bytes(head):
+    """head の中の 0x01〜0x1F のバイトの数（文字の色・効果音などの制御コード FC xx… / FD xx の引数は数えない。
+    「{FC 06 01}{FD 01} flashed…」「Mild {FC 01 06}…」のような文が、ポインタの表とまちがえられて外れていた）"""
+    from charmap import FC_ARGS
+    n, i = 0, 0
+    while i < len(head):
+        c = head[i]
+        if c == 0xFC and i + 1 < len(head):
+            op = head[i + 1]
+            i += 2 + (FC_ARGS[op] if op < len(FC_ARGS) else 0)
+            continue
+        if c == 0xFD:
+            i += 2
+            continue
+        if 0 < c < 0x20:
+            n += 1
+        i += 1
+    return n
+
+
 class TextWriter:
     def __init__(self, rom, data_base, data_end):
         self.r = rom
@@ -176,7 +196,7 @@ class TextWriter:
             body = d[t:e] if e > t else d[t:t + 16]
             if 0 <= t < len(d) - 8 and (0 <= e - t < 2 or (d[t + 3] in (8, 9) and d[t + 7] in (8, 9))
                                          or d[t + 3] in (8, 9) and head[:3].count(0) == 0 and d[t + 2] >= 0x40 and d[t + 2] < 0xA0
-                                         or sum(1 for c in head if 0 < c < 0x20) >= 2
+                                         or _low_bytes(head) >= 2
                                          or (len(body) > 4 and body.count(0) * 2 >= len(body))):
                 del self.refs[t]
         # マップのヘッダー（レイアウト・イベント・マップのスクリプト表・つながり）のポインタは文章ではない。

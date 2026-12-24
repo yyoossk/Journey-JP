@@ -1302,6 +1302,9 @@ def main():
         print('トレーナーの名前 %d 人' % patch_trainer_names(r))
     if step('ptr_text'):
         patch_ptr_text(r, tw)
+    if step('reach_fixes'):
+        import reach_fixes      # 画面に出るのに英語・ちがう訳のままだった短い文（表のポインタごと）
+        print('表のポインタごとの訳（reach_fixes）%d か所' % reach_fixes.apply(r, tw))
     if step('ptr_auto'):
         print('表から指される文（自動）%d か所' % patch_ptr_auto(r, tw, tr_all))
     if step('item_plural'):

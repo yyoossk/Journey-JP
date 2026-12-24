@@ -2,6 +2,8 @@
 # 1) v1.0.1 の tr/src にあったが、v1.0.4 の取り出し（extract_tr.py）では外れた文。ROM の中にはまだあるので、ここで訳しつづける
 # 2) v1.0.4 で道具・わざの名前が大文字になった（Poké ball → Poké Ball など）ため、manual*.txt の英語と合わなくなった文
 # 3) v1.0.4 で新しく出てきた、マップからたどれる文
+# 4) どこから出るかを たどって見つけた、英語のまま残っていた文（マップのスクリプト・プログラムの定数・表から。
+#    エメラルドだけの機能の文は入れない。たどり方は tools_ja/reach.py、短い文は tools_ja/reach_fixes.py）
 # 1) v1.0.1 の取り出しにあった文
 @@ I am so sorry, but you’ve wasted\nyour time coming here.\pLorelei of the Elite Four is\nabsent, you see.\pAs a result, the Pokémon League is\nclosed for the time being.
 せっかく きて もらったのに\nもうしわけ ありません\pしてんのうの カンナさんが\nいま るす なのです\pその ため ポケモンリーグは\nしばらく おやすみ なのです
@@ -171,3 +173,74 @@
 セキエイこうげん\nトレーナーの さいしゅう もくひょう！\pポケモンリーグ ほんぶ
 @@ Your Pokémon were restored\nto full health!
 ポケモンは すっかり\nげんきに なった！
+# 4) たどって見つけた文
+# クエストを うけるとき（クエストの共通スクリプト 0x43F2EF）
+@@ Really? Thank you!
+ほんと？ ありがとう！
+# サファリゾーンで START メニューの「やめる」（SafariZone_EventScript_RetirePrompt）
+@@ Would you like to exit the safari\nzone right now?
+サファリゾーンから\nいますぐ でますか？
+# たなや ゴミばこを しらべたとき（タイルの種類で出る。マップに あるのは この 3 つ）
+@@ Pokémon magazines!\nPokémon pal…\pPokémon handbook…\nAdorable Pokémon…
+ポケモンの ざっしが ならんでいる！\nポケモンファン…\pポケモン ハンドブック…\nかわいい ポケモン…
+@@ It’s empty.
+なかは からっぽだ
+@@ The shelves brim with all sorts of\nPokémon merchandise.
+たなには いろいろな\nポケモン グッズが ならんでいる
+# 戦闘の おかね（ネコにこばん など）
+@@ You picked up ¥{FD 00}!\p
+{FD 00}えん ひろった！\p
+# 戦闘の じょうほうの まど（場の こうか・ランクの へんか）
+@@ Sea of fire
+ひのうみ
+@@ Spikes
+まきびし
+@@ Frostbite
+しもやけ
+@@ Cursed
+のろい
+@@ , now 
+ いまは 
+@@  (
+ 「
+@@ ).
+」
+# ずかん（HGSS 型）の しんかの じょうけん
+@@ Atk > Def
+こう が ぼう より たかい
+@@ Atk < Def
+こう が ぼう より ひくい
+@@ Cw <5s
+みぎ 5びょう みまん
+@@ Cw >5s
+みぎ 5びょう いじょう
+@@ Ccw <5s
+ひだり 5びょう みまん
+@@ Ccw >5s
+ひだり 5びょう いじょう
+@@ Cw/ccw >10s
+どちらか 10びょう いじょう
+@@ takes >= 
+はんどう 
+@@ weather 
+てんき 
+# カレーの名前の きれはし（ほかは「りんご 」「あまい 」など訳してある）
+@@ Herb 
+ハーブ 
+@@ Coconut 
+ココナッツ 
+# チートの名前（「{FD 02}が はつどう！」に入る）
+@@ All TMs
+わざマシン ぜんぶ
+# きのみマッシャーの けっか（なめらかさ）
+@@ {FD 02}%
+{FD 02}パーセント
+# せっていの あたいの ひとつ（となりは はい・いいえ・かんぺき）
+@@ No (HP)
+いいえ「HP」
+# 人の よびな（となりの文は訳してある）
+@@ the graphic artist
+グラフィッカー
+# 名前の表（ミルトン・トム・ケニー のとなり）
+@@ Stu
+スチュ
