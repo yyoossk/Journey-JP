@@ -1531,6 +1531,18 @@ def main():
         # ファイアレッド改良パッチ（キット）の機能：ニックネーム・むげんスプレー・ランニングシューズ
         import kit_c
         print('キットの機能（kit_c） %d' % kit_c.patch(r, enc, alloc_raw, tw))
+    if step('kit_d'):
+        # ファイアレッド改良パッチ（キット）の機能：L/R ボタン・あいての HP の数字
+        import kit_d
+        print('キットの機能（kit_d） %d' % kit_d.patch(r, enc, alloc_raw, tw))
+    if step('kit_e'):
+        # ファイアレッド改良パッチ（キット）の機能：マスターボール・伝説の再出現・わざマシン全部・チケット
+        import kit_e
+        print('キットの機能（kit_e） %d' % kit_e.patch(r, enc, alloc_raw, tw))
+    if step('kit_f'):
+        # ファイアレッド改良パッチ（キット）の機能：バトルタワー・マスタートレーナー
+        import kit_f
+        print('キットの機能（kit_f） %d' % kit_f.patch(r, enc, alloc_raw, tw))
     if step('ptr_audit_fix'):
         # 文でない所（データの頭として使うアドレス・音の波形・スクリプトの条件の表）への付けかえを英語版にもどす
         import ptr_audit_fix
