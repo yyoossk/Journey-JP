@@ -126,7 +126,29 @@ def daycare():
     shutil.copy('/tmp/dcfix/blogdc_03.png', SH + '/daycare_now.png')
 
 
-JOBS = [title, startmenu, options, party, battle, places, kit_e, daycare]
+def status():
+    """じょうたいの しるし：たたかいの わく（こちら どく・あいて まひ）と、てもちの 画面（5 ひき べつべつ）"""
+    m = M(HOME, 'st'); g = m.g; party = F.V['jp']['party']
+    m.script(b'\xb6' + struct.pack('<HBHHBH', 19, 5, 0, 0, 0, 0), press=True)
+    m.run(60); m.keys('B W30 B W30')
+    for i, st in enumerate((0x08, 0x40, 0x07, 0x20, 0x10)):
+        g.w32(party + 100 * i + 0x50, st)
+    g.w32(0x02036388 + 0x50, 0x40)
+    m.script(b'\xb7', press=True)
+    m.run(300); m.keys('B W400'); m.snap('status_battle'); m.close()
+    m = M(HOME, 'stp'); g = m.g          # てもちの 画面（フィールドで L）
+    for i, st in enumerate((0x08, 0x40, 0x07, 0x20, 0x10)):
+        g.w32(party + 100 * i + 0x50, st)
+    m.keys('Lb W120'); m.snap('status_party'); m.close()
+
+
+def camp():
+    """キャンプ（作業の ときの ステート camp1・campmenu）"""
+    for st in ('camp1', 'campmenu'):
+        m = M('/tmp/final_d/ss/%s_jp.ss' % st, st); m.run(20); m.snap(st); m.close()
+
+
+JOBS = [title, startmenu, options, party, battle, places, kit_e, daycare, status, camp]
 
 if __name__ == '__main__':
     os.makedirs(W + '/sav', exist_ok=True)

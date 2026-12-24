@@ -2,12 +2,16 @@
   python3 -I tools_ja/blog/make_blog.py [パッチを あてた ROM]
     → tools_ja/blog/journey_blog.html（画像は すべて base64 で 中に 入れる。1 つの ファイルだけ）
 
-  画面は tools_ja/blog/img/<名前>.png（240×160 の そのままの 画面。capture.py が 作る）。ここで 2 倍（近い 画素の まま）に して 入れる。
-  見出しの 画像（header）は title・ow_wild・hp の 3 まいから ここで 組み立てる（HTML の いちばん 上）。
+  形は ソウルフレイムの ブログと 同じ（幅 720 の 入れもの・見出しの 帯・h3 の 下線・①② の 左線の 箱・
+  2 まい ならべの 画像（2 倍の 画面 2 つ、あいだ 16）・画像の 下に 小さい 灰色の 説明（左）／（右））。色は Journey の
+  タイトル画面（ロゴの だいだい・空の 青）。
+  画面は tools_ja/blog/img/<名前>.png（240×160 の そのままの 画面。capture.py が 作る）。ここで 2 倍（近い 画素の まま）に する。
+  見出しの 画像（banner）は title（3 倍）と 右の 3 まい（1 倍）から ここで 組み立てる（HTML の いちばん 上）。画面は
+  かならず 整数倍で、たて よこの 比は かえない。
   パッチを あてた ROM の CRC32 は 引数の ROM（なければ work/journey_jp.gba）から 計算する。
   更新するとき：VERSION・HISTORY を 足して、新しい 画面は img/ に 置いて FEATURES などに 書き足す。
 """
-import base64, io, os, sys, zlib, html, datetime
+import base64, io, os, sys, zlib, html
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -15,433 +19,539 @@ ROOT = os.path.dirname(os.path.dirname(HERE))
 IMG = os.path.join(HERE, 'img')
 OUT = os.path.join(HERE, 'journey_blog.html')
 
+NAME = 'ポケットモンスター ジャーニー'
 VERSION = '1.0.0'          # ダウンロードの ファイルの 版（いまの 公開する 版）
-ROM_DATE = '2026-12-25'    # パッチを あてた ROM の CRC32 を 計算した 組み立ての 日
-ORIG_ROMS = [              # パッチを あてる ROM（tools_ja/check_roms.py・make_patch.py と 同じ）
-    ('ポケットモンスター ファイアレッド 初期版（Rev 0）', '3B2056E9', '16MB', '初期版用のパッチ'),
-    ('ポケットモンスター ファイアレッド 後期版（Rev 1）', 'BB640DF7', '16MB', '後期版用のパッチ'),
+ZIP_NAME = '%s v%s' % (NAME, VERSION)
+PATCHES = [                # （パッチの ファイル名、あてる ROM、CRC32）。make_patch.py の journey_jp_rev0／rev1.bps
+    ('%s（初期版用）.bps' % ZIP_NAME, 'ポケットモンスター ファイアレッド（初期版）', '3B2056E9'),
+    ('%s（後期版用）.bps' % ZIP_NAME, 'ポケットモンスター ファイアレッド（後期版）', 'BB640DF7'),
 ]
-GITHUB = 'https://github.com/yyoossk/Journey-JP/releases'
-GDRIVE = 'https://drive.google.com/drive/folders/17Uv6gW3tZ17VvZ44O8_Ux95ZSyWNkUlI'
+GITHUB = 'https://github.com/yyoossk/Journey-JP/releases/tag/v%s' % VERSION
+GDRIVE = 'https://drive.google.com/drive/folders/13Zafg1rnYMfOmXtTmUk_IYRQLW5Jj7ZR'
+BACKUP = 'https://yyoossk.blogspot.com/2017/11/blog-post_13.html'
+ROMCHECK = 'https://yyoossk.blogspot.com/2026/10/crcrom-checker.html'
+UNIPATCHER = 'https://yyoossk.blogspot.com/2026/11/pcunipatcher.html'
 ROMPATCHER = 'https://www.marcrobledo.com/RomPatcher.js/'
-FLIPS = 'https://github.com/Alcaro/Flips/releases'
+EMU = 'https://yyoossk.blogspot.com/2026/12/mgba.html'
 GIGAFILE = 'https://gigafile.nu/'
+
+# 更新履歴（新しい 版を 上に 足す）。（版、日付、中身の 文 または None ＝「公開」）。CRC は 書かない
+HISTORY = [
+    ('1.0.0', '2026年12月25日', None),
+]
 
 # 書いては いけない ことば（ユーザーの 決まり）
 NG_WORDS = ['日本語', '日本版', '海外版', '欧州版', '移植']
 
 FONT_BLACK = '/usr/share/fonts/opentype/noto/NotoSansCJK-Black.ttc'
+FONT_BOLD = '/usr/share/fonts/opentype/noto/NotoSansCJK-Bold.ttc'
 FONT_REG = '/usr/share/fonts/opentype/noto/NotoSansCJK-Regular.ttc'
+
+# 色（Journey の タイトル画面から：ロゴの だいだい・空の 青）
+C_MAIN = '#b8461a'     # 見出しの 帯・リンク・表の 見出し・①② の 線（白い 字と 5.3：1）
+C_LINE = '#6ec3f5'     # h3 の 下線・箱の ふち
+C_BG = '#eef8ff'       # 箱の 中
 
 
 # ---------------------------------------------------------------- 画像
-def scaled(name, k=2):
+def shot(name, k=2):
     im = Image.open(os.path.join(IMG, name + '.png')).convert('RGB')
-    return im.resize((im.width * k, im.height * k), Image.NEAREST)
+    assert im.size == (240, 160), (name, im.size)
+    return im.resize((240 * k, 160 * k), Image.NEAREST)
 
 
 def png_b64(im):
     # ゲームの 画面は 256 色 いかなので パレットに して 小さく（色は かわらない）
     if im.mode == 'RGB' and len(im.getcolors(1 << 16) or range(300)) <= 256:
         im = im.quantize(colors=256, method=Image.Quantize.FASTOCTREE, dither=Image.Dither.NONE)
-        # 色の 数が 256 いかなら quantize で 色は かわらない
     b = io.BytesIO(); im.save(b, 'PNG', optimize=True)
     return base64.b64encode(b.getvalue()).decode()
 
 
-def header_image():
-    """見出しの 画像：上に 題、下に タイトル画面・フィールド・たたかい の 3 まい（どれも 2 倍）"""
-    shots = [scaled('title'), scaled('ow_wild'), scaled('hp')]
-    gap, pad, top = 16, 24, 186
-    W = pad * 2 + 480 * 3 + gap * 2
-    H = top + 320 + pad + 44
-    bg = Image.new('RGB', (W, H), (18, 32, 72))
+def pair_image(names):
+    """2 倍の 画面を よこに ならべる（あいだ 16 の 白）。1 まいなら そのまま"""
+    ims = [shot(n) for n in names]
+    if len(ims) == 1:
+        return ims[0]
+    out = Image.new('RGB', (480 * 2 + 16, 320), (255, 255, 255))
+    out.paste(ims[0], (0, 0)); out.paste(ims[1], (496, 0))
+    return out
+
+
+BANNER_SIDE = ('ow_wild', 'hp', 'camp1')
+
+
+def banner_image():
+    """見出しの 画像：上に 題と ひとこと、左に タイトル画面（3 倍）、右に 3 まい（1 倍）。どれも 整数倍で 比は そのまま"""
+    pad, top, fm, fs = 24, 150, 8, 4
+    main = shot('title', 3)                                   # 720×480
+    sides = [shot(n, 1) for n in BANNER_SIDE]                 # 240×160
+    mw, mh = 720 + fm * 2, 480 + fm * 2                       # 736×496
+    sw, sh = 240 + fs * 2, 160 * 3 + fs * 4                   # 248×496（白い ふちと しきり 4）
+    assert sh == mh
+    W = pad + mw + 16 + sw + pad
+    H = top + mh + pad
+    bg = Image.new('RGB', (W, H))
     d = ImageDraw.Draw(bg)
-    for y in range(H):      # 上から 下へ こい 青 → むらさき
-        t = y / H
-        d.line([(0, y), (W, y)], fill=(int(18 + 40 * t), int(40 - 10 * t), int(96 + 20 * t)))
-    # 題（かげ つき）
-    f1 = ImageFont.truetype(FONT_BLACK, 84, index=0)
-    f2 = ImageFont.truetype(FONT_REG, 30, index=0)
-    f3 = ImageFont.truetype(FONT_REG, 24, index=0)
-    title = 'ポケモン ジャーニー'
-    sub = 'ファイアレッドで遊ぶ、オープンワールドのカントー'
-    tw = d.textlength(title, font=f1)
-    x = (W - tw) / 2
-    sh = Image.new('RGBA', (W, H), (0, 0, 0, 0)); sd = ImageDraw.Draw(sh)
-    sd.text((x + 5, 14 + 5), title, font=f1, fill=(0, 0, 0, 200))
-    sh = sh.filter(ImageFilter.GaussianBlur(3))
-    bg.paste(sh, (0, 0), sh)
+    for y in range(H):        # 上の こい 青 → 下の 空の 青
+        t = y / (H - 1)
+        d.line([(0, y), (W, y)], fill=(int(22 + 60 * t), int(78 + 110 * t), int(178 + 70 * t)))
+    f1 = ImageFont.truetype(FONT_BLACK, 66, index=0)
+    f2 = ImageFont.truetype(FONT_BOLD, 30, index=0)
+    title = NAME
+    catch = 'ファイアレッドのカントーを、自由に旅する オープンワールドの冒険'
+    # 題（かげ つき・こい あい色の ふち）
+    sh_l = Image.new('RGBA', (W, H), (0, 0, 0, 0)); sd = ImageDraw.Draw(sh_l)
+    sd.text((pad + 4, 14 + 5), title, font=f1, fill=(0, 0, 0, 170), stroke_width=5, stroke_fill=(0, 0, 0, 170))
+    sh_l = sh_l.filter(ImageFilter.GaussianBlur(3))
+    bg.paste(sh_l, (0, 0), sh_l)
     d = ImageDraw.Draw(bg)
-    d.text((x, 14), title, font=f1, fill=(255, 214, 40), stroke_width=4, stroke_fill=(40, 70, 170))
-    sw = d.textlength(sub, font=f2)
-    d.text(((W - sw) / 2, 130), sub, font=f2, fill=(255, 255, 255))
-    for i, im in enumerate(shots):
-        x0 = pad + i * (480 + gap)
-        d.rectangle([x0 - 4, top - 4, x0 + 480 + 3, top + 320 + 3], fill=(255, 255, 255))
-        bg.paste(im, (x0, top))
-    cr = 'もとのゲーム：Pokémon Journey（strey さん作）'
-    cw = d.textlength(cr, font=f3)
-    d.text(((W - cw) / 2, top + 320 + 14), cr, font=f3, fill=(220, 225, 255))
+    d.text((pad, 14), title, font=f1, fill=(255, 255, 255), stroke_width=5, stroke_fill=(20, 40, 110))
+    d.text((pad + 2, 100), catch, font=f2, fill=(255, 224, 110), stroke_width=3, stroke_fill=(20, 40, 110))
+    # 画面（白い ふち）
+    d.rectangle([pad, top, pad + mw - 1, top + mh - 1], fill=(255, 255, 255))
+    bg.paste(main, (pad + fm, top + fm))
+    xs = pad + mw + 16
+    d.rectangle([xs, top, xs + sw - 1, top + sh - 1], fill=(255, 255, 255))
+    for i, im in enumerate(sides):
+        bg.paste(im, (xs + fs, top + fs + i * (160 + fs)))
     return bg
 
 
-# ---------------------------------------------------------------- 文
+# ---------------------------------------------------------------- HTML の 部品（ソウルフレイムの ブログと 同じ 形）
 def esc(s):
     return html.escape(s, quote=False)
 
 
-def link(url):
-    """押せば ひらく リンク（字は URL そのもの なので コピーも しやすい）"""
-    return ('<a href="%s" target="_blank" rel="noopener" style="color:#1a56c4;word-break:break-all;">%s</a>'
-            % (url, esc(url)))
+def a(url, text=None, bold=True, color=C_MAIN):
+    # 字が URL の ときは 細い 画面で はみ出さないように どこでも 折りかえす
+    return ('<a href="%s" target="_blank" rel="noopener" style="color:%s;%s%s">%s</a>'
+            % (url, color, 'font-weight:bold;' if bold else '', '' if text else 'word-break:break-all;', esc(text or url)))
 
 
-S_SEC = ('margin:34px 0 12px;padding:8px 12px;font-size:1.25em;line-height:1.4;color:#fff;'
-         'background:#2747a6;border-radius:6px;')
-S_SUB = 'margin:24px 0 8px;padding:4px 0 4px 10px;font-size:1.1em;border-left:6px solid #f2b705;color:#1e2a52;'
-S_FEAT = ('margin:16px 0;padding:12px;border:1px solid #cdd6ee;border-radius:8px;background:#f7f9ff;')
-S_FT = 'margin:0 0 6px;font-weight:bold;font-size:1.05em;color:#1e2a52;'
-S_P = 'margin:6px 0;line-height:1.75;'
-S_IMGBOX = 'display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 4px;'
-S_IMG = ('display:block;width:100%;max-width:480px;height:auto;image-rendering:pixelated;'
-         'image-rendering:crisp-edges;border:1px solid #888;box-sizing:border-box;')
-S_TABLE = 'border-collapse:collapse;width:100%;margin:8px 0;font-size:0.95em;'
-S_TD = 'border:1px solid #b9c3de;padding:6px 8px;vertical-align:top;line-height:1.6;'
-S_TH = S_TD + 'background:#e6ebf8;text-align:left;'
-S_NOTE = 'margin:10px 0;padding:10px 12px;background:#fff6e0;border:1px solid #f0c75e;border-radius:6px;line-height:1.75;'
-S_CODE = ('font-family:Consolas,Menlo,monospace;background:#eef1f8;padding:1px 5px;border-radius:4px;'
-          'font-size:1.05em;letter-spacing:0.05em;')
-
-_img_cache = {}
+def br(lines):
+    """文の かたまりを <br /> で つなぐ（1 文 1 行）"""
+    return '<br />'.join(lines)
 
 
-def img_tag(name, alt):
-    if name not in _img_cache:
-        _img_cache[name] = png_b64(scaled(name))
-    return ('<div style="flex:1 1 300px;max-width:480px;"><img src="data:image/png;base64,%s" alt="%s" '
-            'width="480" height="320" style="%s"></div>' % (_img_cache[name], esc(alt), S_IMG))
+def p(*lines):
+    return '<p style="line-height:1.9;">%s</p>' % br(lines)
 
 
-def feature(title, texts, imgs=()):
-    o = ['<div style="%s">' % S_FEAT, '<p style="%s">%s</p>' % (S_FT, esc(title))]
-    for t in texts:
-        o.append('<p style="%s">%s</p>' % (S_P, t))
-    if imgs:
-        o.append('<div style="%s">' % S_IMGBOX)
-        for n, alt in imgs:
-            o.append(img_tag(n, alt))
-        o.append('</div>')
-    o.append('</div>')
-    return '\n'.join(o)
+def h2(t):
+    return ('<h2 style="background:%s;color:#fff;padding:6px 10px;border-radius:4px;margin:2em 0 0.8em;'
+            'font-size:1.25em;">%s</h2>' % (C_MAIN, esc(t)))
 
 
-def ul(items):
-    return ('<ul style="margin:6px 0 6px 1.2em;padding:0;line-height:1.75;">'
-            + ''.join('<li style="margin:3px 0;">%s</li>' % i for i in items) + '</ul>')
+def h3(t):
+    return ('<h3 style="border-bottom:2px solid %s;padding-bottom:3px;margin:1.6em 0 0.6em;font-size:1.1em;">%s</h3>'
+            % (C_LINE, esc(t)))
+
+
+def ul(items, style='line-height:1.9;'):
+    return '<ul style="%s">%s</ul>' % (style, ''.join('<li>%s</li>' % i for i in items))
 
 
 def ol(items):
-    return ('<ol style="margin:6px 0 6px 1.4em;padding:0;line-height:1.75;">'
-            + ''.join('<li style="margin:4px 0;">%s</li>' % i for i in items) + '</ol>')
+    return '<ol style="line-height:1.9;">%s</ol>' % ''.join('<li>%s</li>' % i for i in items)
+
+
+def strip_tags(s):
+    import re
+    return re.sub(r'<[^>]+>', '', s)
+
+
+_n_img = [0]
+
+
+def figure(names, caps):
+    """画像（2 まい ならべ か 1 まい）と 下の 説明。caps は 行の リスト（2 まいなら （左）・（右）を つける）"""
+    im = pair_image(names)
+    _n_img[0] += 1
+    if len(names) == 2:
+        lines = ['%s（左）。' % caps[0], '%s（右）' % caps[1]]
+        mw = 656
+    else:
+        lines = list(caps)
+        mw = 480          # 1 まいは 2 倍の まま（ひろげない）
+    alt = ''.join(lines)
+    return ('<div style="text-align:center;margin:1.2em 0;">\n'
+            '<img src="data:image/png;base64,%s" alt="%s" style="width:100%%;max-width:%dpx;height:auto;border:0;'
+            'image-rendering:-moz-crisp-edges;image-rendering:crisp-edges;image-rendering:pixelated;" />\n'
+            '<div style="font-size:85%%;color:#666;margin-top:4px;">%s</div>\n</div>'
+            % (png_b64(im), esc(strip_tags(alt)), mw, br(lines)))
+
+
+def box(title, body):
+    """①② の 左線の 箱"""
+    return ('<div style="border-left:5px solid %s;padding:2px 0 2px 12px;margin:1.4em 0;">'
+            '<h4 style="margin:0.6em 0 0.4em;color:%s;">%s</h4>%s\n</div>' % (C_MAIN, C_MAIN, esc(title), body))
+
+
+def infobox(title, body):
+    """■ もとの … の 機能 の うすい 箱"""
+    return ('<div style="background:%s;border:1px solid %s;border-radius:6px;padding:4px 14px;margin:1em 0;">'
+            '<h4 style="margin:0.8em 0 0.4em;">%s</h4>%s\n</div>' % (C_BG, C_LINE, esc(title), body))
+
+
+def bold_label(t):
+    return '<p style="margin:0.6em 0 0;"><b>%s</b></p>' % esc(t)
+
+
+def table(head, rows):
+    td = 'padding:6px 4px;border:1px solid #ccc;'
+    o = ['<table style="border-collapse:collapse;margin:0.5em 0 1em;font-size:95%%;"><tr style="background:%s;color:#fff;">'
+         % C_MAIN]
+    o += ['<th style="%s">%s</th>' % (td, h) for h in head]
+    o.append('</tr>')
+    for r in rows:
+        o.append('<tr>' + ''.join('<td style="%s">%s</td>' % (td, c) for c in r) + '</tr>')
+    o.append('</table>')
+    return ''.join(o)
+
 
 # ---------------------------------------------------------------- 中身
-# Journey に もとから ある 機能（v1.0.4）
+INTRO = [
+    'strey さんが作った『ファイアレッド』の改造「<b>Pokémon Journey</b>（ポケモン ジャーニー）」を、'
+    '『ポケットモンスター ファイアレッド』に当てて遊べるパッチ「<b>%s</b>」を作りました。' % NAME,
+    'ジムを回る順番が決まっていない、<b>オープンワールドのカントー</b>を自由に旅できます。',
+    '<b>昼と夜</b>、<b>連れ歩き</b>、姿の見える野生のポケモン、段差や塀を飛びこえる<b>ライドポケモン</b>、'
+    '<b>キャンプ</b>と<b>どうぐづくり</b>、クエスト、トロフィーなど、新しい遊びがたくさん入っていて、'
+    '<b>第1〜第9世代</b>のポケモンに会えます。',
+    'もとにしたのは Journey v1.0.4 で、その上に <b>v1.0.5 の機能を全部</b>入れ、'
+    'さらにファイアレッド改良パッチの<b>遊びやすくする機能</b>を足しました。',
+    'もとのゲームのバグもいくつか直しています。',
+]
+
+# もとの Journey の 機能（v1.0.4）：（見出し、文の リスト）
 JOURNEY = [
-    ('カントーを自由に旅できる',
-     ['ジムを回る順番が決まっていない、オープンワールドのカントーです。'
-      '手持ちのレベルには「レベルせいげん」があり、バッジが増えると上がります（STARTメニューの左に出ます）。'
-      '草むら・洞くつ・水の上では、野生のポケモンが姿を見せて歩いています。'],
-     [('ow_wild', '姿の見える野生のポケモン')]),
-    ('ひでんわざがいらない・ライドポケモン',
-     ['なみのりなどのひでんわざを覚えさせなくても、水に向かって歩けばそのままなみのりできます。'
-      'ライドポケモンに乗って、段差や塀を飛びこえることもできます。'], []),
-    ('ポケトレ・トロフィー',
-     ['STARTメニューの「ポケトレ」で、近くにいる野生のポケモン（りく・みず・き）を探せます。'
-      '「トロフィー」には旅の実績が47個あります。'],
-     [('radar', 'ポケトレ'), ('trophy', 'トロフィー')]),
-    ('はじめるときに選べるルール',
-     ['新しく始めるときに、色ちがいの確率・タマゴのかえる速さ・ランダマイザー・ナズロック・むずかしさ・'
-      'チャレンジなどを選べます。「ステータスへんこう」をオンにすると、手持ちから能力・個体値・努力値を変えられます。'],
-     [('rule_stat', 'はじめるときの「きのう」の設定')]),
-    ('そのほか',
-     ['連れ歩き、キャンプとカレー、どうぐづくり、クエスト、サバイバルどうじょう、ジムリーダーやトレーナーとの毎日の再戦、'
-      'メガシンカ・ダイマックス、ゲームコーナーのくじなど、たくさんの機能があります。第1〜第9世代のポケモンに会えます。'], []),
+    ('カントーを自由に旅できる', [
+        'ジムを回る順番が決まっていない、オープンワールドのカントー',
+        '手持ちのレベルには「<b>レベルせいげん</b>」があり、バッジが増えると上がる（STARTメニューの左に出る）',
+        '草むら・洞くつ・水の上では、<b>野生のポケモンが姿を見せて歩いている</b>',
+    ]),
+    ('ひでんわざがいらない・ライドポケモン', [
+        'なみのりなどの ひでんわざを覚えさせなくても、水に向かって歩けば そのまま なみのりできる',
+        '<b>ライドポケモン</b>に乗って、段差や塀を飛びこえることもできる',
+    ]),
+    ('ポケトレ・トロフィー', [
+        'STARTメニューの「<b>ポケトレ</b>」で、近くにいる野生のポケモン（りく・みず・き）を探せる',
+        '「<b>トロフィー</b>」には旅の実績が47個ある',
+    ]),
+    ('はじめるときに選べるルール', [
+        '新しく始めるときに、色ちがいの確率・タマゴのかえる速さ・ランダマイザー・ナズロック・むずかしさ・チャレンジなどを選べる',
+        '「<b>ステータスへんこう</b>」をオンにすると、手持ちから能力・個体値・努力値を変えられる',
+    ]),
+    ('そのほか', [
+        '<b>連れ歩き</b>、<b>キャンプ</b>とカレー、<b>どうぐづくり</b>（クラフト）、クエスト、サバイバルどうじょう、'
+        'ジムリーダーやトレーナーとの毎日の再戦、メガシンカ・ダイマックス、ゲームコーナーのくじ など、たくさんの機能がある',
+        '<b>第1〜第9世代</b>のポケモンに会える',
+    ]),
+]
+JOURNEY_FIGS = [
+    (('ow_wild', 'rule_stat'), ('草むらを歩く 姿の見える野生のポケモン', 'はじめるときの「きのう」の設定')),
+    (('radar', 'trophy'), ('ポケトレ', 'トロフィー')),
+    (('camp1', 'campmenu'), ('キャンプ。たきびの そばで ポケモンたちと休む', 'キャンプのメニュー（ねる・クラフト・じかんけいか）')),
 ]
 
 # Journey v1.0.5 の 機能（v1.0.4 に 足した もの）
 V105 = [
-    ('剣盾ふうのSTARTメニュー・たびのまとめ',
-     ['STARTメニューがソード・シールドふうになりました。STARTメニューでSELECTを押すと「たびの まとめ」が開き、'
-      '選んだルールを確かめられます。'],
-     [('startmenu', 'STARTメニュー'), ('summary', 'たびの まとめ')]),
-    ('そらをとぶ・ボックス21個',
-     ['「そらをとぶ」は、カントーの地図の1つの画面から行き先を選べます。'
-      'パソコンのボックスは21個になりました（つかまえたときにボックスがいっぱいなら、となりのボックスへ入ります）。'],
-     [('fly', 'そらをとぶ'), ('box21', 'ボックス21')]),
-    ('設定・ルールの追加',
-     ['ゲーム中の「せってい」に、オートセーブ（なし・500ほ・1000ほ・2000ほ）と、「やせい しゅつげん」の「オフ」'
-      '（姿の見える野生のポケモンを出さない）が増えました。'
-      '始めるときのルールには、色ちがいの確率1/128・1/8、なつき度の倍率（x1〜x8）、しんかのきせきを持たせると進化しない、'
-      'カモモンズ（わざのタイプになる）、さかさしんか（トレーナー戦でたおれると進化前にもどる）が増えました。'],
-     [('wildoff', 'やせい しゅつげん オフ'), ('shiny', '色ちがいの確率 1/128')]),
-    ('ポケモン・道具・お店',
-     ['ゲームコーナーのくじが4台（パラドックス・ウルトラビースト・まぼろし・でんせつ）になりました。'
-      'わざマシンは226番まで（197〜226の30個をカントーに置きました）、バッグの道具は220個まで入ります。'
-      'タマムシデパートにわざマシン27・フォルムを変える道具・伝説のメガストーン、'
-      'ゲームコーナーにガラルの化石ポケモン、ショップにルアーが並びます。'
-      'ゲームコーナーでは、持っているわざマシンは買えません。'
-      'カントーの151匹をつかまえると、オーキドはかせがひかるおまもりをくれます。'],
-     []),
-    ('そのほかの変更',
-     ['ゴージャスボールでつかまえると、個体値が3つ最大になります。決まった場所のポケモン・もらうポケモン・化石も、'
-      'レベルが合うようになりました。なつき進化に必要ななつき度は220です。'
-      '「バッジの じょうけん」をオフにすると、ショップもバッジを見なくなります。'
-      'ヘリオプテが9ばんどうろとサファリゾーンに出ます。タマゴわざが増え、殿堂入りの画面が黒い背景で成績のランクが出るようになりました。'],
-     []),
+    ('STARTメニュー・たびのまとめ', [
+        'STARTメニューが<b>ソード・シールドふう</b>に',
+        'STARTメニューで SELECT を押すと「<b>たびの まとめ</b>」が開き、選んだルールを確かめられる',
+    ]),
+    ('そらをとぶ・ボックス21個', [
+        '「<b>そらをとぶ</b>」は、カントーの地図の1つの画面から行き先を選べる',
+        'パソコンのボックスは<b>21個</b>（つかまえたときにボックスがいっぱいなら、となりのボックスへ入る）',
+    ]),
+    ('設定・ルールの追加', [
+        'ゲーム中の「せってい」に、<b>オートセーブ</b>（なし・500ほ・1000ほ・2000ほ）と、「やせい しゅつげん」の「<b>オフ</b>」'
+        '（姿の見える野生のポケモンを出さない）',
+        '始めるときのルールに、色ちがいの確率 1/128・1/8、なつき度の倍率（x1〜x8）、しんかのきせきを持たせると進化しない、'
+        '<b>カモモンズ</b>（わざのタイプになる）、<b>さかさしんか</b>（トレーナー戦でたおれると進化前にもどる）',
+    ]),
+    ('ポケモン・道具・お店', [
+        'ゲームコーナーのくじが<b>4台</b>（パラドックス・ウルトラビースト・まぼろし・でんせつ）',
+        'わざマシンは<b>226番</b>まで（197〜226の30個をカントーに置いた）、バッグの道具は<b>220個</b>まで入る',
+        'タマムシデパートに わざマシン27・フォルムを変える道具・伝説のメガストーン、ゲームコーナーにガラルの化石ポケモン、'
+        'ショップにルアーが並ぶ',
+        'ゲームコーナーでは、持っている わざマシンは買えない',
+        'カントーの151匹をつかまえると、オーキドはかせが <b>ひかるおまもり</b>をくれる',
+    ]),
+    ('そのほかの変更', [
+        'ゴージャスボールでつかまえると、個体値が3つ最大になる',
+        '決まった場所のポケモン・もらうポケモン・化石も、レベルが合うように',
+        'なつき進化に必要な なつき度は220',
+        '「バッジの じょうけん」をオフにすると、ショップもバッジを見なくなる',
+        'ヘリオプテが9ばんどうろとサファリゾーンに出る',
+        'タマゴわざが増え、殿堂入りの画面が黒い背景で成績のランクが出るように',
+    ]),
+]
+V105_FIGS = [
+    (('startmenu', 'summary'), ('STARTメニュー', 'たびの まとめ')),
+    (('fly', 'box21'), ('そらをとぶ', 'ボックス21')),
+    (('wildoff', 'shiny'), ('「やせい しゅつげん」の「オフ」', '色ちがいの確率 1/128')),
 ]
 
-# ファイアレッド改良パッチ から 入れた 機能
-KIT = [
-    ('L＝てもち・R＝バッグ',
-     ['フィールドでLボタンを押すと手持ち、Rボタンを押すとバッグが開きます。閉じるとそのままフィールドにもどります。'
-      'ゲーム中の「せってい」の「ボタンモード」が「ふつう」のときだけ使えます。L＋SELECT（チートの入力）やR＋STARTは今までどおり使えます。'
-      'ポケトレにポケモンを登録しているときのRは、今までどおり探す動きになります。'],
-     [('lr_l', 'Lで手持ち'), ('lr_r', 'Rでバッグ')]),
-    ('相手のHPを数字で',
-     ['バトルで、相手のポケモンのHPも「のこり／最大」の数字で出ます。ダブルバトルでも出ます。'],
-     [('hp', '相手のHPの数字'), ('hp_double', 'ダブルバトル')]),
-    ('セキエイこうげんでマスターボール',
-     ['チャンピオンになったあと（またはシルフの社長からマスターボールをもらったあと）、'
-      'セキエイこうげんのショップでマスターボールを10000円で買えます。'],
-     [('masterball', 'マスターボールを買う')]),
-    ('伝説のポケモンが殿堂入りでもどる',
-     ['つかまえずにたおしてしまった（にげられた）伝説・まぼろしのポケモン（フリーザー・サンダー・ファイヤー・ミュウツー・'
-      'ミュウ・ルギア・ホウオウ・デオキシス）が、殿堂入りのあとに元の場所へもどります。'],
-     [('legend_gone', 'たおしたあと'), ('legend_back', '殿堂入りのあと、もどってきた')]),
-    ('しんぴのチケット・オーロラチケット',
-     ['ぜんこくずかんを完成させて、タマムシマンション3かいのデザイナーから賞状をもらうと、しんぴのチケットももらえます。'
-      'オーロラチケットは、バトルタワーで28連勝するともらえます。'
-      'クチバの港の船乗りに見せると、へそのいわ（ルギア・ホウオウ）・たんじょうのしま（デオキシス）へ行けます。'],
-     [('ticket', 'しんぴのチケット'), ('navel', 'へそのいわへ')]),
-    ('殿堂入りのあと、わざマシンを全部買える',
-     ['殿堂入りのあと、タマムシデパート2かいで、わざマシン1〜226を全部買えます（ぶつり・とくしゅ・へんかに分けて並びます）。'],
-     [('tm_all', 'わざマシンのお店')]),
-    ('バトルタワー',
-     ['殿堂入りのあと、クチバのさんばしの船乗りから、船でバトルタワーへ行けます。'
-      '3匹で7人続けて戦います。「レベル50」と「オープンレベル」があり、連勝の記録とごほうびがあります。'],
-     [('tower_boat', 'バトルタワーへの船'), ('tower_desk', '受付')]),
-    ('マスタートレーナー151人',
-     ['殿堂入りのあと、カントーのあちこちに151人のマスタートレーナーが現れます。'
-      'その人と同じポケモンを先頭にして話しかけると、1対1で勝負できます。勝つと称号がもらえます。'
-      '151人全員に勝つと、オーキドはかせと戦えます。'],
-     [('master', 'マスタートレーナー')]),
-    ('手持ちから、わざを忘れさせる',
-     ['手持ちのメニューに「わすれさせる」が増えました。セキチクシティのわざを忘れさせる人のところへ行かなくても、'
-      'その場でわざを忘れさせられます。'],
-     [('forget_menu', '手持ちのメニュー'), ('forget_yes', 'わすれさせますか？')]),
-    ('「わすれさせますか？」は「いいえ」から',
-     ['わざを覚えるときの「ほかの わざを わすれて 〜を おぼえますか？」で、カーソルが「いいえ」から始まります。'
-      'Aボタンの連打で、うっかりわざを忘れてしまうことがありません（バトル・進化・ふしぎなアメ・わざマシンなど）。'],
-     [('learn_no', '「いいえ」から')]),
-    ('化石がすぐ復活',
-     ['グレンじまの研究所で化石をわたすと、その場で復活したポケモンをもらえます。'],
-     [('fossil', 'その場で復活')]),
-    ('そだてやで今のレベルを教えてくれる',
-     ['5ばんどうろのそだてやで、どれだけ育ったかのあとに「いまは レベル◯だ！」と、今のレベルを教えてくれます。'],
-     [('daycare_now', 'いまは レベル15だ！')]),
-    ('つりざおで必ずかかる',
-     ['つれる場所なら、どのつりざおでも必ずポケモンがかかります。'],
-     [('fish', 'ポケモンが かかった！')]),
-    ('設定「ニックネーム」',
-     ['ゲーム中の「せってい」に「ニックネーム」（する・しない）が増えました。'
-      '「しない」にすると、つかまえたあとにニックネームを聞かれません'
-      '（ナズロックの「かならず つける」ルールのときは、いつも聞かれます）。'],
-     [('nick', '設定のニックネーム')]),
-    ('むげんスプレー',
-     ['何度でも使えるむしよけスプレーです。使うたびにオン・オフが切りかわります。'
-      '新しいゲームでは、はじめから「だいじなもの」に入っています（はじめはオフ）。'],
-     [('repel_bag', 'むげんスプレー'), ('repel_on', 'オンにした')]),
-    ('ランニングシューズが速くなる',
-     ['Bボタンで走る速さが上がりました（1マス8フレーム → 6フレーム）。連れ歩きのポケモンもちゃんとついてきます。'],
-     [('run', '走っているところ')]),
+# 追加した 機能（①②…）：（見出し、リストの 中身、画像）
+ADDED = [
+    ('① ボタン・メニュー', [
+        'フィールドで <b>L</b> ボタンを押すと<b>手持ち</b>、<b>R</b> ボタンを押すと<b>バッグ</b>が開く。<br />'
+        '閉じると そのままフィールドにもどる。<br />'
+        'ゲーム中の「せってい」の「ボタンモード」が「ふつう」のときだけ使える。<br />'
+        'L＋SELECT（チートの入力）や R＋START は今までどおり使える。<br />'
+        'ポケトレにポケモンを登録しているときの R は、今までどおり探す動きになる',
+        '手持ちのメニューに「<b>わすれさせる</b>」。<br />'
+        'セキチクシティの わざを忘れさせる人のところへ行かなくても、その場で わざを忘れさせられる',
+        'わざを覚えるときの「ほかの わざを わすれて 〜を おぼえますか？」で、カーソルが<b>「いいえ」から</b>始まる。<br />'
+        'Aボタンの連打で、うっかり わざを忘れてしまうことがない（バトル・進化・ふしぎなアメ・わざマシンなど）',
+        'ゲーム中の「せってい」に「<b>ニックネーム</b>」（する・しない）。<br />'
+        '「しない」にすると、つかまえたあとに ニックネームを聞かれない（ナズロックの「かならず つける」ルールのときは、いつも聞かれる）',
+    ], [
+        (('lr_l', 'lr_r'), ('L で手持ち', 'R でバッグ')),
+        (('forget_menu', 'forget_yes'), ('手持ちのメニューの「わすれさせる」', '「わすれさせますか？」')),
+        (('learn_no', 'nick'), ('わざを覚えるときは「いいえ」から', '「せってい」の「ニックネーム」')),
+    ]),
+    ('② 戦闘の画面', [
+        'バトルで、<b>相手のポケモンのHP</b>も「のこり／最大」の<b>数字</b>で出る。<br />ダブルバトルでも出る',
+        '状態異常の しるしを、『ファイアレッド』と同じ「<b>どく</b>」「<b>まひ</b>」「<b>ねむり</b>」「<b>こおり</b>」「<b>やけど</b>」の文字に'
+        '（しもやけ も）。<br />'
+        'たたかいの体力の窓と、手持ちの画面の しるしの両方（もうどく は「どく」、ポケルス・ひんし も）',
+    ], [
+        (('hp', 'hp_double'), ('相手のHPを数字で表示', 'ダブルバトルでも数字で表示')),
+        (('status_battle', 'status_party'), ('体力の窓の「まひ」「どく」', '手持ちの画面の しるし')),
+    ]),
+    ('③ 殿堂入りのあとの楽しみ', [
+        'つかまえずにたおしてしまった（にげられた）<b>伝説・まぼろしのポケモン</b>（フリーザー・サンダー・ファイヤー・ミュウツー・'
+        'ミュウ・ルギア・ホウオウ・デオキシス）が、<b>殿堂入りのあとに元の場所へもどる</b>',
+        'ぜんこくずかんを完成させて、タマムシマンション3かいのデザイナーから賞状をもらうと、<b>しんぴのチケット</b>ももらえる。<br />'
+        '<b>オーロラチケット</b>は、バトルタワーで28連勝するともらえる。<br />'
+        'クチバの港の船乗りに見せると、へそのいわ（ルギア・ホウオウ）・たんじょうのしま（デオキシス）へ行ける',
+        '殿堂入りのあと、タマムシデパート2かいで、<b>わざマシン1〜226を全部</b>買える（ぶつり・とくしゅ・へんかに分けて並ぶ）',
+        '殿堂入りのあと、クチバのさんばしの船乗りから、船で<b>バトルタワー</b>へ行ける。<br />'
+        '3匹で7人続けて戦う。<br />「レベル50」と「オープンレベル」があり、連勝の記録とごほうびがある',
+        '殿堂入りのあと、カントーのあちこちに<b>151人のマスタートレーナー</b>が現れる。<br />'
+        'その人と同じポケモンを先頭にして話しかけると、1対1で勝負できる。<br />勝つと称号がもらえる。<br />'
+        '151人全員に勝つと、オーキドはかせと戦える',
+    ], [
+        (('legend_gone', 'legend_back'), ('たおしたあと', '殿堂入りのあと、もどってきた')),
+        (('ticket', 'navel'), ('しんぴのチケット', 'へそのいわへ')),
+        (('tower_boat', 'tower_desk'), ('バトルタワーへの船', 'バトルタワーの受付')),
+        (('tm_all', 'master'), ('わざマシンのお店', 'マスタートレーナー')),
+    ]),
+    ('④ 道具・お店・つり', [
+        'チャンピオンになったあと（またはシルフの社長からマスターボールをもらったあと）、'
+        'セキエイこうげんのショップで<b>マスターボール</b>を10000円で買える',
+        '<b>むげんスプレー</b>：何度でも使える むしよけスプレー。<br />使うたびにオン・オフが切りかわる。<br />'
+        '新しいゲームでは、はじめから「だいじなもの」に入っている（はじめはオフ）',
+        'つれる場所なら、どのつりざおでも<b>必ずポケモンがかかる</b>',
+    ], [
+        (('masterball', 'fish'), ('セキエイこうげんで マスターボールを買う', 'つりざおで必ずかかる')),
+        (('repel_bag', 'repel_on'), ('むげんスプレー', 'オンにした')),
+    ]),
+    ('⑤ 化石・そだてや・ランニングシューズ', [
+        'グレンじまの研究所で化石をわたすと、<b>その場で復活</b>したポケモンをもらえる',
+        '5ばんどうろの そだてやで、どれだけ育ったかのあとに「いまは レベル◯だ！」と、<b>今のレベル</b>を教えてくれる',
+        'Bボタンで走る<b>ランニングシューズの速さ</b>を上げた（1マス8フレーム → 6フレーム）。<br />'
+        '連れ歩きのポケモンも ちゃんとついてくる',
+    ], [
+        (('fossil', 'daycare_now'), ('化石がその場で復活', 'そだてやで「いまは レベル15だ！」')),
+        (('run',), ('ランニングシューズで走っているところ',)),
+    ]),
 ]
 
 FIXES = [
-    ('そだてやの「レベルが ?1 あがったな」',
-     ['5ばんどうろのそだてやで、あずけたポケモンのレベルがレベルせいげんより上だと「レベルが ?1 あがったな」と出て、'
-      '引き取るお金が22200円になっていました。正しく上がったレベルとお金になるように直しました。'],
-     [('daycare_fix', 'レベルが 5 あがったな')]),
-    ('進化の「わすれさせますか？」でAとBを同時に押すと真っ暗になる',
-     ['進化でわざを覚えるときの「はい／いいえ」で、AとBを同じタイミングで押すと、画面が真っ暗になって先へ進めなくなっていました。'
-      'わざを選ぶ画面へ進むように直しました。'],
-     [('evo_ab', 'わざを選ぶ画面')]),
-    ('サバイバルどうじょうで、やめるといつも「1れんしょう」',
-     ['サバイバルどうじょうで、何回勝っていても、とちゅうで「やめる」を選ぶと、いつも「1れんしょう しました！」と出ていました。'
-      '本当に勝ちぬいた数が出るように直しました。'],
-     []),
-    ('Journey v1.0.5で直ったバグ', None, []),
+    ('そだてやの「レベルが ?1 あがったな」', [
+        '5ばんどうろの そだてやで、あずけたポケモンのレベルが レベルせいげんより上だと「レベルが ?1 あがったな」と出て、'
+        '引き取るお金が22200円になっていました。',
+        '正しく上がったレベルとお金になるように直しました。',
+    ], (('daycare_fix',), ('そだてやで「レベルが 5 あがったな」',))),
+    ('進化の「わすれさせますか？」で AとBを同時に押すと真っ暗になる', [
+        '進化で わざを覚えるときの「はい／いいえ」で、AとBを同じタイミングで押すと、画面が真っ暗になって先へ進めなくなっていました。',
+        'わざを選ぶ画面へ進むように直しました。',
+    ], (('evo_ab',), ('AとBを同時に押しても わざを選ぶ画面へ',))),
+    ('サバイバルどうじょうで、やめると いつも「1れんしょう」', [
+        'サバイバルどうじょうで、何回勝っていても、とちゅうで「やめる」を選ぶと、いつも「1れんしょう しました！」と出ていました。',
+        '本当に勝ちぬいた数が出るように直しました。',
+    ], None),
 ]
 FIX_V105 = [
     '手持ちの画面で持ち物を入れかえると、窓の色と持ち物のアイコンがこわれる',
-    'バトルでコンピューターが相手のとくせいを調べるときに、赤い画面で止まる',
+    'バトルでコンピューターが相手の とくせいを調べるときに、赤い画面で止まる',
     'サトシゲッコウガが「きずなへんげ」でサトシゲッコウガにならない',
     'あいぼうのピカチュウ・イーブイが進化できない（ブイズ・ライチュウ・アローラライチュウに進化できるように）',
     '道具のランダマイザーを使うと、いあいぎりの木から「まき」が出ない',
 ]
 
-HISTORY = [
-    ('1.0.0', '2026-12-25', [
-        'はじめての公開',
-        'もとにしたゲーム：Pokémon Journey v1.0.4（strey さん作）',
-        'Journey v1.0.5 の機能を全部入れた（ボックス21個・オートセーブ・剣盾ふうのSTARTメニュー・たびのまとめ・'
-        'くじ4台・わざマシン226・バッグ220・殿堂入りの画面など）',
-        'ファイアレッド改良パッチの機能を16個入れた（L＝てもち・R＝バッグ、相手のHPの数字、マスターボール、'
-        '伝説の再出現、しんぴ・オーロラのチケット、わざマシン全部、バトルタワー、マスタートレーナー151人、'
-        '手持ちからわざを忘れさせる、「いいえ」から、化石、そだてや、つり、設定のニックネーム、むげんスプレー、ランニングシューズ）',
-        'もとのゲームのバグを直した（そだてやの「?1」、進化のA＋Bで真っ暗、サバイバルどうじょうの「1れんしょう」、v1.0.5で直った5つ）',
-        'ゲームの中の版の表示（タイトル画面・殿堂入り）を消した',
-    ]),
-]
 
-
-def section(title, anchor):
-    return '<h2 id="%s" style="%s">%s</h2>' % (anchor, S_SEC, esc(title))
-
-
-def sub(title):
-    return '<h3 style="%s">%s</h3>' % (S_SUB, esc(title))
-
-
-def para(t):
-    return '<p style="%s">%s</p>' % (S_P, t)
+def bug_box(ex_patch, ex_crc):
+    red = '#d00'
+    o = ['<div style="border:2px solid %s;border-radius:6px;padding:10px 14px;margin:1.2em 0;background:#fff;">' % red,
+         '<div style="font-weight:bold;font-size:1.1em;color:%s;">バグ報告をする前に確認してください</div>' % red,
+         '<p style="line-height:1.9;margin:6px 0 4px;">次のどれかに当てはまるときは、パッチの不具合ではないことがあります。'
+         '<br />報告の前に確認してください。</p>']
+    items = [
+        '<b>パッチを当てた後のROMのCRC32が合っているか</b>（この記事の下の方にある「パッチ後のROMの確認用の値」と比べてください。'
+        '<br />ちがうときは、元のROMか当て方がまちがっています）',
+        '<b>チートを使っていないか</b>（チートコード・改造コードを使うと、絵や動きがおかしくなったり、フリーズしたりすることがあります）',
+        '<b>古いパッチで作ったエミュレーターの途中セーブ（ステートセーブ）を使っていないか</b>（ふつうのセーブ「レポート」はそのまま使えます）',
+        '<b>「レポートが こわれているので けされました」と出る（RetroArch など）</b>：RetroArch は、セーブデータを数秒おき'
+        '（ふつうは10秒ごと）にファイルへ書き出します。<br />「レポートを かきこみました」の直後にアプリを終了すると、'
+        '書きかけのレポートが残って壊れることがあります。<br />終わるときは、レポートのあと<b>10秒以上待つ</b>か、'
+        'クイックメニューの<b>「コンテンツを閉じる」</b>で閉じてから終了してください。<br />壊れても、一つ前のレポートは読み込めます。',
+        '<b>32MBのROMに対応していないエミュレーターを使っていないか</b>：このパッチを当てたROMは<b>32MB</b>です'
+        '（ふつうのゲームボーイアドバンスのROMは16MBまで）。<br />16MBまでしか読めないエミュレーターや、古い中華エミュレーター機では、'
+        '<b>起動してすぐ、またはゲームの途中で、変な音が出てフリーズ</b>します。<br />パソコンは mGBA、Android は Pizza Boy GBA・'
+        'Lemuroid・RetroArch の mGBA コア、iPhone は Delta など、32MBのROMに対応したエミュレーターで遊んでください'
+        '（セーブデータはそのまま使えます）。',
+        '<b>My Boy! を使っていないか</b>：Android のエミュレーター「My Boy!」では、パッチもROMも正しくても、'
+        'ゲームの途中でフリーズしたり、タイトル画面に戻されたりすることがあります（ほかのエミュレーターでは起きません）。'
+        '<br />My Boy! のくせによるもので、パッチの側では直せません。<br />Android では Pizza Boy GBA か Lemuroid'
+        '（どちらも Google Play で無料）、または RetroArch の mGBA コアで遊んでください。<br />セーブデータは、My Boy! で'
+        'ROMと同じフォルダにある、ROMと同じ名前の「.sav」ファイルを、新しいエミュレーターのROMと同じフォルダに置けば、'
+        'そのまま続きから遊べます（.sav の名前はROMと同じにしてください）。',
+        '<b>おすすめのエミュレーターで遊んでいるか</b>：Android 用のエミュレーターは、以下のものがおすすめです。<br />' + a(EMU),
+        '<b>古い中華エミュレーター機や、エミュレーターそのものの不具合</b>のときは、パッチでは直せないことがあります。'
+        '<br />その場合でも、<b>セーブデータ</b>をいっしょに送ってもらえれば対応できるかもしれません。',
+    ]
+    o.append(ul(items, 'line-height:1.9;margin:0 0 8px;'))
+    o.append('<p style="line-height:1.9;margin:0 0 8px;">セーブデータを送るときは、%s（%s）にアップロードして、'
+             'そのリンクを送ってください。</p>' % (a(GIGAFILE, 'ギガファイル便', color=red), GIGAFILE))
+    o.append('<div style="font-weight:bold;font-size:1.1em;color:%s;">バグ報告をするときの注意</div>' % red)
+    o.append('<p style="line-height:1.9;margin:6px 0 4px;">報告は、<b>次のテンプレートのとおりに</b>書いてください。'
+             '<br />足りないところがあると、原因を調べられないことがあります。</p>')
+    tpl = ['【パッチのファイル名】', '（例：%s）' % esc(ex_patch), '【パッチを当てた後のROMのCRC32】', '（例：%s）' % ex_crc,
+           '【使っている端末とエミュレーター】',
+           '（例：パソコン（Windows）・mGBA／Android・Pizza Boy GBA／iPhone・Delta／中華エミュレーター機（機種名））',
+           '【バグの詳しい内容】', '（どこで・何をしたら・どうなったか）', '【画像】', '（バグが出ている画面の写真やスクリーンショット）',
+           '【セーブデータ（あれば）】', '（ギガファイル便にアップロードしたリンク）']
+    o.append('<div style="font-family:monospace;font-size:14px;background:#fff4f4;border:1px solid #f2b0b0;border-radius:4px;'
+             'padding:8px 10px;line-height:1.8;">%s</div>' % br(tpl))
+    o.append('</div>')
+    return '\n'.join(o)
 
 
 def build(rom):
-    rom_crc = '%08X' % (zlib.crc32(open(rom, 'rb').read()) & 0xFFFFFFFF)
-    rom_size = os.path.getsize(rom) >> 20
-    o = ['<meta charset="utf-8">',
-         '<div style="max-width:1000px;margin:0 auto;padding:0 6px;font-family:\'Hiragino Kaku Gothic ProN\',Meiryo,'
-         '\'Noto Sans JP\',sans-serif;font-size:16px;color:#222;line-height:1.75;word-wrap:break-word;">']
+    data = open(rom, 'rb').read()
+    rom_crc = '%08X' % (zlib.crc32(data) & 0xFFFFFFFF)
+    assert len(data) == 32 << 20, len(data)
+    o = ['<div style="max-width:720px;margin:0 auto;">']
     # 見出しの 画像（いちばん 上）
-    hd = header_image()
-    o.append('<div style="margin:0 0 14px;"><img src="data:image/png;base64,%s" alt="ポケモン ジャーニー" width="%d" '
-             'height="%d" style="display:block;width:100%%;height:auto;image-rendering:pixelated;image-rendering:crisp-edges;'
-             'border-radius:8px;"></div>' % (png_b64(hd), hd.width, hd.height))
-    # はじめに
-    o.append(section('どんなゲーム？', 'intro'))
-    o.append(para('strey さんが作ったファイアレッドの改造ゲーム「<b>Pokémon Journey</b>（ポケモン ジャーニー）」を、'
-                  'ファイアレッドにあてて遊べるパッチです。カントーを自由に旅できるオープンワールドで、'
-                  '第1〜第9世代のポケモン・ライドポケモン・キャンプ・どうぐづくりなど、新しい遊びがたくさん入っています。'))
-    o.append(para('もとにしたのは Journey v1.0.4 で、その上に v1.0.5 の機能を全部入れ、'
-                  'さらにファイアレッド改良パッチの遊びやすくする機能を足しました。もとのゲームのバグもいくつか直しています。'))
-    o.append('<div style="%s">もとのゲーム：<b>Pokémon Journey</b>（作者：<b>strey</b> さん）。'
-             'Journey は、pret の pokeemerald と Rom Hacking Hideout の pokeemerald-expansion をもとに作られています。'
-             'すてきなゲームを作ってくれた strey さんと、そのもとを作ったみなさんに感謝します。</div>' % S_NOTE)
-    # 目次
-    toc = [('features', '機能の説明'), ('fixes', 'もとのロムのバグを直した内容'), ('howto', '遊び方'),
-           ('crc', '確認用の値'), ('notice', '注意'), ('download', 'ダウンロード'), ('bug', 'バグ報告'),
-           ('history', '更新履歴')]
-    o.append('<div style="margin:16px 0;padding:10px 14px;border:1px solid #cdd6ee;border-radius:8px;background:#fafbff;">'
-             '<b>もくじ</b>' + ul(['<a href="#%s" style="color:#1a56c4;">%s</a>' % (a, esc(t)) for a, t in toc]) + '</div>')
+    o.append('<div style="text-align:center;margin:1.2em 0;">\n<img src="data:image/png;base64,%s" alt="%s" '
+             'style="width:100%%;max-width:720px;height:auto;border:0;" />\n'
+             '<div style="font-size:85%%;color:#666;margin-top:4px;">%s</div>\n</div>'
+             % (png_b64(banner_image()), NAME, NAME))
+    o.append(p(*INTRO))
+    o.append(bug_box(PATCHES[0][0], rom_crc))
 
-    # 機能
-    o.append(section('機能の説明', 'features'))
-    o.append(sub('Journey のおもな機能'))
-    for t, ps, im in JOURNEY:
-        o.append(feature(t, [esc(p) for p in ps], im))
-    o.append(sub('Journey v1.0.5 の機能（全部入れました）'))
-    for t, ps, im in V105:
-        o.append(feature(t, [esc(p) for p in ps], im))
-    o.append(sub('ファイアレッド改良パッチの機能（足したもの）'))
-    for t, ps, im in KIT:
-        o.append(feature(t, [esc(p) for p in ps], im))
+    # ---- このパッチの特徴
+    o.append(h2('このパッチの特徴'))
+    o.append(h3('1. タイトル画面'))
+    o.append(p('タイトル画面の「Pokémon」のロゴを、『ファイアレッド』と同じ「<b>ポケットモンスター</b>」のロゴにしました。',
+               '太い字の、黄色からだいだいへ変わる色で、まわりは こい ちゃ色・白・あい色と青の ふちです。',
+               '「<b>JOURNEY</b>」の文字や光、イーブイとピカチュウは そのままです。',
+               'ゲームの中の版の表示（タイトル画面・殿堂入り）は出しません。'))
+    o.append(figure(('title',), ('タイトル画面',)))
 
-    # もとの バグ
-    o.append(section('もとのロムのバグを直した内容', 'fixes'))
-    o.append(para('もとの Journey（と、そのもとになったプログラム）にあったバグを直しました。'))
-    for t, ps, im in FIXES:
-        if ps is None:
-            o.append(feature(t, ['Journey v1.0.5 で直った次のバグも、同じように直してあります。' + ul([esc(x) for x in FIX_V105])]))
-        else:
-            o.append(feature(t, [esc(p) for p in ps], im))
+    o.append(h3('2. Pokémon Journey の機能'))
+    o.append(p('もとになった「Pokémon Journey」の機能と、Journey v1.0.5 で増えた機能は、このパッチでも そのまま使えます。',
+               'ここに まとめて紹介します。'))
+    body = [p('「Pokémon Journey」は、strey さんが作った『ファイアレッド』の改造で、カントーを自由に旅できるオープンワールドの'
+              'ポケモンです。')]
+    for t, items in JOURNEY:
+        body.append(bold_label(t)); body.append(ul(items))
+    for names, caps in JOURNEY_FIGS:
+        body.append(figure(names, caps))
+    o.append(infobox('■ もとの Pokémon Journey の機能', '\n'.join(body)))
+    body = [p('もとにした v1.0.4 のあとに出た v1.0.5 の機能も、全部入れました。')]
+    for t, items in V105:
+        body.append(bold_label(t)); body.append(ul(items))
+    for names, caps in V105_FIGS:
+        body.append(figure(names, caps))
+    o.append(infobox('■ Journey v1.0.5 の機能（全部入れました）', '\n'.join(body)))
 
-    # 遊び方
-    o.append(section('遊び方', 'howto'))
-    o.append(para('パッチは <b>BPS</b> 形式のファイルです。<b>ポケットモンスター ファイアレッド</b>の'
-                  '<b>初期版（Rev 0）</b>か<b>後期版（Rev 1）</b>のROMにだけあてられます。'
-                  'どちらにあてても同じゲームになります。パッチは2つあるので、ROMに合うほうを使ってください'
-                  '（リーフグリーンなど、ほかのROMにはあてられません）。'))
-    o.append(ul(['<b>%s</b> → %s（CRC32 <span style="%s">%s</span>）' % (esc(n), esc(p), S_CODE, c) for n, c, s, p in ORIG_ROMS]))
-    o.append(para('どちらの版かわからないときは、下の RomPatcher.js でROMを選ぶと出る CRC32 を、「確認用の値」とくらべてください。'))
-    o.append(sub('RomPatcher.js であてる（パソコン・Android・iPhone のブラウザ）'))
-    o.append(ol([
-        'ブラウザで RomPatcher.js のページを開きます：%s' % link(ROMPATCHER),
-        'いちばん上の「<b>ROM file</b>」のボタンを押して、ファイアレッドのROM（.gba）を選びます。',
-        'ROMの下に出る「<b>CRC32</b>」が、「確認用の値」の初期版（%s）か後期版（%s）と同じか確かめます。'
-        % (ORIG_ROMS[0][1], ORIG_ROMS[1][1]),
-        '「<b>Patch file</b>」のボタンを押して、その版に合うパッチ（.bps）を選びます。'
-        '版の合わないパッチを選ぶとエラーになります。',
-        '「<b>Apply patch</b>」のボタンを押します。パッチをあてたROMが、ダウンロードのフォルダに保存されます。',
-        '保存されたファイルの名前の最後が「.gba」になっていなければ、「.gba」に変えます。',
-    ]))
-    o.append(sub('Flips であてる（Windows のパソコン）'))
-    o.append(ol([
-        'Flips をダウンロードします：%s（いちばん新しい版の「Assets」にある Windows 用の zip）' % link(FLIPS),
-        'zip を解凍して、「<b>flips.exe</b>」をダブルクリックして開きます。',
-        '「<b>Apply Patch</b>」のボタンを押します。',
-        '最初に開く窓で、パッチ（.bps）を選びます。',
-        '次に開く窓で、ファイアレッドのROM（.gba）を選びます。',
-        '最後の窓で、保存する場所と名前（最後は「.gba」）を決めて「保存」を押します。'
-        'ROMの版がパッチと合わないときはエラーが出て、ファイルは作られません。',
-    ]))
-    o.append(para('できたROMを、32MBのROMに対応したエミュレーターで開いて遊びます（下の「注意」を見てください）。'))
+    o.append('<p style="line-height:1.9;"><b>ここからが、追加した機能です。</b></p>')
+    for t, items, figs in ADDED:
+        o.append(box(t, ul(items) + ''.join('\n' + figure(n, c) for n, c in figs)))
 
-    # 確認用の 値
-    o.append(section('確認用の値', 'crc'))
-    rows = [('パッチをあてるROM', '%s（%s）' % (n, s), c) for n, c, s, p in ORIG_ROMS]
-    rows.append(('パッチをあてたROM', 'ポケモン ジャーニー（%dMB）' % rom_size, rom_crc + '<br><small>（いまの組み立てから計算）</small>'))
-    o.append('<table style="%s"><tr><th style="%s">種類</th><th style="%s">ROM</th><th style="%s">CRC32</th></tr>'
-             % (S_TABLE, S_TH, S_TH, S_TH)
-             + ''.join('<tr><td style="%s">%s</td><td style="%s">%s</td><td style="%s"><span style="%s">%s</span></td></tr>'
-                       % (S_TD, esc(a), S_TD, esc(b), S_TD, S_CODE, c) for a, b, c in rows) + '</table>')
-    o.append(para('パッチをあてたROMの値は、いまの組み立て（%s、v%s）から計算した値です。'
-                  '初期版・後期版のどちらにあてても、この値になります。' % (ROM_DATE, VERSION)))
+    # ---- もとの バグ
+    o.append(h2('もとのロムのバグを直した内容'))
+    o.append(p('もとの Journey（と、そのもとになったプログラム）にあったバグを直しました。'))
+    for i, (t, ps, fig) in enumerate(FIXES, 1):
+        o.append(h3('%d. %s' % (i, t)))
+        o.append(p(*ps))
+        if fig:
+            o.append(figure(*fig))
+    o.append(h3('%d. Journey v1.0.5 で直ったバグ' % (len(FIXES) + 1)))
+    o.append(p('Journey v1.0.5 で直った次のバグも、同じように直してあります。'))
+    o.append(ul(FIX_V105))
 
-    # 注意
-    o.append(section('注意', 'notice'))
+    # ---- 遊び方
+    o.append(h2('遊び方（パッチの当て方）'))
+    o.append(h3('1. パッチをダウンロードする'))
+    o.append(ul([a(GITHUB, 'GitHub'), a(GDRIVE, 'Google ドライブ')]))
+    o.append(p('「%s.zip」を展開すると、次のようにパッチが入っています。' % ZIP_NAME))
+    o.append('<pre style="font-size:13px;line-height:1.7;background:%s;border:1px solid %s;border-radius:4px;padding:8px 10px;'
+             'white-space:pre-wrap;">%s/\n├ %s\n└ %s</pre>' % (C_BG, C_LINE, ZIP_NAME, PATCHES[0][0], PATCHES[1][0]))
+    o.append(p('パッチは2つあります。<br />吸い出したROMが『ファイアレッド』の<b>初期版</b>か<b>後期版</b>かで、合うほうを使ってください'
+               '（どちらに当てても同じゲームになります）。'))
+    o.append(h3('2. ゲームをバックアップ（吸い出し）する'))
+    o.append(p('手持ちの『ポケットモンスター ファイアレッド』のカートリッジから、ROMをパソコンに吸い出します。',
+               'ゲームのバックアップ方法は下のリンク', a(BACKUP)))
+    o.append(h3('3. ROMをCRC32で確かめる'))
+    o.append(p('吸い出したROMのCRC32を調べて、下の表と見くらべてください。',
+               '調べ方はこちら：' + a(ROMCHECK, 'CRC32の確認方法（ROM Checker）')))
+    o.append(table(['ソフト', '元のROMのCRC32', '使うパッチ'],
+                   [(esc(rn), '<code>%s</code>' % c, esc(pn)) for pn, rn, c in PATCHES]))
+    o.append(p('ファイルサイズは 16,777,216 バイト（16MB）です。', 'パッチを当てると 33,554,432 バイト（32MB）になります。',
+               'どちらとも合わないときは、リーフグリーンなど ほかのソフトのROMか、吸い出しに失敗しています（パッチは当てられません）。'))
+    o.append(h3('4. UniPatcher でパッチを当てる'))
+    o.append(p('パッチを当てるには、<b>UniPatcher</b>（Windows・Android で使えます）を使ってください。',
+               'ダウンロードと使い方はこちら：' + a(UNIPATCHER, 'パッチを当てる＆パッチを作成できるソフト「UniPatcher」')))
+    o.append(p('このパッチは <b>.bps</b> 形式です。', 'パッチを当てた後のROMが16MBより大きい（32MB）ため、.ips 形式では作れません。',
+               '<b>WinIPS では当てられない</b>ので、UniPatcher を使ってください。',
+               'iPhone などでは、ブラウザで使える RomPatcher.js でも当てられます：' + a(ROMPATCHER, bold=False)))
+    o.append(ol(['吸い出したROMをコピーしておく（元のROMは残しておくと安心です）',
+                 'UniPatcher を起動して、吸い出したROMと、その版に合うパッチ（初期版なら「初期版用」、後期版なら「後期版用」の .bps）を選び、'
+                 'パッチを当てる（版の合わないパッチはエラーになって当たりません）',
+                 'UniPatcher に出るCRC32が、下の「パッチ後のROMの確認用の値」と同じか確かめる']))
+    o.append(h3('5. 当てた後のROMを確かめて遊ぶ'))
+    o.append(p('当てた後のROMのCRC32が、下の「パッチ後のROMの確認用の値」と同じなら成功です。',
+               'ゲームボーイアドバンスのエミュレーターや、フラッシュカートリッジで遊べます。',
+               'セーブの種類は <b>128KB のフラッシュ</b>です（エミュレーターはふつう自動で選びます）。',
+               'ROMは<b>32MB</b>なので、<b>32MBのROMに対応したエミュレーター</b>（mGBA、Pizza Boy GBA、Lemuroid、RetroArch の mGBA コア、'
+               'Delta など）で遊んでください（このパッチは mGBA 0.10.3 で確かめています）。',
+               '16MBまでしか対応していないエミュレーターでは、起動してすぐ、またはゲームの途中で変な音が出てフリーズします。',
+               'Android の My Boy! はおすすめしません。',
+               'パッチもROMも正しくても、ゲームの途中でフリーズしたり、タイトル画面に戻されたりすることがあります。',
+               'Pizza Boy GBA・Lemuroid（どちらも Google Play で無料）、または RetroArch の mGBA コアで遊んでください。'))
+    o.append(p('Android 用のエミュレーターは、以下のものがおすすめです。', a(EMU)))
+    o.append('<div style="border:2px solid %s;border-radius:6px;padding:10px 14px;margin:1.2em 0;background:%s;">'
+             '<div style="font-weight:bold;font-size:1.1em;color:%s;">セーブデータについて</div>%s</div>'
+             % (C_MAIN, C_BG, C_MAIN, ul([
+                 '元の『ファイアレッド』や、もとの「Pokémon Journey」のセーブデータは使えません。<br />「さいしょから」で始めてください。',
+                 '元の『ファイアレッド』のセーブデータが入っているときは、念のためコピーして残しておいてください。'],
+                 'line-height:1.9;margin:6px 0 0;')))
+
+    # ---- 確認用の 値
+    o.append(h2('パッチ後のROMの確認用の値'))
+    o.append(table(['パッチ', 'パッチ後のROMのCRC32'], [(esc(pn), '<code>%s</code>' % rom_crc) for pn, rn, c in PATCHES]))
+    o.append(p('初期版・後期版のどちらに当てても、同じ値になります。'))
+
+    # ---- 更新履歴
+    o.append(h2('更新履歴'))
+    o.append(ul(['<b>v%s</b>（%s）%s' % (v, d, '：公開' if t is None else '<br />' + t) for v, d, t in HISTORY]))
+
+    # ---- クレジット
+    o.append(h2('クレジット・注意事項'))
     o.append(ul([
-        'パッチをあてたROMは<b>32MB</b>です。<b>32MBのROMに対応したエミュレーター</b>で遊んでください。'
-        '16MBまでのエミュレーターでは、変な音が出てフリーズします（このパッチは mGBA 0.10.3 で確かめています）。',
-        'Android の「<b>My Boy!</b>」は、フリーズしたりタイトル画面にもどされたりすることがあるので、おすすめしません。',
-        'ほかの版のセーブデータ（もとの Journey のセーブなど）は使えません。新しく始めてください。',
-        'パッチは、何も手を加えていないファイアレッドのROM（初期版・後期版）にあててください。',
+        '<b>Pokémon Journey</b>：strey さん',
+        '<b>pokeemerald-expansion</b>：RHH（Rom Hacking Hideout）のみなさん',
+        '<b>pret</b> の pokeemerald（エメラルドの解析）',
+        'このパッチは、ROMのデータを含んでいません。<br />遊ぶには、自分で持っているソフトから吸い出したROMが必要です。',
+        'ポケットモンスター・ポケモンは、任天堂・クリーチャーズ・ゲームフリークの登録商標です。<br />'
+        'このパッチは個人が作った非公式のもので、各社とは関係ありません。',
     ]))
-
-    # ダウンロード
-    o.append(section('ダウンロード', 'download'))
-    o.append(para('いまのファイルは <b>v%s</b> です（パッチ2つ：初期版用・後期版用）。どちらにも同じファイルを置いています。' % VERSION))
-    o.append(ul(['GitHub：' + link(GITHUB), 'Google ドライブ：' + link(GDRIVE)]))
-
-    # バグ報告
-    o.append(section('バグ報告', 'bug'))
-    o.append(para('バグを見つけたら、コメントで教えてください。次のことを書いてもらえると助かります。'))
-    o.append(ul([
-        '使った<b>エミュレーター</b>の名前（と版）',
-        '遊んだ<b>端末</b>（パソコン・Android・iPhone・中華エミュレーター機など。機種の名前もわかれば）',
-        'パッチの版（v%s など）と、あてたROM（初期版・後期版）' % VERSION,
-        'どこで、何をしたら起きたか（できれば画面の写真も）',
-    ]))
-    o.append('<div style="%s"><b>報告の前に</b><br>'
-             '古い中華エミュレーター機や、エミュレーター固有のバグは直せない可能性があります。<br>'
-             'セーブデータも送ってもらえれば、対応できるかもしれません。セーブデータはギガファイル便（%s）に'
-             'アップロードして、そのリンクを送ってください。</div>' % (S_NOTE, link(GIGAFILE)))
-
-    # 更新履歴
-    o.append(section('更新履歴', 'history'))
-    for v, d, items in HISTORY:
-        o.append(sub('v%s（%s）' % (v, d)))
-        o.append(ul([esc(x) for x in items]))
     o.append('</div>')
     out = '\n'.join(o) + '\n'
     bad = [w for w in NG_WORDS if w in out]
@@ -449,7 +559,7 @@ def build(rom):
         sys.exit('書いては いけない ことばが ある：%s' % bad)
     open(OUT, 'w', encoding='utf-8').write(out)
     print('できた：%s（%d KB、画像 %d まい＋見出し）  パッチを あてた ROM の CRC32 %s'
-          % (OUT, len(out.encode()) >> 10, len(_img_cache), rom_crc))
+          % (OUT, len(out.encode()) >> 10, _n_img[0], rom_crc))
 
 
 if __name__ == '__main__':
