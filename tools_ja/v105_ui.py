@@ -306,6 +306,10 @@ def summary(r, enc, alloc_raw, tw, T):
         bne 0f
         b 83f
     0:
+        cmp r0, #0x4D
+        bne 0f
+        b 84f
+    0:
         cmp r0, #0x3B
         bhs 1f
         adds r0, r4, r0
@@ -446,6 +450,11 @@ def summary(r, enc, alloc_raw, tw, T):
         ldr r1, =0x639
         ldrb r0, [r4, r1]
         lsrs r0, r0, #6
+        b 98f
+    84:
+        @ カモモンズ（v105_battle：フラグ 0x4EF）
+        ldr r0, =0x4EF
+        bl 70f
         b 98f
     83:
         ldr r1, =0x63A
@@ -1304,6 +1313,10 @@ def reverse_evo(r, enc, alloc_raw, tw, T):
         ldrh r1, [r0, #0x18]
     5:
         strh r1, [r6, #0x20]
+        @ カモモンズ（v1.0.5 と同じく タイプを書いたあと よぶ。0x8240BBC：r0 = gBattleMons の 1 つ）
+        movs r0, r6
+        ldr r3, =0x08240BBD
+        bl 99f
         ldr r0, =0x%X
         strb r4, [r0]
         movs r0, #1
