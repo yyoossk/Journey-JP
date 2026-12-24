@@ -8,13 +8,14 @@
   1. 野生の出現（9ばんどうろ・サファリゾーンの エリキテル など、v1.0.5 で変わった 87 の表と、なくなった 84 の枠）
   2. 進化：なつき進化の なつき度 160 → 220（Journey のルールの表）、あいぼうの ピカチュウ・イーブイ、メルタン
   3. フレンドリィショップ（16 店）に ゴールドスプレー・シルバースプレー・マックススプレー、
-     タマムシデパートに わざマシン27・伝説と幻の メガストーン 10 こ（店の品の値段・バッジの表も）
+     タマムシデパートに わざマシン27・伝説と幻の メガストーン 10 こ（店の品の値段・バッジの表も）、
+     クラフトに スプレー 3 つの レシピ
   4. 151 匹 つかまえると マサラタウンの オーキドはかせが ひかるおまもり をくれる
   5. ゲームコーナーの コインの係に「５０００コイン １００,０００円」
   6. ゲームコーナーの ポケモンの景品に ガラルの化石ポケモン 4 匹・イワンコ（マイペース）・クリムガン
   7. タマムシデパートの エレベーターに、たまに（1/256）出る人
-  8. 新しい わざマシン（TM197〜）の道具ボール 3 つ（トキワのもり・ポケモンやしき・イワヤマトンネル）
-     … わざマシン 226 個（道具の表をのばす）ができてから。patch_new_tm_balls() を あとから呼ぶ
+  8. 新しい わざマシン（TM197〜226、道具の番号 984〜1013。道具の表は v105_save が のばす）の道具ボール 3 つ
+     （トキワのもり・ポケモンやしき・イワヤマトンネル）と、タマムシデパート 2F の わざマシンの売り場（店の値段・バッジの表も のばす）
 """
 import struct
 
@@ -285,24 +286,43 @@ MART_ADD = {
     0x3B3BC4: (MEGA, None),                 # タマムシデパート 4F（メガストーンの売り場）
     0x3B39F0: ([0x260], 0x261),             # タマムシデパート 2F（わざマシン）：わざマシン27 を 25 と 28 の間に
 }
+# 新しい わざマシン（道具の番号 984〜1013。v105_save が道具の表に足す）を うしろに足す店（v1.0.5 と同じ）
+MART_TM = {
+    0x3B39F0: [0x3DC, 0x3DD, 0x3DE, 0x3DF, 0x3E1, 0x3E2, 0x3E5, 0x3E6, 0x3E9],
+    0x3B3A58: [0x3E8, 0x3EA, 0x3EC, 0x3ED, 0x3EE, 0x3EF, 0x3F0, 0x3F3],
+    0x3B3A9C: [0x3F1, 0x3F2, 0x3F4, 0x3F5],
+}
 # 品の値段・バッジの表（0xF99810 から 道具ごとに 8 バイト：u32 値段、u8 バッジの数、u8 1、u16 0）
 ITEM_SHOP = 0xF99810
 ITEM_SHOP_NEW = {0x75: (400, 1), 0x76: (700, 3), 0x77: (900, 5), 0x260: (2000, 1)}
 ITEM_SHOP_NEW.update({i: (25000, 8) for i in MEGA})
+# 新しい わざマシンの値段・バッジ（v1.0.5 の表から）
+ITEM_SHOP_NEW.update({988: (4500, 4), 989: (3500, 3), 990: (5000, 5), 991: (3500, 3), 993: (4000, 4), 994: (3000, 2),
+                      997: (2500, 1), 998: (3000, 2), 1000: (5000, 5), 1001: (4000, 4), 1002: (4500, 4), 1004: (4000, 4),
+                      1005: (4000, 4), 1006: (3000, 2), 1007: (3500, 3), 1008: (3500, 3), 1009: (3500, 3),
+                      1010: (3000, 2), 1011: (3000, 2), 1012: (4000, 4), 1013: (4500, 5)})
+ITEM_SHOP_N = 984          # v1.0.4 の表の数（これより大きい道具は バッジ 9 あつかいで 売らない）
+ITEM_SHOP_N_NEW = 1016     # のばしたあと（道具 0〜1013 ＋ 2。0xFE << 2）
+# 表の先頭を指す定数（v1.0.4）。表の数（movs #0xF6 → #0xFE、0x22F9FC など）と「道具 − 1 が 0x3D6 まで」（0x22FAA4）は
+# v105_save が ほかの道具の表と いっしょに のばすので、ここでは表だけを 1016 件に のばして置きかえる
+ITEM_SHOP_LITS = (0x22FA18, 0x22FAA8, 0x22FB88, 0x22FBB0)
 
 
 def patch_marts(w):
     r, n = w.r, 0
     tab = [u32(r.src, MART_TABLE + 4 * k) - R for k in range(34)]
+    for old in MART_TM:
+        MART_ADD.setdefault(old, ([], None))
     for old, (add, before) in MART_ADD.items():
         items = []
         o = old
         while u16(r.src, o):
             items.append(u16(r.src, o))
             o += 2
-        k = items.index(before) if before else len(items)
+        k = items.index(before) if before is not None else len(items)
         assert not set(add) & set(items)
         items[k:k] = add
+        items += MART_TM.get(old, [])
         new = w.raw(b''.join(struct.pack('<H', x) for x in items) + b'\x00\x00')
         # スクリプトの pokemart（0x86）と 店の表 の 2 か所だけが指している
         refs = []
@@ -316,10 +336,33 @@ def patch_marts(w):
         for x in refs:
             w.put32(x, R + new, R + old)
         n += 1
+    # 値段・バッジの表を のばして写す（v1.0.4 の 984 件 ＋ 新しい わざマシンの分）
+    tab = bytearray(r.src[ITEM_SHOP:ITEM_SHOP + 8 * ITEM_SHOP_N] + b'\x00' * (8 * (ITEM_SHOP_N_NEW - ITEM_SHOP_N)))
     for item, (price, badges) in ITEM_SHOP_NEW.items():
-        w.put(ITEM_SHOP + 8 * item, struct.pack('<IBBH', price, badges, 1, 0), b'\x00' * 8)
+        assert tab[8 * item:8 * item + 8] == b'\x00' * 8, hex(item)
+        tab[8 * item:8 * item + 8] = struct.pack('<IBBH', price, badges, 1, 0)
         n += 1
+    new = w.raw(bytes(tab))
+    for lit in ITEM_SHOP_LITS:
+        w.put32(lit, R + new, R + ITEM_SHOP)
     return n
+
+
+# クラフトの レシピ（道具ごとの表 0x57C640：{レシピのポインタ, u8 数, u8 なかま, u16 0}、レシピは 1 つ 24 バイト）
+# v1.0.5 で スプレー 3 つの レシピが ふえた（ほかの レシピは v1.0.4 と同じ）
+RECIPES = 0x57C640
+RECIPES_NEW = {
+    0x75: ('01040000', '990004020000230023000000000000000000040000000100'),   # ゴールドスプレー
+    0x76: ('01040000', '750075000000990004020000000000000000020000000300'),   # シルバースプレー
+    0x77: ('01040000', '76007600000099000b020000000000000000020000000500'),   # マックススプレー
+}
+
+
+def patch_recipes(w):
+    for item, (head, rec) in RECIPES_NEW.items():
+        p = w.raw(bytes.fromhex(rec))
+        w.put(RECIPES + 8 * item, struct.pack('<I', R + p) + bytes.fromhex(head), b'\x00' * 8)
+    return len(RECIPES_NEW)
 
 
 # ================================================================ 4. ひかるおまもり（オーキドはかせの研究所）
@@ -435,7 +478,7 @@ COIN_LEFT = 0xB
 # 景品の表（1 件 12 バイト：u16 ポケモン、u16 コイン、u8 レベル、u8 売り場（1=とくべつ 2=じゅんでんせつ）、u16 0、名前の文）
 MON_PRIZES = 0x982A18
 MON_PRIZES_N = 25
-MON_PRIZE_LITS = (0x1C18C8, 0x1C1958, 0x1C1AE0)    # 表（+5）を指す定数
+MON_PRIZE_LITS = (0x1C18C8, 0x1C1714, 0x1C1958, 0x1C1AE0)    # 表を指す定数（はじめの 1 つは 表＋5）
 # v1.0.5 の ならび（v1.0.4 にあるものは ポケモンの番号で写す。新しいものは (ポケモン, コイン, レベル, 売り場, 名前)）
 MON_PRIZES_V105 = [
     0x443, (0x494, 2500, 20, 1, 'Rockruff Tempo'), 0x2E5, 0x491, 0x492, 0x493, 0x366, 0x36A, 0x306, 0x30A, 0x2BD, 0x267,
@@ -462,7 +505,7 @@ def patch_mon_prizes(w):
     assert not old
     n = len(MON_PRIZES_V105)
     new = w.raw(rows)
-    for lit, add in zip(MON_PRIZE_LITS, (5, 0, 0)):
+    for lit, add in zip(MON_PRIZE_LITS, (5, 0, 0, 0)):
         w.put32(lit, R + new + add, R + MON_PRIZES + add)
     # 件数（25）を 31 に：一覧を作る所 0x81C1788（終わり = 表＋5＋0x12C、番号 1〜25）、えらんだ所 0x81C18E6・0x81C196C（番号 0〜24）
     w.put(0x1C17AE, bytes([(12 * n - 0xFF), 0x30]), b'\x2d\x30')      # adds r0, #0x2D（＋0xFF）→ 12×31−0xFF
@@ -507,32 +550,30 @@ def patch_elevator_npc(w):
 
 
 # ================================================================ 8. 新しい わざマシンの道具ボール（わざマシン 226 個ができてから）
-# (マップ, イベントの表, 足す人（v1.0.5 の 24 バイト。スクリプトは あとで入れる）, 道具, フラグ)
+# (マップの頭, 名前, 道具, フラグ, 場所)。道具は v105_save が足した わざマシン（984 = わざマシン197）
 NEW_TM_BALLS = [
-    ((1, 0), 'Viridian Forest', 0x3E0, 0x4D0, (29, 54)),     # わざマシン205
-    ((1, 59), 'Pokémon Mansion', 0x3E7, 0x4D2, (7, 6)),      # わざマシン212
-    ((1, 81), 'Rock Tunnel', 0x3D8, 0x4D1, (5, 29)),         # わざマシン197
+    (0x13393A0, 'Viridian Forest', 0x3E0, 0x4D0, (29, 54)),     # トキワのもり：わざマシン205
+    (0x1339A14, 'Pokémon Mansion', 0x3E7, 0x4D2, (7, 6)),       # ポケモンやしき：わざマシン212
+    (0x1339C7C, 'Rock Tunnel', 0x3D8, 0x4D1, (5, 29)),          # イワヤマトンネル：わざマシン197
 ]
 
 
-def patch_new_tm_balls(r, enc, alloc_raw, tw, map_header):
-    """わざマシン197〜226 を道具の表に足したあとで呼ぶ（v105_save の担当）。map_header(グループ, 番号) → マップの頭の場所。
-    人の表を うしろに 1 人足した形で あき領域に写し、数を 1 ふやす"""
-    w = _W(r, enc, alloc_raw, tw)
-    for (g, num), _, item, flag, (x, y) in NEW_TM_BALLS:
-        h = map_header(g, num)
-        ev = u32(r.d, h + 4) - R
-        cnt = r.d[ev]
-        old = u32(r.d, ev + 4) - R
+def patch_new_tm_balls(w):
+    """人の表を うしろに 1 人足した形で あき領域に写し、数を 1 ふやす"""
+    r = w.r
+    for h, _, item, flag, (x, y) in NEW_TM_BALLS:
+        ev = u32(r.src, h + 4) - R
+        cnt = r.src[ev]
+        old = u32(r.src, ev + 4) - R
         script = w.script(lambda b: setorcopyvar(0x8000, item) + setorcopyvar(0x8001, 1) + callstd(1) + end)
         lid = max(r.d[old + 24 * k] for k in range(cnt)) + 1
         # v1.0.5 と同じ形（見た目 0x3B の道具ボール、うごかない、0x11）
         obj = bytes([lid]) + b'\x3b\x00\x00' + struct.pack('<hh', x, y) + b'\x03\x08\x11\x00' + b'\x00' * 4 + \
             P(script) + struct.pack('<H', flag) + b'\xff\xff'
         new = w.raw(bytes(r.d[old:old + 24 * cnt]) + obj)
-        r.put(ev, bytes([cnt + 1]))
-        r.put(ev + 4, P(new))
-    return w.n
+        w.put(ev, bytes([cnt + 1]), bytes([cnt]))
+        w.put32(ev + 4, R + new, R + old)
+    return len(NEW_TM_BALLS)
 
 
 # ================================================================ まとめ
@@ -543,10 +584,12 @@ def patch(r, enc, alloc_raw, tw):
         ('野生の出現', patch_wild),
         ('進化', patch_evo),
         ('店', patch_marts),
+        ('クラフト', patch_recipes),
         ('ひかるおまもり', patch_shiny_charm),
         ('コイン 5,000 まい', patch_coins),
         ('ポケモンの景品', patch_mon_prizes),
         ('エレベーターの人', patch_elevator_npc),
+        ('わざマシンの道具ボール', patch_new_tm_balls),
     ]
     out = []
     for name, f in parts:
