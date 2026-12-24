@@ -170,4 +170,5 @@ def patch(r, enc, alloc_raw, tw):
     n = 0
     n += fossil(r, tw)
     n += fishing(r)
+    n += daycare(r, enc, alloc_raw, tw)
     return n
