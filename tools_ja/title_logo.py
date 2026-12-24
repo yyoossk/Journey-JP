@@ -4,8 +4,8 @@
 0x80783D0 からの 読みこみ：LoadPalette(0x091BF75C, 0, 0xA0)（パレット 0〜79）、
 DecompressAndCopyTileDataToVram(0, 0x091BDFD8, …)（文字）、DecompressAndCopyTileDataToVram(0, 0x091BDF40, …, 1)（マップ）。
 定数は 0x27853C・0x278540・0x278544 の 3 つだけ（ほかから 読まれない）。
-tools_ja/gfx/title_logo.png（256×128、80 色の パレットつき。make_title_logo.py で 作った 日本版 ファイアレッドの
-「ポケットモンスター」と もとの「JOURNEY」）を 8bpp の 文字と マップに して（同じ 文字・うらがえしは まとめる）、
+tools_ja/gfx/title_logo.png（256×128、80 色の パレットつき。make_title_logo.py で 見本の 画像
+tools_ja/gfx/title_mockup.jpg から 作った「ポケットモンスター」と もとの「JOURNEY」）を 8bpp の 文字と マップに して（同じ 文字・うらがえしは まとめる）、
 LZ77 で 置いて 3 つの 定数を 付けかえる。光が 走るのは OBJ ウィンドウで BG0 を 明るくする しくみなので そのまま 合う。
 パレットの 大きさ（80 色）・文字の 場所（BG3 の 文字は 0x6008000 から＝ 512 文字まで）は かわらない"""
 import os, struct, zlib
