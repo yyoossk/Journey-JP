@@ -386,10 +386,10 @@ def patch_repel(r, enc, alloc_raw, tw):
         bx r3
         .ltorg
     ''' % (R + VAR_SET + 1))
-    # 切れた 文：もとの Text_SprayWoreOff（0x841B007）は 英語の まま なので、日本語の 文を 新しく 置く。
+    # 切れた 文：もとの Text_SprayWoreOff（0x841B007。eng_left が その場所で「{FD 02}の こうかが きれた…」に する）。
     #   EventScript_BufferSprayName（0x841AF1F）で {STR_VAR_1} に さいごに つかった スプレーの 名前を 入れてから 出す
     assert bytes(r.d[SPRAY_WORE_OFF - R:SPRAY_WORE_OFF - R + 6]) == b'\x6a\x04' + struct.pack('<I', BUFFER_SPRAY_NAME)
-    wore = text(tw, enc, '{FD 02}の こうかが きれた…')
+    wore = 0x41B007
     lock_msg = data(alloc_raw, tw, b'\x6a\x04' + struct.pack('<I', BUFFER_SPRAY_NAME) + b'\x0f\x00' + struct.pack('<I', R + wore) +
                     b'\x09\x03\x6b\x02')
     scr = data(alloc_raw, tw, b'\x23' + struct.pack('<I', R + nat + 1) + b'\x21\x0d\x80\x01\x00' +

@@ -24,3 +24,4 @@
   - `nover` … 版の表示を消した所の確かめ（title.py＝タイトル画面と メニューを 英語版と ならべる、hof.py＝殿堂入りの 黒い画面、credits.py＝スタッフロールの 終わりまで。ステートは /tmp/play104_c/ss/champ1.jp.ss など）
   - `daycare` … そだてやの レベル・ねだんの確かめ（r5.py＝5ばんどうろの そだてやに あずけた ステートを作る、r5t.py＝歩数・けいけんちを 入れて 話す、rep.py＝2 ひきの そだてや、mon.py＝ポケモンの 読み書き）。直しは tools_ja/orig_fixes.py
   - `kit_e` … キットの #45・#47・#51・#52 の確かめ（f.py は kit_b/f.py を写したもの：ke＝JP_ROM（/tmp/kite.gba）、jb＝KE_BASE（/tmp/kite_base.gba）、ステートは /tmp/kite/ss の mewtwo_ke.ss（/tmp/play104_c/ss/mewtwo.jp.ss の写し））。t45_mb.py・t45_buy.py＝セキエイの マスターボール、t47_mewtwo.py（caught）・t47_mew.py＝伝説の 再出現、t51_mystic.py（NODEX=1）・t51_ferry.py（WHICH=navel／birth、AURORA_GIVE）・t51_legends.py・t51_birth.py＝チケット・へそのいわ・たんじょうのしま、t52_tm.py＝わざマシン 全部。maps.py・findobj.py・sdis.py・scan.py・scan2.py は マップの イベント・スクリプトの 調べ
+  - `eng_left` … 英語のまま 残っていた 文の 直し（tools_ja/eng_left.py）の 確かめ（むしよけ・シーギャロップの「そのほか」・ブラックジャック・サバイバルどうじょうの きろく・ふしぎなおくりもの・つりバー など。くわしくは eng_left/README.md）
