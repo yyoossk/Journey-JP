@@ -1441,6 +1441,10 @@ def main():
         # v1.0.5 の機能と不具合の直しのうち、プログラムを足すもの
         import v105_code
         print('v1.0.5 の機能・直し（プログラム） %d' % v105_code.patch(r, enc, alloc_raw, tw))
+    if step('v105_battle'):
+        # v1.0.5 の たたかいの直し・機能（きずなへんげ・カモモンズ・Stat Editor の見出し）
+        import v105_battle
+        print('v1.0.5 の たたかい・Stat Editor %d' % v105_battle.patch(r, enc, alloc_raw, tw))
     if step('v105_save'):
         # v1.0.5 の機能のうち、セーブの作りが変わるもの（ボックス 21・バッグ 220・わざマシン 226 と古いセーブの移しかえ）
         import v105_save
