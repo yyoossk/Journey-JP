@@ -60,3 +60,19 @@ for n, f in [('l', lonly), ('r', ronly), ('lhold', lhold), ('lsel', lsel), ('la'
              ('mode_la', mode_la), ('mode_lr', mode_lr), ('radar', radar), ('walk', walk)]:
     case(n, f)
 for n, r in res: print(n, r)
+
+# てもちから つよさを見て もどる・はしりながら L
+def summary(g):
+    g.press('l', 6, 6); g.run(90)
+    g.press('a', 6, 20); g.run(40); g.shot(OUT + '/lr_sum1.png')
+    g.press('a', 6, 20); g.run(120); g.shot(OUT + '/lr_sum2.png')
+    g.press('b', 6, 20); g.run(120); g.press('b', 6, 20); g.run(60)
+    g.press('b', 6, 20); g.run(150)
+    return 'cb2=%X %s' % (cb2(g), 'OK' if cb2(g) == OW else 'NG')
+def run_l(g):
+    g.hold('right+b'); g.run(6); g.hold('right+b+l'); g.run(5); g.hold('right+b'); g.run(4); g.hold('none'); g.run(90)
+    return 'cb2=%X %s' % (cb2(g), 'OK' if cb2(g) != OW else 'NG')
+res.clear()
+for n, f in [('summary', summary), ('run_l', run_l)]:
+    case(n, f)
+for n, r in res: print(n, r)

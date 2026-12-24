@@ -2,8 +2,8 @@
 
   #10 フィールドで L＝てもち・R＝バッグ（キットの hk_field_lr.c と同じ動き。Journey に合わせて：）
       ・せってい「ボタン」が ふつう（SaveBlock2+0x13 が 0）の ときだけ
-      ・L・R を「はなした とき」に 開く（押している あいだに A・B・SELECT・START・もう片方の L/R を
-        押したら 開かない）。L＋SELECT（チートの 入力）・R＋START は いままでどおり
+      ・L・R を「はなした とき」に 開く（押している あいだに A・SELECT・START・もう片方の L/R を
+        押したら 開かない。方向キー・B（はしる）は かまわない）。L＋SELECT（チートの 入力）・R＋START は いままでどおり
       ・R は ポケトレ（ポケモンレーダー）で ポケモンを とうろく していない ときだけ（とうろく している ときは
         いままでどおり R で さがす）。さがしている あいだ（フラグ 0x4A9）は L も R も 開かない
       ・開き方は STARTメニュー（ShowStartMenu 0x8294BC0）と 同じ（止める → 暗くする → タスクで 画面を かえる）。
@@ -86,7 +86,7 @@ LR_C = C_COMMON + r'''
 #define KEY_B 2
 #define KEY_SELECT 4
 #define KEY_START 8
-#define KEY_DPAD 0xF0
+#define KEY_DPAD 0xF2        /* direction keys and B (running) do not cancel */
 #define KEY_R 0x100
 #define KEY_L 0x200
 
