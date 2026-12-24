@@ -77,6 +77,61 @@ ANCHORED = [
     (0xFA68A4, 'Teach which Pokémon?', 'どの ポケモンに おぼえさせますか？'),
     (0xFA7888, 'Saving…\\nDon’t turn off the power.', 'レポートを かいています\\nでんげんを きらないで ください'),
     (0xFAAEC8, '{FD 02}’s party', '{FD 02}の てもち'),
+    # e. 訳が なかった 文（コードの 定数・頭＋ずらしで 指される。英語版と くらべて 見つけた）
+    (0xFA76A4, 'Close Bag', 'バッグを とじる'),                 # gText_CloseBag（頭 0x8FA7660 から）
+    (0xFA3058, 'Deselect', 'とりけす'),                         # レンタルの メニュー（かりる・つよさをみる・そのほか の となり）
+    (0xFA35B8, '.\\pThese include ', '。\\pさんか できないのは '),  # 「…しゅるいは さんか できません」の つづき
+    # バッグの START（ならべかえ）。となりの 文（どりょくち・ダイマックス など）は 訳されていた
+    (0xFA941C, 'Sort items how?', 'どの じゅんに ならべますか？'),
+    (0xFA95DC, 'Items sorted by {FD 02}!', '{FD 02}の じゅんに ならべました！'),
+    # わざマシン・おしえる わざの 表（0xFA2384・0xFA2410 と 同じ 表。日本語は 0xFA6B90〜 の 訳と そろえる）
+    (0xFA2298, 'Which move should be\\nforgotten?\\p', 'どの わざを\\nわすれさせたい？\\p'),
+    (0xFA2310, '{FD 02} did not learn the\\nmove {FD 03}.', '{FD 02}は {FD 03}を\\nおぼえずに おわった！'),
+    (0xFA2330, '{FD 02} forgot {FD 04}.\\pAnd…\\p{FD 02} learned {FD 03}.',
+     '{FD 02}は {FD 04}を わすれた\\pそして…\\p{FD 02}は {FD 03}を おぼえた！'),
+    (0xFA2354, '{FC 08 20}1, {FC 08 0F}2, and {FC 08 0F}… {FC 08 0F}… {FC 08 0F}… {FC 08 0F}{FC 10 38 00}Poof!\\p',
+     '{FC 08 20}1 {FC 08 0F}2の {FC 08 0F}… {FC 08 0F}… {FC 08 0F}… {FC 08 0F}{FC 10 38 00}ポカン！\\p'),
+    (0xFA23A0, '{FD 02} is trying to learn\\n{FD 03}.\\pBut {FD 02} can’t learn more\\nthan four moves.\\p'
+               'Delete an older move to make\\nroom for {FD 03}?',
+     '{FD 02}は あたらしく\\n{FD 03}を おぼえたい…\\pしかし {FD 02}は わざを 4つ\\nおぼえるので せいいっぱいだ！\\p'
+     '{FD 03}の かわりに\\nほかの わざを わすれさせますか？'),
+    # どうぐを つかったとき（となりの 「げんきに なった」「PPが かいふく」などは 訳されていた）
+    (0xFA6A80, '{FD 02} regained health.{FC 09}', '{FD 02}は げんきを とりもどした！{FC 09}'),
+    (0xFA6AFC, '{FD 02} woke up.{FC 09}', '{FD 02}は めざめた！{FC 09}'),
+    (0xFA6CE4, '{FD 02} learned\\n{FD 03}!{FC 09}', '{FD 02}は\\n{FD 03}を おぼえた！{FC 09}'),
+    # クエストの ようすが かわったとき
+    (0xFA1EC8, 'active', 'うけた'),
+    (0xFA1ED0, 'complete', 'クリアした'),
+    (0xFA1EDC, 'The quest ’{FD 02}’\\nis now {FD 03}.', 'クエスト「{FD 02}」を\\n{FD 03}！'),
+    # かせきの けんきゅういんの えらぶ まど（special 0x28C、かせきの 表 0x8D6C10 の すぐ あと）
+    (0x8D6C3C, 'Cancel', 'やめる'),
+    # クエストの メニュー（Journey の quest log。となりの「おわった」「しんこう」「もどる」などは 訳されていた）
+    (0xF8589C, 'In progress', 'しんこう'),
+    (0xF858A8, 'Completed', 'たっせい'),
+    (0xF858B4, 'Quest Log', 'クエスト'),
+    (0xF858C0, '{F8 01} Back', '{F8 01} もどる'),
+    (0xF858C8, '{F8 00} Objectives   {F8 03} Filter   {F8 01} Close', '{F8 00} もくひょう  {F8 03} えらぶ  {F8 01} とじる'),
+    (0xF858F0, '{FD 02}/{FD 03} done', '{FD 02}/{FD 03} たっせい'),
+    (0xF8595C, 'Rumors ({FD 02})', 'うわさ {FD 02}'),
+    (0xF85988, '{F8 00}Continue', '{F8 00}つづける'),
+    (0xF85A04, 'Not done yet.', 'みたっせい'),
+    (0xF85A3C, 'Rumors', 'うわさ'),
+    (0xF85A44, 'Undiscovered', 'みはっけん'),
+    (0xF85A54, '{FD 02} quests', 'クエスト {FD 02}こ'),
+    (0xF85A60, 'People need a hand in:', 'てだすけが ひつような ばしょ'),
+    (0xF85A78, 'More after new badges', 'バッジを ふやすと ふえる'),
+    (0xF85AA4, 'Part {FD 02} of {FD 03}', 'ステップ {FD 02}/{FD 03}'),
+    (0xF85AB4, 'Difficulty', 'むずかしさ'),
+    (0xF85AC4, '{F8 00} Claim reward!', '{F8 00} ほうしゅう！'),
+    (0xF85AD8, 'Return to {FD 02}!', '{FD 02}の もとへ もどる'),
+    (0xF85AE8, 'Talk to {FD 02}.', '{FD 02}と はなす'),
+    (0xF85AF8, 'Done', 'たっせい'),
+    (0xF85B00, 'To do', 'みたっせい'),
+    # どうぐづくり（クラフト）の 画面の ボタン
+    (0x579C94, 'Add\\nItem', 'どうぐを\\nいれる'),
+    (0x579CA0, '{F8 01} Exit', '{F8 01} でる'),
+    (0x579CA8, '{F8 04} Craft', '{F8 04} つくる'),
+    (0x579CB8, 'Recipe\\nBook', 'レシピ\\nブック'),
 ]
 
 # ---------------------------------------------------------------- 3. コインの ねだん

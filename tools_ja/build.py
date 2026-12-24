@@ -255,8 +255,36 @@ def patch_japanese_font(r):
         if f not in wrap:
             wrap[f] = width_wrapper(f)
         r.put(WIDTH_TABLE + 8 * i + 4, struct.pack('<I', 0x08000001 + wrap[f]), struct.pack('<I', fn))
-    # GetStringWidth（0x275224）の isJapanese を 1 に（movs r3,#0 → movs r3,#1）
-    r.put(0x2752A0, b'\x01\x23', b'\x00\x23')
+    # 字と字の間（letterSpacing）：英語の字（isJapanese 0）は描くときも計るときも 間を足さない。
+    # 日本語の字は RenderText の後の 進める関数（0x274084）で「幅＋letterSpacing」進んでいたが、
+    # Journey の窓の大きさ・右寄せ・まん中寄せは 英語の字のつもりで GetStringWidth(…, 0) などで計るので
+    # リストの メニュー（letterSpacing 1）では 日本語 1 字ごとに 1 ドット はみ出していた
+    # （ゲームの せつめいの一覧の「ピンボール: ニャース」など。「:」の幅（3）は描いた幅と同じ）。
+    # 日本語の字も 英語の字と同じく 幅だけ進める（0x2740E8 の bpl → b）。
+    # GetStringWidth（0x275224）の isJapanese は 0 のまま（幅は上の width_wrapper が字で決める。
+    # 1 にすると 字ごとに letterSpacing を足して、描いた幅より広く計る）
+    r.put(0x2740E8, b'\x0c\xe0', b'\x0c\xd5')
+    # 字の絵が 幅の表より右へ はみ出していて、右が切れて描かれる英語の字（描くのは 幅のぶんだけ）：
+    #   FONT_SMALL_NARROW（8）の「:」（幅 3。絵は FONT_SMALL と同じで 2〜4 ドット目）→ 2 ドット 左へ
+    #   FONT_SMALL_NARROWER（11）の「1」（幅 4。かげが 4 ドット目）→ 1 ドット 左へ
+    #   （幅は変えないので 窓や そろえの計算は そのまま。日本語の字は ぜんぶ 幅の中に おさまっている）
+    def shift_glyph_left(glyphs, ch, n):
+        for t in (0x00, 0x20):                 # 左上・左下のタイル（幅 8 以下の字は この 2 つだけ描く）
+            a = glyphs + (ch << 6) + t
+            old = bytes(r.src[a:a + 16])
+            new = bytearray()
+            for y in range(8):
+                lo, hi = old[2 * y], old[2 * y + 1]
+                px = [(hi >> (6 - 2 * k)) & 3 for k in range(4)] + [(lo >> (6 - 2 * k)) & 3 for k in range(4)]
+                assert all(p in (0, 3) for p in px[:n]), (hex(a), px)     # 左に 字が ない
+                px = px[n:] + [3] * n                  # 3 は 字の 下地
+                hi = sum(p << (6 - 2 * k) for k, p in enumerate(px[:4]))
+                lo = sum(p << (6 - 2 * k) for k, p in enumerate(px[4:]))
+                new += bytes([lo, hi])
+            r.put(a, bytes(new), old)
+    assert r.src[0x79263C + 0xF0] == 3 and r.src[0x761A3C + 0xA2] == 4
+    shift_glyph_left(0x79263C + 0x200, 0xF0, 2)
+    shift_glyph_left(0x761A3C + 0x200, 0xA2, 1)
     # expansion の「幅 0 の空白」CHAR_ZWS（0x3A）は日本語では「げ」。RenderText で読みとばしていたので
     # （do { … } while (currChar == CHAR_ZWS)）、その beq を消す。自動の折り返し（BreakStringAutomatic 0x19D3C8）の区切りにもしない
     # （v1.0.4 の BreakStringAutomatic は cmp #0x3a が 2 か所。v1.0.1 の 3 か所目（幅の計算）は 文字ごとの幅の関数の呼び出しになった）
