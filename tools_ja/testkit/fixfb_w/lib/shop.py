@@ -1,0 +1,23 @@
+# python3 shop.py in.ss name g,n,x,y tx,ty [pre_a] [ndown]
+import sys,hashlib; sys.path.insert(0,'/tmp/fixfb_w/lib'); from j import *
+st,name,sp,tt=sys.argv[1:5]; pre=int(sys.argv[5]) if len(sys.argv)>5 else 1; nd=int(sys.argv[6]) if len(sys.argv)>6 else 45
+j=J(st,out='/tmp/fixfb_w/ft'); j.setvar(0x4020,30000)
+j.warp(*map(int,sp.split(',')),wait=250)
+tx,ty=map(int,tt.split(','))
+r=j.walkto((tx,ty),adj=True)
+if r!='ok':
+    for dx,dy in ((0,2),(0,-2),(2,0),(-2,0)):
+        if j.walkto((tx+dx,ty+dy))=='ok': break
+x,y=j.pos(); dx,dy=tx-x,ty-y
+d=D2[(dx//max(1,abs(dx)) if dx else 0, dy//max(1,abs(dy)) if dy else 0)]
+j.face(d); fs=[]; last=None; n=0
+def sh(force=False):
+    global last,n
+    f=j.shot('%s_%02d'%(name,n)); n+=1
+    h=hashlib.md5(Image.open(f).tobytes()).hexdigest()
+    if h!=last or force: fs.append(f); last=h
+for i in range(pre): j.press('a',50); sh()
+DIR=sys.argv[7] if len(sys.argv)>7 else 'down'
+for i in range(nd): j.press(DIR,25); sh()
+for i in range(6): j.press('b',40); sh()
+sheet(fs,'/tmp/fixfb_w/ft/_%s.png'%name); print(name,r,j.pos(),len(fs))

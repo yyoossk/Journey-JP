@@ -1,0 +1,12 @@
+import sys; sys.path.insert(0,'/tmp/play104_c/lib')
+from nav2 import *
+D=Dual(state='/tmp/play104_c/ss/boot_t',tag='setup')
+for _ in range(5): D.press('b'); D.run(30)
+for f in range(0x820,0x828): setflag(D,f)
+D.save('/tmp/play104_c/ss/home')
+tele(D,37,7,0,0)
+for k,n in (('down',16),('down',16),('down',16),('left',16),('left',16),('down',40)): step(D,k,n)
+D.run(300)
+print(D.loc(), pos(D.G[0]), layout(D.G[0])[:2])
+D.shot('setup')
+D.save('/tmp/play104_c/ss/fuchsia')

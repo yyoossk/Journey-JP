@@ -1,0 +1,24 @@
+import sys, json
+sys.path.insert(0,'/home/claude/Journey-JP/tools_ja/harness')
+from gba import GBA
+# usage: drive.py rom ss outprefix "seq"   seq: comma list: key | key*n | w<frames> | s<name> (shot) | save:<path>
+rom, ss, pre, seq = sys.argv[1:5]
+g = GBA(rom); g.load_state(ss); g.run(20)
+import os
+KEY = 0xA1CF
+for spec in os.environ.get('ITEMS', '').split(';'):
+    if not spec: continue
+    addr, ids = spec.split(':')
+    a = int(addr, 16)
+    for k, it in enumerate(ids.split('/')):
+        g.w16(a + 4 * k, int(it)); g.w16(a + 4 * k + 2, 5 ^ KEY)
+for tok in seq.split(','):
+    tok = tok.strip()
+    if not tok: continue
+    if tok.startswith('w'): g.run(int(tok[1:])); continue
+    if tok.startswith('s:'): g.shot('%s_%s.png' % (pre, tok[2:])); continue
+    if tok.startswith('save:'): g.save_state(tok[5:]); continue
+    k, _, n = tok.partition('*')
+    for _ in range(int(n or 1)):
+        g.press(k, 4, 12); g.run(8)
+g.close()

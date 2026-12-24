@@ -1,0 +1,13 @@
+import sys,struct
+sys.path.insert(0,'/home/claude/Journey-JP/tools_ja/harness')
+from gba import GBA
+g=GBA('/home/claude/Journey-JP/roms/journey_v104.gba'); g.load_state('t/en_m.ss'); g.run(1)
+p2=g.r32(0x30054d8); p1=g.r32(0x30054dc)
+for nm,p,n in (('sb1',p1,0x3e00),('sb2',p2,0xf00)):
+    d=g.read(p,n)
+    # find arrays: look for byte 0x01 or 0x0f patterns with seen=5 (popcount 5) at species 1..? print offsets with popcount sum over 8 bytes in [1,8] and followed by 40 zero bytes
+    for o in range(0,n-64):
+        blk=d[o:o+8]
+        pc=sum(bin(b).count('1') for b in blk)
+        if d[o]!=0 and pc in (1,4,5) and d[o+8:o+48]==bytes(40) and (o==0 or d[o-1]==0):
+            print(nm,hex(o),blk.hex(),pc)

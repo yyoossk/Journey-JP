@@ -1,0 +1,10 @@
+from boot import *
+g=boot('/home/claude/Journey-JP/roms/journey_v105.gba','/tmp/sv5/e5m.sav','e')
+for i in range(15): g.press('B'); g.run(40)
+g.run(200)
+print(hex(g.r32(0x3002798)),hex(g.r32(0x3003DF4)),hex(g.r32(0x3002794)))
+open('/tmp/sv5/e5_st_ram.bin','wb').write(g.read(g.r32(0x3003DF4),0xA9D0))
+open('/tmp/sv5/e5_sb1_ram.bin','wb').write(g.read(g.r32(0x3002798),0x3E00))
+open('/tmp/sv5/e5_sb2_ram.bin','wb').write(g.read(g.r32(0x3002794),0xF80))
+g.save_state('/tmp/sv5/e5.ss')
+g.close()

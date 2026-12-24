@@ -1,0 +1,10 @@
+import sys; sys.path.insert(0,'/home/claude/Journey-JP/tools_ja/harness')
+from gba import GBA
+g=GBA(sys.argv[1]); g.load_state('/tmp/bb/party_sub.ss')
+for i in range(4): g.press('down',6,14); g.run(6)
+g.press('a',6,10)
+print(g.bp(0x81B0400, 20000000, '/tmp/bb/bp1.txt'))
+g.run(60)
+g.press('right',6,20); g.run(30)
+g.press('a',6,2)
+print(g.bp(0x81B0400, 6000000, '/tmp/bb/bp2.txt'))

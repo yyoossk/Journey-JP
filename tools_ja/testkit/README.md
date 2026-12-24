@@ -1,0 +1,19 @@
+# テスト用の道具（作業用の環境）
+
+日本語版を英語版と並べて動かして確かめるときに使った道具です。
+画面写真・ステート（.ss）・セーブ（.sav）・ROM は入れていません（ROM は roms/ に各自で置く）。
+
+- 土台のハーネス：`tools_ja/harness/`（gbah.c をビルドして使う。`build.sh`）
+- フォルダは作業ごと（もとは /tmp/<名前>/ に置いていたもの）
+  - `final_a` `final_b` `final_c_lib` … 通しの確認（final_c_lib/f.py に英語 v1.0.5 の RAM の番地）
+  - `play104_a_d` `play104_b` `play104_c_lib` … v1.0.4 の歩いての確認（nav2.py に v1.0.4 の RAM の番地）
+  - `sv5` … ボックス21箱・バッグ・わざマシンの試験（h/ に until・trap を足した gbah）
+  - `fixw` `fixfb_w` … 説明の窓の幅の点検（descscan）
+  - `colon` … 字の幅の点検（glyphs.py）、訳しのこしの検索（untr*.py）、multichoice を全部出す（mc.py）
+  - `fixb` … 英語の文の残り探し、マップに入りなおす（reent.py）
+  - `fxscan` … 名前のかぶり・英語の残り（scan.py）
+  - `evocmp` … 進化の表の v1.0.5 との比べ
+  - `devo` `bb` `gt` … さかさしんか・カモモンズ・ガチャの試験
+  - `sp` … ROM のあき領域の点検
+  - そのほか（p104・v104・jw・sumport・bagport・jpb・fixfa・fx）は v1.0.4 への移しかえのときの試験
+- 道具の中のパス（/tmp/... や /home/claude/Journey-JP/...）は作業したときのままなので、使うときは書きかえてください。

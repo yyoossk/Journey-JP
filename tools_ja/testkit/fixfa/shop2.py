@@ -1,0 +1,10 @@
+import sys; sys.path.insert(0,'/tmp/fixfa'); from fa import *
+g=G('jp','shop'); g.run(30)
+g.keys('A w60 A w60')
+g.hold('a')
+print(g.bp(0x822FA1C, 3000000, '/tmp/fixfa/bsh.txt'), open('/tmp/fixfa/bsh.txt').read()[:300])
+g.hold('none')
+g=G('jp','shop'); g.run(30)
+g.keys('A w60 A w60')
+g.hold('a')
+print(g.bp(0x848ED10, 3000000, '/tmp/fixfa/bsh.txt'), open('/tmp/fixfa/bsh.txt').read()[:300])

@@ -1,0 +1,16 @@
+import sys; sys.path.insert(0,'/tmp/play104_c/lib')
+from nav2 import *
+D=Dual(state=sys.argv[1],tag='e4')
+names=sys.argv[3].split(',')
+for nm in names:
+    print('room',nm,D.loc(),flush=True)
+    print(goto(D,(12,11),maxit=40),flush=True)
+    sh2(face_talk(D,'up',4,'heal_'+nm),'heal_'+nm); clear(D)
+    print(goto(D,(13,13),maxit=40),flush=True)
+    print(talkfight(D,'up',nm),flush=True)
+    clear(D,8)
+    D.save('/tmp/play104_c/ss/after_'+nm)
+    print(goto(D,(13,10),maxit=40), go_up_until_map(D),flush=True)
+    D.run(100); D.shot('enter_after_'+nm)
+D.save(sys.argv[2])
+print('end',D.loc(),flush=True)
