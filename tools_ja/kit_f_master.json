@@ -4487,7 +4487,7 @@
 "swim": false,
 "water": false,
 "x": 12,
-"y": 13,
+"y": 14,
 "elev": 3,
 "mt": 9
 },
@@ -4690,8 +4690,8 @@
 "sp": 128,
 "swim": false,
 "water": false,
-"x": 19,
-"y": 21,
+"x": 17,
+"y": 23,
 "elev": 3,
 "mt": 7
 },
@@ -4762,7 +4762,7 @@
 "sp": 105,
 "swim": false,
 "water": false,
-"x": 10,
+"x": 9,
 "y": 2,
 "elev": 3,
 "mt": 7
@@ -4883,7 +4883,7 @@
 "swim": false,
 "water": false,
 "x": 3,
-"y": 3,
+"y": 2,
 "elev": 3,
 "mt": 8
 },
@@ -5044,50 +5044,50 @@
 "mt": 8
 },
 {
-"map": "RocketHideout_B1F",
-"g": 35,
-"n": 42,
+"map": "CeladonCity",
+"g": 37,
+"n": 6,
 "sp": 24,
 "swim": false,
 "water": false,
-"x": 1,
-"y": 26,
+"x": 38,
+"y": 23,
 "elev": 3,
 "mt": 9
 },
 {
-"map": "RocketHideout_B2F",
-"g": 35,
-"n": 43,
+"map": "CeladonCity",
+"g": 37,
+"n": 6,
 "sp": 112,
 "swim": false,
 "water": false,
-"x": 0,
-"y": 18,
+"x": 32,
+"y": 24,
 "elev": 3,
 "mt": 10
 },
 {
-"map": "RocketHideout_B3F",
-"g": 35,
-"n": 44,
+"map": "CeladonCity",
+"g": 37,
+"n": 6,
 "sp": 110,
 "swim": false,
 "water": false,
-"x": 8,
-"y": 2,
+"x": 41,
+"y": 21,
 "elev": 3,
 "mt": 7
 },
 {
-"map": "RocketHideout_B4F",
-"g": 35,
-"n": 45,
+"map": "CeladonCity",
+"g": 37,
+"n": 6,
 "sp": 53,
 "swim": false,
 "water": false,
-"x": 8,
-"y": 14,
+"x": 44,
+"y": 23,
 "elev": 3,
 "mt": 7
 },
@@ -5110,9 +5110,9 @@
 "sp": 125,
 "swim": false,
 "water": false,
-"x": 2,
-"y": 42,
-"elev": 4,
+"x": 9,
+"y": 36,
+"elev": 3,
 "mt": 10
 },
 {
@@ -5123,7 +5123,7 @@
 "swim": false,
 "water": false,
 "x": 7,
-"y": 68,
+"y": 71,
 "elev": 3,
 "mt": 7
 },
@@ -5134,9 +5134,9 @@
 "sp": 65,
 "swim": false,
 "water": false,
-"x": 9,
-"y": 61,
-"elev": 4,
+"x": 7,
+"y": 57,
+"elev": 3,
 "mt": 8
 },
 {
@@ -5194,9 +5194,9 @@
 "sp": 117,
 "swim": true,
 "water": true,
-"x": 22,
-"y": 14,
-"elev": 3,
+"x": 20,
+"y": 17,
+"elev": 1,
 "mt": 8
 },
 {
@@ -5206,9 +5206,9 @@
 "sp": 118,
 "swim": true,
 "water": true,
-"x": 22,
-"y": 87,
-"elev": 3,
+"x": 20,
+"y": 89,
+"elev": 1,
 "mt": 9
 },
 {
@@ -5224,14 +5224,14 @@
 "mt": 7
 },
 {
-"map": "Route12_NorthEntrance_2F",
-"g": 57,
-"n": 1,
+"map": "Route12",
+"g": 37,
+"n": 30,
 "sp": 18,
 "swim": false,
 "water": false,
-"x": 7,
-"y": 2,
+"x": 15,
+"y": 10,
 "elev": 3,
 "mt": 7
 },
@@ -5242,9 +5242,9 @@
 "sp": 119,
 "swim": true,
 "water": true,
-"x": 55,
-"y": 19,
-"elev": 3,
+"x": 53,
+"y": 28,
+"elev": 1,
 "mt": 8
 },
 {
@@ -5266,8 +5266,8 @@
 "sp": 45,
 "swim": false,
 "water": false,
-"x": 7,
-"y": 11,
+"x": 8,
+"y": 10,
 "elev": 3,
 "mt": 10
 },
@@ -5350,8 +5350,8 @@
 "sp": 143,
 "swim": false,
 "water": false,
-"x": 38,
-"y": 23,
+"x": 52,
+"y": 27,
 "elev": 3,
 "mt": 8
 },
@@ -5362,8 +5362,8 @@
 "sp": 133,
 "swim": false,
 "water": false,
-"x": 39,
-"y": 23,
+"x": 36,
+"y": 28,
 "elev": 3,
 "mt": 7
 },
@@ -5470,9 +5470,9 @@
 "sp": 116,
 "swim": true,
 "water": true,
-"x": 17,
-"y": 27,
-"elev": 3,
+"x": 20,
+"y": 28,
+"elev": 1,
 "mt": 9
 },
 {
@@ -5482,8 +5482,8 @@
 "sp": 90,
 "swim": true,
 "water": true,
-"x": 12,
-"y": 55,
+"x": 14,
+"y": 56,
 "elev": 1,
 "mt": 7
 },
@@ -5518,9 +5518,9 @@
 "sp": 9,
 "swim": true,
 "water": true,
-"x": 83,
-"y": 11,
-"elev": 3,
+"x": 82,
+"y": 13,
+"elev": 1,
 "mt": 7
 },
 {
@@ -5542,9 +5542,9 @@
 "sp": 91,
 "swim": true,
 "water": true,
-"x": 64,
-"y": 13,
-"elev": 3,
+"x": 63,
+"y": 15,
+"elev": 1,
 "mt": 9
 },
 {
@@ -5554,9 +5554,9 @@
 "sp": 8,
 "swim": true,
 "water": true,
-"x": 39,
-"y": 2,
-"elev": 3,
+"x": 40,
+"y": 3,
+"elev": 1,
 "mt": 8
 },
 {
@@ -5566,7 +5566,7 @@
 "sp": 73,
 "swim": false,
 "water": false,
-"x": 23,
+"x": 22,
 "y": 8,
 "elev": 3,
 "mt": 9
@@ -5602,9 +5602,9 @@
 "sp": 54,
 "swim": true,
 "water": true,
-"x": 2,
-"y": 34,
-"elev": 3,
+"x": 4,
+"y": 35,
+"elev": 1,
 "mt": 10
 },
 {
@@ -5674,9 +5674,9 @@
 "sp": 48,
 "swim": false,
 "water": false,
-"x": 3,
-"y": 11,
-"elev": 4,
+"x": 7,
+"y": 7,
+"elev": 3,
 "mt": 8
 },
 {
@@ -5770,9 +5770,9 @@
 "sp": 55,
 "swim": true,
 "water": true,
-"x": 98,
-"y": 14,
-"elev": 3,
+"x": 100,
+"y": 6,
+"elev": 1,
 "mt": 10
 },
 {
@@ -5866,9 +5866,9 @@
 "sp": 38,
 "swim": false,
 "water": false,
-"x": 40,
-"y": 32,
-"elev": 4,
+"x": 37,
+"y": 37,
+"elev": 3,
 "mt": 10
 },
 {
@@ -5890,8 +5890,8 @@
 "sp": 78,
 "swim": false,
 "water": false,
-"x": 16,
-"y": 9,
+"x": 10,
+"y": 15,
 "elev": 3,
 "mt": 8
 },
@@ -6094,8 +6094,8 @@
 "sp": 68,
 "swim": false,
 "water": false,
-"x": 40,
-"y": 7,
+"x": 39,
+"y": 6,
 "elev": 3,
 "mt": 10
 },
