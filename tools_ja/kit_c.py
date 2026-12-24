@@ -503,5 +503,6 @@ def patch_run(r, enc, alloc_raw, tw):
 def patch(r, enc, alloc_raw, tw):
     n = 0
     n += patch_nick(r, enc, alloc_raw, tw)
+    n += patch_repel(r, enc, alloc_raw, tw)
     print('  kit_c の あき領域: プログラム %d バイト、データ %d バイト' % (USED['code'], USED['data']))
     return n
