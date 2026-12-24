@@ -1,8 +1,8 @@
 # 新しい ゲームの とおしの 確かめ（testkit/final_d の t_ng1〜t_ng5 と 同じ キー、ステートは ngm0 から）：
 #   ng … せってい → はじめる → マサラの いえの まえ（ステート kvng5。ずかんは もう もっている）
 #   battle … kvng5 から はじめての たたかい（かって フィールドへ）
-#   mom … kvng5 から 1かいの ママに 話す → むげんスプレー（Journey は ずかんを はじめから もつので オーキドの 研究所の
-#         ずかんの あとの 文（kit_c の もらう 所）には 来ない。オーキドは「せかいじゅうの ポケモンが…」）
+#   mom … kvng5 から 1かいの ママに 話す（むげんスプレーは 新しい ゲームの ずかんと いっしょに もう もっているので
+#         ママは わたさない。もっていない セーブで わたすのは testkit/kit_c/t_repel_ng.py mom_lack で 見る）
 import sys, os, struct
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from k import *

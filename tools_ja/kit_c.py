@@ -225,10 +225,12 @@ OWE_DESPAWN_BY_REPEL = 0x2A4070   # 見える 野生を むしよけで けす�
 UPDATE_REPEL_SCRIPT_LIT = 0x2A2378   # UpdateRepelCounter の ScriptContext_SetupScript(EventScript_SprayWoreOff)
 SPRAY_WORE_OFF = 0x0841AF3D
 BUFFER_SPRAY_NAME = 0x0841AF1F    # EventScript_BufferSprayName（EventScript_SprayWoreOff の はじめの lock; call の 先）
-OAK_DEX_EXPLAIN = 0x3A7D0C        # オーキドの研究所：ポケモンずかんを もらった あとの せつめい（msgbox）
+NG_DEX_GET = 0x3A84C0             # 新しい ゲームの はじめ（研究所の ON_FRAME 0x40F9==4 → 0x83A84B7）で オーキドが
+                                  # ずかんと モンスターボールを くれる 所の setflag FLAG_SYS_POKEDEX_GET ; special 0x1EE
+ADD_BAG_ITEM = 0x18AE5C            # AddBagItem(どうぐ, かず)
 MOM_LOOKING_GREAT = 0x3A6B94      # 1かいの ママ：かいふくの あとの「よかった！ あなたも…」（msgbox）
 FLAG_SYS_POKEDEX_GET = 0x829
-OAK_TEXT, MOM_TEXT = 0x083A9247, 0x083A6D2E   # 名前の窓に「オーキド」「ママ」が 出る 文（話し手の 表で 名前を 写す）
+OAK_TEXT, MOM_TEXT = 0x083A9247, 0x083A6D2E   # 名前の窓に「オーキド」「ママ」が 出る 文（話し手の 表で 名前を 写す。OAK_TEXT は kit_f が 使う）
 SPEAKER_LIT = 0x15D8F8            # 話し手の 表（文・名前・番号 の 12 バイト）の 場所と 数（0x815D898 が 前から さがす）
 # 道具の 番号の 確かめ「番号 - 1 <= 1012」（v105_save が 982 → 1012 に した）を 1013 に（1014 まで）。
 # 道具の ランダマイザー（0x20F510・0x20F514）は 1013 まで の まま（むげんスプレーを えらばない）
@@ -398,37 +400,51 @@ def patch_repel(r, enc, alloc_raw, tw):
 
     for o in ITEM_MAX_CHECKS:
         r.put(o, struct.pack('<I', ITEM_ENDLESS - 1), struct.pack('<I', ITEM_ENDLESS - 2))
-    speakers = []
-
-    # --- もらう：オーキドはかせが ポケモンずかんを くれた あと（キットと 同じ）。もう その先へ 進んだ セーブは、
-    #   1かいの ママに 話しかけると（ずかんを もっていれば）わたしてくれる（キットの ママと 同じ）
-    def give(lead, who):
-        it = struct.pack('<H', ITEM_ENDLESS)
-        explain = text(tw, enc, 'むげんスプレーを オンにすると\\nよわい ポケモンが でてこない\\p'
-                                'バッグから つかうと\\nオンと オフが きりかわる')
-        lead = text(tw, enc, lead)
-        speakers.extend([(R + lead, who), (R + explain, who)])
-        b = bytearray(b'\x47' + it + b'\x01\x00' + b'\x21\x0d\x80\x01\x00')       # checkitem; compare VAR_RESULT, 1
-        b += b'\x06\x01' + b'RETP'                                               # goto_if eq → もどる
-        b += b'\x0f\x00' + struct.pack('<I', R + lead) + b'\x09\x04'
-        b += b'\x1a\x00\x80' + it + b'\x1a\x01\x80\x01\x00' + b'\x09\x00'        # giveitem（STD_OBTAIN_ITEM）
-        b += b'\x21\x0d\x80\x00\x00' + b'\x06\x01' + b'RETP'                     # バッグが いっぱい
-        b += b'\x0f\x00' + struct.pack('<I', R + explain) + b'\x09\x04'
-        return b
-    for at, pre, lead, who in ((OAK_DEX_EXPLAIN, b'', 'それと これも もっていけ！\\nたびに きっと やくだつ はずじゃ', OAK_TEXT),
-                               (MOM_LOOKING_GREAT, b'\x2b' + struct.pack('<H', FLAG_SYS_POKEDEX_GET) + b'\x06\x00RETP',
-                                'そうそう オーキドはかせが\\nこれを おいていったわよ', MOM_TEXT)):
-        orig = bytes(r.d[at:at + 8])
-        assert orig[:2] == b'\x0f\x00' and orig[6:8] == b'\x09\x04', orig.hex()
-        body = bytearray(orig + pre + give(lead, who))
-        body += b'\x03'
-        # RETP（もどる 所）は 最後の return を 指す
-        base = data(alloc_raw, tw, bytes(len(body)))
-        ret = struct.pack('<I', R + base + len(body) - 1)
-        body = body.replace(b'RETP', ret)
-        r.put(base, bytes(body), bytes(len(body)))
-        r.put(at, b'\x04' + struct.pack('<I', R + base) + b'\x00\x00\x00', orig)
-    # 話し手の 表に 新しい 文を 足す（名前は もとの オーキド・ママの 文と 同じ）
+    # --- もらう：Journey の 新しい ゲームは オーキドの 研究所で はじまり、すぐに ずかんを もらう（キットの もらう 所の
+    #   ずかんの あとの せつめい 0x83A7D0C は おとどけものの 場面の 中で、0x4055 が 6 から はじまるので もう 来ない）。
+    #   ずかんの フラグを 立てる 所で むげんスプレーも だいじなものに 入れる（オフの まま。文は 出さない）。
+    #   additem は Journey では どうぐの 見出しの 窓を 出すので、AddBagItem を じかに 呼ぶ
+    it = struct.pack('<H', ITEM_ENDLESS)
+    orig = bytes(r.d[NG_DEX_GET:NG_DEX_GET + 6])
+    assert orig == b'\x29' + struct.pack('<H', FLAG_SYS_POKEDEX_GET) + b'\x25\xee\x01', orig.hex()
+    assert bytes(r.d[ADD_BAG_ITEM:ADD_BAG_ITEM + 4]) == bytes.fromhex('000430b5')
+    f = code(r, '''
+        push {lr}
+        ldr r0, =%d
+        movs r1, #1
+        ldr r3, =0x%X
+        bl 8f
+        pop {r0}
+        bx r0
+    8:
+        bx r3
+        .ltorg
+    ''' % (ITEM_ENDLESS, R + ADD_BAG_ITEM + 1))
+    ng = data(alloc_raw, tw, orig + b'\x23' + struct.pack('<I', R + f + 1) + b'\x03')   # …; callnative; return
+    r.put(NG_DEX_GET, b'\x04' + struct.pack('<I', R + ng) + b'\x00', orig)      # call; nop
+    #   もう ずかんを もっている（むげんスプレーの ない）セーブは、1かいの ママに 話しかけると わたしてくれる（キットの ママと 同じ）
+    explain = text(tw, enc, 'むげんスプレーを オンにすると\\nよわい ポケモンが でてこない\\p'
+                            'バッグから つかうと\\nオンと オフが きりかわる')
+    lead = text(tw, enc, 'そうそう オーキドはかせが\\nこれを おいていったわよ')
+    speakers = [(R + lead, MOM_TEXT), (R + explain, MOM_TEXT)]
+    at = MOM_LOOKING_GREAT
+    orig = bytes(r.d[at:at + 8])
+    assert orig[:2] == b'\x0f\x00' and orig[6:8] == b'\x09\x04', orig.hex()
+    body = bytearray(orig)
+    body += b'\x2b' + struct.pack('<H', FLAG_SYS_POKEDEX_GET) + b'\x06\x00RETP'      # checkflag; goto_if lt（ずかんが ない）→ もどる
+    body += b'\x47' + it + b'\x01\x00' + b'\x21\x0d\x80\x01\x00'                  # checkitem; compare VAR_RESULT, 1
+    body += b'\x06\x01' + b'RETP'                                                   # goto_if eq → もどる
+    body += b'\x0f\x00' + struct.pack('<I', R + lead) + b'\x09\x04'
+    body += b'\x1a\x00\x80' + it + b'\x1a\x01\x80\x01\x00' + b'\x09\x00'            # giveitem（STD_OBTAIN_ITEM）
+    body += b'\x21\x0d\x80\x00\x00' + b'\x06\x01' + b'RETP'                          # バッグが いっぱい
+    body += b'\x0f\x00' + struct.pack('<I', R + explain) + b'\x09\x04'
+    body += b'\x03'
+    # RETP（もどる 所）は 最後の return を 指す
+    base = data(alloc_raw, tw, bytes(len(body)))
+    body = body.replace(b'RETP', struct.pack('<I', R + base + len(body) - 1))
+    r.put(base, bytes(body), bytes(len(body)))
+    r.put(at, b'\x04' + struct.pack('<I', R + base) + b'\x00\x00\x00', orig)
+    # 話し手の 表に 新しい 文を 足す（名前は もとの ママの 文と 同じ）
     assert bytes(r.d[0x15D8AC:0x15D8AE]) == bytes.fromhex('124e') and bytes(r.d[0x15D8B6:0x15D8B8]) == bytes.fromhex('114c')
     sp, sn = u32(r.d, SPEAKER_LIT) - R, u32(r.d, SPEAKER_LIT + 4)
     rows = [bytes(r.d[sp + 12 * i:sp + 12 * i + 12]) for i in range(sn)]
