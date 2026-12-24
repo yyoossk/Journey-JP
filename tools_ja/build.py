@@ -836,10 +836,7 @@ INPLACE = [
     # 種族 0（と おかしな番号）の分類（GetSpeciesCategory 0x1E8D0C が gSpeciesInfo[0] の分類を返す。v1.0.1 は PTR_TEXT の 0x1ADDD0）
     (0x9C5297, 'Unknown', 'ふめい', 13),
     (0x9BC858, '----------', 'ーーーーーー'),          # ずかんの一覧のまだ見ていない所（0x9BC850 の構造体の +8）
-    (0xFA7934, 'Size compared to ', 'おおきさくらべ: '),
     (0xFA7948, 'Cry of', 'なきごえ'),
-    (0x9BCC3C, 'Search for Pokémon based on\\nselected parameters.', 'じょうけんを えらんで\\nポケモンを さがします'),
-    (0x9BCAF8, 'Searching…\\nPlease wait.', 'さがしています…\\nおまちください'),
     (0x9BE960, '{F8 0A} Day', '{F8 0A} ひる'),
     (0x946E84, 'Player', 'しゅじんこう'),
     (0x946E90, 'Pokédex', 'ずかん'),
@@ -1460,7 +1457,7 @@ def main():
         print('クラフト・わざを おもいださせる画面・ずかんの種族値・ボックスの小さいまど の直し %d' % misc_fixes.patch(r, enc, alloc_raw, tw))
     if step('final_fixes'):
         import final_fixes
-        print('ボックスの名前・たたかいの じょうほうの画面の「+」の直し %d' % final_fixes.patch(r, enc, alloc_raw, tw))
+        print('たたかいの じょうほうの画面の「+」の直し %d' % final_fixes.patch(r, enc, alloc_raw, tw))
     if step('bag_info_fixes'):
         import bag_info_fixes
         print('バッグの SELECT の じょうほう（きのみ・わざマシン）と「?????」の ポインタの直し %d' % bag_info_fixes.patch(r, enc, alloc_raw, tw))

@@ -1,12 +1,9 @@
-"""のこりの こまかい直し（はじめの ボックスの名前・たたかいの じょうほうの画面の「+」）。場所は Journey v1.0.4。
+"""のこりの こまかい直し（たたかいの じょうほうの画面の「+」）。場所は Journey v1.0.4。
 
   build.py から  final_fixes.patch(r, enc, alloc_raw, tw)  で呼ぶ（misc_fixes の あと、ROM を書き出す前）。
 
-  1. はじめから あそぶと ボックスの名前が「Box1」〜「Box14」になる
-     （0x81FED44 の ResetPokemonStorageSystem：StringCopy(名前, 0x8F77AB4「Box」) のあとに 数。
-       「Box」は 0x81FEDE0 の 定数で 指している（ほかに 指している所は ない））
-     → 0x81FEDE0 を 新しく置いた「ボックス」に
-  2. たたかいの じょうほうの画面の「+」（2E ＝ 日本語の字で「ん」）→ 日本語の字の ＋（F9 04、2 バイト）
+  （はじめの ボックスの名前「Box」→「ボックス」は build.py の PTR_TEXT（0x1FEDE0）で 直している）
+  1. たたかいの じょうほうの画面の「+」（2E ＝ 日本語の字で「ん」）→ 日本語の字の ＋（F9 04、2 バイト）
      a・b. のうりょくの 段階「+2」（0x8086476 からの、段階が プラスの ときだけの ところ）
         わく（r11）の +0x18 に「+」、+0x19 から 数（ConvertIntToDecimalStringN、0x823FA4C）、
         +0x9F に 色の番号 2。そのあと 名前を 0x203BF54 に写し（StringCopy、0x823F938）、
@@ -33,17 +30,7 @@ def patch(r, enc, alloc_raw, tw):
     def same(off, b):
         return bytes(src[off:off + len(b)]) == b and bytes(r.d[off:off + len(b)]) == b
 
-    # ---------------------------------------------------------------- 1. ボックスの名前
-    BOX_LIT, BOX_EN = 0x1FEDE0, 0xF77AB4
-    #   0x81FED72 ldr r7,=「Box」 ; ldr r0,[r6] ; movs r1,r7 ; adds r0,r0,r5 ; bl StringCopy ; movs r1,r4 ; movs r3,#2 …
-    if same(BOX_LIT, struct.pack('<I', R + BOX_EN)) and same(BOX_EN, enc('Box') + b'\xff') \
-            and same(0x1FED72, bytes.fromhex('1b4f30683900')) and src.count(struct.pack('<I', R + BOX_EN)) == 1:
-        r.put(BOX_LIT, struct.pack('<I', R + tw.alloc(enc('ボックス'))))
-        n += 1
-    else:
-        skipped.append('%07X box name' % BOX_LIT)
-
-    # ---------------------------------------------------------------- 2a・2b. 段階「+2」（わく と gStringVar1）
+    # ---------------------------------------------------------------- 1a・1b. 段階「+2」（わく と gStringVar1）
     #   0x8086524 adds r0,#0x19（r0 ＝ わく＋0x19）; cmp r7,#0 ; bgt 0x8086476（プラス）
     #   0x8086476 movs r3,#0x2E ; mov r10,r3 ; … ; strb（わく+0x18 に「+」）; … ; strb（わく+0x9F に 2）;
     #             bl ConvertInt(r0, r8, 0, 2) ; movs r7,#0xFF ; strb r7,[r0] ;
@@ -110,7 +97,7 @@ def patch(r, enc, alloc_raw, tw):
     else:
         skipped.append('%07X stage' % A)
 
-    # ---------------------------------------------------------------- 2c. きゅうしょの 段階
+    # ---------------------------------------------------------------- 1c. きゅうしょの 段階
     #   0x8087604  movs r3,#0x2E ; movs r5,r0 ; strb r3,[r0,#0x18] ; movs r2,#0 ; subs r3,#0x2C ; mov r1,r9 ;
     #              adds r0,#0x19 ; bl ConvertIntToDecimalStringN ; 0x8087616 へ
     C, C_END = 0x87604, 0x87616
