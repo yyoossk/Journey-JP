@@ -1083,6 +1083,11 @@ STRID_EMPTY = 276                      # 中身のない文（v1.0.5 も 276 = 0
 BS_SwitchInAbilities = 0x080B8095      # callnative：出たときの とくせい（v1.0.5 の 0x80D8ED5 と同じ）
 gBattleTypeFlags = 0x02002924
 gPlayerParty = 0x02036130
+gBattlerPartyIndexes = 0x02002940
+GetBattlerSide = 0x0806AE9C
+GetActiveGimmick = 0x08080378       # gBattleStruct + 0x30B + 6×がわ + 番号（4 = ダイマックス。v1.0.5 も 0x30B）
+UndoDynamax = 0x0807445C            # v1.0.5 の 0x8086628
+TryUpdateEvolutionTracker = 0x080E3CEC   # v1.0.5 の 0x8102A94
 SPECIES_INFO = 0x089C5278           # gSpeciesInfo（0x108 バイトおき。+6・+7 タイプ、+0x18 特性 3 つ、+0xA0 進化の表）
 NUM_SPECIES = 0x625
 STR_TABLE_LITS = (0x94EFC, 0x961B0, 0x14EFD8, 0x14F3EC, 0x14F4E8, 0x14FC5C, 0x1502EC, 0x1506E4)
@@ -1090,6 +1095,11 @@ STR_TABLE = 0x0853141C              # gBattleStringsTable - 8 番（文の番号
 
 
 def reverse_evo(r, enc, alloc_raw, tw, T):
+    # 呼ぶ 関数の はじめが v1.0.4 の とおりか
+    for f, b in ((GetBattlerSide, '0221 284a'), (GetActiveGimmick, '30b5 0406 0a4b'), (UndoDynamax, 'f0b5 0406 240e'),
+                 (TryUpdateEvolutionTracker, 'f0b5 4d46')):
+        b = bytes.fromhex(b.replace(' ', ''))
+        assert bytes(r.src[f - 0x08000000:f - 0x08000000 + len(b)]) == b, hex(f)
     # --- たたかいの文の表を 1 つのばす（721 番）
     cur = struct.unpack_from('<I', r.d, STR_TABLE_LITS[0])[0]
     for a in STR_TABLE_LITS:
@@ -1231,6 +1241,16 @@ def reverse_evo(r, enc, alloc_raw, tw, T):
         movs r1, #8
         tst r0, r1
         beq 80f
+        @ たおれた ばかりの しるし（gBattleStruct + 12×番号 + 0xA の bit1）なら もどさない（v1.0.5 と同じ）
+        ldr r0, =0x%X
+        ldr r0, [r0]
+        lsls r1, r4, #1
+        adds r1, r1, r4
+        lsls r1, r1, #2
+        adds r0, r0, r1
+        ldrb r0, [r0, #0xA]
+        lsls r0, r0, #30
+        bmi 80f
         @ r6 = gBattleMons[r4]
         movs r6, #0x8C
         muls r6, r4
@@ -1238,38 +1258,75 @@ def reverse_evo(r, enc, alloc_raw, tw, T):
         adds r6, r6, r0
         ldrh r0, [r6]
         bl PRE
-        cmp r0, #0
-        beq 80f
         str r0, [sp]
-        @ てもちの ポケモン（性格値と種族が同じ。あいての がわは gEnemyParty = gPlayerParty + 600）
-        ldr r7, =0x%X
-        movs r0, #1
-        tst r0, r4
-        beq 6f
-        movs r0, #0x96
-        lsls r0, r0, #2
-        adds r7, r7, r0
-    6:
-        movs r5, #6
-    1:
-        movs r0, r7
-        movs r1, #0
-        ldr r3, =0x%X
-        bl 99f
-        ldr r1, [r6, #0x4C]
-        cmp r0, r1
-        bne 2f
-        movs r0, r7
-        movs r1, #18
-        ldr r3, =0x%X
-        bl 99f
+        cmp r0, #0
+        bne 10f
+        @ メガシンカ・ゲンシカイキ・ウルトラバースト（種族の +0x8C の bit6・bit7、+0x8D の bit0）は
+        @ もとの すがた（gBattleStruct の changedSpecies）の 進化前に もどる（v1.0.5 と同じ）
+        ldrh r0, [r6]
+        movs r1, #0x84
+        lsls r1, r1, #1
+        muls r0, r1
+        ldr r1, =0x%X
+        adds r0, r0, r1
+        adds r0, #0x8C
+        ldrb r1, [r0]
+        lsrs r1, r1, #6
+        bne 11f
+        ldrb r1, [r0, #1]
+        lsls r1, r1, #31
+        beq 80f
+    11:
+        bl CS
+        ldrh r0, [r0]
+        lsls r0, r0, #21
+        lsrs r0, r0, #21
+        beq 80f
         ldrh r1, [r6]
         cmp r0, r1
-        beq 3f
-    2:
-        adds r7, #100
-        subs r5, #1
-        bne 1b
+        beq 80f
+        bl PRE
+        str r0, [sp]
+        cmp r0, #0
+        beq 80f
+    10:
+        @ ダイマックス中なら もとにもどす（GetActiveGimmick = 4 → UndoDynamax）
+        movs r0, r4
+        ldr r3, =0x%X
+        bl 99f
+        cmp r0, #4
+        bne 12f
+        movs r0, r4
+        ldr r3, =0x%X
+        bl 99f
+    12:
+        @ changedSpecies が なければ 今の 種族を 入れる（たたかいの あと もとの すがたに もどる。v1.0.5 と同じ）
+        bl CS
+        ldrh r1, [r0]
+        lsls r2, r1, #21
+        bne 13f
+        ldrh r2, [r6]
+        lsls r2, r2, #21
+        lsrs r2, r2, #21
+        orrs r1, r2
+        strh r1, [r0]
+    13:
+        @ てもちの ポケモン（gPlayerParty + 600×がわ + 100×gBattlerPartyIndexes。あいては gEnemyParty）
+        movs r0, r4
+        ldr r3, =0x%X
+        bl 99f
+        movs r1, #0x96
+        lsls r1, r1, #2
+        muls r0, r1
+        ldr r1, =0x%X
+        lsls r2, r4, #1
+        ldrh r1, [r1, r2]
+        movs r2, #100
+        muls r1, r2
+        adds r0, r0, r1
+        ldr r7, =0x%X
+        adds r7, r7, r0
+        b 3f
     80:
         b 90f
     3:
@@ -1362,6 +1419,14 @@ def reverse_evo(r, enc, alloc_raw, tw, T):
         movs r0, r6
         ldr r3, =0x08240BBD
         bl 99f
+        @ gBattleStruct->moveDamage[番号]（+0x434）を 0 に（v1.0.5 と同じ）
+        ldr r0, =0x%X
+        ldr r0, [r0]
+        lsls r1, r4, #1
+        adds r0, r0, r1
+        ldr r1, =0x434
+        movs r2, #0
+        strh r2, [r0, r1]
         ldr r0, =0x%X
         strb r4, [r0]
         movs r0, #1
@@ -1373,14 +1438,35 @@ def reverse_evo(r, enc, alloc_raw, tw, T):
         pop {r4, r5, r6, r7}
         pop {r1}
         bx r1
+    @ r0 = &gBattleStruct->partyState[がわ][gBattlerPartyIndexes[r4]] の changedSpecies（+0x30 + 8×(6×がわ + 番号) + 2）
+    CS:
+        push {lr}
+        movs r0, r4
+        ldr r3, =0x%X
+        bl 99f
+        movs r1, #6
+        muls r0, r1
+        ldr r1, =0x%X
+        lsls r2, r4, #1
+        ldrh r1, [r1, r2]
+        adds r0, r0, r1
+        lsls r0, r0, #3
+        ldr r1, =0x%X
+        ldr r1, [r1]
+        adds r0, r0, r1
+        adds r0, #0x32
+        pop {r1}
+        bx r1
     PRE:
         ldr r3, =0x%X
     99:
         bx r3
         .ltorg
-    ''' % (JRN, gBattleTypeFlags, gBattleMons, gPlayerParty, GetMonData + 1, GetMonData + 1,
+    ''' % (JRN, gBattleTypeFlags, gBattleStructPerBattler, gBattleMons, SPECIES_INFO,
+           GetActiveGimmick + 1, UndoDynamax + 1, GetBattlerSide + 1, gBattlerPartyIndexes, gPlayerParty,
            SetMonData + 1, CalculateMonStats + 1, GetMonData + 1, SetMonData + 1, GetMonData + 1,
-           SPECIES_INFO, gBattleStructPerBattler, gBattleScriptingBattler, 0x08000001 + preevo))
+           SPECIES_INFO, gBattleStructPerBattler, gBattleStructPerBattler, gBattleScriptingBattler,
+           GetBattlerSide + 1, gBattlerPartyIndexes, gBattleStructPerBattler, 0x08000001 + preevo))
 
     # Cmd_tryfaintmon（0x80AE9D8）の ひんしにする所（0x80AEA5C：r4 = たたかう ポケモン、r5 = スクリプトの今の所）
     r.hook(0xAEA5C, bytes.fromhex('2000 3af0 6ff9 e81d'.replace(' ', '')), '''
@@ -1408,15 +1494,16 @@ def reverse_evo(r, enc, alloc_raw, tw, T):
         .ltorg
     ''' % (0x08000001 + devolve, BattleScriptPush + 1, gBattlescriptCurrInstr, 0x08000000 + script))
 
-    # わざのあとの ひんし（MoveEnd の FAINT_BLOCK_FAINT_TARGET、0x809E104：r0 = cv の頭のバイト）
-    r.hook(0x9E104, bytes.fromhex('8006 400f 4af0 1afe'.replace(' ', '')), '''
+    # わざのあとの ひんし（MoveEnd の FAINT_BLOCK_FAINT_TARGET。この case の はじめ 0x809E0F8：r4 = cv）
+    # v1.0.5（0x80B779A）と同じく、さきに もどすかを みて、もどしたら TryUpdateEvolutionTracker（0x1F：たおした数。
+    # ドドゲザン など）を よばない。もどさなければ もとの とおり 0x1F を よび、0x809E102 から つづける
+    r.hook(0x9E0F8, bytes.fromhex('0022 0121 1f20 45f0'.replace(' ', '')), '''
+        ldrb r0, [r4]
         lsls r0, r0, #0x1a
         lsrs r0, r0, #0x1d
-        push {r0}
         ldr r3, =0x%X
         bl 9f
         cmp r0, #0
-        pop {r0}
         beq 1f
         ldr r0, =0x%X
         ldr r3, =0x080D0BB5
@@ -1424,13 +1511,16 @@ def reverse_evo(r, enc, alloc_raw, tw, T):
         ldr r3, =0x0809E113
         bx r3
     1:
-        ldr r3, =0x080E8D41
+        movs r2, #0
+        movs r1, #1
+        movs r0, #0x1f
+        ldr r3, =0x%X
         bl 9f
-        ldr r3, =RET
+        ldr r3, =0x0809E103
     9:
         bx r3
         .ltorg
-    ''' % (0x08000001 + devolve, 0x08000000 + script))
+    ''' % (0x08000001 + devolve, 0x08000000 + script, TryUpdateEvolutionTracker + 1))
     return sid
 
 
