@@ -42,3 +42,13 @@ def rat_battle(m):
     set_exp(m, 0, 340)
     # setwildbattle ポッポ Lv2 ; dowildbattle
     m.script(bytes([0xB6]) + struct.pack('<HBHHBH', 16, 2, 0, 0, 0, 0) + bytes([0xB7]))
+
+def rat8(m):
+    """コラッタ Lv8（たいあたり・しっぽをふる・でんこうせっか・はたく。きあいだめ（Lv7）を おもいだせる）だけ"""
+    team(m, [(19, [33, 39, 98, 1], 8)])
+
+def rat_tm(m):
+    """コラッタ Lv8（わざ 4 つ）と わざマシン 01〜08"""
+    team(m, [(19, [33, 39, 98, 1], 8)])
+    for i in range(8):
+        m.additem(582 + i, 1)
