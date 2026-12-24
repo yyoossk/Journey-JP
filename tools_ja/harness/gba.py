@@ -40,6 +40,8 @@ class GBA:
     def bp(self, at, n, path): return int(self.cmd('bp', '%X' % at, n, path))
     def watch(self, lo, hi): self.cmd('watch', '%X' % lo, '%X' % hi)
     def wlog(self, path): self.cmd('wlog', path)
+    def rwatch(self, path): return int(self.cmd('rwatch', path))
+    def rlog(self, path): return int(self.cmd('rlog', path))
     def pc(self): return int(self.cmd('reg', 15), 16)
 
     def read(self, a, n, tmp=None):

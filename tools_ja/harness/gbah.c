@@ -17,6 +17,9 @@
 //   bp <場所> <命令の数> <ファイル>  命令を1つずつ進め、その場所に来たら r0-r3・lr をファイルへ
 //   watch <先頭> <終わり>   その範囲への書きこみを記録（watch 0 0 でやめる）
 //   wlog <ファイル>       記録（PC 書いた場所 値）をファイルへ出して消す
+//   rwatch <ファイル>     ファイルの区間（1 行に「先頭 終わり」の 16 進、0x08000000 の形）の ROM を読んだら記録
+//                         （CPU の読みこみ・DMA・BIOS の展開。0x08/0x0A/0x0C の写しも。命令の読みこみは入らない）
+//   rlog <ファイル>       読んだ記録（PC 読んだ場所 大きさ）を出して消す。OK のあとに記録の数
 //   quit
 // キー：A B SELECT START RIGHT LEFT UP DOWN R L
 #include <mgba/core/core.h>
@@ -58,6 +61,34 @@ static uint32_t wMul(struct ARMCore* c, uint32_t a, int mask, enum LSMDirection 
 		fputc('\n', wtmp);
 	}
 	return oMul(c, a, mask, d, cc);
+}
+
+static uint8_t* rbits;
+static FILE* rtmp;
+static long rcount;
+static uint32_t (*l8)(struct ARMCore*, uint32_t, int*);
+static uint32_t (*l16)(struct ARMCore*, uint32_t, int*);
+static uint32_t (*l32)(struct ARMCore*, uint32_t, int*);
+static uint32_t (*lMul)(struct ARMCore*, uint32_t, int, enum LSMDirection, int*);
+static void rrec(struct ARMCore* c, uint32_t a, int n) {
+	if (!rbits || (a >> 24) < 8 || (a >> 24) > 0xD) return;
+	uint32_t o = a & 0x01FFFFFF;
+	for (int i = 0; i < n; ++i) {
+		uint32_t x = o + i;
+		if (x < 0x2000000 && (rbits[x >> 3] >> (x & 7) & 1)) {
+			if (rcount < 20000 && rtmp) fprintf(rtmp, "%08X %08X %d\n", c->gprs[ARM_PC] - (c->executionMode == MODE_THUMB ? 4 : 8), a, n);
+			++rcount;
+			return;
+		}
+	}
+}
+static uint32_t r8f(struct ARMCore* c, uint32_t a, int* cc) { rrec(c, a, 1); return l8(c, a, cc); }
+static uint32_t r16f(struct ARMCore* c, uint32_t a, int* cc) { rrec(c, a & ~1, 2); return l16(c, a, cc); }
+static uint32_t r32f(struct ARMCore* c, uint32_t a, int* cc) { rrec(c, a & ~3, 4); return l32(c, a, cc); }
+static uint32_t rMul(struct ARMCore* c, uint32_t a, int mask, enum LSMDirection d, int* cc) {
+	int n = __builtin_popcount(mask & 0xFFFF) * 4;
+	rrec(c, d == LSM_DB || d == LSM_DA ? (a & ~3) - n + 4 : a & ~3, n);
+	return lMul(c, a, mask, d, cc);
 }
 
 static void quietLog(struct mLogger* l, int c, enum mLogLevel lv, const char* f, va_list a) {
@@ -251,6 +282,27 @@ int main(void) {
 			FILE* f = fopen(a1, "w"); int ch;
 			if (wtmp) { rewind(wtmp); while ((ch = fgetc(wtmp)) != EOF) fputc(ch, f); fclose(wtmp); wtmp = tmpfile(); }
 			fclose(f); puts("OK");
+		}
+		else if (!strcmp(cmd, "rwatch")) {
+			struct ARMCore* c = core->cpu;
+			FILE* f = fopen(a1, "r");
+			if (!f) { puts("ERR file"); continue; }
+			if (!rbits) rbits = calloc(0x2000000 / 8, 1);
+			memset(rbits, 0, 0x2000000 / 8);
+			unsigned lo, hi; long nb = 0;
+			while (fscanf(f, "%x %x", &lo, &hi) == 2) {
+				for (uint32_t x = lo & 0x01FFFFFF; x < (hi & 0x01FFFFFF) || (hi & 0x01FFFFFF) == 0 && x < 0x2000000; ++x) { rbits[x >> 3] |= 1 << (x & 7); ++nb; }
+			}
+			fclose(f);
+			if (!l8) { l8 = c->memory.load8; l16 = c->memory.load16; l32 = c->memory.load32; lMul = c->memory.loadMultiple;
+				c->memory.load8 = r8f; c->memory.load16 = r16f; c->memory.load32 = r32f; c->memory.loadMultiple = rMul; }
+			if (!rtmp) rtmp = tmpfile();
+			printf("OK %ld\n", nb);
+		}
+		else if (!strcmp(cmd, "rlog")) {
+			FILE* f = fopen(a1, "w"); int ch;
+			if (rtmp) { rewind(rtmp); while ((ch = fgetc(rtmp)) != EOF) fputc(ch, f); fclose(rtmp); rtmp = tmpfile(); }
+			fclose(f); printf("OK %ld\n", rcount); rcount = 0;
 		}
 		else if (!strcmp(cmd, "frame")) printf("OK %lu\n", frames);
 		else puts("ERR cmd");

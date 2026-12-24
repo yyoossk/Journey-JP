@@ -51,6 +51,80 @@ def _ptr_positions(d, targets):
     return out
 
 
+class FreeList:
+    """使わなくなった所（あき）の集まり。[始め, 終わり) の区間を持つ。
+    take() は入るうちでいちばん小さい区間（同じ大きさなら前の方）から切り出す。
+    used は ここから切り出した区間（あとで「書いてよい所」を確かめるのに使う）"""
+
+    def __init__(self):
+        self.iv = []              # [始め, 終わり)（場所の順）
+        self.by_size = []         # (大きさ, 始め)（大きさの順）
+        self.used = []
+        self.total = 0
+
+    def add(self, a, b):
+        import bisect
+        if b > a:
+            bisect.insort(self.iv, [a, b])
+            bisect.insort(self.by_size, (b - a, a))
+            self.total += b - a
+
+    def left(self):
+        return sum(b - a for a, b in self.iv)
+
+    def largest(self):
+        return self.by_size[-1][0] if self.by_size else 0
+
+    def _cut(self, a, b, s, n):
+        import bisect
+        k = bisect.bisect_left(self.iv, [a, b])
+        assert self.iv[k] == [a, b]
+        repl = []
+        if s > a:
+            repl.append([a, s])
+        if s + n < b:
+            repl.append([s + n, b])
+        self.iv[k:k + 1] = repl
+        j = bisect.bisect_left(self.by_size, (b - a, a))
+        del self.by_size[j]
+        for x, y in repl:
+            bisect.insort(self.by_size, (y - x, x))
+        self.used.append((s, s + n))
+        return s
+
+    def take(self, size, align=1, near=None, reach=0x3FF000):
+        """size バイトを切り出して その場所（align の倍数）を返す（なければ None）。
+        near があれば、切り出す所の全部が near から reach の中にあるものだけ"""
+        import bisect
+        if near is None:
+            j = bisect.bisect_left(self.by_size, (size, -1))
+            for j in range(j, len(self.by_size)):
+                n, a = self.by_size[j]
+                s = (a + align - 1) & ~(align - 1)
+                if s + size <= a + n:
+                    return self._cut(a, a + n, s, size)
+            return None
+        best = None
+        for a, b in self.iv:
+            s = (a + align - 1) & ~(align - 1)
+            if s + size > b or abs(s - near) > reach or abs(s + size - near) > reach:
+                continue
+            if best is None or b - a < best[1] - best[0]:
+                best = (a, b, s)
+        return None if best is None else self._cut(best[0], best[1], best[2], size)
+
+    def inside(self, a, b):
+        """[a, b) が、あきに入れた区間（使ったもの・まだのもの）と重なるか"""
+        import bisect
+        k = bisect.bisect_right(self.iv, [b, b]) - 1
+        if k >= 0 and self.iv[k][1] > a:
+            return True
+        for x, y in self.used:
+            if x < b and a < y:
+                return True
+        return False
+
+
 class TextWriter:
     def __init__(self, rom, data_base, data_end):
         self.r = rom
@@ -59,6 +133,10 @@ class TextWriter:
         self.end = data_end
         self.done = {}            # 元の場所 → 新しい場所
         self.first = {}           # 元の場所 → (英語の最初のバイト, 日本語の最初のバイト)
+        self.tails = []           # 同じ所に書いて余った所 [始め, 終わり)（終わりの FF のあと〜英語の FF まで）
+        self.free = FreeList()    # 使わなくなった英語の所（build.py が reclaim.collect のあとに入れる）
+        self.freed = []           # あきに入れた区間（英語版の中身のまま読む所はない、と確かめた所）
+        self.spill = None         # データのあきが足りないときに使う ほかの領域（build.py が入れる）
         self._index()
 
     def _index(self):
@@ -123,7 +201,14 @@ class TextWriter:
                 continue
             yield t, dec(d[t:e])
 
+    def _gone(self, a, b):
+        """[a, b) が、あきにした所にかかるか（英語の文がもうそこにないことがある）"""
+        return bool(self.freed) and self.free.inside(a, b)
+
     def _end(self, t):
+        if self._gone(t, t + 1):
+            # あきにした所はもう英語が残っていないことがあるので、英語版で長さを見る
+            return self.r.src.find(b'\xff', t, t + 4000)
         return self.r.d.find(b'\xff', t, t + 4000)
 
     def _inner_ref(self, t, e):
@@ -132,12 +217,22 @@ class TextWriter:
         return i < len(self.starts) and self.starts[i] <= e
 
     def alloc(self, b):
-        b = b + b'\xff'
-        if self.pos + len(b) > self.end:
-            raise SystemExit('あき領域が足りない')
-        o = self.pos
+        """b に FF をつけて置く。あき（free）に入ればそこ、なければデータの領域、それもなければ spill"""
+        return self.place(b + b'\xff', 1)
+
+    def place(self, b, align):
+        o = self.free.take(len(b), align) if self.free.iv else None
+        if o is None:
+            p = (self.pos + align - 1) & ~(align - 1)
+            if p + len(b) <= self.end:
+                o = p
+                self.pos = p + len(b)
+            elif self.spill is not None:
+                o = self.spill(len(b), align)
+            if o is None:
+                raise SystemExit('データのあき領域が足りない（%X + %X > %X、あき %d バイト・いちばん大きい %d バイト）'
+                                 % (self.pos, len(b), self.end, self.free.left(), self.free.largest()))
         self.r.put(o, b)
-        self.pos += len(b)
         return o
 
     def replace(self, t, jp_bytes):
@@ -145,11 +240,14 @@ class TextWriter:
         e = self._end(t)
         if jp_bytes and self.r.d[t] != jp_bytes[0]:
             self.first[t] = (self.r.d[t], jp_bytes[0])
-        if len(jp_bytes) <= e - t and not self._inner_ref(t, e) and t not in self.protect:
+        gone = self._gone(t, e + 1)
+        if len(jp_bytes) <= e - t and not self._inner_ref(t, e) and t not in self.protect and not gone:
             self.r.d[t:t + len(jp_bytes)] = jp_bytes
             self.r.d[t + len(jp_bytes)] = 0xFF
             for i in range(t + len(jp_bytes) + 1, e + 1):
                 self.r.d[i] = 0xFF
+            if e > t + len(jp_bytes):
+                self.tails.append((t + len(jp_bytes) + 1, e + 1))
             return t
         o = self.alloc(jp_bytes)
         for p in self.refs[t]:

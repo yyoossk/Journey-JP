@@ -87,7 +87,7 @@ def restore_waves(r):
     return n
 
 
-def restore_script_tables(r):
+def restore_script_tables(r, skip=None):
     """マップの スクリプトの 条件の表（u16 変数・u16 値・u32 スクリプト の 8 バイトおき）の中で、
     「スクリプトの アドレスの 上の バイト（08/09）＋次の 変数（0x40xx・0x80xx）＋値の下の バイト」の
     そろっていない 4 バイトが 文の アドレスと みなされて 付けかえられ、スクリプトの アドレスが こわれた所を もどす"""
@@ -106,6 +106,8 @@ def restore_script_tables(r):
     for q in cand.tolist():
         if q % 4 == 0 or q < 8 or q + 13 > len(src):
             continue
+        if skip is not None and skip(q - 8, q + 8):
+            continue            # 使わなくなった英語の文の所に新しく置いたもの（英語版とちがって当たり前）
         if bytes(d[q:q + 4]) == src[q:q + 4] or not ok(P(q)):
             continue
         var, var_prev = src[q + 1:q + 3], src[q - 7:q - 5]
@@ -128,7 +130,8 @@ def patch(r, enc, alloc_raw, tw):
             r.d[slot:slot + 4] = r.src[slot:slot + 4]
             n += 1
     n += restore_waves(r)
-    n += restore_script_tables(r)
+    fl = getattr(tw, 'free', None)
+    n += restore_script_tables(r, fl.inside if fl is not None and fl.total else None)
     if all(struct.unpack_from('<I', r.src, s)[0] == POWER_PLANT_EN for s in POWER_PLANT_SLOTS) \
             and bytes(r.src[POWER_PLANT_EN - R:POWER_PLANT_EN - R + 12]) == enc('Power Plant') + b'\xff':
         o = tw.alloc(enc('むじんはつでんしょ'))

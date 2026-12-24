@@ -59,6 +59,8 @@ class Rom:
         self.d = bytearray(data)
         self.src = bytes(data)
         self.code = CODE_BASE
+        self.free = None          # 使わなくなった所（textwriter.FreeList。main() が tw.free を入れる）
+        self.spill = None         # プログラムの領域が足りないときに使う ほかの領域（main() が入れる）
 
     def put(self, off, b, expect=None):
         if expect is not None and bytes(self.d[off:off + len(expect)]) != expect:
@@ -69,15 +71,56 @@ class Rom:
             raise SystemExit('ROM の外に書こうとした: %07X' % off)
         self.d[off:off + len(b)] = b
 
-    def add_code(self, src):
-        """あき領域にプログラムを置いて、その ROM オフセットを返す"""
-        off = self.code
+    def add_code(self, src, near=None, reach=0x3FF000):
+        """プログラムを置いて、その ROM オフセット（4 の倍数）を返す。
+        置く所：あき（使わなくなった英語の文の所。reclaim のあと）→ プログラムの領域 → データの領域。
+        プログラムの中から ほかのプログラムへは、いままでどおり ldr/bx で飛ぶ（どこに置かれても届く）。
+        near を わたすと、near から reach（bl の届く ±4MB より少し小さく）の中だけに置く（bl で呼ばれる所）"""
+        size = len(assemble(src, CODE_BASE))          # 大きさは 4 の倍数の場所ならどこでも同じ
+        ok = lambda o: near is None or (abs(o - near) <= reach and abs(o + size - near) <= reach)
+        off = None
+        if self.free is not None and self.free.iv:
+            off = self.free.take(size, 4, near=near, reach=reach)
+        if off is None and self.code + size <= CODE_END and ok(self.code):
+            off = self.code
+            self.code = (off + size + 3) & ~3
+        if off is None and self.spill is not None and near is None:
+            off = self.spill(size, 4)
+        if off is None:
+            raise SystemExit('プログラムのあき領域が足りない（%X + %X > %X%s）' % (
+                self.code, size, CODE_END, '' if near is None else '、%X の近く' % near))
         b = assemble(src, off)
-        if off + len(b) > CODE_END:
-            raise SystemExit('プログラムのあき領域が足りない（%X + %X > %X）' % (off, len(b), CODE_END))
+        assert len(b) == size, (hex(off), len(b), size)
         self.put(off, b)
-        self.code = (off + len(b) + 3) & ~3
         return off
+
+    def long_bl(self, at, target, expect=None):
+        """at（Thumb の bl の 4 バイト）を target（Thumb の関数の ROM オフセット）を呼ぶ形にする。
+        bl の届かない所（±4MB の外）なら、at の近くのあきに中つぎ（r12 だけを使う。AAPCS で関数の呼び出しの
+        間はこわしてよいレジスタ）を置いて、そこへの bl にする。中つぎの ROM オフセット（直接なら target）を返す"""
+        def bl(a, t):
+            o = t - (a + 4)
+            if not -0x400000 <= o < 0x400000:
+                return None
+            o = (o >> 1) & 0x3FFFFF
+            return struct.pack('<HH', 0xF000 | (o >> 11), 0xF800 | (o & 0x7FF))
+        b = bl(at, target)
+        via = target
+        if b is None:
+            # bx pc ; nop ; (ARM) ldr r12,[pc,#0] ; bx r12 ; .word target|1
+            ven = struct.pack('<HHIII', 0x4778, 0x46C0, 0xE59FC000, 0xE12FFF1C, 0x08000001 + target)
+            via = None
+            if self.free is not None and self.free.iv:
+                via = self.free.take(len(ven), 4, near=at)
+            if via is None and abs(self.code - at) < 0x3FF000 and self.code + len(ven) <= CODE_END:
+                via = self.code
+                self.code += len(ven)
+            if via is None:
+                raise SystemExit('%X から届く所に中つぎを置けない（あきがない）' % at)
+            self.put(via, ven)
+            b = bl(at, via)
+        self.put(at, b, expect)
+        return via
 
     def hook(self, off, expect, stub_src):
         """off の命令（expect）を、あき領域のプログラムへ飛ぶ形にする。
@@ -791,14 +834,30 @@ INPLACE = [
 
 
 def alloc_raw(tw, b):
-    """FF をつけずにデータを置く（4 バイトそろえ）"""
-    tw.pos = (tw.pos + 3) & ~3
-    o = tw.pos
-    if o + len(b) > tw.end:
-        raise SystemExit('データのあき領域が足りない（%X + %X > %X）' % (o, len(b), tw.end))
-    tw.r.put(o, b)
-    tw.pos += len(b)
-    return o
+    """FF をつけずにデータを置く（4 バイトそろえ）。あき（reclaim のあと）→ データの領域 → プログラムの領域"""
+    return tw.place(bytes(b), 4)
+
+
+def reclaim_space(r, tw):
+    """使わなくなった英語の文の所を あきにする（reclaim.collect）。これより後の tw.alloc・alloc_raw・r.add_code が使う。
+    この後の処理は、英語の文を r.d から読まないこと（r.src を読む）。tw.replace はあきの所を英語版で見る"""
+    import reclaim
+    avoid = [(0, PROG_END), (CODE_BASE, CODE_END), (DATA_BASE, DATA_END), KEEP_OUT]
+    from textwriter import SCRIPT_LO, SCRIPT_HI
+    # そろっていないポインタがありうる所：プログラムのあとの定数（たたかいのスクリプトなどがあるかもしれない）・
+    # マップのスクリプト・日本語化で書いた所
+    uranges = [(0x2A8B00, SCRIPT_HI), (DATA_BASE, tw.pos), (CODE_BASE, r.code)]
+    iv, stat = reclaim.collect(r, tw, PROG_END, avoid, uranges)
+    print('使わなくなった英語の文の所: %s' % ', '.join('%s %s' % kv for kv in stat.items()))
+    for a, b in iv:
+        tw.free.add(a, b)
+    tw.freed = iv
+    if os.environ.get('JP_FREE_OUT'):
+        # あきの区間を書き出す（ハーネスで、ゲームがその所を読まないか確かめるのに使う）
+        with open(os.environ['JP_FREE_OUT'], 'w') as f:
+            for a, b in iv:
+                f.write('%08X %08X\n' % (0x08000000 + a, 0x08000000 + b))
+    return iv
 
 
 ITEMS_0 = 0x8C8538      # gItemsInfo（0x30 バイトおき、名前 +0、複数形の名前 +4。v1.0.1 は 0xAAE980）
@@ -1188,6 +1247,22 @@ def main():
     if step('font'):
         patch_japanese_font(r)
     tw = TextWriter(r, DATA_BASE, DATA_END)
+    r.free = tw.free
+
+    def spill_code(n, align):          # データの領域が足りないとき：プログラムの領域から
+        o = (r.code + align - 1) & ~(align - 1)
+        if o + n > CODE_END:
+            return None
+        r.code = (o + n + 3) & ~3
+        return o
+
+    def spill_data(n, align):          # プログラムの領域が足りないとき：データの領域から
+        o = (tw.pos + align - 1) & ~(align - 1)
+        if o + n > DATA_END:
+            return None
+        tw.pos = o + n
+        return o
+    tw.spill, r.spill = spill_code, spill_data
     missing = []
     n = n2 = 0
     if step('names'):
@@ -1341,6 +1416,9 @@ def main():
     if step('bag_info_fixes'):
         import bag_info_fixes
         print('バッグの SELECT の じょうほう（きのみ・わざマシン）と「?????」の ポインタの直し %d' % bag_info_fixes.patch(r, enc, alloc_raw, tw))
+    if step('reclaim'):
+        # ここまでで 日本語化（文・絵・直し）が終わった。使わなくなった英語の文の所を、このあとの v1.0.5 の機能に使う
+        reclaim_space(r, tw)
     if step('v105_data'):
         # v1.0.5 の機能のうち、データ・スクリプトだけで足せるもの
         import v105_data
@@ -1361,10 +1439,22 @@ def main():
         # 文でない所（データの頭として使うアドレス・音の波形・スクリプトの条件の表）への付けかえを英語版にもどす
         import ptr_audit_fix
         print('ポインタの点検の直し %d' % ptr_audit_fix.patch(r, enc, alloc_raw, tw))
+    if tw.freed:
+        # あきにした所（まだ使っていない所）を指すものがないか（英語版の文の古いアドレスを書いてしまったもの）
+        import reclaim
+        from textwriter import SCRIPT_HI
+        bad = reclaim.final_check(r, tw.free, [(DATA_BASE, DATA_END), (CODE_BASE, CODE_END)],
+                                  [(0x2A8B00, SCRIPT_HI)])
+        if bad:
+            raise SystemExit('あきにした所（使わなくなった英語の文）を指している所がある（英語版の文のアドレスは '
+                             'tw.done[元の場所] で いまの場所に かえる）: %s' % ', '.join('%07X→%07X' % x for x in bad[:20]))
     # あき領域の使った量（ほかの所が r.code を直接すすめることもあるので、最後にも確かめる）
     assert r.code <= CODE_END and tw.pos <= DATA_END, (hex(r.code), hex(tw.pos))
     print('あき領域: プログラム %X〜%X（%d / %d バイト）、データ %X〜%X（%d / %d バイト）' % (
         CODE_BASE, r.code, r.code - CODE_BASE, CODE_END - CODE_BASE, DATA_BASE, tw.pos, tw.pos - DATA_BASE, DATA_END - DATA_BASE))
+    if tw.free.total:
+        print('使わなくなった英語の文の所: %d / %d バイト使った（残り %d バイト、%d 区間、いちばん大きい %d バイト）' % (
+            tw.free.total - tw.free.left(), tw.free.total, tw.free.left(), len(tw.free.iv), tw.free.largest()))
     left_skip = sorted(JP_SKIP - set(_STEPS))
     if left_skip:
         print('JP_SKIP の知らない名前: %s（使える名前: %s）' % (','.join(left_skip), ','.join(_STEPS)))
