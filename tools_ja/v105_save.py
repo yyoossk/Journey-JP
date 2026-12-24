@@ -52,7 +52,8 @@ def patch(r, enc, alloc_raw, tw):
     n = 0
     n += patch_bag(r)
     n += patch_tms(r, enc, alloc_raw, tw)
-    n += patch_boxes(r, enc, alloc_raw, tw)
+    if not os.environ.get("JP_NO_BOX21"):      # 試し用：21 箱を入れない ROM（くらべるため）
+        n += patch_boxes(r, enc, alloc_raw, tw)
     return n
 
 
@@ -272,7 +273,7 @@ C_SRC = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'boxes21.c')
 C_SYMS = {'GetBoxMonData3': 0x081EA965, 'SetBoxMonData': 0x081E7B19, 'ZeroBoxMonData': 0x081E73E9,
           'BoxMonToMon': 0x081EDDFD, 'Memcpy': 0x08002239, 'HandleSavingData': 0x08220DB5,
           'TryWriteSpecialSaveSector': 0x082213C9, 'ReadFlash': 0x08005D09, 'GetCurrentBoxId': 0x081FEEA5,
-          'ChooserUpdate': 0x082660E9}
+          'ChooserUpdate': 0x082660E9, 'CalculatePlayerPartyCount': 0x08194501}
 # まるごと C の関数に かえる v1.0.4 の関数（pokemon_storage_system.c）
 REDIRECT = {0x1FEB10: 'CountMonsInBox', 0x1FEB68: 'GetFirstFreeBoxSpot', 0x1FEEB0: 'GetBoxMonDataAt',
             0x1FEEF0: 'SetBoxMonDataAt', 0x1FEF34: 'GetCurrentBoxMonData', 0x1FEF70: 'SetCurrentBoxMonData',
@@ -280,7 +281,8 @@ REDIRECT = {0x1FEB10: 'CountMonsInBox', 0x1FEB68: 'GetFirstFreeBoxSpot', 0x1FEEB
             0x1FF06C: 'BoxMonAtToMon', 0x1FF0AC: 'GetBoxedMonPtr', 0x1FF0E0: 'GetBoxNamePtr',
             0x1FF1AC: 'CheckFreePokemonStorageSpace', 0x1FF1F4: 'CheckBoxMonSanityAt',
             0x1FF24C: 'CountStorageNonEggMons', 0x1FF2B4: 'AnyStorageMonWithMove', 0x1FF480: 'TakeChosenBoxMon',
-            0x261BB8: 'SetUpScrollToBox', 0x266340: 'Box21_ChooserMove'}
+            0x261BB8: 'SetUpScrollToBox', 0x266340: 'Box21_ChooserMove',
+            0x1E8C4C: 'Box21_BoxesFull', 0x1EBD34: 'Box21_PartyAndBoxesFull'}
 # 「ベース + 4 + 箱×2400 + 場所×80」でポケモンを指す所（2 つの命令を bl にかえる）
 #   (2 つの命令の頭, 'pre'/'post', 足し算の dst, ずれのレジスタ)
 #   pre：1 つめの命令を先にして、2 つめ（adds）の代わりに 変換。post：1 つめが adds、2 つめを あとに
@@ -484,7 +486,21 @@ def patch_boxes(r, enc, alloc_raw, tw):
     r.put(0x266F86, b'\x00\x27' + b_to(0x266F88, 0x266FCA), r.src[0x266F86:0x266F8A])   # movs r7, #0 ; b
     for o in (0x26856C, 0x26A42E, 0x26A688):          # 「新しい箱 <= 13 なら いまの箱に」
         imm8(r, o, 'cmp', 0xD, 21)
-    imm8(r, 0x26258E, 'cmp', 0xD, 21)                 # にがす前の「ひでんわざ」さがし（14 は 0 をかえす）
+    imm8(r, 0x26258E, 'cmp', 0xD, 21)
+    # ---- ポケモンの なまえを つける画面の 字数 12 → 10（箱の中では ニックネームの 11・12 文字めを持たないので、
+    #      入れられないようにする。日本語の ポケモンの なまえは 6 文字まで）。sMonNamingScreenTemplate.maxChars
+    r.put(0x981DE9, b'\x0a', b'\x0c')
+    # ---- ほかの「ぜんぶの箱」の ループ（14 は 0・タマゴを かえすので とばされる）
+    for o in (0x1954C6, 0x1C0BB4, 0x1C11B0, 0x1C130C, 0x1FF97C, 0x20217E, 0x2084E2):
+        imm8(r, o, 'cmp', 0xE, 22)
+    for o in (0x202118, 0x20847C):
+        imm8(r, o, 'cmp', 0xD, 21)
+    # つかまえた ポケモンを PC へ（0x81EBAA0）：となりの箱へ（14 を とばす）
+    o = r.src[0x1EBB1E:0x1EBB2C]
+    assert o == bytes.fromhex('01373b000e3b5a1e93415b421f40'), o.hex()
+    r.put(0x1EBB1E, b'\x38\x00', o[0:2])                                      # movs r0, r7
+    r.long_bl(0x1EBB20, S['Box21_Next'], o[2:6])
+    r.put(0x1EBB24, b'\x07\x00' + NOP * 3, o[6:14])                           # movs r7, r0                 # にがす前の「ひでんわざ」さがし（14 は 0 をかえす）
     # ---- 「PC の中のポケモンか」の確かめ（SetBoxMonData の中 0x81E7BEA・IsFromPC 0x8100DEC）→ ビューの中か
     META = 0x0203EEC0
     lit(r, 0x1E7EB8, 0x030054E0, META + 0x0C)          # m->viewBase

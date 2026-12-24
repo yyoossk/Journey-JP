@@ -335,7 +335,7 @@ static u8 *rw(u32 b, u32 p) { return Box21_MonRW(b, p); }
 u8 *GetBoxedMonPtr(u32 b, u32 p)
 {
     b &= 0xFF; p &= 0xFF;
-    if (!OKBP(b, p)) return 0;
+    if (!OKBP(b, p)) return dummy_mon();      /* 14 番・ない箱：中身のあるタマゴ（書いても すてる） */
     return rw(b, p);
 }
 
@@ -638,4 +638,25 @@ void Box21_ChooserMove(s32 dx, s32 dy)
     }
     ch[0x10] = cell2id(row * CH_COLS + col);
     ChooserUpdate();
+}
+
+/* 0x81E8C4C：ボックスが ぜんぶ うまっているか（1 = いっぱい） */
+u32 Box21_BoxesFull(void)
+{
+    u32 b, p;
+    for (b = 0; b < NUM_IDS; b++) {
+        if (!VALID(b)) continue;
+        for (p = 0; p < IN_BOX; p++)
+            if (!GetBoxMonData3(ro(b, p), 0x12, 0)) return 0;
+    }
+    return 1;
+}
+/* 0x81EBD34：てもちと ボックスが ぜんぶ うまっているか */
+extern u32 CalculatePlayerPartyCount(void);
+u32 Box21_PartyAndBoxesFull(void)
+{
+    u32 i, n = CalculatePlayerPartyCount() & 0xFF;
+    for (i = 0; i < n; i++)
+        if (!GetBoxMonData3((u8 *)0x02036130 + 100 * i, 0x12, 0)) return 0;
+    return Box21_BoxesFull();
 }
