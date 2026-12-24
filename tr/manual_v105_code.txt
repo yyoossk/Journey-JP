@@ -47,3 +47,6 @@
 オートセーブ ちゅう…
 @@ Auto-Saved!
 オートセーブ しました！
+# ゴージャスボール（つかまえると こたいちが 3つ 31）
+@@ A luxury ball that\nguarantees 3 max\nIVs upon capture.
+つかまえた ポケモンの\nこたいちが 3つ\nさいこうに なる ボール

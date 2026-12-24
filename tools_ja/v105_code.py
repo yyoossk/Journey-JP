@@ -581,6 +581,100 @@ def patch_wood(r):
     return 1
 
 
+# ------------------------------------------------------------------ 9. ゴージャスボールで つかまえると こたいちが 3つ 31
+#   v1.0.5：「A luxury ball that guarantees 3 max IVs upon capture.」。つかまえたとき 相手の ポケモン（gEnemyParty 0x2036388〜）に
+#   ボール（MON_DATA_POKEBALL 0x2F）を書く所で、ゴージャスボール（14）なら こたいち（0x30〜0x35）のうち 31 でないものを
+#   ランダムに 31 にして、31 が 3 つになるまで。のうりょくを計算しなおす（0x1EDDF0）。
+#   SetMonData（0x1E89D0）の入口：push {r4-r6,lr} ; movs r6,r0 ; movs r5,r1 ; sub sp,#4
+def patch_luxury(r, enc, tw):
+    f = code(r, """
+        cmp r1, #0x2F
+        bne 9f
+        ldrb r3, [r2]
+        cmp r3, #14
+        bne 9f
+        ldr r3, =0x02036388
+        cmp r0, r3
+        blo 9f
+        adds r3, #0xFF
+        adds r3, #0xFF
+        adds r3, #0xFF
+        adds r3, #0x2D
+        cmp r0, r3
+        bhs 9f
+        push {r4, r5, r6, r7, lr}
+        sub sp, #4
+        movs r4, r0
+        bl 9f
+        movs r6, #0
+        movs r5, #0x30
+    1:
+        movs r0, r4
+        movs r1, r5
+        ldr r3, =0x081EA965
+        bl 8f
+        cmp r0, #31
+        bne 2f
+        adds r6, #1
+    2:
+        adds r5, #1
+        cmp r5, #0x36
+        bne 1b
+        movs r7, #0
+    3:
+        cmp r6, #3
+        bhs 5f
+        adds r7, #1
+        cmp r7, #100
+        bhs 5f
+        ldr r3, =0x0820E859
+        bl 8f
+        lsrs r0, r0, #16
+        movs r1, #6
+        ldr r3, =0x080005BD
+        bl 8f
+        adds r0, #0x30
+        movs r5, r0
+        movs r1, r0
+        movs r0, r4
+        ldr r3, =0x081EA965
+        bl 8f
+        cmp r0, #31
+        beq 3b
+        movs r0, #31
+        str r0, [sp]
+        movs r0, r4
+        movs r1, r5
+        mov r2, sp
+        bl 9f
+        adds r6, #1
+        b 3b
+    5:
+        movs r0, r4
+        ldr r3, =0x081EDDF1
+        bl 8f
+        add sp, #4
+        pop {r4, r5, r6, r7}
+        pop {r0}
+        bx r0
+    8:
+        bx r3
+    9:
+        push {r4, r5, r6, lr}
+        movs r6, r0
+        movs r5, r1
+        sub sp, #4
+        ldr r3, =0x081E89D9
+        bx r3
+        .ltorg
+    """)
+    jump(r, 0x1E89D0, bytes.fromhex('70b506000d0081b0'), f)
+    # 説明の文
+    assert struct.unpack_from('<I', r.src, 0x8C87D0)[0] == 0x0845D91F
+    r.put(0x8C87D0, struct.pack('<I', R + text(tw, enc, 'A luxury ball that\nguarantees 3 max\nIVs upon capture.')))
+    return 1
+
+
 def patch(r, enc, alloc_raw, tw):
     n = 0
     n += patch_options(r, enc, alloc_raw, tw)
@@ -591,5 +685,6 @@ def patch(r, enc, alloc_raw, tw):
     n += patch_held_item_pal(r)
     n += patch_assertf(r)
     n += patch_wood(r)
+    n += patch_luxury(r, enc, tw)
     print('  v105_code: プログラム %d バイト、データ %d バイト' % (USED['code'], USED['data']))
     return n
