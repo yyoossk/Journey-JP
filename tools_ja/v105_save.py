@@ -52,6 +52,7 @@ def patch(r, enc, alloc_raw, tw):
     n = 0
     n += patch_bag(r)
     n += patch_tms(r, enc, alloc_raw, tw)
+    n += patch_boxes(r, enc, alloc_raw, tw)
     return n
 
 
@@ -260,4 +261,253 @@ def patch_tms(r, enc, alloc_raw, tw):
         for o4 in os_:
             r.put(o4, struct.pack('<I', R + newptr[p4]), struct.pack('<I', p4))
             n += 1
+    return n
+
+
+# ---------------------------------------------------------------- PC のボックス 21 箱（tools_ja/boxes21.c）
+import re, subprocess, tempfile
+
+C_SRC = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'boxes21.c')
+# v1.0.4 の関数（boxes21.c から呼ぶ）
+C_SYMS = {'GetBoxMonData3': 0x081EA965, 'SetBoxMonData': 0x081E7B19, 'ZeroBoxMonData': 0x081E73E9,
+          'BoxMonToMon': 0x081EDDFD, 'Memcpy': 0x08002239, 'HandleSavingData': 0x08220DB5,
+          'TryWriteSpecialSaveSector': 0x082213C9, 'ReadFlash': 0x08005D09, 'GetCurrentBoxId': 0x081FEEA5,
+          'ChooserUpdate': 0x082660E9}
+# まるごと C の関数に かえる v1.0.4 の関数（pokemon_storage_system.c）
+REDIRECT = {0x1FEB10: 'CountMonsInBox', 0x1FEB68: 'GetFirstFreeBoxSpot', 0x1FEEB0: 'GetBoxMonDataAt',
+            0x1FEEF0: 'SetBoxMonDataAt', 0x1FEF34: 'GetCurrentBoxMonData', 0x1FEF70: 'SetCurrentBoxMonData',
+            0x1FEFAC: 'GetAndCopyBoxMonDataAt', 0x1FEFF0: 'SetBoxMonAt', 0x1FF030: 'ZeroBoxMonAt',
+            0x1FF06C: 'BoxMonAtToMon', 0x1FF0AC: 'GetBoxedMonPtr', 0x1FF0E0: 'GetBoxNamePtr',
+            0x1FF1AC: 'CheckFreePokemonStorageSpace', 0x1FF1F4: 'CheckBoxMonSanityAt',
+            0x1FF24C: 'CountStorageNonEggMons', 0x1FF2B4: 'AnyStorageMonWithMove', 0x1FF480: 'TakeChosenBoxMon',
+            0x261BB8: 'SetUpScrollToBox', 0x266340: 'Box21_ChooserMove'}
+# 「ベース + 4 + 箱×2400 + 場所×80」でポケモンを指す所（2 つの命令を bl にかえる）
+#   (2 つの命令の頭, 'pre'/'post', 足し算の dst, ずれのレジスタ)
+#   pre：1 つめの命令を先にして、2 つめ（adds）の代わりに 変換。post：1 つめが adds、2 つめを あとに
+SITES = [
+    (0x11F95A, 'pre', 'r0', 'r4'), (0x11F968, 'pre', 'r0', 'r4'),          # 0x811F8D4（全部の箱）
+    (0x11FB94, 'pre', 'r0', 'r7'), (0x11FBDE, 'post', 'r0', 'r3'),         # 0x811FB08（デバッグ用）
+    (0x1204DA, 'pre', 'r0', 'r7'), (0x12051E, 'post', 'r0', 'r3'),         # 0x8120480
+    (0x1A512E, 'pre', 'r0', 'r12'), (0x1A5142, 'pre', 'r0', 'r12'), (0x1A5156, 'pre', 'r0', 'r12'),   # 0x81A50A8
+    (0x229DBE, 'pre', 'r4', 'r5'),                                          # 0x8229D88
+    (0x263956, 'post', 'r0', 'r3'),                                         # SetPlacedMonData
+    (0x263AE4, 'pre', 'r0', 'r3'), (0x265A86, 'pre', 'r0', 'r3'), (0x2683FC, 'pre', 'r0', 'r3'),
+    (0x269030, 'pre', 'r0', 'r3'), (0x269172, 'pre', 'r0', 'r3'), (0x269386, 'pre', 'r0', 'r3'),
+    (0x2697D4, 'pre', 'r0', 'r3'),
+    (0x1FED56, 'post', 'r0', 'r4'),                                         # ResetPokemonStorageSystem のクリア
+]
+LOOP_END = (0x11F9C4, 0x1FEDD4, 0x229E18)            # 0x8CA4（4 + 14×2400）→ 4 + 22×2400
+FUSION = {0x83D0: 0xE0, 0x8424: 0x134}                # 合体のポケモン（+0x83D0 → +0xE0）
+FUSION_LITS = (0x24D1F0, 0x24D6B4, 0x24E82C, 0x24E830, 0x24EA24, 0x250764, 0x250768, 0x256C38, 0x25E92C,
+               0x25F260, 0x25F26C)
+WALL_LITS = (0x1FEDE4, 0x2646F4, 0x264770, 0x268FDC, 0x269A50)   # かべがみ +0x83C2 → +0xCA
+OLD_HEAP, NEW_HEAP, HEAP_CUT = 0x02019418, 0x0201A318, 0xF00
+
+
+def _c_asm(syms):
+    out = subprocess.run(['clang', '--target=armv4t-none-eabi', '-mthumb', '-Os', '-mlong-calls', '-ffreestanding',
+                          '-fno-builtin', '-fomit-frame-pointer', '-fno-unwind-tables', '-fno-asynchronous-unwind-tables',
+                          '-fno-exceptions', '-S', C_SRC, '-o', '-'], check=True, capture_output=True, text=True).stdout
+    keep = [l for l in out.split('\n') if not l.strip().startswith(
+        ('.file', '.ident', '.addrsig', '.section', '.eabi_attribute', '.cpu', '.syntax', '.fpu', '.arch'))]
+    return ''.join('.set %s, 0x%X\n' % kv for kv in syms.items()) + '\n'.join(keep)
+
+
+def _symbols(src, off):
+    """src を off に置いたときの 関数の ROM オフセット"""
+    with tempfile.TemporaryDirectory() as t:
+        s, o, e = (os.path.join(t, n) for n in ('a.s', 'a.o', 'a.elf'))
+        open(s, 'w').write('.syntax unified\n.thumb\n.text\n' + src + '\n')
+        subprocess.run(['clang', '--target=armv4t-none-eabi', '-mthumb', '-c', s, '-o', o], check=True)
+        subprocess.run(['ld.lld', '-Ttext=0x%X' % (R + off), '-e', '0', o, '-o', e], check=True, stderr=subprocess.DEVNULL)
+        nm = subprocess.run(['llvm-nm', e], check=True, capture_output=True, text=True).stdout
+    return {l.split()[2]: int(l.split()[0], 16) - R for l in nm.split('\n') if len(l.split()) == 3}
+
+
+def _veneer(r, at, target):
+    """at（関数の頭）を target（Thumb）へ飛ぶ ARM の中つぎにする（r0〜r3 は こわさない）。14〜16 バイト"""
+    if at % 4 == 0:
+        b = struct.pack('<HHIII', 0x4778, 0x46C0, 0xE59FC000, 0xE12FFF1C, R + target + 1)
+    else:
+        b = struct.pack('<HIII', 0x4778, 0xE59FC000, 0xE12FFF1C, R + target + 1)
+    r.put(at, b, r.src[at:at + len(b)])
+
+
+def _ins_text(r, at):
+    """at の Thumb の 1 命令を アセンブリの文にする（llvm-objdump）"""
+    with tempfile.TemporaryDirectory() as t:
+        b, o = os.path.join(t, 'a.bin'), os.path.join(t, 'a.o')
+        open(b, 'wb').write(r.src[at:at + 2])
+        subprocess.run(['llvm-objcopy', '-I', 'binary', '-O', 'elf32-littlearm', b, o], check=True)
+        out = subprocess.run(['llvm-objdump', '-D', '--triple=thumbv4t-none-eabi', '-j', '.data', o],
+                             capture_output=True, text=True).stdout
+    line = [l for l in out.split('\n') if re.match(r'\s*0:', l)][0]
+    parts = line.split('\t')
+    ins = ' '.join(parts[1:]).split('@')[0].strip()
+    assert not re.search(r'\bpc\b|^b|^bl', ins), (hex(at), ins)
+    return ins
+
+
+def _site(r, at, kind, rd, ro, fromoff):
+    """at の 2 命令（4 バイト）を bl stub にかえる。stub は rd = Box21_FromOff(ro) をして ほかのレジスタを こわさない"""
+    first, second = _ins_text(r, at), _ins_text(r, at + 2)
+    if kind == 'pre':
+        pre, post = first, ''
+        assert re.match(r'adds?\s+%s, ' % rd, second), (hex(at), second)
+    else:
+        pre, post = '', second
+        assert re.match(r'adds?\s+%s, ' % rd, first), (hex(at), first)
+    lo = rd in ('r0', 'r1', 'r2', 'r3')
+    mov = lambda d, s_: ('adds %s, %s, #0' % (d, s_)) if int(d[1:]) < 8 and int(s_[1:]) < 8 else ('mov %s, %s' % (d, s_))
+    src = '''
+        %s
+        push {r0, r1, r2, r3, lr}
+        %s
+        mov r1, r12
+        push {r1}
+        ldr r3, =0x%X
+        bl 9f
+        pop {r1}
+        mov r12, r1
+        %s
+        pop {r0, r1, r2, r3}
+        %s
+        %s
+        pop {pc}
+    9:  bx r3
+        .ltorg
+    ''' % (pre, mov('r0', ro), R + fromoff + 1, ('str r0, [sp, #%d]' % (4 * int(rd[1:]))) if lo else mov(rd, 'r0'),
+           '', post)
+    stub = r.add_code(src, near=at)
+    r.long_bl(at, stub, r.src[at:at + 4])
+
+
+def patch_boxes(r, enc, alloc_raw, tw):
+    n = 0
+    # ---- LoadGameSave（0x822115C）の頭の 4 命令を写した 呼び出し口（C から 元の LoadGameSave として呼ぶ）
+    assert r.src[0x22115C:0x221164] == bytes.fromhex('f0b54546de465746')   # push {r4-r7,lr}; mov r5,r8; mov lr,r11; mov r7,r10
+    tramp = r.add_code('''
+        push {r4, r5, r6, r7, lr}
+        mov r5, r8
+        mov lr, r11
+        mov r7, r10
+        ldr r3, =0x%X
+        bx r3
+        .ltorg
+    ''' % (R + 0x221164 + 1))
+    syms = dict(C_SYMS, LoadGameSaveOrig=R + tramp + 1)
+    src = _c_asm(syms)
+    coff = r.add_code(src)
+    S = _symbols(src, coff)
+    if os.environ.get('JP_BOX21_SYMS'):
+        with open(os.environ['JP_BOX21_SYMS'], 'w') as f:
+            for k, v in sorted(S.items(), key=lambda kv: kv[1]):
+                f.write('%s %08X\n' % (k, v))
+    # ---- まるごと かえる関数
+    for at, name in REDIRECT.items():
+        _veneer(r, at, S[name])
+        n += 1
+    # ---- ポケモンを指す計算
+    for at, kind, rd, ro in SITES:
+        _site(r, at, kind, rd, ro, S['Box21_FromOff'])
+        n += 1
+    for o in LOOP_END:
+        lit(r, o, 0x8CA4, 4 + 22 * 2400)
+    # ---- ResetPokemonStorageSystem（0x81FED44）：はじめにビューを空に、名前 22・かべがみ 22
+    stub = r.add_code('''
+        push {r0, r1, r2, r3, lr}
+        ldr r3, =0x%X
+        bl 9f
+        pop {r0, r1, r2, r3}
+        pop {r3}
+        mov lr, r3
+        movs r3, #0
+        push {r4, r5, r6, r7, lr}
+        ldr r6, =0x030054E0
+        ldr r0, [r6]
+        ldr r1, =0x%X
+        bx r1
+    9:  bx r3
+        .ltorg
+    ''' % (R + S['Box21_Invalidate'] + 1, R + 0x1FED4C + 1))
+    r.put(0x1FED44, struct.pack('<HHI', 0x4B00, 0x4718, R + stub + 1), bytes.fromhex('0023f0b5204e3068'))
+    lit(r, 0x1FEDDC, 0x8344, 4)                 # 名前
+    imm8(r, 0x1FED8C, 'cmp', 0xF, 22 + 1)       # 1〜22
+    # 名前の番号：箱 15〜21（14 は あき）は「ボックス15〜21」に（movs r1, r4 ; movs r3, #2 → bl）
+    nstub = r.add_code('''
+        movs r1, r4
+        cmp r4, #16
+        blo 1f
+        subs r1, #1
+    1:  movs r3, #2
+        bx lr
+    ''')
+    r.long_bl(0x1FED7E, nstub, bytes.fromhex('21000223'))
+    lit(r, 0x1FEDE4, 0x83C2, 0xCA)              # かべがみ
+    imm8(r, 0x1FEDA4, 'cmp', 0xE, 22)
+    # ---- かべがみ・合体
+    for o in WALL_LITS[1:]:
+        lit(r, o, 0x83C2, 0xCA)
+    for o in (0x26466C, 0x26470E, 0x268EB2, 0x269938):     # かべがみの「箱 <= 13」
+        imm8(r, o, 'cmp', 0xD, 21)
+    for o in FUSION_LITS:
+        v = u32(r, o)
+        lit(r, o, v, FUSION[v])
+    # ---- PC の画面：となりの箱へ（14 を とばして 0〜21 を回る）
+    NOP = b'\xc0\x46'
+    r.long_bl(0x26A8FE, S['Box21_NextCur'], r.src[0x26A8FE:0x26A902])       # 右：いまの箱 + 1
+    r.put(0x26A902, NOP * 9, r.src[0x26A902:0x26A914])
+    assert r.src[0x26A956:0x26A964] == bytes.fromhex('013800040014236842 1c00d10e30'.replace(' ', ''))[:14], r.src[0x26A956:0x26A964].hex()
+    r.long_bl(0x26A952, S['Box21_PrevCur'], r.src[0x26A952:0x26A956])       # 左：いまの箱 - 1
+    r.put(0x26A956, b'\x23\x68' + NOP * 6, r.src[0x26A956:0x26A964])       # ldr r3, [r4]
+    # ---- 箱を えらぶ画面（5×3 の 14 → 6×4 の 21）
+    def b_to(at, to):
+        o = (to - (at + 4)) >> 1
+        assert -1024 <= o < 1024
+        return struct.pack('<H', 0xE000 | (o & 0x7FF))
+    old_c = r.src[0x2660FC:0x26611C]
+    assert r.src[0x266112:0x266116] == bytes.fromhex('2022ab5e'), r.src[0x266112:0x266116].hex()
+    r.put(0x2660FC, b'\x30\x00', old_c[0:2])                                   # movs r0, r6
+    r.long_bl(0x2660FE, S['Box21_ChooserX'], old_c[2:6])
+    r.put(0x266102, b'\x04\x00\x30\x00', old_c[6:10])                       # movs r4, r0 ; movs r0, r6
+    r.long_bl(0x266106, S['Box21_ChooserY'], old_c[10:14])
+    r.put(0x26610A, b'\x20\x22\xab\x5e' + NOP * 7, old_c[14:32])             # movs r2, #0x20 ; ldrsh r3, [r5, r2]
+    o = r.src[0x26153A:0x261556]                                               # 手の カーソルの場所（場所 3）
+    r.put(0x26153A, b'\x30\x00', o[0:2])                                       # movs r0, r6
+    r.long_bl(0x26153C, S['Box21_ChooserX'], o[2:6])
+    r.put(0x261540, b'\x28\x80\x30\x00', o[6:10])                           # strh r0, [r5] ; movs r0, r6
+    r.long_bl(0x261544, S['Box21_ChooserY'], o[10:14])
+    r.put(0x261548, b'\x40\x38' + NOP * 6, o[14:28])                          # subs r0, #64（このあと +0x32 / +0x2A）
+    r.long_bl(0x2661C2, S['Box21_ChooserDraw'], r.src[0x2661C2:0x2661C6])     # 立方体を かく
+    r.put(0x2661C6, b_to(0x2661C6, 0x266214), r.src[0x2661C6:0x2661C8])
+    r.long_bl(0x266F82, S['Box21_ChooserClear'], r.src[0x266F82:0x266F86])    # けす
+    r.put(0x266F86, b'\x00\x27' + b_to(0x266F88, 0x266FCA), r.src[0x266F86:0x266F8A])   # movs r7, #0 ; b
+    for o in (0x26856C, 0x26A42E, 0x26A688):          # 「新しい箱 <= 13 なら いまの箱に」
+        imm8(r, o, 'cmp', 0xD, 21)
+    imm8(r, 0x26258E, 'cmp', 0xD, 21)                 # にがす前の「ひでんわざ」さがし（14 は 0 をかえす）
+    # ---- 「PC の中のポケモンか」の確かめ（SetBoxMonData の中 0x81E7BEA・IsFromPC 0x8100DEC）→ ビューの中か
+    META = 0x0203EEC0
+    lit(r, 0x1E7EB8, 0x030054E0, META + 0x0C)          # m->viewBase
+    lit(r, 0x1E7EBC, 0x8560, 2 * 2400)
+    lit(r, 0x100E4C, 0x030054E0, META + 0x10)          # m->viewBase4
+    lit(r, 0x100E48, 0x8344, 4 + 2 * 2400)
+    # ---- 保存・読みこみ
+    r.long_bl(0x220F2A, S['Box21_SaveWrap'], r.src[0x220F2A:0x220F2E])
+    r.long_bl(0x222136, S['Box21_SaveWrap'], r.src[0x222136:0x22213A])
+    r.put(0x22115C, struct.pack('<HHI', 0x4B00, 0x4718, R + S['Box21_LoadWrap'] + 1), r.src[0x22115C:0x221164])
+    # PokemonStorage の 9 区画め（13 番）の大きさ：0x960 → 0x81F0 - 8×0xF80
+    assert struct.unpack_from('<HH', r.src, 0xF94F68 + 13 * 4) == (0x7C00, 0x960)
+    r.put(0xF94F68 + 13 * 4 + 2, struct.pack('<H', 0x81F0 - 8 * 0xF80), struct.pack('<H', 0x960))
+    # ---- RAM：保存ブロックの乱数のずれをやめる（0 に）、ヒープの頭を 3840 バイトけずる、ひみつきちを消す所をやめる
+    imm8(r, 0x1A4A5C, 'movs', 0x7C, 0)
+    imm8(r, 0x1A4AFC, 'movs', 0x7C, 0)
+    import numpy as np
+    a = np.frombuffer(r.src[:0x2E0000], dtype=np.uint32)
+    hl = [i * 4 for i in np.nonzero(a == OLD_HEAP)[0].tolist()]
+    assert len(hl) == 11, hl
+    for o in hl:
+        lit(r, o, OLD_HEAP, NEW_HEAP)
+    for o in (0x188470, 0x19DD5C, 0x1A4BC0, 0x1A7E4C, 0x218068, 0x27836C):    # InitHeap(gHeap, 0x1C100)
+        lit(r, o, 0x1C100, 0x1C100 - HEAP_CUT)
+    r.put(0x1C03FA, b'\xc0\x46\xc0\x46', r.src[0x1C03FA:0x1C03FE])   # bl ClearSecretBases → nop
     return n
