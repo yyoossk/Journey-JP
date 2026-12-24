@@ -1302,6 +1302,10 @@ def main():
     free_trainer_slide_table(r)
     if step('font'):
         patch_japanese_font(r)
+        if step('status_icon_fix'):
+            # じょうたい いじょうの しるし（F9 19〜1E）は 英語の 字体 16 の 絵で 描く（tools_ja/status_icon_fix.py）
+            import status_icon_fix
+            status_icon_fix.patch(r)
     tw = TextWriter(r, DATA_BASE, DATA_END)
     r.free = tw.free
 
