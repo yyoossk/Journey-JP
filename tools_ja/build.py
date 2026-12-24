@@ -1397,6 +1397,10 @@ def main():
     if step('type_icons'):
         import type_icons
         print('タイプの絵 （指している所 %d）' % type_icons.patch(r, enc, alloc_raw, tw))
+    if step('status_icon_party'):
+        # てもちの 画面の じょうたいの しるし（どく・まひ … しもやけ・ポケルス・ひんし）を 日本語に（tools_ja/status_icon_fix.py）
+        import status_icon_fix
+        print('てもちの じょうたいの しるし （指している所 %d）' % status_icon_fix.patch_party(r, alloc_raw, tw))
     if step('dex_tabs'):
         import dex_tabs
         print('ずかんの見出し （指している所 %d、足した字の絵 %d）' % dex_tabs.patch(r, enc, alloc_raw, tw))
