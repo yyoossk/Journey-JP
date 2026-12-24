@@ -551,6 +551,13 @@ def patch_foe_hp(r, alloc_raw, tw):
     assert struct.unpack_from('<8h', r.src, coords) == (128, 56, 0, 0, 128, 82, 0, 26)
     r.put(coords + 6, struct.pack('<h', -3), struct.pack('<h', 0))
     r.put(coords + 14, struct.pack('<h', 27), struct.pack('<h', 26))
+    # HP バーの スプライトは わくとは べつの 位置の 表（0x8567DE0：[シングル・ダブル][位置][x, y]、
+    # SpriteCB_HealthBar 0x80FA7E8 で x+16・y+4、pos2 だけ わくから うつす）で 置かれるので、同じだけ うごかす
+    # （うごかさないと 1 つめの バーが 白い 帯の 3 下・2 つめが 1 上に ずれる）
+    bars = 0x567DF0
+    assert struct.unpack_from('<8h', r.src, bars) == (164, 66, 28, 10, 164, 92, 28, 36)
+    r.put(bars + 6, struct.pack('<h', 10 - 3), struct.pack('<h', 10))
+    r.put(bars + 14, struct.pack('<h', 36 + 1), struct.pack('<h', 36))
     # あいての HP バーの テンプレート（位置 1・3）の コールバック
     for i in (1, 3):
         a = HB_TEMPLATES + 0x18 * i
