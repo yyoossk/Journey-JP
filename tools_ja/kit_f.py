@@ -343,12 +343,13 @@ def bt_natives(r):
 
 # ================================================================ #48 バトルタワー
 PRIZE_SHORT = list(range(65, 71))                        # HP Up・タウリン・ブロムヘキシン・リゾチウム・キトサン・インドメタシン
-PRIZE_LONG = [459, 460, 462, 472, 464, 469, 471, 442]    # ひかりのこな・しろいハーブ・せんせいのツメ・たべのこし・メンタルハーブ・きあいのハチマキ・ピントレンズ・こだわりハチマキ
+PRIZE_LONG = [459, 460, 462, 472, 464, 465, 469, 471, 442]   # ひかりのこな・しろいハーブ・せんせいのツメ・たべのこし・メンタルハーブ・おうじゃのしるし・きあいのハチマキ・ピントレンズ・こだわりハチマキ
 MV_FACE_UP = bytes([0x01, 0xFE])
 
 
 def battle_tower(r, enc, alloc_raw, tw):
     N = bt_natives(r)
+    r.kit_f_end = N['end']
     sc = S(tw, enc)
     G = BT_GROUP
     face_up = data(alloc_raw, tw, MV_FACE_UP)
@@ -588,15 +589,17 @@ def battle_tower(r, enc, alloc_raw, tw):
     return 1
 
 
-def add_objects(r, alloc_raw, tw, hdr, new):
+def add_objects(r, alloc_raw, tw, hdr, new, old=None):
     """マップの 人の 表に 人を 足す（いまの r.d の 表の うしろに。ほかの 機能が 足した 人も のこす）。
        new: [(gfx, x, y, movementType, script, flag, elevation)]。足した 人の localId を かえす"""
-    ev = u32(r.d, hdr + 4) - R
-    no = r.d[ev]
-    op = u32(r.d, ev + 4) - R
-    old = bytes(r.d[op:op + 24 * no]) if no else b''
-    if r.d is not None and u32(r.src, hdr + 4) == u32(r.d, hdr + 4):
-        assert bytes(r.src[ev:ev + 20]) == bytes(r.d[ev:ev + 20])
+    if old is None:
+        ev = u32(r.d, hdr + 4) - R
+        evb = bytes(r.d[ev:ev + 20])
+        op = u32(r.d, ev + 4) - R
+        old = bytes(r.d[op:op + 24 * evb[0]]) if evb[0] else b''
+    else:
+        evb, old = old
+    no = evb[0]
     used = {old[24 * k] for k in range(no)}
     ids = []
     objs = old
@@ -606,9 +609,516 @@ def add_objects(r, alloc_raw, tw, hdr, new):
         ids.append(lid); lid += 1
     assert no + len(new) <= 64
     po = data(alloc_raw, tw, objs)
-    ne = data(alloc_raw, tw, bytes([no + len(new)]) + bytes(r.d[ev + 1:ev + 4]) + P(po) + bytes(r.d[ev + 8:ev + 20]))
+    ne = data(alloc_raw, tw, bytes([no + len(new)]) + evb[1:4] + P(po) + evb[8:20])
     r.put(hdr + 4, P(ne), bytes(r.d[hdr + 4:hdr + 8]))
     return ids
+
+
+def free_old(r, tw, hdrs):
+    """これから うつす マップの いまの 人の 表・イベントの 頭を あきに もどす（その マップの 頭から しか 指されていない とき）。
+       うつす 前に よび、あとの data() が この あきを つかう。かえすのは {頭: (イベント, 人の 表の 中身)}"""
+    import numpy as np
+    v = np.frombuffer(bytes(r.d[:len(r.d) // 4 * 4]), dtype='<u4')
+    out, n = {}, 0
+    for hdr in hdrs:
+        ev = u32(r.d, hdr + 4) - R
+        no = r.d[ev]
+        op = u32(r.d, ev + 4) - R
+        out[hdr] = (bytes(r.d[ev:ev + 20]), bytes(r.d[op:op + 24 * no]) if no else b'')
+        if ev < 0x2DD508 or op < 0x2DD508:
+            continue
+        rev = np.nonzero(v == R + ev)[0] * 4
+        rop = np.nonzero(v == R + op)[0] * 4
+        if list(rev) != [hdr + 4] or (no and list(rop) != [ev + 4]):
+            continue
+        inside = np.count_nonzero((v > R + ev) & (v < R + ev + 20)) + (np.count_nonzero((v > R + op) & (v < R + op + 24 * no)) if no else 0)
+        if inside:
+            continue
+        r.put(ev, b'\0' * 20); tw.free.add(ev, ev + 20); n += 20
+        if no:
+            r.put(op, b'\0' * (24 * no)); tw.free.add(op, op + 24 * no); n += 24 * no
+    USED['data'] -= n
+    return out, n
+
+
+# ================================================================ #49 マスタートレーナー
+MASTER_JSON = os.path.join(HERE, 'kit_f_master.json')   # testkit/kit_f/gen_master.py が FRLG+ と キットの 文から 作る
+# かった しるし（152 こ。0 ＝ オーキド、1〜151 ＝ ポケモン）：FRLG の 名前の ない フラグ（FLAG_0x…）で、スクリプト・マップの 人の
+# どこにも 出てこない もの（日ごとに もどる 0x390〜0x3CF・かくれた どうぐの 0x3E8〜 は さける）
+M_FLAGS = list(range(0x101, 0x154)) + list(range(0x309, 0x343)) + list(range(0x35D, 0x368))
+F_HIDE = 0x368                   # マスタートレーナー・あんないの 子を かくす（マップに 入る たびに「殿堂入り していない」と 同じに する）
+V_TITLE = 0x40D2                 # よんで もらう しょうごう（0 なし、1〜151、152 グランドマスター）
+SP8006, SP8009 = 0x0200483E, 0x02004838
+MEMCPY = 0x2238
+REDUCE_PARTY = 0x22A190
+HEAL_PARTY = 0x229D88
+GET_MON_DATA = 0x1EC9AC
+FLAG_SET, FLAG_CLEAR = 0x1390DC, 0x139194
+START_DOJO_BATTLE = 0x0C01BC     # (トレーナー, ダブル, かった ときの 文, まけた ときの 文, [sp] 終わりの 関数)
+DOJO_BATTLE_CB = 0x240374
+TRAINERS = 0x58F66C              # gTrainers[1]（0x34 × 674）
+SPECIES_INFO = 0x9C5278          # gSpeciesInfo（0x108 おき。+0x18 とくせい[3]、+0x2C 名前）
+TRANSITION = 0x227424            # RunOnTransitionMapScript（push {r4,r5,lr} ; movs r0,#3 ; bl 0x22730C）
+TRANSITION_OLD = bytes.fromhex('30b50320fff770ff')
+MAPSCRIPT_TABLE = 0x22730C
+OAK_TRAINER = 397                # Journey の つかっていない トレーナー「オーキド」（もとの FRLG の もの）
+LAB_HDR = 0x133AF4C              # オーキドの けんきゅうじょ（38-3）
+LAB_OAK_SCRIPT = 0x3A7B29
+REC = 0x38                       # 1 ぴき ぶん：TrainerMon 0x24・名前 11・しゅるいの 番号 1・どりょくち 6・あき 2
+HP_IVS = {1: (31, 31, 30, 31, 31, 30), 2: (31, 31, 31, 31, 30, 30), 3: (31, 31, 31, 30, 30, 30), 4: (31, 31, 30, 30, 30, 30),
+          5: (31, 31, 31, 30, 31, 30), 6: (31, 31, 30, 30, 31, 30), 7: (31, 30, 31, 31, 30, 31), 8: (31, 31, 31, 30, 31, 31),
+          9: (31, 31, 30, 30, 30, 31), 10: (31, 31, 31, 31, 30, 31), 11: (31, 31, 31, 30, 30, 31)}   # キットの sHiddenPowerIVs
+DUP_LOSS = ['うふふ！ やっぱり わたしの かちね！', 'ははは！ おれの かちだ！', 'がっはっは！ おれの かちだ！',
+            'やったー！ ぼくの かちだ！', 'ふふふ…… わたしの かちだ']
+MUS_LEVEL_UP, MUS_EVOLVED = 0x16F, 0x170   # 道場の スクリプトと 同じ ファンファーレ
+
+
+def _ivs(v):
+    t = HP_IVS.get(v) or ((31,) * 6 if v == 255 else (v,) * 6)
+    return t[0] | t[1] << 5 | t[2] << 10 | t[3] << 15 | t[4] << 20 | t[5] << 25
+
+
+def _trainer_mon(r, m, ev_at):
+    ab = struct.unpack_from('<3H', r.src, SPECIES_INFO + 0x108 * m['species'] + 0x18)
+    ability = ab[m['ability']] if ab[m['ability']] else ab[0]
+    b = (W(0) + P(ev_at) + W(_ivs(m['iv'])) + b''.join(H(x) for x in (m['moves'] + [0] * 4)[:4]) + H(m['species']) + H(m['item'])
+         + H(ability) + bytes([m['lvl'], 0x1C, 255, m['nature'] & 0x1F, 0, 0x0A]) + W(0))
+    assert len(b) == 0x24
+    return b
+
+
+def master_natives(r, rec, ctab, txt, ftab):
+    N = {}
+    # 道場の 入れ物に マスターの 1 ぴきを 入れ、てもちを せんとうの 1 ぴきに（あとで kit_f の おわり（N['end']）が もどす）
+    N['setup'] = code(r, _calls('''
+        push {r4, r5, lr}
+        ldr r4, =0x%X
+        movs r0, r4
+        movs r1, #0
+        movs r2, #0xD6
+        lsls r2, #1
+        CALL_MEMSET
+        ldr r0, =0x5356
+        strh r0, [r4]
+        ldr r0, =0x270
+        strh r0, [r4, #6]
+        movs r0, #2
+        strb r0, [r4, #0xA]
+        ldr r1, =0x%X
+        movs r0, #3
+        strb r0, [r1]
+        ldr r0, =0x%X
+        ldrh r0, [r0]
+        movs r1, #0x%X
+        muls r0, r1
+        ldr r5, =0x%X
+        adds r5, r5, r0
+        adds r0, r5, #0
+        adds r0, #0x2F
+        ldrb r1, [r0]
+        movs r0, #0x34
+        muls r1, r0
+        ldr r0, =0x%X
+        adds r1, r1, r0
+        movs r0, r4
+        adds r0, #0xF8
+        movs r2, #0x34
+        CALL_MEMCPY
+        movs r0, r4
+        adds r0, #0xFF
+        adds r0, #0x19
+        movs r1, r5
+        adds r1, #0x24
+        movs r2, #11
+        CALL_MEMCPY
+        movs r0, r4
+        adds r0, #0xFF
+        adds r0, #0x2D
+        movs r1, r5
+        movs r2, #0x24
+        CALL_MEMCPY
+        CALL_SAVE
+        ldr r0, =0x%X
+        movs r1, #1
+        strb r1, [r0]
+        movs r1, #0
+        strb r1, [r0, #1]
+        strb r1, [r0, #2]
+        strb r1, [r0, #3]
+        CALL_REDUCE
+        CALL_HEAL
+        CALL_REFRESH
+        pop {r4, r5}
+        pop {r0}
+        bx r0
+    ''' % (DOJO, MODE, SP8009, REC, R + rec, R + ctab, SEL_ORDER),
+        {'CALL_MEMSET': MEMSET, 'CALL_MEMCPY': MEMCPY, 'CALL_SAVE': SAVE_PARTY, 'CALL_REDUCE': REDUCE_PARTY,
+         'CALL_HEAL': HEAL_PARTY, 'CALL_REFRESH': PARTY_REFRESH}))
+    # たたかう（道場の 0x2AD と 同じ。文は しゅるい（VAR_0x8006）ごと）
+    N['battle'] = code(r, '''
+        push {r4, lr}
+        sub sp, #4
+        ldr r3, =0x%X
+        movs r2, #1
+        strb r2, [r3, #3]
+        ldrh r0, [r3, #6]
+        movs r1, #0
+        ldr r2, =0x%X
+        ldrh r2, [r2]
+        lsls r2, #3
+        ldr r3, =0x%X
+        adds r3, r3, r2
+        ldr r2, [r3]
+        ldr r3, [r3, #4]
+        ldr r4, =0x%X
+        str r4, [sp]
+        ldr r4, =0x%X
+        mov r12, r4
+        bl 8f
+        add sp, #4
+        pop {r4}
+        pop {r0}
+        bx r0
+8:      bx r12
+        .pool
+    ''' % (DOJO, SP8006, R + txt, R + DOJO_BATTLE_CB + 1, R + START_DOJO_BATTLE + 1))
+    # せんとうの ポケモンが VAR_0x8009 か → VAR_RESULT
+    N['lead'] = code(r, _calls('''
+        push {lr}
+        ldr r0, =0x%X
+        movs r1, #0x48
+        CALL_GMD
+        ldr r1, =0x%X
+        ldrh r1, [r1]
+        subs r0, r0, r1
+        rsbs r1, r0, #0
+        adcs r0, r1
+        ldr r1, =0x%X
+        strh r0, [r1]
+        pop {r0}
+        bx r0
+    ''' % (PARTY, SP8009, VAR_RESULT_ADDR), {'CALL_GMD': GET_MON_DATA}))
+    # せんとうの ポケモンの どりょくち 合計 ≧ 100 → VAR_RESULT
+    N['evs'] = code(r, _calls('''
+        push {r4, r5, lr}
+        movs r4, #0x21
+        movs r5, #0
+1:      ldr r0, =0x%X
+        movs r1, r4
+        CALL_GMD
+        adds r5, r5, r0
+        adds r4, #1
+        cmp r4, #0x27
+        bne 1b
+        movs r0, #0
+        cmp r5, #100
+        blo 2f
+        movs r0, #1
+2:      ldr r1, =0x%X
+        strh r0, [r1]
+        pop {r4, r5}
+        pop {r0}
+        bx r0
+    ''' % (PARTY, VAR_RESULT_ADDR), {'CALL_GMD': GET_MON_DATA}))
+    # かった しるし：get（→ VAR_RESULT）・set（VAR_0x8009 の）
+    N['get'] = code(r, _calls('''
+        push {lr}
+        ldr r0, =0x%X
+        ldrh r0, [r0]
+        lsls r0, #1
+        ldr r1, =0x%X
+        ldrh r0, [r1, r0]
+        CALL_FLAGGET
+        ldr r1, =0x%X
+        strh r0, [r1]
+        pop {r0}
+        bx r0
+    ''' % (SP8009, R + ftab, VAR_RESULT_ADDR), {'CALL_FLAGGET': FLAG_GET}))
+    N['set'] = code(r, _calls('''
+        push {lr}
+        ldr r0, =0x%X
+        ldrh r0, [r0]
+        lsls r0, #1
+        ldr r1, =0x%X
+        ldrh r0, [r1, r0]
+        CALL_FLAGSET
+        pop {r0}
+        bx r0
+    ''' % (SP8009, R + ftab), {'CALL_FLAGSET': FLAG_SET}))
+    # しょうごうの かず（1〜151 の かった しるし）→ VAR_RESULT
+    N['count'] = code(r, _calls('''
+        push {r4, r5, lr}
+        movs r4, #1
+        movs r5, #0
+1:      lsls r0, r4, #1
+        ldr r1, =0x%X
+        ldrh r0, [r1, r0]
+        CALL_FLAGGET
+        adds r5, r5, r0
+        adds r4, #1
+        cmp r4, #152
+        bne 1b
+        ldr r1, =0x%X
+        strh r5, [r1]
+        pop {r4, r5}
+        pop {r0}
+        bx r0
+    ''' % (R + ftab, VAR_RESULT_ADDR), {'CALL_FLAGGET': FLAG_GET}))
+    return N
+
+
+def class_gfx(r):
+    """マップの トレーナーの 人の すがた（しゅるい・おんなの子 ごとに いちばん 多い もの）"""
+    import collections
+    from fr_align import maps
+    c = collections.defaultdict(collections.Counter)
+    d = r.src
+    for h in maps(d):
+        ev = u32(d, h + 4) - R; no = d[ev]; op = u32(d, ev + 4) - R
+        for k in range(no):
+            o = op + 24 * k; gfx = u16(d, o + 1); sc = u32(d, o + 16)
+            if not R <= sc < R + len(d): continue
+            s = sc - R
+            if d[s] == 0x5C:
+                tid = u16(d, s + 3)
+                if tid < 674:
+                    e = d[TRAINERS + 0x34 * tid:TRAINERS + 0x34 * tid + 0x34]
+                    c[(e[0x1C], bool(e[0x1D] & 0x20) or e[0x1F] == 114)][gfx] += 1
+    return {k: v.most_common(1)[0][0] for k, v in c.items()}
+
+
+def master_trainers(r, enc, alloc_raw, tw, end_native):
+    J = json.load(open(MASTER_JSON, encoding='utf-8'))
+    T = J['texts']
+    tr = {int(k): v for k, v in J['trainers'].items()}
+    NB = set(J['nobattle'])
+    assert len(M_FLAGS) == 152
+    ftab = data(alloc_raw, tw, b''.join(H(f) for f in M_FLAGS))
+    # --- トレーナーの 形（しゅるいごと。Journey の いちばん 多い 絵の トレーナーを 写して、どうぐ・名前を 消す）
+    classes = sorted({(t['jcls'], t['female']) for t in tr.values()})
+    cidx = {c: i for i, c in enumerate(classes)}
+    import collections
+    cpic, cent = {}, {}
+    for i in range(674):
+        e = r.src[TRAINERS + 0x34 * i:TRAINERS + 0x34 * i + 0x34]
+        cpic.setdefault(e[0x1C], collections.Counter())[e[0x1F]] += 1
+        cent.setdefault((e[0x1C], e[0x1F]), e)
+    ct = b''
+    for jc, fem in classes:
+        pic = cpic[jc].most_common(1)[0][0]
+        if jc == 0x5F and fem: pic = 114
+        e = bytearray(cent[(jc, pic)])
+        e[0:0x18] = b'\0' * 0x18                  # AI・てもち・どうぐ・はじめの じょうたい
+        e[0x1D] &= 0x1F
+        if fem: e[0x1D] |= 0x20
+        e[0x20:0x34] = b'\xff' + b'\0' * 19
+        ct += bytes(e)
+    ctab = data(alloc_raw, tw, ct)
+    # --- 1 ぴきずつ（151。たたかわない 6 ぴきは 0）
+    rec = data(alloc_raw, tw, b'\0' * (REC * 152))
+    for sp in range(1, 152):
+        if sp not in tr:
+            continue
+        t = tr[sp]
+        at = rec + REC * sp
+        nm = enc(t['name']) + b'\xff'
+        assert len(nm) <= 11, t['name']
+        b = (_trainer_mon(r, t['mon'], at + 0x30) + nm.ljust(11, b'\0') + bytes([cidx[(t['jcls'], t['female'])]])
+             + bytes(t['mon']['evs']) + b'\0\0')
+        assert len(b) == REC
+        r.put(at, b)
+    txt = data(alloc_raw, tw, b''.join(P(text(tw, enc, T['BattleLoss%d' % k])) + P(text(tw, enc, DUP_LOSS[k])) for k in range(5)))
+    N = master_natives(r, rec, ctab, txt, ftab)
+
+    sc = S(tw, enc)
+    # --- しゅるいごとの 話す スクリプト（VAR_0x8009 ＝ ポケモン、VAR_0x8006 ＝ しゅるい）
+    common = []
+    for k in range(5):
+        def body(s, L, base, L2, k=k):
+            s.begin(base, L)
+            s.lock()
+            s.species(0, 0x8009)
+            s.native(N['get']); s.copyvar(0x8007, VAR_RESULT)
+            s.msg(T['Intro%d' % k])
+            s.native(N['lead'])
+            s.cmp(VAR_RESULT, 1); s.goto_if(1, 'have')
+            s.msg(T['NoMon%d' % k]); s.release(); s.end()
+            s.lab('have')
+            s.cmp(0x8007, 1); s.goto_if(1, 'askt')
+            s.yesno(T['Ask%d' % k]); s.goto('asked')
+            s.lab('askt'); s.yesno(T['AskT%d' % k])
+            s.lab('asked')
+            s.cmp(VAR_RESULT, 1); s.goto_if(1, 'go')
+            s.msg(T['Declined%d' % k]); s.release(); s.end()
+            s.lab('go')
+            s.msg(T['Accepted%d' % k]); s.closemsg()
+            s.native(N['setup'])
+            s.native(N['battle']); s.waitstate()
+            s.copyvar(0x8004, VAR_RESULT)
+            s.native(end_native)
+            s.species(0, 0x8009)
+            s.cmp(0x8004, 1); s.goto_if(1, 'won')
+            s.msg(T['Lost%d' % k]); s.release(); s.end()
+            s.lab('won')
+            s.cmp(0x8007, 1); s.goto_if(1, 'again')
+            s.msg(T['GiveTitle%d' % k])
+            s.native(N['set'])
+            s.message(T['EarnTitle']); s.fanfare(MUS_LEVEL_UP); s.raw(b'\x6d')
+            s.msg(T['Another%d' % k]); s.release(); s.end()
+            s.lab('again'); s.msg(T['AfterWon%d' % k]); s.release(); s.end()
+        common.append(sc.build(alloc_raw, r, body))
+
+    # メタモン・3 とり・ミュウツー・ミュウ：どりょくち 100 いじょうの おなじ ポケモンを みせる（キットと 同じ）
+    def nobattle(s, L, base, L2):
+        s.begin(base, L)
+        s.lock()
+        s.species(0, 0x8009)
+        s.native(N['get'])
+        s.cmp(VAR_RESULT, 1); s.goto_if(1, 'have')
+        s.msg(T['Intro4'])
+        s.msg(T['SeePowerfulMon'])
+        s.native(N['lead']); s.cmp(VAR_RESULT, 1); s.goto_if(5, 'rel')
+        s.native(N['evs']); s.cmp(VAR_RESULT, 1); s.goto_if(5, 'rel')
+        s.msg(T['ShowPowerfulMon'])
+        s.native(N['set'])
+        s.message(T['EarnTitle']); s.fanfare(MUS_LEVEL_UP); s.raw(b'\x6d')
+        s.lab('rel'); s.release(); s.end()
+        s.lab('have'); s.msg(T['HaveTitleNoBattle']); s.release(); s.end()
+    NOB = sc.build(alloc_raw, r, nobattle)
+
+    # 1 ぴきごとの 入口：setvar 0x8009 sp ; setvar 0x8006 しゅるい ; goto
+    entry = {}
+    base = data(alloc_raw, tw, b'\0' * (16 * 152))
+    for sp in range(1, 152):
+        at = base + 16 * sp
+        cls, to = (4, NOB) if sp in NB else (tr[sp]['scls'], common[tr[sp]['scls']])
+        b = b'\x16' + H(0x8009) + H(sp) + b'\x16' + H(0x8006) + H(cls) + b'\x05' + P(to)
+        r.put(at, b.ljust(16, b'\x02'))
+        entry[sp] = at
+
+    # --- マップに おく
+    gfxc = class_gfx(r)
+    bymap = {}
+    for p in J['place']:
+        sp = p['sp']
+        if sp in NB:
+            gfx = gfxc.get((0x5B, False), 0x11A)
+        elif p['water']:
+            gfx = 0x10F if p['swim'] else 0x111
+        else:
+            gfx = gfxc.get((tr[sp]['jcls'], tr[sp]['female']), 0x10C)
+        bymap.setdefault((p['g'], p['n']), []).append((gfx, p['x'], p['y'], p['mt'], entry[sp], F_HIDE, p['elev']))
+    X = J['extra']
+
+    # あんないの 子（マサラタウン）・しょうごうの 人（タマムシマンション 3F）
+    def guide(s, L, base, L2):
+        s.begin(base, L)
+        s.lock()
+        s.msg(T['GuideIntro']); s.msg(T['GuideWho']); s.msg(T['GuideHow']); s.msg(T['GuideTitles'])
+        s.release(); s.end()
+    GUIDE = sc.build(alloc_raw, r, guide)
+
+    def titler(s, L, base, L2):
+        s.begin(base, L)
+        s.lock()
+        s.native(N['count'])
+        s.cmp(VAR_RESULT, 0); s.goto_if(1, 'none')
+        s.cmp(V_TITLE, 0); s.goto_if(1, 'w0')
+        s.cmp(V_TITLE, 152); s.goto_if(1, 'wg')
+        s.species(1, V_TITLE)
+        s.msg(T['TitleGiverWelcomeTitle']); s.goto('menu')
+        s.lab('wg'); s.raw(b'\x85\x01' + P(s.t('グランド'))); s.msg(T['TitleGiverWelcomeTitle']); s.goto('menu')
+        s.lab('w0'); s.msg(T['TitleGiverWelcomeNoTitle'])
+        s.lab('menu')
+        s.raw(b'\xe4' + P(s.t('しょうごう なし')) + H(0))                                 # dynmultipush
+        for sp in range(1, 152):
+            s.checkflag(M_FLAGS[sp]); s.goto_if(0, 'n%d' % sp)
+            s.raw(b'\xe4' + P(SPECIES_INFO + 0x2C + 0x108 * sp) + H(sp))               # ポケモンの 名前（gSpeciesInfo の 中）
+            s.lab('n%d' % sp)
+        s.checkflag(M_FLAGS[0]); s.goto_if(0, 'ng')
+        s.raw(b'\xe4' + P(s.t('グランドマスター')) + H(152))
+        s.lab('ng')
+        s.raw(b'\xe3' + H(0) + H(0) + b'\x00\x05\x00' + H(0) + b'\x06\x01' + W(0))      # dynmultistack
+        s.cmp(VAR_RESULT, 127); s.goto_if(1, 'b')
+        s.copyvar(V_TITLE, VAR_RESULT)
+        s.cmp(V_TITLE, 0); s.goto_if(1, 'c0')
+        s.cmp(V_TITLE, 152); s.goto_if(1, 'cg')
+        s.species(1, V_TITLE); s.msg(T['TitleGiverChoseMon']); s.release(); s.end()
+        s.lab('c0'); s.msg(T['TitleGiverChoseNone']); s.release(); s.end()
+        s.lab('cg'); s.msg(T['TitleGiverChoseGrand']); s.release(); s.end()
+        s.lab('b'); s.msg(T['TitleGiverPressedB']); s.release(); s.end()
+        s.lab('none'); s.msg(T['TitleGiverNoTitles']); s.release(); s.end()
+    TITLER = sc.build(alloc_raw, r, titler)
+    pt, cd = X['PalletTown'], X['CeladonCity_Condominiums_3F']
+    bymap.setdefault((pt['g'], pt['n']), []).append((gfxc.get((0x42, False), 0x13D), pt['x'], pt['y'], pt['mt'], GUIDE, F_HIDE, 3))
+    bymap.setdefault((cd['g'], cd['n']), []).append((0x14B, cd['x'], cd['y'], cd['mt'], TITLER, 0, 3))
+    hdrs = {k: u32(r.d, u32(r.d, MAPGROUPS + 4 * k[0]) - R + 4 * k[1]) - R for k in bymap}
+    olds, nfree = free_old(r, tw, sorted(set(hdrs.values())))
+    print('kit_f: うつす まえの 人の 表を あきに %d バイト' % nfree)
+    for k, objs in sorted(bymap.items()):
+        add_objects(r, alloc_raw, tw, hdrs[k], objs, olds[hdrs[k]])
+
+    # --- マップに 入る たびに F_HIDE ＝ 殿堂入り していない
+    same(r, TRANSITION, TRANSITION_OLD)
+    r.hook(TRANSITION, TRANSITION_OLD, _calls('''
+        push {r4, r5, lr}
+        ldr r0, =0x%X
+        CALL_FLAGGET
+        movs r4, r0
+        ldr r0, =0x%X
+        cmp r4, #0
+        beq 1f
+        CALL_FLAGCLEAR
+        b 2f
+1:      CALL_FLAGSET
+2:      movs r0, #3
+        CALL_TABLE
+        ldr r3, =RET
+        bx r3
+    ''' % (FLAG_SYS_GAME_CLEAR, F_HIDE), {'CALL_FLAGGET': FLAG_GET, 'CALL_FLAGCLEAR': FLAG_CLEAR, 'CALL_FLAGSET': FLAG_SET,
+                                           'CALL_TABLE': MAPSCRIPT_TABLE}))
+    USED['code'] += 64
+
+    # --- オーキドはかせ：151 の しょうごうが そろったら しょうぶ（トレーナー 397 を キットの 6 ぴきに）
+    oak(r, enc, alloc_raw, tw, J, T, N, sc)
+    return 1
+
+
+def oak(r, enc, alloc_raw, tw, J, T, N, sc):
+    e = TRAINERS + 0x34 * OAK_TRAINER
+    same(r, e + 0x1C, bytes.fromhex('6a000899'))
+    old_party = u32(r.src, e + 8)
+    same(r, e + 8, W(old_party))
+    mons = J['oak']
+    evs = data(alloc_raw, tw, b''.join(bytes(m['evs']) for m in mons).ljust(36, b'\0'))
+    pp = data(alloc_raw, tw, b''.join(_trainer_mon(r, m, evs + 6 * i) for i, m in enumerate(mons)))
+    r.put(e + 8, P(pp), W(old_party))
+    r.put(e + 0x1E, bytes([(r.src[e + 0x1E] & ~0x38) | (6 << 3)]), r.src[e + 0x1E:e + 0x1F])
+
+    def oaks(s, L, base, L2):
+        s.begin(base, L)
+        s.setvar(0x8009, 0)
+        s.native(N['get']); s.cmp(VAR_RESULT, 1); s.goto_if(1, 'orig')
+        s.native(N['count']); s.cmp(VAR_RESULT, 151); s.goto_if(5, 'orig')
+        s.lock()
+        s.yesno(T['OakAskBattle'])
+        s.cmp(VAR_RESULT, 1); s.goto_if(1, 'battle')
+        s.msg(T['OakAtLeastLetMe']); s.release(); s.end()
+        s.lab('battle')
+        s.msg(T['OakStartBattle']); s.closemsg()
+        # trainerbattle_no_intro（音楽・つづける・フラグを みない）
+        s.raw(b'\x5c' + bytes([0x94, 0]) + H(OAK_TRAINER) + W(0) + P(s.t(T['OakDefeat'])) + W(0) + b'\0\0' + H(0) + W(0) * 5)
+        s.setvar(0x8009, 0); s.native(N['set'])
+        s.msg(T['OakWonBattle'])
+        s.message(T['GrandMasterEarnTitle']); s.fanfare(MUS_EVOLVED); s.raw(b'\x6d')
+        s.release(); s.end()
+        s.lab('orig'); s.goto(LAB_OAK_SCRIPT)
+    OAK = sc.build(alloc_raw, r, oaks)
+    ev = u32(r.d, LAB_HDR + 4) - R
+    op = u32(r.d, ev + 4) - R
+    o = op + 24 * 3
+    same(r, o, bytes.fromhex('04250100060003000308110000000000297b3a082b00ffff'))
+    r.put(o + 16, P(OAK), P(LAB_OAK_SCRIPT))
 
 
 # ================================================================
@@ -616,5 +1126,6 @@ def patch(r, enc, alloc_raw, tw):
     n = 0
     dojo_hooks(r)
     n += battle_tower(r, enc, alloc_raw, tw)
+    n += master_trainers(r, enc, alloc_raw, tw, r.kit_f_end)
     print('kit_f: プログラム %d バイト、データ %d バイト' % (USED['code'], USED['data']))
     return n

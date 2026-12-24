@@ -1,0 +1,6405 @@
+{
+"texts": {
+"Intro0": "わたしは {STR_VAR_1}マスター！\\pめざすは さいきょうの\\n{STR_VAR_1}よ！",
+"NoMon0": "わたしと しょうぶ したいなら\\n{STR_VAR_1}を てもちの\\lせんとうに してきてね！",
+"Ask0": "あら あなたの {STR_VAR_1}\\nつよそうね！\\pわたしの {STR_VAR_1}と\\nしょうぶ してくれない？\\lおねがーい！",
+"AskT0": "あら こんにちは！\\nあなたの {STR_VAR_1}\\lもっと つよく なった？\\pわたしの {STR_VAR_1}と\\nしょうぶ してくれない？\\lおねがーい！",
+"Declined0": "ぶー！ わたしの {STR_VAR_1}を\\nみせたかったのにー！",
+"Accepted0": "どっちの {STR_VAR_1}が つよいか\\nしょうぶよ！",
+"Lost0": "うふふ！ やっぱり わたしの\\n{STR_VAR_1}が いちばんね！",
+"AfterWon0": "うそ…… あなたの {STR_VAR_1}\\nおもったより ずっと つよい！\\pおたがい {STR_VAR_1}が\\nだいすき なんだし\\lまた しょうぶ しましょ！",
+"GiveTitle0": "うそ…… あなたの {STR_VAR_1}\\nおもったより ずっと つよい！\\pあなたこそ {STR_VAR_1}マスターと\\nよばれるのに ふさわしいわ！",
+"Another0": "おたがい {STR_VAR_1}が\\nだいすき なんだし\\lまた しょうぶ しましょ！",
+"BattleLoss0": "その つよさ ほんものね！",
+"Intro1": "おれは {STR_VAR_1}マスター！\\pさいきょうの {STR_VAR_1}を\\nめざしているんだ！",
+"NoMon1": "おれと しょうぶ したいなら\\n{STR_VAR_1}を てもちの\\lせんとうに しておくんだな！",
+"Ask1": "おっ？ つよそうな\\n{STR_VAR_1}を つれてるな！\\pおれの {STR_VAR_1}と\\nたたかわせて みないか？",
+"AskT1": "よう！ きみの {STR_VAR_1}\\nまた つよく なったかい？\\pおれの {STR_VAR_1}と\\nたたかわせて みないか？",
+"Declined1": "ざんねんだ！ おれの {STR_VAR_1}の\\nすごさを みせられないとはな！",
+"Accepted1": "よし！ {STR_VAR_1}どうしの\\nしょうぶ スタートだ！",
+"Lost1": "ははは！ やっぱり おれの\\n{STR_VAR_1}が いちばんだ！",
+"AfterWon1": "しんじられない…… きみの\\n{STR_VAR_1}…… つよすぎる！\\pおたがい {STR_VAR_1}ずき\\nまた しょうぶ しような！",
+"GiveTitle1": "しんじられない…… きみの\\n{STR_VAR_1}…… つよすぎる！\\p{STR_VAR_1}マスターの なは\\nきみにこそ ふさわしい！",
+"Another1": "おたがい {STR_VAR_1}ずき\\nまた しょうぶ しような！",
+"BattleLoss1": "その つよさ ほんものだな",
+"Intro2": "おれは {STR_VAR_1}マスター！\\pおれの ねがいは ただひとつ\\nさいきょうの {STR_VAR_1}を\\lみつけることだ！",
+"NoMon2": "おれと しょうぶ したければ\\n{STR_VAR_1}を てもちの\\lせんとうに おくんだ！",
+"Ask2": "むむ？ おまえの {STR_VAR_1}\\nなかなか つよそうだな！\\pおれの {STR_VAR_1}と\\nたたかわせて みないか？",
+"AskT2": "おお おまえか！\\nおまえの {STR_VAR_1}は げんきか？\\pおれの {STR_VAR_1}と\\nたたかわせて みないか？",
+"Declined2": "ふむ…… おれの {STR_VAR_1}に\\nおそれを なしたか？",
+"Accepted2": "いくぞ {STR_VAR_1}！\\nせいせいどうどう しょうぶだ！",
+"Lost2": "がっはっは！ やはり おれの\\n{STR_VAR_1}が いちばんだ！",
+"AfterWon2": "ば ばかな……！ おまえの\\n{STR_VAR_1}は いままで みた\\lどの {STR_VAR_1}より つよい！\\pおなじ {STR_VAR_1}ずき どうし\\nかぞくも どうぜんだ！\\lまた しょうぶ しようぜ！",
+"GiveTitle2": "ば ばかな……！ おまえの\\n{STR_VAR_1}は いままで みた\\lどの {STR_VAR_1}より つよい！\\pおまえこそ {STR_VAR_1}マスターの\\nなに ふさわしい！",
+"Another2": "おなじ {STR_VAR_1}ずき どうし\\nかぞくも どうぜんだ！\\lまた しょうぶ しようぜ！",
+"BattleLoss2": "その つよさ ほんものだ！",
+"Intro3": "ぼくは {STR_VAR_1}マスター！\\nさいきょうの {STR_VAR_1}を\\lさがしてるんだ！",
+"NoMon3": "ぼくと しょうぶ したいなら\\n{STR_VAR_1}を てもちの\\lせんとうに してよね！",
+"Ask3": "ねえねえ きみ つよい\\n{STR_VAR_1}を もってるでしょ？\\pぼくの {STR_VAR_1}と\\nたたかわせてよ！",
+"AskT3": "やあ げんき？ いまも\\n{STR_VAR_1}を そだててるんでしょ！\\pぼくの {STR_VAR_1}と\\nたたかわせてよ！",
+"Declined3": "ちぇっ！ きみの {STR_VAR_1}が\\nたたかう ところ みたかったのに……",
+"Accepted3": "どっちの {STR_VAR_1}が つよいか\\nしょうぶだ！",
+"Lost3": "やったー！ やっぱり ぼくの\\n{STR_VAR_1}が いちばんだ！",
+"AfterWon3": "ええー！ きみの {STR_VAR_1}\\nつよすぎるよ！\\pおなじ {STR_VAR_1}ファンとして\\nまた しょうぶ したいな！",
+"GiveTitle3": "ええー！ きみの {STR_VAR_1}\\nつよすぎるよ！\\pきみこそ {STR_VAR_1}マスターだ！",
+"Another3": "おなじ {STR_VAR_1}ファンとして\\nまた しょうぶ したいな！",
+"BattleLoss3": "その つよさ ほんものだ！",
+"Intro4": "わたしは {STR_VAR_1}マスター\\nさいきょうの {STR_VAR_1}を\\lもとめている",
+"NoMon4": "わたしと たたかいたいなら\\n{STR_VAR_1}を てもちの\\lせんとうに おきなさい",
+"Ask4": "ほう？ きみは じつに\\nつよそうな {STR_VAR_1}を\\lつれているね……\\pわたしの {STR_VAR_1}と\\nたたかって みないかね？",
+"AskT4": "やあ また あえたね\\nきみの {STR_VAR_1}は げんきかね？\\pわたしの {STR_VAR_1}と\\nたたかって みないかね？",
+"Declined4": "わたしの {STR_VAR_1}の ちからを\\nみせられないとは ざんねんだ",
+"Accepted4": "では かくごは いいかね？\\nゆけ {STR_VAR_1}！",
+"Lost4": "ふふふ…… やはり わたしの\\n{STR_VAR_1}が もっとも つよい",
+"AfterWon4": "ばかな…… きみの {STR_VAR_1}は\\nつよすぎる！\\p{STR_VAR_1}を あいする もの どうし\\nまた いつか たたかおう！",
+"GiveTitle4": "ばかな…… きみの {STR_VAR_1}は\\nつよすぎる！\\pきみこそ {STR_VAR_1}マスターの\\nしょうごうに ふさわしい！",
+"Another4": "{STR_VAR_1}を あいする もの どうし\\nまた いつか たたかおう！",
+"BattleLoss4": "それこそ しんの つよさだ",
+"EarnTitle": "{PLAYER}は {STR_VAR_1}マスターの\\nしょうごうを てに いれた！",
+"SeePowerfulMon": "いちどで いいから ほんとうに\\nつよい {STR_VAR_1}を みてみたい",
+"ShowPowerfulMon": "おや これは……\\nその {STR_VAR_1}！\\pなにか とくべつな ものを\\nかんじる！\\pたたずまい からして\\nつよさが あふれでている……\\lすばらしい！\\pありがとう……\\nじつに みごとな ポケモンを\\lみせて もらった\\pきみこそ {STR_VAR_1}マスターと\\nよばれるに ふさわしい！",
+"HaveTitleNoBattle": "やあ また あえたね\\nきみの {STR_VAR_1}は げんきかね？",
+"GuideIntro": "チャンピオンに なった きみに\\nおしらせ だよ！\\pカントーの あちこちに\\nマスタートレーナーが\\lあらわれたんだ！",
+"GuideWho": "マスタートレーナーは それぞれ\\n1しゅるいの ポケモンだけを\\lそだてている トレーナーなんだ\\pいつも てを ふって しょうぶを\\nまっているから すぐに\\lみつかると おもうよ",
+"GuideHow": "あいてと おなじ しゅるいの\\nポケモンを てもちの せんとうに\\lしていれば 1たい1で\\lしょうぶ できるんだ\\pおたがい どうぐは つかえないから\\nうでだけが たよりの しょうぶさ！\\pかてば しょうごうが もらえるよ",
+"GuideTitles": "しょうごうは タマムシシティの\\nゲームかいしゃで かえられるよ\\pがんばってね！",
+"TitleGiverNoTitles": "ようこそ！\\pなんの はなしか わからない\\nかもしれないけど\\lしょうごうを てに いれたら\\lまた きてね！",
+"TitleGiverWelcomeNoTitle": "ようこそ！\\pしょうごうで よんで ほしい？",
+"TitleGiverWelcomeTitle": "ようこそ {STR_VAR_2}マスター！\\pちがう しょうごうで\\nよんで ほしい？",
+"TitleGiverChoseNone": "しょうごうは いらないの？\\nきみには ひつよう ないかもね！",
+"TitleGiverChoseGrand": "よっ グランドマスター！\\nきみに ぴったりの しょうごうだね",
+"TitleGiverPressedB": "しょうごうは かえないの？\\nいまの しょうごうが\\lよっぽど きにいってるんだね！",
+"TitleGiverChoseMon": "よっ {STR_VAR_2}マスター！\\nきみに ぴったりの しょうごうだね",
+"OakAskBattle": "おお {PLAYER}！\\nひさしぶり じゃな\\lずいぶん たくましく なったのう\\pカントーの マスタートレーナーを\\nぜんいん たおしたそうじゃな\\lじつに すばらしい！\\pポケモンへの ひたむきさ\\nしんらい そして あいじょう……\\lまったく たいしたものじゃ！\\pわしも しばらく しょうぶを\\nして おらんでな……\\pわしと むかしからの なかまたちと\\nひとつ しょうぶ してみんか？",
+"OakAtLeastLetMe": "そうか ざんねんじゃのう",
+"OakStartBattle": "けいけん ゆたかな わしの\\nポケモンたちに どこまで\\lやれるか みせて もらおう！",
+"OakDefeat": "みごとじゃ {PLAYER}！\\nきみも ポケモンも すばらしい\\lわしの めに くるいは なかった",
+"OakWonBattle": "{PLAYER}……\\pきみは まず カントーの\\nすべての ポケモンを\\lずかんに とうろく した……\\pそして すべての ポケモンを\\nそだてあげ しょうぶで\\lその うでまえを しめした……\\pわしは ながねんの けいけんと\\nふるい なかまたちで\\lきみに かてると おもったが……\\p……もう ポケモンの ちからを\\nひきだす ことに かけては\\lきみの ほうが うえかも しれんな\\pいますぐ ポケモンはかせに\\nなれるほどじゃ！\\pじゃが きみは まだまだ\\nつよく なりたいんじゃろう\\pその すばらしい せいかに\\nグランドマスターの しょうごうを\\lおくろう！\\pおめでとう {PLAYER}！",
+"GrandMasterEarnTitle": "{PLAYER}は グランドマスターの\\nしょうごうを てに いれた！",
+"OakJustWon": "しばらくは もう\\nしょうぶは せんよ\\pわしと ポケモンたちが\\nげんえきを しりぞいたのには\\lわけが あるんじゃ"
+},
+"trainers": {
+"1": {
+"key": "BULBASAUR",
+"cls": "LASS",
+"jcls": 68,
+"scls": 0,
+"name": "レナ",
+"female": true,
+"mon": {
+"iv": 255,
+"lvl": 60,
+"evs": [
+4,
+252,
+252,
+0,
+0,
+0
+],
+"nature": 8,
+"species": 1,
+"item": 522,
+"ability": 0,
+"moves": [
+113,
+213,
+34,
+14
+]
+}
+},
+"2": {
+"key": "IVYSAUR",
+"cls": "LASS",
+"jcls": 68,
+"scls": 0,
+"name": "カトリーナ",
+"female": true,
+"mon": {
+"iv": 3,
+"lvl": 60,
+"evs": [
+4,
+252,
+252,
+0,
+0,
+0
+],
+"nature": 23,
+"species": 2,
+"item": 515,
+"ability": 0,
+"moves": [
+113,
+237,
+156,
+174
+]
+}
+},
+"3": {
+"key": "VENUSAUR",
+"cls": "LASS",
+"jcls": 68,
+"scls": 0,
+"name": "サリー",
+"female": true,
+"mon": {
+"iv": 9,
+"lvl": 60,
+"evs": [
+152,
+0,
+100,
+0,
+252,
+0
+],
+"nature": 15,
+"species": 3,
+"item": 472,
+"ability": 0,
+"moves": [
+241,
+237,
+235,
+113
+]
+}
+},
+"4": {
+"key": "CHARMANDER",
+"cls": "COOLTRAINER",
+"jcls": 95,
+"scls": 1,
+"name": "ティム",
+"female": false,
+"mon": {
+"iv": 255,
+"lvl": 60,
+"evs": [
+4,
+252,
+152,
+0,
+0,
+100
+],
+"nature": 3,
+"species": 4,
+"item": 569,
+"ability": 0,
+"moves": [
+91,
+108,
+332,
+263
+]
+}
+},
+"5": {
+"key": "CHARMELEON",
+"cls": "COOLTRAINER",
+"jcls": 95,
+"scls": 1,
+"name": "クリス",
+"female": false,
+"mon": {
+"iv": 255,
+"lvl": 60,
+"evs": [
+4,
+252,
+152,
+0,
+0,
+100
+],
+"nature": 3,
+"species": 5,
+"item": 472,
+"ability": 0,
+"moves": [
+246,
+189,
+25,
+349
+]
+}
+},
+"6": {
+"key": "CHARIZARD",
+"cls": "COOLTRAINER",
+"jcls": 95,
+"scls": 1,
+"name": "エドモンド",
+"female": false,
+"mon": {
+"iv": 255,
+"lvl": 60,
+"evs": [
+104,
+0,
+252,
+100,
+0,
+54
+],
+"nature": 23,
+"species": 6,
+"item": 515,
+"ability": 0,
+"moves": [
+187,
+157,
+156,
+63
+]
+}
+},
+"7": {
+"key": "SQUIRTLE",
+"cls": "BEAUTY",
+"jcls": 82,
+"scls": 0,
+"name": "スージー",
+"female": true,
+"mon": {
+"iv": 255,
+"lvl": 60,
+"evs": [
+252,
+0,
+4,
+0,
+0,
+252
+],
+"nature": 8,
+"species": 7,
+"item": 523,
+"ability": 0,
+"moves": [
+281,
+164,
+34,
+92
+]
+}
+},
+"8": {
+"key": "WARTORTLE",
+"cls": "SWIMMER_F",
+"jcls": 83,
+"scls": 0,
+"name": "プリタ",
+"female": true,
+"mon": {
+"iv": 255,
+"lvl": 60,
+"evs": [
+252,
+0,
+4,
+0,
+0,
+252
+],
+"nature": 8,
+"species": 8,
+"item": 515,
+"ability": 0,
+"moves": [
+156,
+164,
+216,
+92
+]
+}
+},
+"9": {
+"key": "BLASTOISE",
+"cls": "SWIMMER_F",
+"jcls": 83,
+"scls": 0,
+"name": "テッサ",
+"female": true,
+"mon": {
+"iv": 255,
+"lvl": 60,
+"evs": [
+252,
+252,
+0,
+0,
+0,
+4
+],
+"nature": 23,
+"species": 9,
+"item": 472,
+"ability": 0,
+"moves": [
+213,
+89,
+205,
+92
+]
+}
+},
+"10": {
+"key": "CATERPIE",
+"cls": "BUG_CATCHER",
+"jcls": 67,
+"scls": 3,
+"name": "ジェイク",
+"female": false,
+"mon": {
+"iv": 255,
+"lvl": 60,
+"evs": [
+4,
+252,
+252,
+0,
+0,
+0
+],
+"nature": 3,
+"species": 10,
+"item": 425,
+"ability": 0,
+"moves": [
+33,
+81,
+0,
+0
+]
+}
+},
+"11": {
+"key": "METAPOD",
+"cls": "BUG_CATCHER",
+"jcls": 67,
+"scls": 3,
+"name": "ブライソン",
+"female": false,
+"mon": {
+"iv": 255,
+"lvl": 60,
+"evs": [
+4,
+252,
+252,
+0,
+0,
+0
+],
+"nature": 3,
+"species": 11,
+"item": 567,
+"ability": 0,
+"moves": [
+33,
+81,
+106,
+0
+]
+}
+},
+"12": {
+"key": "BUTTERFREE",
+"cls": "BUG_CATCHER",
+"jcls": 67,
+"scls": 3,
+"name": "ボビー",
+"female": false,
+"mon": {
+"iv": 6,
+"lvl": 60,
+"evs": [
+4,
+252,
+0,
+252,
+0,
+0
+],
+"nature": 8,
+"species": 12,
+"item": 523,
+"ability": 0,
+"moves": [
+237,
+164,
+79,
+332
+]
+}
+},
+"13": {
+"key": "WEEDLE",
+"cls": "BUG_CATCHER",
+"jcls": 67,
+"scls": 3,
+"name": "スコット",
+"female": false,
+"mon": {
+"iv": 255,
+"lvl": 60,
+"evs": [
+4,
+252,
+252,
+0,
+0,
+0
+],
+"nature": 3,
+"species": 13,
+"item": 432,
+"ability": 0,
+"moves": [
+40,
+81,
+0,
+0
+]
+}
+},
+"14": {
+"key": "KAKUNA",
+"cls": "BUG_CATCHER",
+"jcls": 67,
+"scls": 3,
+"name": "ケニー",
+"female": false,
+"mon": {
+"iv": 255,
+"lvl": 60,
+"evs": [
+4,
+252,
+252,
+0,
+0,
+0
+],
+"nature": 3,
+"species": 14,
+"item": 567,
+"ability": 0,
+"moves": [
+40,
+81,
+106,
+0
+]
+}
+},
+"15": {
+"key": "BEEDRILL",
+"cls": "BUG_CATCHER",
+"jcls": 67,
+"scls": 3,
+"name": "テリー",
+"female": false,
+"mon": {
+"iv": 6,
+"lvl": 60,
+"evs": [
+4,
+252,
+0,
+252,
+0,
+0
+],
+"nature": 3,
+"species": 15,
+"item": 471,
+"ability": 0,
+"moves": [
+237,
+14,
+116,
+332
+]
+}
+},
+"16": {
+"key": "PIDGEY",
+"cls": "BIRD_KEEPER",
+"jcls": 88,
+"scls": 1,
+"name": "ルーイ",
+"female": false,
+"mon": {
+"iv": 255,
+"lvl": 60,
+"evs": [
+4,
+252,
+252,
+0,
+0,
+0
+],
+"nature": 3,
+"species": 16,
+"item": 441,
+"ability": 0,
+"moves": [
+297,
+211,
+19,
+104
+]
+}
+},
+"17": {
+"key": "PIDGEOTTO",
+"cls": "BIRD_KEEPER",
+"jcls": 88,
+"scls": 1,
+"name": "ハウイー",
+"female": false,
+"mon": {
+"iv": 255,
+"lvl": 60,
+"evs": [
+4,
+252,
+252,
+0,
+0,
+0
+],
+"nature": 3,
+"species": 17,
+"item": 567,
+"ability": 0,
+"moves": [
+297,
+211,
+129,
+92
+]
+}
+},
+"18": {
+"key": "PIDGEOT",
+"cls": "BIRD_KEEPER",
+"jcls": 88,
+"scls": 1,
+"name": "ワイアット",
+"female": false,
+"mon": {
+"iv": 6,
+"lvl": 60,
+"evs": [
+4,
+252,
+248,
+4,
+0,
+0
+],
+"nature": 3,
+"species": 18,
+"item": 472,
+"ability": 0,
+"moves": [
+237,
+63,
+104,
+332
+]
+}
+},
+"19": {
+"key": "RATTATA",
+"cls": "YOUNGSTER",
+"jcls": 66,
+"scls": 3,
+"name": "ブレット",
+"female": false,
+"mon": {
+"iv": 255,
+"lvl": 60,
+"evs": [
+4,
+152,
+252,
+0,
+0,
+100
+],
+"nature": 3,
+"species": 19,
+"item": 471,
+"ability": 1,
+"moves": [
+116,
+158,
+103,
+86
+]
+}
+},
+"20": {
+"key": "RATICATE",
+"cls": "YOUNGSTER",
+"jcls": 66,
+"scls": 3,
+"name": "デニス",
+"female": false,
+"mon": {
+"iv": 255,
+"lvl": 60,
+"evs": [
+4,
+252,
+248,
+4,
+0,
+0
+],
+"nature": 3,
+"species": 20,
+"item": 472,
+"ability": 1,
+"moves": [
+162,
+216,
+116,
+213
+]
+}
+},
+"21": {
+"key": "SPEAROW",
+"cls": "BIRD_KEEPER",
+"jcls": 88,
+"scls": 1,
+"name": "ラルフ",
+"female": false,
+"mon": {
+"iv": 255,
+"lvl": 60,
+"evs": [
+4,
+252,
+248,
+4,
+0,
+0
+],
+"nature": 3,
+"species": 21,
+"item": 515,
+"ability": 0,
+"moves": [
+65,
+161,
+182,
+156
+]
+}
+},
+"22": {
+"key": "FEAROW",
+"cls": "BIRD_KEEPER",
+"jcls": 88,
+"scls": 1,
+"name": "セオ",
+"female": false,
+"mon": {
+"iv": 255,
+"lvl": 60,
+"evs": [
+0,
+252,
+100,
+156,
+0,
+0
+],
+"nature": 3,
+"species": 22,
+"item": 465,
+"ability": 0,
+"moves": [
+143,
+164,
+97,
+65
+]
+}
+},
+"23": {
+"key": "EKANS",
+"cls": "SCIENTIST",
+"jcls": 91,
+"scls": 4,
+"name": "ハーバート",
+"female": false,
+"mon": {
+"iv": 255,
+"lvl": 60,
+"evs": [
+4,
+252,
+252,
+0,
+0,
+0
+],
+"nature": 3,
+"species": 23,
+"item": 433,
+"ability": 0,
+"moves": [
+91,
+259,
+103,
+137
+]
+}
+},
+"24": {
+"key": "ARBOK",
+"cls": "SCIENTIST",
+"jcls": 91,
+"scls": 4,
+"name": "アダム",
+"female": false,
+"mon": {
+"iv": 255,
+"lvl": 60,
+"evs": [
+0,
+252,
+252,
+4,
+0,
+0
+],
+"nature": 8,
+"species": 24,
+"item": 472,
+"ability": 0,
+"moves": [
+89,
+182,
+103,
+137
+]
+}
+},
+"25": {
+"key": "PIKACHU",
+"cls": "LASS",
+"jcls": 68,
+"scls": 0,
+"name": "イクエ",
+"female": true,
+"mon": {
+"iv": 8,
+"lvl": 60,
+"evs": [
+4,
+0,
+100,
+0,
+252,
+152
+],
+"nature": 15,
+"species": 25,
+"item": 392,
+"ability": 0,
+"moves": [
+273,
+182,
+344,
+237
+]
+}
+},
+"26": {
+"key": "RAICHU",
+"cls": "LASS",
+"jcls": 68,
+"scls": 0,
+"name": "ロッテ",
+"female": true,
+"mon": {
+"iv": 2,
+"lvl": 60,
+"evs": [
+4,
+252,
+100,
+0,
+0,
+152
+],
+"nature": 11,
+"species": 26,
+"item": 472,
+"ability": 0,
+"moves": [
+237,
+92,
+113,
+216
+]
+}
+},
+"27": {
+"key": "SANDSHREW",
+"cls": "HIKER",
+"jcls": 74,
+"scls": 2,
+"name": "ポール",
+"female": false,
+"mon": {
+"iv": 255,
+"lvl": 60,
+"evs": [
+4,
+252,
+252,
+0,
+0,
+0
+],
+"nature": 8,
+"species": 27,
+"item": 522,
+"ability": 0,
+"moves": [
+34,
+68,
+182,
+92
+]
+}
+},
+"28": {
+"key": "SANDSLASH",
+"cls": "HIKER",
+"jcls": 74,
+"scls": 2,
+"name": "ベン",
+"female": false,
+"mon": {
+"iv": 255,
+"lvl": 60,
+"evs": [
+0,
+252,
+252,
+4,
+0,
+0
+],
+"nature": 3,
+"species": 28,
+"item": 472,
+"ability": 0,
+"moves": [
+14,
+89,
+306,
+182
+]
+}
+},
+"29": {
+"key": "NIDORAN_F",
+"cls": "COOLTRAINER",
+"jcls": 95,
+"scls": 1,
+"name": "ロニー",
+"female": false,
+"mon": {
+"iv": 255,
+"lvl": 60,
+"evs": [
+4,
+252,
+252,
+0,
+0,
+0
+],
+"nature": 3,
+"species": 29,
+"item": 522,
+"ability": 0,
+"moves": [
+91,
+189,
+260,
+204
+]
+}
+},
+"30": {
+"key": "NIDORINA",
+"cls": "COOLTRAINER",
+"jcls": 95,
+"scls": 1,
+"name": "フレッド",
+"female": false,
+"mon": {
+"iv": 2,
+"lvl": 60,
+"evs": [
+4,
+252,
+252,
+0,
+0,
+0
+],
+"nature": 3,
+"species": 30,
+"item": 515,
+"ability": 0,
+"moves": [
+237,
+189,
+260,
+156
+]
+}
+},
+"31": {
+"key": "NIDOQUEEN",
+"cls": "COOLTRAINER",
+"jcls": 95,
+"scls": 1,
+"name": "パーシー",
+"female": false,
+"mon": {
+"iv": 255,
+"lvl": 60,
+"evs": [
+4,
+0,
+252,
+0,
+252,
+0
+],
+"nature": 15,
+"species": 31,
+"item": 472,
+"ability": 0,
+"moves": [
+57,
+50,
+116,
+182
+]
+}
+},
+"32": {
+"key": "NIDORAN_M",
+"cls": "COOLTRAINER",
+"jcls": 95,
+"scls": 1,
+"name": "アルビン",
+"female": false,
+"mon": {
+"iv": 255,
+"lvl": 60,
+"evs": [
+4,
+252,
+252,
+0,
+0,
+0
+],
+"nature": 3,
+"species": 32,
+"item": 471,
+"ability": 0,
+"moves": [
+91,
+24,
+116,
+204
+]
+}
+},
+"33": {
+"key": "NIDORINO",
+"cls": "COOLTRAINER",
+"jcls": 95,
+"scls": 1,
+"name": "デイブ",
+"female": false,
+"mon": {
+"iv": 2,
+"lvl": 60,
+"evs": [
+4,
+252,
+252,
+0,
+0,
+0
+],
+"nature": 3,
+"species": 33,
+"item": 515,
+"ability": 0,
+"moves": [
+237,
+231,
+260,
+156
+]
+}
+},
+"34": {
+"key": "NIDOKING",
+"cls": "COOLTRAINER",
+"jcls": 95,
+"scls": 1,
+"name": "カールトン",
+"female": false,
+"mon": {
+"iv": 255,
+"lvl": 60,
+"evs": [
+252,
+0,
+252,
+0,
+4,
+0
+],
+"nature": 5,
+"species": 34,
+"item": 472,
+"ability": 0,
+"moves": [
+58,
+133,
+32,
+182
+]
+}
+},
+"35": {
+"key": "CLEFAIRY",
+"cls": "LASS",
+"jcls": 68,
+"scls": 0,
+"name": "チェル",
+"female": true,
+"mon": {
+"iv": 255,
+"lvl": 60,
+"evs": [
+4,
+0,
+252,
+0,
+252,
+0
+],
+"nature": 15,
+"species": 35,
+"item": 428,
+"ability": 0,
+"moves": [
+240,
+87,
+186,
+322
+]
+}
+},
+"36": {
+"key": "CLEFABLE",
+"cls": "LASS",
+"jcls": 68,
+"scls": 0,
+"name": "サンドラ",
+"female": true,
+"mon": {
+"iv": 255,
+"lvl": 60,
+"evs": [
+252,
+4,
+252,
+0,
+0,
+0
+],
+"nature": 8,
+"species": 36,
+"item": 472,
+"ability": 0,
+"moves": [
+322,
+164,
+264,
+135
+]
+}
+},
+"37": {
+"key": "VULPIX",
+"cls": "COOLTRAINER",
+"jcls": 95,
+"scls": 1,
+"name": "フィン",
+"female": false,
+"mon": {
+"iv": 255,
+"lvl": 60,
+"evs": [
+4,
+252,
+0,
+252,
+0,
+0
+],
+"nature": 3,
+"species": 37,
+"item": 522,
+"ability": 0,
+"moves": [
+109,
+95,
+91,
+216
+]
+}
+},
+"38": {
+"key": "NINETALES",
+"cls": "COOLTRAINER",
+"jcls": 95,
+"scls": 1,
+"name": "アーノルド",
+"female": false,
+"mon": {
+"iv": 11,
+"lvl": 60,
+"evs": [
+252,
+0,
+0,
+100,
+252,
+152
+],
+"nature": 15,
+"species": 38,
+"item": 472,
+"ability": 0,
+"moves": [
+109,
+237,
+50,
+286
+]
+}
+},
+"39": {
+"key": "JIGGLYPUFF",
+"cls": "LASS",
+"jcls": 68,
+"scls": 0,
+"name": "マージ",
+"female": true,
+"mon": {
+"iv": 255,
+"lvl": 60,
+"evs": [
+4,
+0,
+252,
+0,
+252,
+0
+],
+"nature": 15,
+"species": 39,
+"item": 426,
+"ability": 0,
+"moves": [
+313,
+241,
+53,
+47
+]
+}
+},
+"40": {
+"key": "WIGGLYTUFF",
+"cls": "LASS",
+"jcls": 68,
+"scls": 0,
+"name": "ユミ",
+"female": true,
+"mon": {
+"iv": 255,
+"lvl": 60,
+"evs": [
+252,
+4,
+252,
+0,
+0,
+0
+],
+"nature": 23,
+"species": 40,
+"item": 472,
+"ability": 0,
+"moves": [
+113,
+321,
+280,
+273
+]
+}
+},
+"41": {
+"key": "ZUBAT",
+"cls": "SCIENTIST",
+"jcls": 91,
+"scls": 4,
+"name": "ウエスト",
+"female": false,
+"mon": {
+"iv": 255,
+"lvl": 60,
+"evs": [
+4,
+252,
+252,
+0,
+0,
+0
+],
+"nature": 3,
+"species": 41,
+"item": 438,
+"ability": 0,
+"moves": [
+247,
+332,
+259,
+109
+]
+}
+},
+"42": {
+"key": "GOLBAT",
+"cls": "SCIENTIST",
+"jcls": 91,
+"scls": 4,
+"name": "キートン",
+"female": false,
+"mon": {
+"iv": 6,
+"lvl": 60,
+"evs": [
+4,
+252,
+0,
+252,
+0,
+0
+],
+"nature": 23,
+"species": 42,
+"item": 472,
+"ability": 0,
+"moves": [
+103,
+237,
+109,
+332
+]
+}
+},
+"43": {
+"key": "ODDISH",
+"cls": "LASS",
+"jcls": 68,
+"scls": 0,
+"name": "エイミー",
+"female": true,
+"mon": {
+"iv": 255,
+"lvl": 60,
+"evs": [
+4,
+252,
+252,
+0,
+0,
+0
+],
+"nature": 3,
+"species": 43,
+"item": 569,
+"ability": 0,
+"moves": [
+203,
+175,
+164,
+14
+]
+}
+},
+"44": {
+"key": "GLOOM",
+"cls": "LASS",
+"jcls": 68,
+"scls": 0,
+"name": "エマ",
+"female": true,
+"mon": {
+"iv": 255,
+"lvl": 60,
+"evs": [
+4,
+252,
+252,
+0,
+0,
+0
+],
+"nature": 3,
+"species": 44,
+"item": 515,
+"ability": 0,
+"moves": [
+204,
+188,
+14,
+156
+]
+}
+},
+"45": {
+"key": "VILEPLUME",
+"cls": "LASS",
+"jcls": 68,
+"scls": 0,
+"name": "サトコ",
+"female": true,
+"mon": {
+"iv": 9,
+"lvl": 60,
+"evs": [
+252,
+0,
+0,
+0,
+4,
+252
+],
+"nature": 5,
+"species": 45,
+"item": 472,
+"ability": 0,
+"moves": [
+275,
+241,
+237,
+235
+]
+}
+},
+"46": {
+"key": "PARAS",
+"cls": "BUG_CATCHER",
+"jcls": 67,
+"scls": 3,
+"name": "エバン",
+"female": false,
+"mon": {
+"iv": 255,
+"lvl": 60,
+"evs": [
+4,
+252,
+252,
+0,
+0,
+0
+],
+"nature": 3,
+"species": 46,
+"item": 434,
+"ability": 0,
+"moves": [
+147,
+332,
+14,
+188
+]
+}
+},
+"47": {
+"key": "PARASECT",
+"cls": "BUG_CATCHER",
+"jcls": 67,
+"scls": 3,
+"name": "ハンス",
+"female": false,
+"mon": {
+"iv": 3,
+"lvl": 60,
+"evs": [
+4,
+252,
+0,
+252,
+0,
+0
+],
+"nature": 3,
+"species": 47,
+"item": 472,
+"ability": 0,
+"moves": [
+147,
+237,
+14,
+164
+]
+}
+},
+"48": {
+"key": "VENONAT",
+"cls": "BUG_CATCHER",
+"jcls": 67,
+"scls": 3,
+"name": "オリー",
+"female": false,
+"mon": {
+"iv": 255,
+"lvl": 60,
+"evs": [
+4,
+0,
+0,
+0,
+252,
+252
+],
+"nature": 15,
+"species": 48,
+"item": 515,
+"ability": 0,
+"moves": [
+94,
+50,
+168,
+156
+]
+}
+},
+"49": {
+"key": "VENOMOTH",
+"cls": "BUG_CATCHER",
+"jcls": 67,
+"scls": 3,
+"name": "ラヨシュ",
+"female": false,
+"mon": {
+"iv": 255,
+"lvl": 60,
+"evs": [
+4,
+0,
+0,
+0,
+252,
+252
+],
+"nature": 15,
+"species": 49,
+"item": 472,
+"ability": 0,
+"moves": [
+94,
+207,
+103,
+50
+]
+}
+},
+"50": {
+"key": "DIGLETT",
+"cls": "HIKER",
+"jcls": 74,
+"scls": 2,
+"name": "コリン",
+"female": false,
+"mon": {
+"iv": 255,
+"lvl": 60,
+"evs": [
+4,
+252,
+252,
+0,
+0,
+0
+],
+"nature": 3,
+"species": 50,
+"item": 459,
+"ability": 0,
+"moves": [
+89,
+92,
+164,
+189
+]
+}
+},
+"51": {
+"key": "DUGTRIO",
+"cls": "HIKER",
+"jcls": 74,
+"scls": 2,
+"name": "デクスター",
+"female": false,
+"mon": {
+"iv": 255,
+"lvl": 60,
+"evs": [
+4,
+252,
+252,
+0,
+0,
+0
+],
+"nature": 3,
+"species": 51,
+"item": 442,
+"ability": 0,
+"moves": [
+89,
+161,
+332,
+63
+]
+}
+},
+"52": {
+"key": "MEOWTH",
+"cls": "YOUNGSTER",
+"jcls": 66,
+"scls": 3,
+"name": "ケン",
+"female": false,
+"mon": {
+"iv": 255,
+"lvl": 60,
+"evs": [
+4,
+252,
+252,
+0,
+0,
+0
+],
+"nature": 3,
+"species": 52,
+"item": 425,
+"ability": 0,
+"moves": [
+252,
+204,
+216,
+103
+]
+}
+},
+"53": {
+"key": "PERSIAN",
+"cls": "YOUNGSTER",
+"jcls": 66,
+"scls": 3,
+"name": "ショーン",
+"female": false,
+"mon": {
+"iv": 4,
+"lvl": 60,
+"evs": [
+4,
+252,
+0,
+252,
+0,
+0
+],
+"nature": 3,
+"species": 53,
+"item": 567,
+"ability": 0,
+"moves": [
+252,
+164,
+237,
+168
+]
+}
+},
+"54": {
+"key": "PSYDUCK",
+"cls": "SWIMMER_F",
+"jcls": 83,
+"scls": 0,
+"name": "ニコル",
+"female": true,
+"mon": {
+"iv": 255,
+"lvl": 60,
+"evs": [
+4,
+0,
+0,
+252,
+252,
+0
+],
+"nature": 15,
+"species": 54,
+"item": 435,
+"ability": 0,
+"moves": [
+95,
+113,
+347,
+94
+]
+}
+},
+"55": {
+"key": "GOLDUCK",
+"cls": "SWIMMER_F",
+"jcls": 83,
+"scls": 0,
+"name": "カミーユ",
+"female": true,
+"mon": {
+"iv": 10,
+"lvl": 60,
+"evs": [
+4,
+0,
+0,
+0,
+252,
+252
+],
+"nature": 15,
+"species": 55,
+"item": 472,
+"ability": 0,
+"moves": [
+95,
+164,
+92,
+237
+]
+}
+},
+"56": {
+"key": "MANKEY",
+"cls": "BLACK_BELT",
+"jcls": 89,
+"scls": 2,
+"name": "タダシ",
+"female": false,
+"mon": {
+"iv": 255,
+"lvl": 60,
+"evs": [
+4,
+252,
+252,
+0,
+0,
+0
+],
+"nature": 2,
+"species": 56,
+"item": 471,
+"ability": 0,
+"moves": [
+116,
+269,
+279,
+103
+]
+}
+},
+"57": {
+"key": "PRIMEAPE",
+"cls": "BLACK_BELT",
+"jcls": 89,
+"scls": 2,
+"name": "カノウ",
+"female": false,
+"mon": {
+"iv": 255,
+"lvl": 60,
+"evs": [
+4,
+252,
+252,
+0,
+0,
+0
+],
+"nature": 2,
+"species": 57,
+"item": 472,
+"ability": 0,
+"moves": [
+116,
+238,
+339,
+279
+]
+}
+},
+"58": {
+"key": "GROWLITHE",
+"cls": "COOLTRAINER",
+"jcls": 95,
+"scls": 1,
+"name": "オースチン",
+"female": false,
+"mon": {
+"iv": 255,
+"lvl": 60,
+"evs": [
+4,
+252,
+252,
+0,
+0,
+0
+],
+"nature": 3,
+"species": 58,
+"item": 433,
+"ability": 0,
+"moves": [
+336,
+91,
+34,
+204
+]
+}
+},
+"59": {
+"key": "ARCANINE",
+"cls": "COOLTRAINER",
+"jcls": 95,
+"scls": 1,
+"name": "サッチ",
+"female": false,
+"mon": {
+"iv": 6,
+"lvl": 60,
+"evs": [
+4,
+252,
+0,
+252,
+0,
+0
+],
+"nature": 3,
+"species": 59,
+"item": 460,
+"ability": 0,
+"moves": [
+245,
+63,
+237,
+34
+]
+}
+},
+"60": {
+"key": "POLIWAG",
+"cls": "LASS",
+"jcls": 68,
+"scls": 0,
+"name": "ビッキー",
+"female": true,
+"mon": {
+"iv": 255,
+"lvl": 60,
+"evs": [
+4,
+0,
+252,
+0,
+0,
+252
+],
+"nature": 5,
+"species": 60,
+"item": 472,
+"ability": 0,
+"moves": [
+111,
+301,
+94,
+104
+]
+}
+},
+"61": {
+"key": "POLIWHIRL",
+"cls": "LASS",
+"jcls": 68,
+"scls": 0,
+"name": "キンバリー",
+"female": true,
+"mon": {
+"iv": 255,
+"lvl": 60,
+"evs": [
+4,
+252,
+252,
+0,
+0,
+0
+],
+"nature": 3,
+"species": 61,
+"item": 433,
+"ability": 0,
+"moves": [
+95,
+68,
+34,
+89
+]
+}
+},
+"62": {
+"key": "POLIWRATH",
+"cls": "BLACK_BELT",
+"jcls": 89,
+"scls": 2,
+"name": "ユエン",
+"female": false,
+"mon": {
+"iv": 3,
+"lvl": 60,
+"evs": [
+4,
+252,
+0,
+252,
+0,
+0
+],
+"nature": 3,
+"species": 62,
+"item": 569,
+"ability": 0,
+"moves": [
+164,
+187,
+237,
+95
+]
+}
+},
+"63": {
+"key": "ABRA",
+"cls": "PSYCHIC",
+"jcls": 84,
+"scls": 4,
+"name": "アンジェロ",
+"female": false,
+"mon": {
+"iv": 255,
+"lvl": 60,
+"evs": [
+4,
+0,
+0,
+0,
+252,
+252
+],
+"nature": 15,
+"species": 63,
+"item": 515,
+"ability": 0,
+"moves": [
+113,
+168,
+347,
+156
+]
+}
+},
+"64": {
+"key": "KADABRA",
+"cls": "PSYCHIC",
+"jcls": 84,
+"scls": 4,
+"name": "ハイメ",
+"female": false,
+"mon": {
+"iv": 255,
+"lvl": 60,
+"evs": [
+4,
+0,
+0,
+0,
+252,
+252
+],
+"nature": 15,
+"species": 64,
+"item": 570,
+"ability": 0,
+"moves": [
+248,
+105,
+168,
+259
+]
+}
+},
+"65": {
+"key": "ALAKAZAM",
+"cls": "PSYCHIC",
+"jcls": 84,
+"scls": 4,
+"name": "フレイザー",
+"female": false,
+"mon": {
+"iv": 255,
+"lvl": 60,
+"evs": [
+4,
+0,
+0,
+0,
+252,
+252
+],
+"nature": 15,
+"species": 65,
+"item": 472,
+"ability": 0,
+"moves": [
+237,
+347,
+105,
+86
+]
+}
+},
+"66": {
+"key": "MACHOP",
+"cls": "BLACK_BELT",
+"jcls": 89,
+"scls": 2,
+"name": "マサヒロ",
+"female": false,
+"mon": {
+"iv": 255,
+"lvl": 60,
+"evs": [
+4,
+252,
+252,
+0,
+0,
+0
+],
+"nature": 2,
+"species": 66,
+"item": 418,
+"ability": 0,
+"moves": [
+116,
+279,
+68,
+227
+]
+}
+},
+"67": {
+"key": "MACHOKE",
+"cls": "BLACK_BELT",
+"jcls": 89,
+"scls": 2,
+"name": "リュウジ",
+"female": false,
+"mon": {
+"iv": 255,
+"lvl": 60,
+"evs": [
+4,
+252,
+252,
+0,
+0,
+0
+],
+"nature": 2,
+"species": 67,
+"item": 472,
+"ability": 0,
+"moves": [
+116,
+238,
+339,
+227
+]
+}
+},
+"68": {
+"key": "MACHAMP",
+"cls": "BLACK_BELT",
+"jcls": 89,
+"scls": 2,
+"name": "ランディ",
+"female": false,
+"mon": {
+"iv": 3,
+"lvl": 60,
+"evs": [
+4,
+252,
+252,
+0,
+0,
+0
+],
+"nature": 3,
+"species": 68,
+"item": 472,
+"ability": 0,
+"moves": [
+156,
+214,
+238,
+237
+]
+}
+},
+"69": {
+"key": "BELLSPROUT",
+"cls": "LASS",
+"jcls": 68,
+"scls": 0,
+"name": "ハナ",
+"female": true,
+"mon": {
+"iv": 255,
+"lvl": 60,
+"evs": [
+252,
+4,
+252,
+0,
+0,
+0
+],
+"nature": 3,
+"species": 69,
+"item": 522,
+"ability": 0,
+"moves": [
+115,
+79,
+14,
+38
+]
+}
+},
+"70": {
+"key": "WEEPINBELL",
+"cls": "LASS",
+"jcls": 68,
+"scls": 0,
+"name": "エミリー",
+"female": true,
+"mon": {
+"iv": 3,
+"lvl": 60,
+"evs": [
+4,
+252,
+0,
+252,
+0,
+0
+],
+"nature": 3,
+"species": 70,
+"item": 472,
+"ability": 0,
+"moves": [
+235,
+241,
+237,
+227
+]
+}
+},
+"71": {
+"key": "VICTREEBEL",
+"cls": "LASS",
+"jcls": 68,
+"scls": 0,
+"name": "ダイアン",
+"female": true,
+"mon": {
+"iv": 255,
+"lvl": 60,
+"evs": [
+252,
+252,
+0,
+4,
+0,
+0
+],
+"nature": 8,
+"species": 71,
+"item": 472,
+"ability": 0,
+"moves": [
+275,
+164,
+14,
+38
+]
+}
+},
+"72": {
+"key": "TENTACOOL",
+"cls": "SCIENTIST",
+"jcls": 91,
+"scls": 4,
+"name": "フランシス",
+"female": false,
+"mon": {
+"iv": 255,
+"lvl": 60,
+"evs": [
+4,
+252,
+0,
+252,
+0,
+0
+],
+"nature": 3,
+"species": 72,
+"item": 567,
+"ability": 0,
+"moves": [
+14,
+216,
+109,
+168
+]
+}
+},
+"73": {
+"key": "TENTACRUEL",
+"cls": "SCIENTIST",
+"jcls": 91,
+"scls": 4,
+"name": "メルビン",
+"female": false,
+"mon": {
+"iv": 2,
+"lvl": 60,
+"evs": [
+252,
+252,
+4,
+0,
+0,
+0
+],
+"nature": 8,
+"species": 73,
+"item": 472,
+"ability": 0,
+"moves": [
+14,
+164,
+237,
+112
+]
+}
+},
+"74": {
+"key": "GEODUDE",
+"cls": "HIKER",
+"jcls": 74,
+"scls": 2,
+"name": "アーウィン",
+"female": false,
+"mon": {
+"iv": 255,
+"lvl": 60,
+"evs": [
+252,
+4,
+252,
+0,
+0,
+0
+],
+"nature": 8,
+"species": 74,
+"item": 522,
+"ability": 1,
+"moves": [
+92,
+89,
+68,
+182
+]
+}
+},
+"75": {
+"key": "GRAVELER",
+"cls": "HIKER",
+"jcls": 74,
+"scls": 2,
+"name": "ディラン",
+"female": false,
+"mon": {
+"iv": 255,
+"lvl": 60,
+"evs": [
+4,
+252,
+0,
+252,
+0,
+0
+],
+"nature": 3,
+"species": 75,
+"item": 515,
+"ability": 1,
+"moves": [
+207,
+89,
+68,
+156
+]
+}
+},
+"76": {
+"key": "GOLEM",
+"cls": "HIKER",
+"jcls": 74,
+"scls": 2,
+"name": "バレンチノ",
+"female": false,
+"mon": {
+"iv": 7,
+"lvl": 60,
+"evs": [
+4,
+0,
+252,
+252,
+0,
+0
+],
+"nature": 10,
+"species": 76,
+"item": 570,
+"ability": 1,
+"moves": [
+237,
+156,
+214,
+164
+]
+}
+},
+"77": {
+"key": "PONYTA",
+"cls": "COOLTRAINER",
+"jcls": 95,
+"scls": 1,
+"name": "ギャレット",
+"female": false,
+"mon": {
+"iv": 255,
+"lvl": 60,
+"evs": [
+4,
+252,
+252,
+0,
+0,
+0
+],
+"nature": 3,
+"species": 77,
+"item": 472,
+"ability": 1,
+"moves": [
+204,
+34,
+97,
+182
+]
+}
+},
+"78": {
+"key": "RAPIDASH",
+"cls": "COOLTRAINER",
+"jcls": 95,
+"scls": 1,
+"name": "レイモンド",
+"female": false,
+"mon": {
+"iv": 2,
+"lvl": 60,
+"evs": [
+4,
+252,
+252,
+0,
+0,
+0
+],
+"nature": 3,
+"species": 78,
+"item": 515,
+"ability": 1,
+"moves": [
+95,
+237,
+204,
+156
+]
+}
+},
+"79": {
+"key": "SLOWPOKE",
+"cls": "BEAUTY",
+"jcls": 82,
+"scls": 0,
+"name": "ジル",
+"female": true,
+"mon": {
+"iv": 255,
+"lvl": 60,
+"evs": [
+4,
+252,
+252,
+0,
+0,
+0
+],
+"nature": 3,
+"species": 79,
+"item": 515,
+"ability": 1,
+"moves": [
+187,
+156,
+34,
+133
+]
+}
+},
+"80": {
+"key": "SLOWBRO",
+"cls": "BEAUTY",
+"jcls": 82,
+"scls": 0,
+"name": "ハルカ",
+"female": true,
+"mon": {
+"iv": 5,
+"lvl": 60,
+"evs": [
+4,
+252,
+0,
+252,
+0,
+0
+],
+"nature": 3,
+"species": 80,
+"item": 472,
+"ability": 1,
+"moves": [
+174,
+237,
+86,
+133
+]
+}
+},
+"81": {
+"key": "MAGNEMITE",
+"cls": "SCIENTIST",
+"jcls": 91,
+"scls": 4,
+"name": "マレー",
+"female": false,
+"mon": {
+"iv": 255,
+"lvl": 60,
+"evs": [
+4,
+0,
+0,
+252,
+252,
+0
+],
+"nature": 15,
+"species": 81,
+"item": 428,
+"ability": 1,
+"moves": [
+319,
+240,
+87,
+207
+]
+}
+},
+"82": {
+"key": "MAGNETON",
+"cls": "SCIENTIST",
+"jcls": 91,
+"scls": 4,
+"name": "ジュリアン",
+"female": false,
+"mon": {
+"iv": 9,
+"lvl": 60,
+"evs": [
+4,
+0,
+0,
+252,
+252,
+0
+],
+"nature": 15,
+"species": 82,
+"item": 472,
+"ability": 1,
+"moves": [
+319,
+237,
+86,
+164
+]
+}
+},
+"83": {
+"key": "FARFETCHD",
+"cls": "BIRD_KEEPER",
+"jcls": 88,
+"scls": 1,
+"name": "モー",
+"female": false,
+"mon": {
+"iv": 255,
+"lvl": 60,
+"evs": [
+4,
+252,
+252,
+0,
+0,
+0
+],
+"nature": 3,
+"species": 83,
+"item": 393,
+"ability": 0,
+"moves": [
+14,
+163,
+282,
+297
+]
+}
+},
+"84": {
+"key": "DODUO",
+"cls": "BIRD_KEEPER",
+"jcls": 88,
+"scls": 1,
+"name": "バーニー",
+"female": false,
+"mon": {
+"iv": 255,
+"lvl": 60,
+"evs": [
+252,
+252,
+4,
+0,
+0,
+0
+],
+"nature": 3,
+"species": 84,
+"item": 567,
+"ability": 1,
+"moves": [
+203,
+283,
+98,
+164
+]
+}
+},
+"85": {
+"key": "DODRIO",
+"cls": "BIRD_KEEPER",
+"jcls": 88,
+"scls": 1,
+"name": "シーモア",
+"female": false,
+"mon": {
+"iv": 6,
+"lvl": 60,
+"evs": [
+4,
+252,
+252,
+0,
+0,
+0
+],
+"nature": 3,
+"species": 85,
+"item": 472,
+"ability": 1,
+"moves": [
+156,
+237,
+259,
+92
+]
+}
+},
+"86": {
+"key": "SEEL",
+"cls": "BEAUTY",
+"jcls": 82,
+"scls": 0,
+"name": "アイナ",
+"female": true,
+"mon": {
+"iv": 255,
+"lvl": 60,
+"evs": [
+4,
+252,
+0,
+252,
+0,
+0
+],
+"nature": 13,
+"species": 86,
+"item": 465,
+"ability": 0,
+"moves": [
+195,
+252,
+29,
+333
+]
+}
+},
+"87": {
+"key": "DEWGONG",
+"cls": "BEAUTY",
+"jcls": 82,
+"scls": 0,
+"name": "ロイス",
+"female": true,
+"mon": {
+"iv": 255,
+"lvl": 60,
+"evs": [
+4,
+252,
+252,
+0,
+0,
+0
+],
+"nature": 3,
+"species": 87,
+"item": 472,
+"ability": 0,
+"moves": [
+34,
+252,
+329,
+227
+]
+}
+},
+"88": {
+"key": "GRIMER",
+"cls": "SCIENTIST",
+"jcls": 91,
+"scls": 4,
+"name": "コリー",
+"female": false,
+"mon": {
+"iv": 255,
+"lvl": 60,
+"evs": [
+4,
+252,
+0,
+252,
+0,
+0
+],
+"nature": 3,
+"species": 88,
+"item": 522,
+"ability": 0,
+"moves": [
+151,
+34,
+103,
+107
+]
+}
+},
+"89": {
+"key": "MUK",
+"cls": "SCIENTIST",
+"jcls": 91,
+"scls": 4,
+"name": "ゴードン",
+"female": false,
+"mon": {
+"iv": 2,
+"lvl": 60,
+"evs": [
+4,
+252,
+252,
+0,
+0,
+0
+],
+"nature": 3,
+"species": 89,
+"item": 472,
+"ability": 0,
+"moves": [
+174,
+325,
+237,
+50
+]
+}
+},
+"90": {
+"key": "SHELLDER",
+"cls": "SWIMMER_F",
+"jcls": 83,
+"scls": 0,
+"name": "シェリー",
+"female": true,
+"mon": {
+"iv": 255,
+"lvl": 60,
+"evs": [
+4,
+252,
+0,
+0,
+0,
+252
+],
+"nature": 23,
+"species": 90,
+"item": 522,
+"ability": 0,
+"moves": [
+103,
+38,
+207,
+92
+]
+}
+},
+"91": {
+"key": "CLOYSTER",
+"cls": "SWIMMER_F",
+"jcls": 83,
+"scls": 0,
+"name": "ローズ",
+"female": true,
+"mon": {
+"iv": 10,
+"lvl": 60,
+"evs": [
+4,
+0,
+0,
+0,
+252,
+252
+],
+"nature": 20,
+"species": 91,
+"item": 472,
+"ability": 0,
+"moves": [
+182,
+259,
+92,
+237
+]
+}
+},
+"92": {
+"key": "GASTLY",
+"cls": "PSYCHIC",
+"jcls": 84,
+"scls": 4,
+"name": "アリン",
+"female": false,
+"mon": {
+"iv": 255,
+"lvl": 60,
+"evs": [
+4,
+0,
+0,
+0,
+252,
+252
+],
+"nature": 15,
+"species": 92,
+"item": 522,
+"ability": 0,
+"moves": [
+95,
+138,
+174,
+207
+]
+}
+},
+"93": {
+"key": "HAUNTER",
+"cls": "PSYCHIC",
+"jcls": 84,
+"scls": 4,
+"name": "ダニー",
+"female": false,
+"mon": {
+"iv": 255,
+"lvl": 60,
+"evs": [
+4,
+0,
+0,
+0,
+252,
+252
+],
+"nature": 15,
+"species": 93,
+"item": 570,
+"ability": 0,
+"moves": [
+164,
+94,
+168,
+269
+]
+}
+},
+"94": {
+"key": "GENGAR",
+"cls": "PSYCHIC",
+"jcls": 84,
+"scls": 4,
+"name": "ロス",
+"female": false,
+"mon": {
+"iv": 255,
+"lvl": 60,
+"evs": [
+4,
+0,
+0,
+0,
+252,
+252
+],
+"nature": 15,
+"species": 94,
+"item": 472,
+"ability": 0,
+"moves": [
+95,
+261,
+94,
+194
+]
+}
+},
+"95": {
+"key": "ONIX",
+"cls": "HIKER",
+"jcls": 74,
+"scls": 2,
+"name": "ジム",
+"female": false,
+"mon": {
+"iv": 255,
+"lvl": 60,
+"evs": [
+4,
+252,
+252,
+0,
+0,
+0
+],
+"nature": 3,
+"species": 95,
+"item": 472,
+"ability": 0,
+"moves": [
+89,
+231,
+259,
+103
+]
+}
+},
+"96": {
+"key": "DROWZEE",
+"cls": "PSYCHIC",
+"jcls": 84,
+"scls": 4,
+"name": "アントン",
+"female": false,
+"mon": {
+"iv": 255,
+"lvl": 60,
+"evs": [
+4,
+252,
+0,
+252,
+0,
+0
+],
+"nature": 3,
+"species": 96,
+"item": 569,
+"ability": 0,
+"moves": [
+187,
+216,
+168,
+50
+]
+}
+},
+"97": {
+"key": "HYPNO",
+"cls": "PSYCHIC",
+"jcls": 84,
+"scls": 4,
+"name": "ブラド",
+"female": false,
+"mon": {
+"iv": 255,
+"lvl": 60,
+"evs": [
+4,
+0,
+0,
+0,
+252,
+252
+],
+"nature": 15,
+"species": 97,
+"item": 472,
+"ability": 0,
+"moves": [
+115,
+92,
+237,
+50
+]
+}
+},
+"98": {
+"key": "KRABBY",
+"cls": "COOLTRAINER",
+"jcls": 95,
+"scls": 1,
+"name": "カール",
+"female": false,
+"mon": {
+"iv": 255,
+"lvl": 60,
+"evs": [
+4,
+252,
+0,
+152,
+0,
+100
+],
+"nature": 13,
+"species": 98,
+"item": 569,
+"ability": 1,
+"moves": [
+14,
+203,
+175,
+216
+]
+}
+},
+"99": {
+"key": "KINGLER",
+"cls": "COOLTRAINER",
+"jcls": 95,
+"scls": 1,
+"name": "レオポルド",
+"female": false,
+"mon": {
+"iv": 10,
+"lvl": 60,
+"evs": [
+4,
+0,
+252,
+0,
+252,
+0
+],
+"nature": 15,
+"species": 99,
+"item": 472,
+"ability": 1,
+"moves": [
+237,
+133,
+282,
+12
+]
+}
+},
+"100": {
+"key": "VOLTORB",
+"cls": "SCIENTIST",
+"jcls": 91,
+"scls": 4,
+"name": "ハンフリー",
+"female": false,
+"mon": {
+"iv": 255,
+"lvl": 60,
+"evs": [
+4,
+252,
+0,
+0,
+0,
+252
+],
+"nature": 3,
+"species": 100,
+"item": 437,
+"ability": 0,
+"moves": [
+113,
+205,
+164,
+269
+]
+}
+},
+"101": {
+"key": "ELECTRODE",
+"cls": "SCIENTIST",
+"jcls": 91,
+"scls": 4,
+"name": "エルトン",
+"female": false,
+"mon": {
+"iv": 2,
+"lvl": 60,
+"evs": [
+4,
+252,
+0,
+0,
+0,
+252
+],
+"nature": 3,
+"species": 101,
+"item": 472,
+"ability": 0,
+"moves": [
+237,
+164,
+113,
+207
+]
+}
+},
+"102": {
+"key": "EXEGGCUTE",
+"cls": "LASS",
+"jcls": 68,
+"scls": 0,
+"name": "サマー",
+"female": true,
+"mon": {
+"iv": 255,
+"lvl": 60,
+"evs": [
+4,
+252,
+0,
+0,
+0,
+252
+],
+"nature": 3,
+"species": 102,
+"item": 432,
+"ability": 0,
+"moves": [
+113,
+79,
+188,
+235
+]
+}
+},
+"103": {
+"key": "EXEGGUTOR",
+"cls": "LASS",
+"jcls": 68,
+"scls": 0,
+"name": "シンディ",
+"female": true,
+"mon": {
+"iv": 9,
+"lvl": 60,
+"evs": [
+4,
+0,
+0,
+0,
+252,
+252
+],
+"nature": 15,
+"species": 103,
+"item": 472,
+"ability": 0,
+"moves": [
+79,
+164,
+275,
+237
+]
+}
+},
+"104": {
+"key": "CUBONE",
+"cls": "HIKER",
+"jcls": 74,
+"scls": 2,
+"name": "リヒター",
+"female": false,
+"mon": {
+"iv": 255,
+"lvl": 60,
+"evs": [
+4,
+252,
+252,
+0,
+0,
+0
+],
+"nature": 3,
+"species": 104,
+"item": 394,
+"ability": 0,
+"moves": [
+38,
+116,
+14,
+34
+]
+}
+},
+"105": {
+"key": "MAROWAK",
+"cls": "HIKER",
+"jcls": 74,
+"scls": 2,
+"name": "ジュリアス",
+"female": false,
+"mon": {
+"iv": 255,
+"lvl": 60,
+"evs": [
+4,
+252,
+252,
+0,
+0,
+0
+],
+"nature": 3,
+"species": 105,
+"item": 394,
+"ability": 0,
+"moves": [
+14,
+155,
+116,
+207
+]
+}
+},
+"106": {
+"key": "HITMONLEE",
+"cls": "BLACK_BELT",
+"jcls": 89,
+"scls": 2,
+"name": "チェン",
+"female": false,
+"mon": {
+"iv": 3,
+"lvl": 60,
+"evs": [
+4,
+252,
+252,
+0,
+0,
+0
+],
+"nature": 3,
+"species": 106,
+"item": 472,
+"ability": 0,
+"moves": [
+164,
+237,
+183,
+339
+]
+}
+},
+"107": {
+"key": "HITMONCHAN",
+"cls": "BLACK_BELT",
+"jcls": 89,
+"scls": 2,
+"name": "ウォン",
+"female": false,
+"mon": {
+"iv": 3,
+"lvl": 60,
+"evs": [
+4,
+252,
+252,
+0,
+0,
+0
+],
+"nature": 3,
+"species": 107,
+"item": 472,
+"ability": 0,
+"moves": [
+97,
+237,
+183,
+92
+]
+}
+},
+"108": {
+"key": "LICKITUNG",
+"cls": "YOUNGSTER",
+"jcls": 66,
+"scls": 3,
+"name": "シド",
+"female": false,
+"mon": {
+"iv": 255,
+"lvl": 60,
+"evs": [
+4,
+252,
+252,
+0,
+0,
+0
+],
+"nature": 3,
+"species": 108,
+"item": 472,
+"ability": 1,
+"moves": [
+280,
+174,
+164,
+264
+]
+}
+},
+"109": {
+"key": "KOFFING",
+"cls": "SCIENTIST",
+"jcls": 91,
+"scls": 4,
+"name": "アルバート",
+"female": false,
+"mon": {
+"iv": 255,
+"lvl": 60,
+"evs": [
+4,
+0,
+0,
+0,
+252,
+252
+],
+"nature": 15,
+"species": 109,
+"item": 522,
+"ability": 0,
+"moves": [
+60,
+261,
+259,
+108
+]
+}
+},
+"110": {
+"key": "WEEZING",
+"cls": "SCIENTIST",
+"jcls": 91,
+"scls": 4,
+"name": "ドニー",
+"female": false,
+"mon": {
+"iv": 255,
+"lvl": 60,
+"evs": [
+4,
+0,
+0,
+0,
+252,
+252
+],
+"nature": 15,
+"species": 110,
+"item": 472,
+"ability": 0,
+"moves": [
+60,
+261,
+164,
+194
+]
+}
+},
+"111": {
+"key": "RHYHORN",
+"cls": "HIKER",
+"jcls": 74,
+"scls": 2,
+"name": "ファルカス",
+"female": false,
+"mon": {
+"iv": 255,
+"lvl": 60,
+"evs": [
+4,
+252,
+252,
+0,
+0,
+0
+],
+"nature": 3,
+"species": 111,
+"item": 433,
+"ability": 1,
+"moves": [
+32,
+189,
+14,
+89
+]
+}
+},
+"112": {
+"key": "RHYDON",
+"cls": "HIKER",
+"jcls": 74,
+"scls": 2,
+"name": "ユージン",
+"female": false,
+"mon": {
+"iv": 255,
+"lvl": 60,
+"evs": [
+4,
+0,
+100,
+0,
+252,
+152
+],
+"nature": 15,
+"species": 112,
+"item": 472,
+"ability": 1,
+"moves": [
+57,
+92,
+68,
+240
+]
+}
+},
+"113": {
+"key": "CHANSEY",
+"cls": "LASS",
+"jcls": 68,
+"scls": 0,
+"name": "ミズキ",
+"female": true,
+"mon": {
+"iv": 255,
+"lvl": 60,
+"evs": [
+152,
+100,
+252,
+0,
+0,
+4
+],
+"nature": 3,
+"species": 113,
+"item": 395,
+"ability": 1,
+"moves": [
+312,
+92,
+135,
+249
+]
+}
+},
+"114": {
+"key": "TANGELA",
+"cls": "LASS",
+"jcls": 68,
+"scls": 0,
+"name": "ハーリーン",
+"female": true,
+"mon": {
+"iv": 255,
+"lvl": 60,
+"evs": [
+252,
+252,
+4,
+0,
+0,
+0
+],
+"nature": 3,
+"species": 114,
+"item": 472,
+"ability": 0,
+"moves": [
+79,
+275,
+188,
+14
+]
+}
+},
+"115": {
+"key": "KANGASKHAN",
+"cls": "COOLTRAINER",
+"jcls": 95,
+"scls": 1,
+"name": "マック",
+"female": false,
+"mon": {
+"iv": 255,
+"lvl": 60,
+"evs": [
+4,
+252,
+0,
+252,
+0,
+0
+],
+"nature": 3,
+"species": 115,
+"item": 472,
+"ability": 0,
+"moves": [
+156,
+280,
+252,
+164
+]
+}
+},
+"116": {
+"key": "HORSEA",
+"cls": "SWIMMER_F",
+"jcls": 83,
+"scls": 0,
+"name": "ビバリー",
+"female": true,
+"mon": {
+"iv": 255,
+"lvl": 60,
+"evs": [
+4,
+252,
+0,
+252,
+0,
+0
+],
+"nature": 3,
+"species": 116,
+"item": 569,
+"ability": 0,
+"moves": [
+203,
+175,
+349,
+216
+]
+}
+},
+"117": {
+"key": "SEADRA",
+"cls": "SWIMMER_F",
+"jcls": 83,
+"scls": 0,
+"name": "ルーシー",
+"female": true,
+"mon": {
+"iv": 10,
+"lvl": 60,
+"evs": [
+4,
+0,
+0,
+0,
+252,
+252
+],
+"nature": 15,
+"species": 117,
+"item": 472,
+"ability": 0,
+"moves": [
+237,
+50,
+164,
+225
+]
+}
+},
+"118": {
+"key": "GOLDEEN",
+"cls": "SWIMMER_F",
+"jcls": 83,
+"scls": 0,
+"name": "エベット",
+"female": true,
+"mon": {
+"iv": 255,
+"lvl": 60,
+"evs": [
+4,
+252,
+0,
+252,
+0,
+0
+],
+"nature": 3,
+"species": 118,
+"item": 569,
+"ability": 0,
+"moves": [
+92,
+216,
+203,
+175
+]
+}
+},
+"119": {
+"key": "SEAKING",
+"cls": "SWIMMER_F",
+"jcls": 83,
+"scls": 0,
+"name": "アリアナ",
+"female": true,
+"mon": {
+"iv": 255,
+"lvl": 60,
+"evs": [
+4,
+252,
+0,
+252,
+0,
+0
+],
+"nature": 3,
+"species": 119,
+"item": 472,
+"ability": 0,
+"moves": [
+32,
+216,
+207,
+156
+]
+}
+},
+"120": {
+"key": "STARYU",
+"cls": "BEAUTY",
+"jcls": 82,
+"scls": 0,
+"name": "ジョー",
+"female": true,
+"mon": {
+"iv": 255,
+"lvl": 60,
+"evs": [
+4,
+0,
+0,
+0,
+252,
+252
+],
+"nature": 15,
+"species": 120,
+"item": 522,
+"ability": 0,
+"moves": [
+85,
+92,
+293,
+57
+]
+}
+},
+"121": {
+"key": "STARMIE",
+"cls": "PSYCHIC",
+"jcls": 84,
+"scls": 4,
+"name": "ハリソン",
+"female": false,
+"mon": {
+"iv": 255,
+"lvl": 60,
+"evs": [
+4,
+0,
+0,
+0,
+252,
+252
+],
+"nature": 15,
+"species": 121,
+"item": 472,
+"ability": 0,
+"moves": [
+85,
+105,
+57,
+322
+]
+}
+},
+"122": {
+"key": "MR_MIME",
+"cls": "PSYCHIC",
+"jcls": 84,
+"scls": 4,
+"name": "ルイ",
+"female": false,
+"mon": {
+"iv": 5,
+"lvl": 60,
+"evs": [
+4,
+0,
+0,
+0,
+252,
+252
+],
+"nature": 3,
+"species": 122,
+"item": 442,
+"ability": 0,
+"moves": [
+271,
+96,
+237,
+280
+]
+}
+},
+"123": {
+"key": "SCYTHER",
+"cls": "BUG_CATCHER",
+"jcls": 67,
+"scls": 3,
+"name": "ルーイー",
+"female": false,
+"mon": {
+"iv": 3,
+"lvl": 60,
+"evs": [
+4,
+252,
+0,
+252,
+0,
+0
+],
+"nature": 3,
+"species": 123,
+"item": 472,
+"ability": 0,
+"moves": [
+237,
+211,
+14,
+98
+]
+}
+},
+"124": {
+"key": "JYNX",
+"cls": "PSYCHIC",
+"jcls": 84,
+"scls": 4,
+"name": "エイブリー",
+"female": false,
+"mon": {
+"iv": 255,
+"lvl": 60,
+"evs": [
+4,
+252,
+0,
+0,
+0,
+252
+],
+"nature": 3,
+"species": 124,
+"item": 472,
+"ability": 0,
+"moves": [
+247,
+142,
+252,
+259
+]
+}
+},
+"125": {
+"key": "ELECTABUZZ",
+"cls": "SCIENTIST",
+"jcls": 91,
+"scls": 4,
+"name": "リーバイ",
+"female": false,
+"mon": {
+"iv": 255,
+"lvl": 60,
+"evs": [
+4,
+252,
+0,
+0,
+0,
+252
+],
+"nature": 3,
+"species": 125,
+"item": 472,
+"ability": 0,
+"moves": [
+238,
+103,
+98,
+113
+]
+}
+},
+"126": {
+"key": "MAGMAR",
+"cls": "COOLTRAINER",
+"jcls": 95,
+"scls": 1,
+"name": "ジェイス",
+"female": false,
+"mon": {
+"iv": 255,
+"lvl": 60,
+"evs": [
+4,
+252,
+152,
+0,
+0,
+100
+],
+"nature": 3,
+"species": 126,
+"item": 472,
+"ability": 0,
+"moves": [
+238,
+103,
+92,
+109
+]
+}
+},
+"127": {
+"key": "PINSIR",
+"cls": "BUG_CATCHER",
+"jcls": 67,
+"scls": 3,
+"name": "リョウタ",
+"female": false,
+"mon": {
+"iv": 255,
+"lvl": 60,
+"evs": [
+4,
+252,
+252,
+0,
+0,
+0
+],
+"nature": 3,
+"species": 127,
+"item": 472,
+"ability": 0,
+"moves": [
+14,
+157,
+63,
+116
+]
+}
+},
+"128": {
+"key": "TAUROS",
+"cls": "COOLTRAINER",
+"jcls": 95,
+"scls": 1,
+"name": "ジャクソン",
+"female": false,
+"mon": {
+"iv": 255,
+"lvl": 60,
+"evs": [
+4,
+252,
+252,
+0,
+0,
+0
+],
+"nature": 3,
+"species": 128,
+"item": 460,
+"ability": 0,
+"moves": [
+216,
+63,
+156,
+214
+]
+}
+},
+"129": {
+"key": "MAGIKARP",
+"cls": "YOUNGSTER",
+"jcls": 66,
+"scls": 3,
+"name": "イーストン",
+"female": false,
+"mon": {
+"iv": 255,
+"lvl": 60,
+"evs": [
+4,
+252,
+252,
+0,
+0,
+0
+],
+"nature": 3,
+"species": 129,
+"item": 469,
+"ability": 0,
+"moves": [
+175,
+33,
+150,
+0
+]
+}
+},
+"130": {
+"key": "GYARADOS",
+"cls": "COOLTRAINER",
+"jcls": 95,
+"scls": 1,
+"name": "ドミニク",
+"female": false,
+"mon": {
+"iv": 255,
+"lvl": 60,
+"evs": [
+4,
+0,
+252,
+0,
+0,
+252
+],
+"nature": 15,
+"species": 130,
+"item": 472,
+"ability": 0,
+"moves": [
+87,
+240,
+164,
+259
+]
+}
+},
+"131": {
+"key": "LAPRAS",
+"cls": "LASS",
+"jcls": 68,
+"scls": 0,
+"name": "ヘイゼル",
+"female": true,
+"mon": {
+"iv": 255,
+"lvl": 60,
+"evs": [
+4,
+0,
+252,
+0,
+0,
+252
+],
+"nature": 15,
+"species": 131,
+"item": 472,
+"ability": 0,
+"moves": [
+240,
+87,
+92,
+329
+]
+}
+},
+"133": {
+"key": "EEVEE",
+"cls": "LASS",
+"jcls": 68,
+"scls": 0,
+"name": "アオイ",
+"female": true,
+"mon": {
+"iv": 255,
+"lvl": 60,
+"evs": [
+4,
+252,
+252,
+0,
+0,
+0
+],
+"nature": 3,
+"species": 133,
+"item": 522,
+"ability": 0,
+"moves": [
+174,
+216,
+321,
+273
+]
+}
+},
+"134": {
+"key": "VAPOREON",
+"cls": "LASS",
+"jcls": 68,
+"scls": 0,
+"name": "ユエ",
+"female": true,
+"mon": {
+"iv": 10,
+"lvl": 60,
+"evs": [
+252,
+0,
+4,
+0,
+0,
+252
+],
+"nature": 15,
+"species": 134,
+"item": 472,
+"ability": 0,
+"moves": [
+151,
+237,
+164,
+273
+]
+}
+},
+"135": {
+"key": "JOLTEON",
+"cls": "SCIENTIST",
+"jcls": 91,
+"scls": 4,
+"name": "アルフォン",
+"female": false,
+"mon": {
+"iv": 2,
+"lvl": 60,
+"evs": [
+4,
+252,
+0,
+0,
+0,
+252
+],
+"nature": 3,
+"species": 135,
+"item": 472,
+"ability": 0,
+"moves": [
+237,
+98,
+174,
+273
+]
+}
+},
+"136": {
+"key": "FLAREON",
+"cls": "COOLTRAINER",
+"jcls": 95,
+"scls": 1,
+"name": "ダックス",
+"female": false,
+"mon": {
+"iv": 2,
+"lvl": 60,
+"evs": [
+4,
+252,
+252,
+0,
+0,
+0
+],
+"nature": 3,
+"species": 136,
+"item": 472,
+"ability": 0,
+"moves": [
+237,
+182,
+174,
+273
+]
+}
+},
+"137": {
+"key": "PORYGON",
+"cls": "SCIENTIST",
+"jcls": 91,
+"scls": 4,
+"name": "ジョーダン",
+"female": false,
+"mon": {
+"iv": 255,
+"lvl": 60,
+"evs": [
+252,
+0,
+4,
+0,
+252,
+0
+],
+"nature": 15,
+"species": 137,
+"item": 472,
+"ability": 0,
+"moves": [
+86,
+85,
+160,
+105
+]
+}
+},
+"138": {
+"key": "OMANYTE",
+"cls": "HIKER",
+"jcls": 74,
+"scls": 2,
+"name": "コルソン",
+"female": false,
+"mon": {
+"iv": 255,
+"lvl": 60,
+"evs": [
+252,
+252,
+4,
+0,
+0,
+0
+],
+"nature": 3,
+"species": 138,
+"item": 515,
+"ability": 1,
+"moves": [
+341,
+92,
+182,
+156
+]
+}
+},
+"139": {
+"key": "OMASTAR",
+"cls": "HIKER",
+"jcls": 74,
+"scls": 2,
+"name": "ライオネル",
+"female": false,
+"mon": {
+"iv": 7,
+"lvl": 60,
+"evs": [
+252,
+0,
+4,
+0,
+0,
+252
+],
+"nature": 15,
+"species": 139,
+"item": 472,
+"ability": 1,
+"moves": [
+237,
+92,
+207,
+196
+]
+}
+},
+"140": {
+"key": "KABUTO",
+"cls": "HIKER",
+"jcls": 74,
+"scls": 2,
+"name": "バーナビー",
+"female": false,
+"mon": {
+"iv": 255,
+"lvl": 60,
+"evs": [
+252,
+0,
+4,
+0,
+252,
+0
+],
+"nature": 15,
+"species": 140,
+"item": 429,
+"ability": 1,
+"moves": [
+282,
+72,
+319,
+182
+]
+}
+},
+"141": {
+"key": "KABUTOPS",
+"cls": "HIKER",
+"jcls": 74,
+"scls": 2,
+"name": "ケンジ",
+"female": false,
+"mon": {
+"iv": 255,
+"lvl": 60,
+"evs": [
+0,
+0,
+4,
+0,
+252,
+252
+],
+"nature": 20,
+"species": 141,
+"item": 473,
+"ability": 1,
+"moves": [
+202,
+109,
+282,
+196
+]
+}
+},
+"142": {
+"key": "AERODACTYL",
+"cls": "HIKER",
+"jcls": 74,
+"scls": 2,
+"name": "ヒサト",
+"female": false,
+"mon": {
+"iv": 255,
+"lvl": 60,
+"evs": [
+4,
+252,
+252,
+0,
+0,
+0
+],
+"nature": 3,
+"species": 142,
+"item": 472,
+"ability": 1,
+"moves": [
+157,
+259,
+231,
+97
+]
+}
+},
+"143": {
+"key": "SNORLAX",
+"cls": "COOLTRAINER",
+"jcls": 95,
+"scls": 1,
+"name": "ジェイ",
+"female": false,
+"mon": {
+"iv": 255,
+"lvl": 60,
+"evs": [
+4,
+252,
+252,
+0,
+0,
+0
+],
+"nature": 8,
+"species": 143,
+"item": 472,
+"ability": 0,
+"moves": [
+281,
+187,
+156,
+280
+]
+}
+},
+"147": {
+"key": "DRATINI",
+"cls": "COOLTRAINER",
+"jcls": 95,
+"scls": 1,
+"name": "ジラード",
+"female": false,
+"mon": {
+"iv": 255,
+"lvl": 60,
+"evs": [
+4,
+0,
+0,
+0,
+252,
+252
+],
+"nature": 20,
+"species": 147,
+"item": 521,
+"ability": 0,
+"moves": [
+200,
+196,
+156,
+113
+]
+}
+},
+"148": {
+"key": "DRAGONAIR",
+"cls": "COOLTRAINER",
+"jcls": 95,
+"scls": 1,
+"name": "アルジュン",
+"female": false,
+"mon": {
+"iv": 255,
+"lvl": 60,
+"evs": [
+4,
+0,
+0,
+0,
+252,
+252
+],
+"nature": 15,
+"species": 148,
+"item": 521,
+"ability": 0,
+"moves": [
+200,
+97,
+156,
+164
+]
+}
+},
+"149": {
+"key": "DRAGONITE",
+"cls": "COOLTRAINER",
+"jcls": 95,
+"scls": 1,
+"name": "グレイソン",
+"female": false,
+"mon": {
+"iv": 255,
+"lvl": 60,
+"evs": [
+4,
+0,
+0,
+0,
+252,
+252
+],
+"nature": 15,
+"species": 149,
+"item": 472,
+"ability": 0,
+"moves": [
+8,
+113,
+92,
+182
+]
+}
+}
+},
+"place": [
+{
+"map": "CeladonCity",
+"g": 37,
+"n": 6,
+"sp": 88,
+"swim": false,
+"water": false,
+"x": 28,
+"y": 19,
+"elev": 3,
+"mt": 8
+},
+{
+"map": "CeladonCity",
+"g": 37,
+"n": 6,
+"sp": 71,
+"swim": false,
+"water": false,
+"x": 23,
+"y": 35,
+"elev": 3,
+"mt": 8
+},
+{
+"map": "CeladonCity_Condominiums_2F",
+"g": 44,
+"n": 8,
+"sp": 122,
+"swim": false,
+"water": false,
+"x": 2,
+"y": 17,
+"elev": 3,
+"mt": 7
+},
+{
+"map": "CeladonCity_Condominiums_RoofRoom",
+"g": 44,
+"n": 11,
+"sp": 4,
+"swim": false,
+"water": false,
+"x": 0,
+"y": 4,
+"elev": 3,
+"mt": 9
+},
+{
+"map": "CeladonCity_DepartmentStore_2F",
+"g": 44,
+"n": 1,
+"sp": 134,
+"swim": false,
+"water": false,
+"x": 12,
+"y": 13,
+"elev": 3,
+"mt": 9
+},
+{
+"map": "CeladonCity_DepartmentStore_3F",
+"g": 44,
+"n": 2,
+"sp": 135,
+"swim": false,
+"water": false,
+"x": 1,
+"y": 12,
+"elev": 3,
+"mt": 7
+},
+{
+"map": "CeladonCity_DepartmentStore_4F",
+"g": 44,
+"n": 3,
+"sp": 136,
+"swim": false,
+"water": false,
+"x": 0,
+"y": 9,
+"elev": 3,
+"mt": 10
+},
+{
+"map": "CeladonCity_GameCorner",
+"g": 44,
+"n": 14,
+"sp": 137,
+"swim": false,
+"water": false,
+"x": 2,
+"y": 4,
+"elev": 3,
+"mt": 8
+},
+{
+"map": "CeladonCity_Hotel",
+"g": 44,
+"n": 19,
+"sp": 130,
+"swim": false,
+"water": false,
+"x": 10,
+"y": 3,
+"elev": 3,
+"mt": 10
+},
+{
+"map": "CeladonCity_Hotel",
+"g": 44,
+"n": 19,
+"sp": 59,
+"swim": false,
+"water": false,
+"x": 16,
+"y": 3,
+"elev": 3,
+"mt": 9
+},
+{
+"map": "CeruleanCity",
+"g": 37,
+"n": 3,
+"sp": 62,
+"swim": false,
+"water": false,
+"x": 8,
+"y": 11,
+"elev": 3,
+"mt": 8
+},
+{
+"map": "CeruleanCity",
+"g": 37,
+"n": 3,
+"sp": 124,
+"swim": false,
+"water": false,
+"x": 7,
+"y": 33,
+"elev": 3,
+"mt": 10
+},
+{
+"map": "CeruleanCity_BikeShop",
+"g": 41,
+"n": 6,
+"sp": 84,
+"swim": false,
+"water": false,
+"x": 0,
+"y": 6,
+"elev": 3,
+"mt": 10
+},
+{
+"map": "CeruleanCity_House2",
+"g": 41,
+"n": 1,
+"sp": 20,
+"swim": false,
+"water": false,
+"x": 6,
+"y": 2,
+"elev": 3,
+"mt": 8
+},
+{
+"map": "CeruleanCity_House3",
+"g": 41,
+"n": 2,
+"sp": 61,
+"swim": false,
+"water": false,
+"x": 10,
+"y": 4,
+"elev": 3,
+"mt": 10
+},
+{
+"map": "CeruleanCity_House5",
+"g": 41,
+"n": 9,
+"sp": 149,
+"swim": false,
+"water": false,
+"x": 10,
+"y": 6,
+"elev": 3,
+"mt": 9
+},
+{
+"map": "CinnabarIsland",
+"g": 37,
+"n": 8,
+"sp": 103,
+"swim": false,
+"water": false,
+"x": 4,
+"y": 8,
+"elev": 3,
+"mt": 8
+},
+{
+"map": "CinnabarIsland_PokemonLab_ExperimentRoom",
+"g": 46,
+"n": 4,
+"sp": 139,
+"swim": false,
+"water": false,
+"x": 1,
+"y": 9,
+"elev": 3,
+"mt": 7
+},
+{
+"map": "DiglettsCave_B1F",
+"g": 35,
+"n": 37,
+"sp": 51,
+"swim": false,
+"water": false,
+"x": 51,
+"y": 43,
+"elev": 3,
+"mt": 10
+},
+{
+"map": "DiglettsCave_SouthEntrance",
+"g": 35,
+"n": 38,
+"sp": 50,
+"swim": false,
+"water": false,
+"x": 7,
+"y": 2,
+"elev": 3,
+"mt": 8
+},
+{
+"map": "FuchsiaCity",
+"g": 37,
+"n": 7,
+"sp": 115,
+"swim": false,
+"water": false,
+"x": 15,
+"y": 5,
+"elev": 3,
+"mt": 8
+},
+{
+"map": "FuchsiaCity",
+"g": 37,
+"n": 7,
+"sp": 128,
+"swim": false,
+"water": false,
+"x": 19,
+"y": 21,
+"elev": 3,
+"mt": 7
+},
+{
+"map": "FuchsiaCity_House2",
+"g": 45,
+"n": 8,
+"sp": 67,
+"swim": false,
+"water": false,
+"x": 7,
+"y": 2,
+"elev": 3,
+"mt": 8
+},
+{
+"map": "FuchsiaCity_PokemonCenter_1F",
+"g": 45,
+"n": 5,
+"sp": 113,
+"swim": false,
+"water": false,
+"x": 5,
+"y": 4,
+"elev": 3,
+"mt": 8
+},
+{
+"map": "LavenderTown",
+"g": 37,
+"n": 4,
+"sp": 92,
+"swim": false,
+"water": false,
+"x": 13,
+"y": 9,
+"elev": 3,
+"mt": 9
+},
+{
+"map": "LavenderTown",
+"g": 37,
+"n": 4,
+"sp": 93,
+"swim": false,
+"water": false,
+"x": 21,
+"y": 12,
+"elev": 3,
+"mt": 8
+},
+{
+"map": "LavenderTown",
+"g": 37,
+"n": 4,
+"sp": 94,
+"swim": false,
+"water": false,
+"x": 17,
+"y": 13,
+"elev": 3,
+"mt": 10
+},
+{
+"map": "LavenderTown_VolunteerPokemonHouse",
+"g": 42,
+"n": 2,
+"sp": 105,
+"swim": false,
+"water": false,
+"x": 10,
+"y": 2,
+"elev": 3,
+"mt": 7
+},
+{
+"map": "MtMoon_1F",
+"g": 35,
+"n": 1,
+"sp": 46,
+"swim": false,
+"water": false,
+"x": 44,
+"y": 3,
+"elev": 3,
+"mt": 9
+},
+{
+"map": "MtMoon_B1F",
+"g": 35,
+"n": 2,
+"sp": 36,
+"swim": false,
+"water": false,
+"x": 22,
+"y": 2,
+"elev": 3,
+"mt": 8
+},
+{
+"map": "MtMoon_B2F",
+"g": 35,
+"n": 3,
+"sp": 138,
+"swim": false,
+"water": false,
+"x": 40,
+"y": 6,
+"elev": 3,
+"mt": 7
+},
+{
+"map": "MtMoon_B2F",
+"g": 35,
+"n": 3,
+"sp": 140,
+"swim": false,
+"water": false,
+"x": 33,
+"y": 27,
+"elev": 3,
+"mt": 7
+},
+{
+"map": "PewterCity",
+"g": 37,
+"n": 2,
+"sp": 21,
+"swim": false,
+"water": false,
+"x": 27,
+"y": 30,
+"elev": 3,
+"mt": 7
+},
+{
+"map": "PewterCity",
+"g": 37,
+"n": 2,
+"sp": 44,
+"swim": false,
+"water": false,
+"x": 6,
+"y": 21,
+"elev": 3,
+"mt": 9
+},
+{
+"map": "PewterCity_House2",
+"g": 40,
+"n": 7,
+"sp": 141,
+"swim": false,
+"water": false,
+"x": 9,
+"y": 2,
+"elev": 3,
+"mt": 7
+},
+{
+"map": "PewterCity_Museum_1F",
+"g": 40,
+"n": 0,
+"sp": 142,
+"swim": false,
+"water": false,
+"x": 1,
+"y": 9,
+"elev": 3,
+"mt": 7
+},
+{
+"map": "PewterCity_Museum_2F",
+"g": 40,
+"n": 1,
+"sp": 76,
+"swim": false,
+"water": false,
+"x": 3,
+"y": 2,
+"elev": 3,
+"mt": 7
+},
+{
+"map": "PewterCity_PokemonCenter_1F",
+"g": 40,
+"n": 5,
+"sp": 39,
+"swim": false,
+"water": false,
+"x": 3,
+"y": 3,
+"elev": 3,
+"mt": 8
+},
+{
+"map": "PokemonMansion_1F",
+"g": 35,
+"n": 59,
+"sp": 126,
+"swim": false,
+"water": false,
+"x": 26,
+"y": 13,
+"elev": 3,
+"mt": 9
+},
+{
+"map": "PokemonMansion_2F",
+"g": 35,
+"n": 60,
+"sp": 89,
+"swim": false,
+"water": false,
+"x": 20,
+"y": 17,
+"elev": 3,
+"mt": 8
+},
+{
+"map": "PokemonMansion_3F",
+"g": 35,
+"n": 61,
+"sp": 132,
+"swim": false,
+"water": false,
+"x": 36,
+"y": 7,
+"elev": 3,
+"mt": 10
+},
+{
+"map": "PokemonMansion_B1F",
+"g": 35,
+"n": 62,
+"sp": 150,
+"swim": false,
+"water": false,
+"x": 25,
+"y": 24,
+"elev": 3,
+"mt": 7
+},
+{
+"map": "PokemonMansion_B1F",
+"g": 35,
+"n": 62,
+"sp": 151,
+"swim": false,
+"water": false,
+"x": 9,
+"y": 19,
+"elev": 3,
+"mt": 10
+},
+{
+"map": "PokemonTower_4F",
+"g": 35,
+"n": 91,
+"sp": 131,
+"swim": false,
+"water": false,
+"x": 19,
+"y": 13,
+"elev": 3,
+"mt": 7
+},
+{
+"map": "PokemonTower_5F",
+"g": 35,
+"n": 92,
+"sp": 97,
+"swim": false,
+"water": false,
+"x": 4,
+"y": 13,
+"elev": 3,
+"mt": 10
+},
+{
+"map": "PokemonTower_6F",
+"g": 35,
+"n": 93,
+"sp": 26,
+"swim": false,
+"water": false,
+"x": 5,
+"y": 5,
+"elev": 3,
+"mt": 8
+},
+{
+"map": "PokemonTower_7F",
+"g": 35,
+"n": 94,
+"sp": 70,
+"swim": false,
+"water": false,
+"x": 11,
+"y": 7,
+"elev": 3,
+"mt": 7
+},
+{
+"map": "PowerPlant",
+"g": 35,
+"n": 95,
+"sp": 100,
+"swim": false,
+"water": false,
+"x": 41,
+"y": 22,
+"elev": 3,
+"mt": 8
+},
+{
+"map": "PowerPlant",
+"g": 35,
+"n": 95,
+"sp": 145,
+"swim": false,
+"water": false,
+"x": 27,
+"y": 9,
+"elev": 3,
+"mt": 7
+},
+{
+"map": "RockTunnel_1F",
+"g": 35,
+"n": 81,
+"sp": 74,
+"swim": false,
+"water": false,
+"x": 9,
+"y": 14,
+"elev": 3,
+"mt": 10
+},
+{
+"map": "RockTunnel_B1F",
+"g": 35,
+"n": 82,
+"sp": 41,
+"swim": false,
+"water": false,
+"x": 10,
+"y": 1,
+"elev": 3,
+"mt": 8
+},
+{
+"map": "RocketHideout_B1F",
+"g": 35,
+"n": 42,
+"sp": 24,
+"swim": false,
+"water": false,
+"x": 1,
+"y": 26,
+"elev": 3,
+"mt": 9
+},
+{
+"map": "RocketHideout_B2F",
+"g": 35,
+"n": 43,
+"sp": 112,
+"swim": false,
+"water": false,
+"x": 0,
+"y": 18,
+"elev": 3,
+"mt": 10
+},
+{
+"map": "RocketHideout_B3F",
+"g": 35,
+"n": 44,
+"sp": 110,
+"swim": false,
+"water": false,
+"x": 8,
+"y": 2,
+"elev": 3,
+"mt": 7
+},
+{
+"map": "RocketHideout_B4F",
+"g": 35,
+"n": 45,
+"sp": 53,
+"swim": false,
+"water": false,
+"x": 8,
+"y": 14,
+"elev": 3,
+"mt": 7
+},
+{
+"map": "Route10",
+"g": 37,
+"n": 28,
+"sp": 19,
+"swim": false,
+"water": false,
+"x": 15,
+"y": 13,
+"elev": 3,
+"mt": 9
+},
+{
+"map": "Route10",
+"g": 37,
+"n": 28,
+"sp": 125,
+"swim": false,
+"water": false,
+"x": 2,
+"y": 42,
+"elev": 4,
+"mt": 10
+},
+{
+"map": "Route10",
+"g": 37,
+"n": 28,
+"sp": 5,
+"swim": false,
+"water": false,
+"x": 7,
+"y": 68,
+"elev": 3,
+"mt": 7
+},
+{
+"map": "Route10",
+"g": 37,
+"n": 28,
+"sp": 65,
+"swim": false,
+"water": false,
+"x": 9,
+"y": 61,
+"elev": 4,
+"mt": 8
+},
+{
+"map": "Route11",
+"g": 37,
+"n": 29,
+"sp": 11,
+"swim": false,
+"water": false,
+"x": 55,
+"y": 6,
+"elev": 3,
+"mt": 10
+},
+{
+"map": "Route11",
+"g": 37,
+"n": 29,
+"sp": 27,
+"swim": false,
+"water": false,
+"x": 12,
+"y": 15,
+"elev": 3,
+"mt": 7
+},
+{
+"map": "Route11_EastEntrance_2F",
+"g": 56,
+"n": 1,
+"sp": 57,
+"swim": false,
+"water": false,
+"x": 3,
+"y": 9,
+"elev": 3,
+"mt": 10
+},
+{
+"map": "Route12",
+"g": 37,
+"n": 30,
+"sp": 7,
+"swim": false,
+"water": false,
+"x": 8,
+"y": 19,
+"elev": 3,
+"mt": 8
+},
+{
+"map": "Route12",
+"g": 37,
+"n": 30,
+"sp": 117,
+"swim": true,
+"water": true,
+"x": 22,
+"y": 14,
+"elev": 3,
+"mt": 8
+},
+{
+"map": "Route12",
+"g": 37,
+"n": 30,
+"sp": 118,
+"swim": true,
+"water": true,
+"x": 22,
+"y": 87,
+"elev": 3,
+"mt": 9
+},
+{
+"map": "Route12",
+"g": 37,
+"n": 30,
+"sp": 60,
+"swim": false,
+"water": false,
+"x": 16,
+"y": 82,
+"elev": 3,
+"mt": 7
+},
+{
+"map": "Route12_NorthEntrance_2F",
+"g": 57,
+"n": 1,
+"sp": 18,
+"swim": false,
+"water": false,
+"x": 7,
+"y": 2,
+"elev": 3,
+"mt": 7
+},
+{
+"map": "Route13",
+"g": 37,
+"n": 31,
+"sp": 119,
+"swim": true,
+"water": true,
+"x": 55,
+"y": 19,
+"elev": 3,
+"mt": 8
+},
+{
+"map": "Route13",
+"g": 37,
+"n": 31,
+"sp": 14,
+"swim": false,
+"water": false,
+"x": 68,
+"y": 18,
+"elev": 3,
+"mt": 8
+},
+{
+"map": "Route14",
+"g": 37,
+"n": 32,
+"sp": 45,
+"swim": false,
+"water": false,
+"x": 7,
+"y": 11,
+"elev": 3,
+"mt": 10
+},
+{
+"map": "Route14",
+"g": 37,
+"n": 32,
+"sp": 2,
+"swim": false,
+"water": false,
+"x": 18,
+"y": 52,
+"elev": 3,
+"mt": 8
+},
+{
+"map": "Route15",
+"g": 37,
+"n": 33,
+"sp": 114,
+"swim": false,
+"water": false,
+"x": 17,
+"y": 5,
+"elev": 3,
+"mt": 9
+},
+{
+"map": "Route15",
+"g": 37,
+"n": 33,
+"sp": 49,
+"swim": false,
+"water": false,
+"x": 43,
+"y": 5,
+"elev": 3,
+"mt": 7
+},
+{
+"map": "Route15",
+"g": 37,
+"n": 33,
+"sp": 85,
+"swim": false,
+"water": false,
+"x": 61,
+"y": 12,
+"elev": 3,
+"mt": 8
+},
+{
+"map": "Route15_WestEntrance_2F",
+"g": 58,
+"n": 1,
+"sp": 123,
+"swim": false,
+"water": false,
+"x": 3,
+"y": 8,
+"elev": 3,
+"mt": 10
+},
+{
+"map": "Route16",
+"g": 37,
+"n": 34,
+"sp": 17,
+"swim": false,
+"water": false,
+"x": 34,
+"y": 28,
+"elev": 3,
+"mt": 8
+},
+{
+"map": "Route16",
+"g": 37,
+"n": 34,
+"sp": 143,
+"swim": false,
+"water": false,
+"x": 38,
+"y": 23,
+"elev": 3,
+"mt": 8
+},
+{
+"map": "Route16",
+"g": 37,
+"n": 34,
+"sp": 133,
+"swim": false,
+"water": false,
+"x": 39,
+"y": 23,
+"elev": 3,
+"mt": 7
+},
+{
+"map": "Route16_NorthEntrance_1F",
+"g": 59,
+"n": 1,
+"sp": 101,
+"swim": false,
+"water": false,
+"x": 4,
+"y": 2,
+"elev": 3,
+"mt": 8
+},
+{
+"map": "Route16_NorthEntrance_2F",
+"g": 59,
+"n": 2,
+"sp": 108,
+"swim": false,
+"water": false,
+"x": 7,
+"y": 10,
+"elev": 3,
+"mt": 10
+},
+{
+"map": "Route18",
+"g": 37,
+"n": 36,
+"sp": 10,
+"swim": false,
+"water": false,
+"x": 49,
+"y": 7,
+"elev": 3,
+"mt": 8
+},
+{
+"map": "Route18",
+"g": 37,
+"n": 36,
+"sp": 22,
+"swim": false,
+"water": false,
+"x": 39,
+"y": 17,
+"elev": 3,
+"mt": 7
+},
+{
+"map": "Route18",
+"g": 37,
+"n": 36,
+"sp": 111,
+"swim": false,
+"water": false,
+"x": 46,
+"y": 17,
+"elev": 3,
+"mt": 10
+},
+{
+"map": "Route18_EastEntrance_1F",
+"g": 60,
+"n": 0,
+"sp": 109,
+"swim": false,
+"water": false,
+"x": 11,
+"y": 3,
+"elev": 3,
+"mt": 8
+},
+{
+"map": "Route18_EastEntrance_2F",
+"g": 60,
+"n": 1,
+"sp": 127,
+"swim": false,
+"water": false,
+"x": 10,
+"y": 4,
+"elev": 3,
+"mt": 8
+},
+{
+"map": "Route19",
+"g": 37,
+"n": 37,
+"sp": 120,
+"swim": false,
+"water": false,
+"x": 16,
+"y": 6,
+"elev": 3,
+"mt": 9
+},
+{
+"map": "Route19",
+"g": 37,
+"n": 37,
+"sp": 116,
+"swim": true,
+"water": true,
+"x": 17,
+"y": 27,
+"elev": 3,
+"mt": 9
+},
+{
+"map": "Route19",
+"g": 37,
+"n": 37,
+"sp": 90,
+"swim": true,
+"water": true,
+"x": 12,
+"y": 55,
+"elev": 1,
+"mt": 7
+},
+{
+"map": "Route2",
+"g": 37,
+"n": 20,
+"sp": 16,
+"swim": false,
+"water": false,
+"x": 2,
+"y": 71,
+"elev": 3,
+"mt": 9
+},
+{
+"map": "Route2",
+"g": 37,
+"n": 20,
+"sp": 47,
+"swim": false,
+"water": false,
+"x": 21,
+"y": 75,
+"elev": 3,
+"mt": 10
+},
+{
+"map": "Route20",
+"g": 37,
+"n": 38,
+"sp": 9,
+"swim": true,
+"water": true,
+"x": 83,
+"y": 11,
+"elev": 3,
+"mt": 7
+},
+{
+"map": "Route20",
+"g": 37,
+"n": 38,
+"sp": 72,
+"swim": false,
+"water": false,
+"x": 76,
+"y": 7,
+"elev": 3,
+"mt": 7
+},
+{
+"map": "Route20",
+"g": 37,
+"n": 38,
+"sp": 91,
+"swim": true,
+"water": true,
+"x": 64,
+"y": 13,
+"elev": 3,
+"mt": 9
+},
+{
+"map": "Route20",
+"g": 37,
+"n": 38,
+"sp": 8,
+"swim": true,
+"water": true,
+"x": 39,
+"y": 2,
+"elev": 3,
+"mt": 8
+},
+{
+"map": "Route20",
+"g": 37,
+"n": 38,
+"sp": 73,
+"swim": false,
+"water": false,
+"x": 23,
+"y": 8,
+"elev": 3,
+"mt": 9
+},
+{
+"map": "Route21_North",
+"g": 37,
+"n": 39,
+"sp": 80,
+"swim": false,
+"water": false,
+"x": 8,
+"y": 30,
+"elev": 3,
+"mt": 9
+},
+{
+"map": "Route21_South",
+"g": 37,
+"n": 40,
+"sp": 79,
+"swim": false,
+"water": false,
+"x": 5,
+"y": 23,
+"elev": 3,
+"mt": 9
+},
+{
+"map": "Route21_South",
+"g": 37,
+"n": 40,
+"sp": 54,
+"swim": true,
+"water": true,
+"x": 2,
+"y": 34,
+"elev": 3,
+"mt": 10
+},
+{
+"map": "Route23",
+"g": 37,
+"n": 42,
+"sp": 147,
+"swim": false,
+"water": false,
+"x": 2,
+"y": 104,
+"elev": 3,
+"mt": 10
+},
+{
+"map": "Route23",
+"g": 37,
+"n": 42,
+"sp": 31,
+"swim": false,
+"water": false,
+"x": 15,
+"y": 71,
+"elev": 3,
+"mt": 7
+},
+{
+"map": "Route23",
+"g": 37,
+"n": 42,
+"sp": 34,
+"swim": false,
+"water": false,
+"x": 8,
+"y": 54,
+"elev": 3,
+"mt": 10
+},
+{
+"map": "Route23",
+"g": 37,
+"n": 42,
+"sp": 6,
+"swim": false,
+"water": false,
+"x": 2,
+"y": 11,
+"elev": 3,
+"mt": 8
+},
+{
+"map": "Route23",
+"g": 37,
+"n": 42,
+"sp": 3,
+"swim": false,
+"water": false,
+"x": 17,
+"y": 24,
+"elev": 3,
+"mt": 8
+},
+{
+"map": "Route24",
+"g": 37,
+"n": 43,
+"sp": 48,
+"swim": false,
+"water": false,
+"x": 3,
+"y": 11,
+"elev": 4,
+"mt": 8
+},
+{
+"map": "Route24",
+"g": 37,
+"n": 43,
+"sp": 102,
+"swim": false,
+"water": false,
+"x": 16,
+"y": 21,
+"elev": 3,
+"mt": 9
+},
+{
+"map": "Route25",
+"g": 37,
+"n": 44,
+"sp": 121,
+"swim": false,
+"water": false,
+"x": 60,
+"y": 11,
+"elev": 3,
+"mt": 10
+},
+{
+"map": "Route2_ViridianForest_NorthEntrance",
+"g": 49,
+"n": 3,
+"sp": 12,
+"swim": false,
+"water": false,
+"x": 4,
+"y": 2,
+"elev": 3,
+"mt": 10
+},
+{
+"map": "Route3",
+"g": 37,
+"n": 21,
+"sp": 29,
+"swim": false,
+"water": false,
+"x": 43,
+"y": 5,
+"elev": 3,
+"mt": 8
+},
+{
+"map": "Route4",
+"g": 37,
+"n": 22,
+"sp": 1,
+"swim": false,
+"water": false,
+"x": 58,
+"y": 3,
+"elev": 3,
+"mt": 8
+},
+{
+"map": "Route4",
+"g": 37,
+"n": 22,
+"sp": 32,
+"swim": false,
+"water": false,
+"x": 20,
+"y": 14,
+"elev": 3,
+"mt": 9
+},
+{
+"map": "Route4",
+"g": 37,
+"n": 22,
+"sp": 23,
+"swim": false,
+"water": false,
+"x": 85,
+"y": 9,
+"elev": 3,
+"mt": 8
+},
+{
+"map": "Route4",
+"g": 37,
+"n": 22,
+"sp": 55,
+"swim": true,
+"water": true,
+"x": 98,
+"y": 14,
+"elev": 3,
+"mt": 10
+},
+{
+"map": "Route4_PokemonCenter_1F",
+"g": 50,
+"n": 0,
+"sp": 129,
+"swim": false,
+"water": false,
+"x": 3,
+"y": 2,
+"elev": 3,
+"mt": 9
+},
+{
+"map": "Route5",
+"g": 37,
+"n": 23,
+"sp": 56,
+"swim": false,
+"water": false,
+"x": 23,
+"y": 12,
+"elev": 3,
+"mt": 8
+},
+{
+"map": "Route6",
+"g": 37,
+"n": 24,
+"sp": 37,
+"swim": false,
+"water": false,
+"x": 28,
+"y": 6,
+"elev": 3,
+"mt": 9
+},
+{
+"map": "Route7",
+"g": 37,
+"n": 25,
+"sp": 58,
+"swim": false,
+"water": false,
+"x": 16,
+"y": 4,
+"elev": 3,
+"mt": 9
+},
+{
+"map": "Route7_EastEntrance",
+"g": 53,
+"n": 0,
+"sp": 28,
+"swim": false,
+"water": false,
+"x": 8,
+"y": 6,
+"elev": 3,
+"mt": 9
+},
+{
+"map": "Route8",
+"g": 37,
+"n": 26,
+"sp": 15,
+"swim": false,
+"water": false,
+"x": 40,
+"y": 18,
+"elev": 3,
+"mt": 7
+},
+{
+"map": "Route8_WestEntrance",
+"g": 54,
+"n": 0,
+"sp": 104,
+"swim": false,
+"water": false,
+"x": 4,
+"y": 4,
+"elev": 3,
+"mt": 8
+},
+{
+"map": "Route9",
+"g": 37,
+"n": 27,
+"sp": 38,
+"swim": false,
+"water": false,
+"x": 40,
+"y": 32,
+"elev": 4,
+"mt": 10
+},
+{
+"map": "SaffronCity",
+"g": 37,
+"n": 10,
+"sp": 77,
+"swim": false,
+"water": false,
+"x": 40,
+"y": 22,
+"elev": 3,
+"mt": 9
+},
+{
+"map": "SaffronCity",
+"g": 37,
+"n": 10,
+"sp": 78,
+"swim": false,
+"water": false,
+"x": 16,
+"y": 9,
+"elev": 3,
+"mt": 8
+},
+{
+"map": "SaffronCity",
+"g": 37,
+"n": 10,
+"sp": 35,
+"swim": false,
+"water": false,
+"x": 25,
+"y": 15,
+"elev": 3,
+"mt": 8
+},
+{
+"map": "SaffronCity_Dojo",
+"g": 48,
+"n": 2,
+"sp": 106,
+"swim": false,
+"water": false,
+"x": 2,
+"y": 3,
+"elev": 3,
+"mt": 8
+},
+{
+"map": "SaffronCity_Dojo",
+"g": 48,
+"n": 2,
+"sp": 107,
+"swim": false,
+"water": false,
+"x": 10,
+"y": 3,
+"elev": 3,
+"mt": 8
+},
+{
+"map": "SaffronCity_MrPsychicsHouse",
+"g": 48,
+"n": 8,
+"sp": 64,
+"swim": false,
+"water": false,
+"x": 10,
+"y": 2,
+"elev": 3,
+"mt": 9
+},
+{
+"map": "SeafoamIslands_1F",
+"g": 35,
+"n": 83,
+"sp": 86,
+"swim": false,
+"water": false,
+"x": 27,
+"y": 13,
+"elev": 3,
+"mt": 7
+},
+{
+"map": "SeafoamIslands_B1F",
+"g": 35,
+"n": 84,
+"sp": 87,
+"swim": false,
+"water": false,
+"x": 20,
+"y": 18,
+"elev": 3,
+"mt": 10
+},
+{
+"map": "SeafoamIslands_B3F",
+"g": 35,
+"n": 86,
+"sp": 148,
+"swim": false,
+"water": false,
+"x": 23,
+"y": 14,
+"elev": 4,
+"mt": 7
+},
+{
+"map": "SeafoamIslands_B4F",
+"g": 35,
+"n": 87,
+"sp": 144,
+"swim": false,
+"water": false,
+"x": 11,
+"y": 7,
+"elev": 4,
+"mt": 7
+},
+{
+"map": "SilphCo_11F",
+"g": 35,
+"n": 57,
+"sp": 40,
+"swim": false,
+"water": false,
+"x": 12,
+"y": 18,
+"elev": 3,
+"mt": 7
+},
+{
+"map": "SilphCo_1F",
+"g": 35,
+"n": 47,
+"sp": 99,
+"swim": false,
+"water": false,
+"x": 9,
+"y": 12,
+"elev": 3,
+"mt": 10
+},
+{
+"map": "SilphCo_4F",
+"g": 35,
+"n": 50,
+"sp": 66,
+"swim": false,
+"water": false,
+"x": 7,
+"y": 13,
+"elev": 3,
+"mt": 9
+},
+{
+"map": "UndergroundPath_EastWestTunnel",
+"g": 35,
+"n": 34,
+"sp": 33,
+"swim": false,
+"water": false,
+"x": 51,
+"y": 2,
+"elev": 3,
+"mt": 10
+},
+{
+"map": "UndergroundPath_EastWestTunnel",
+"g": 35,
+"n": 34,
+"sp": 30,
+"swim": false,
+"water": false,
+"x": 53,
+"y": 2,
+"elev": 3,
+"mt": 9
+},
+{
+"map": "UndergroundPath_EastWestTunnel",
+"g": 35,
+"n": 34,
+"sp": 95,
+"swim": false,
+"water": false,
+"x": 17,
+"y": 2,
+"elev": 3,
+"mt": 8
+},
+{
+"map": "UndergroundPath_NorthSouthTunnel",
+"g": 35,
+"n": 31,
+"sp": 82,
+"swim": false,
+"water": false,
+"x": 2,
+"y": 32,
+"elev": 3,
+"mt": 8
+},
+{
+"map": "UndergroundPath_NorthSouthTunnel",
+"g": 35,
+"n": 31,
+"sp": 81,
+"swim": false,
+"water": false,
+"x": 5,
+"y": 32,
+"elev": 3,
+"mt": 7
+},
+{
+"map": "VermilionCity",
+"g": 37,
+"n": 5,
+"sp": 68,
+"swim": false,
+"water": false,
+"x": 40,
+"y": 7,
+"elev": 3,
+"mt": 10
+},
+{
+"map": "VermilionCity",
+"g": 37,
+"n": 5,
+"sp": 83,
+"swim": false,
+"water": false,
+"x": 13,
+"y": 6,
+"elev": 3,
+"mt": 8
+},
+{
+"map": "VermilionCity_PokemonFanClub",
+"g": 43,
+"n": 3,
+"sp": 98,
+"swim": false,
+"water": false,
+"x": 10,
+"y": 8,
+"elev": 3,
+"mt": 9
+},
+{
+"map": "VictoryRoad_1F",
+"g": 35,
+"n": 39,
+"sp": 75,
+"swim": false,
+"water": false,
+"x": 8,
+"y": 11,
+"elev": 4,
+"mt": 7
+},
+{
+"map": "VictoryRoad_2F",
+"g": 35,
+"n": 40,
+"sp": 146,
+"swim": false,
+"water": false,
+"x": 27,
+"y": 17,
+"elev": 4,
+"mt": 8
+},
+{
+"map": "VictoryRoad_3F",
+"g": 35,
+"n": 41,
+"sp": 42,
+"swim": false,
+"water": false,
+"x": 40,
+"y": 19,
+"elev": 3,
+"mt": 10
+},
+{
+"map": "ViridianCity",
+"g": 37,
+"n": 1,
+"sp": 63,
+"swim": false,
+"water": false,
+"x": 6,
+"y": 31,
+"elev": 3,
+"mt": 10
+},
+{
+"map": "ViridianCity",
+"g": 37,
+"n": 1,
+"sp": 43,
+"swim": false,
+"water": false,
+"x": 38,
+"y": 24,
+"elev": 3,
+"mt": 9
+},
+{
+"map": "ViridianCity_Mart",
+"g": 39,
+"n": 3,
+"sp": 52,
+"swim": false,
+"water": false,
+"x": 4,
+"y": 2,
+"elev": 3,
+"mt": 8
+},
+{
+"map": "ViridianCity_PokemonCenter_1F",
+"g": 39,
+"n": 4,
+"sp": 96,
+"swim": false,
+"water": false,
+"x": 14,
+"y": 2,
+"elev": 3,
+"mt": 8
+},
+{
+"map": "ViridianCity_School",
+"g": 39,
+"n": 2,
+"sp": 69,
+"swim": false,
+"water": false,
+"x": 8,
+"y": 7,
+"elev": 3,
+"mt": 7
+},
+{
+"map": "ViridianForest",
+"g": 35,
+"n": 0,
+"sp": 25,
+"swim": false,
+"water": false,
+"x": 13,
+"y": 5,
+"elev": 3,
+"mt": 8
+},
+{
+"map": "ViridianForest",
+"g": 35,
+"n": 0,
+"sp": 13,
+"swim": false,
+"water": false,
+"x": 29,
+"y": 44,
+"elev": 3,
+"mt": 8
+}
+],
+"oak": [
+{
+"iv": 1,
+"lvl": 80,
+"evs": [
+4,
+252,
+0,
+252,
+0,
+0
+],
+"nature": 3,
+"species": 128,
+"item": 425,
+"ability": 0,
+"moves": [
+216,
+89,
+237,
+63
+]
+},
+{
+"iv": 255,
+"lvl": 81,
+"evs": [
+124,
+0,
+0,
+96,
+188,
+96
+],
+"nature": 15,
+"species": 103,
+"item": 472,
+"ability": 0,
+"moves": [
+164,
+73,
+237,
+94
+]
+},
+{
+"iv": 4,
+"lvl": 81,
+"evs": [
+252,
+252,
+0,
+4,
+0,
+0
+],
+"nature": 2,
+"species": 59,
+"item": 472,
+"ability": 0,
+"moves": [
+336,
+245,
+237,
+315
+]
+},
+{
+"iv": 6,
+"lvl": 80,
+"evs": [
+68,
+252,
+0,
+188,
+0,
+0
+],
+"nature": 3,
+"species": 130,
+"item": 472,
+"ability": 0,
+"moves": [
+349,
+89,
+237,
+38
+]
+},
+{
+"iv": 8,
+"lvl": 80,
+"evs": [
+4,
+0,
+0,
+252,
+252,
+0
+],
+"nature": 15,
+"species": 26,
+"item": 472,
+"ability": 0,
+"moves": [
+164,
+85,
+237,
+57
+]
+},
+{
+"iv": 255,
+"lvl": 82,
+"evs": [
+144,
+96,
+132,
+0,
+0,
+136
+],
+"nature": 23,
+"species": 143,
+"item": 472,
+"ability": 0,
+"moves": [
+174,
+247,
+156,
+216
+]
+}
+],
+"extra": {
+"PalletTown": {
+"g": 37,
+"n": 0,
+"x": 10,
+"y": 7,
+"mt": 8
+},
+"CeladonCity_Condominiums_3F": {
+"g": 44,
+"n": 9,
+"x": 6,
+"y": 12,
+"mt": 9
+}
+},
+"nobattle": [
+132,
+144,
+145,
+146,
+150,
+151
+]
+}
