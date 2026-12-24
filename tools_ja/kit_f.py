@@ -1114,6 +1114,15 @@ def oak(r, enc, alloc_raw, tw, J, T, N, sc):
         s.release(); s.end()
         s.lab('orig'); s.goto(LAB_OAK_SCRIPT)
     OAK = sc.build(alloc_raw, r, oaks)
+    # 名前の窓に「オーキド」（Journey の オーキドの 文と 同じに。話し手の 表に 足す やりかたは kit_c の むげんスプレーと 同じ）
+    from kit_c import SPEAKER_LIT, OAK_TEXT
+    sp, sn = u32(r.d, SPEAKER_LIT) - R, u32(r.d, SPEAKER_LIT + 4)
+    rows = [bytes(r.d[sp + 12 * i:sp + 12 * i + 12]) for i in range(sn)]
+    oak_row = next(x for x in rows if u32(x, 0) == OAK_TEXT)
+    for k in ('OakAskBattle', 'OakAtLeastLetMe', 'OakStartBattle', 'OakWonBattle'):
+        rows.append(W(R + sc.T[T[k]]) + oak_row[4:])
+    nt = data(alloc_raw, tw, b''.join(rows))
+    r.put(SPEAKER_LIT, struct.pack('<II', R + nt, len(rows)), struct.pack('<II', R + sp, sn))
     ev = u32(r.d, LAB_HDR + 4) - R
     op = u32(r.d, ev + 4) - R
     o = op + 24 * 3
