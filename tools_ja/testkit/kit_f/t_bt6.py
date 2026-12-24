@@ -1,0 +1,10 @@
+from k import *
+m = M('bt_lobby', ('jp',), 'bt6')
+m.setvar(0x40C9, 30); m.setvar(0x40C7, 5); m.setvar(0x40CC, 12)
+m.warp(31, 0, 11, 13, wait=120); m.keys('HR3 W20 A W60 . A W60 . A W60 . A W60 . A W60 . A W60 . A W60 .')
+m.keys('A W60 . A W60 .')
+m.warp(31, 0, 3, 12, wait=120); m.keys('HL3 W20 A W60 . A W60 . A W60 . A W60 .')
+m.warp(31, 0, 4, 10, wait=120); m.keys('HU3 W20 A W60 . A W60 . A W60 . A W60 . A W120 . A W60 .')
+m.warp(31, 0, 9, 13, wait=120); m.keys('HL3 W20 A W60 . A W60 . A W60 . W200 . W200 .')
+print(m.loc(), 'item730?')
+m.flush('bt6', 4)
