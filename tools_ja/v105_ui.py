@@ -302,6 +302,10 @@ def summary(r, enc, alloc_raw, tw, T):
         bne 0f
         b 82f
     0:
+        cmp r0, #0x4C
+        bne 0f
+        b 83f
+    0:
         cmp r0, #0x3B
         bhs 1f
         adds r0, r4, r0
@@ -442,6 +446,13 @@ def summary(r, enc, alloc_raw, tw, T):
         ldr r1, =0x639
         ldrb r0, [r4, r1]
         lsrs r0, r0, #6
+        b 98f
+    83:
+        ldr r1, =0x63A
+        ldrb r0, [r4, r1]
+        lsrs r0, r0, #1
+        movs r1, #1
+        ands r0, r1
         b 98f
     81:
         ldr r1, =0x63A
@@ -807,6 +818,13 @@ def summary(r, enc, alloc_raw, tw, T):
         ldrb r1, [r0]
         cmp r1, #0
         bne 1f
+        @ さかさしんか（id 0x4C）は 0x0200A4FC へ写されないので とっておく
+        movs r0, #0x6A
+        ldrb r1, [r5, r0]
+        movs r0, #0x80
+        orrs r1, r0
+        ldr r0, =0x203FFF1
+        strb r1, [r0]
         movs r0, r5
         adds r0, #0x1e
         ldr r3, =0x08193F6D
@@ -1035,12 +1053,337 @@ def halloffame(r, enc, alloc_raw, tw, T):
     return 1
 
 
+# ---------------------------------------------------------------- さかさしんか（Reverse evo）
+# v1.0.5 は 新しいゲームの「チャレンジ」に「Reverse evo」（オフ／オン）を足した。オンのとき、ひんしになる
+# じぶんの ポケモンは 進化前の すがたに もどる（「{FD 13} devolved into\n{FD 00}!」）。
+# v1.0.4 の入れ物は 値が 0x1E+id で 0x6C バイトまでなので、id は あいている 0x4C を使う（v1.0.5 は 0x4E）。
+# 決めた値は JRN+0x63A の bit1 に入れる（bit0 は v105_code の しんかのきせき）。
+REVEVO_ID = 0x4C
+REVEVO_STASH = 0x0203FFF1           # 新しいゲームの せっていを決めたとき〜 JRN に書くまで（0x80|値）
+GetMonData = 0x081EC9AC
+SetMonData = 0x081E89D0
+CalculateMonStats = 0x081EDDF0
+BattleScriptPush = 0x080D0B34
+BS_HandleFormChange = 0x080B899D    # callnative の先（Thumb）
+gBattlescriptCurrInstr = 0x02002948
+gBattleMons = 0x02002D4C            # 0x8C バイトおき：+0 種族、+2〜+0xA 能力、+0x14 個体値と特性の番号（bit30-31）、
+                                    # +0x20 特性、+0x22〜0x24 タイプ、+0x2A HP、+0x2E 最大HP、+0x4C 性格値
+gBattleScriptingBattler = 0x02002973
+gBattleTypeFlags = 0x02002924
+gPlayerParty = 0x02036130
+SPECIES_INFO = 0x089C5278           # gSpeciesInfo（0x108 バイトおき。+6・+7 タイプ、+0x18 特性 3 つ、+0xA0 進化の表）
+NUM_SPECIES = 0x625
+STR_TABLE_LITS = (0x94EFC, 0x961B0, 0x14EFD8, 0x14F3EC, 0x14F4E8, 0x14FC5C, 0x1502EC, 0x1506E4)
+STR_TABLE = 0x0853141C              # gBattleStringsTable - 8 番（文の番号 n は *(STR_TABLE + 4n)。8〜720）
+
+
+def reverse_evo(r, enc, alloc_raw, tw, T):
+    # --- たたかいの文の表を 1 つのばす（721 番）
+    cur = struct.unpack_from('<I', r.d, STR_TABLE_LITS[0])[0]
+    for a in STR_TABLE_LITS:
+        assert struct.unpack_from('<I', r.src, a)[0] == STR_TABLE
+        assert struct.unpack_from('<I', r.d, a)[0] == cur
+    o = cur - 0x08000000
+    n = 8
+    while 0x08000000 <= struct.unpack_from('<I', r.d, o + 4 * n)[0] < 0x0A000000:
+        n += 1
+    sid = n
+    msg = 0x08000000 + tw.alloc(enc(T['{FD 13} devolved into\\n{FD 00}!']))
+    tab = alloc_raw(tw, bytes(r.d[o:o + 4 * n]) + struct.pack('<I', msg))
+    for a in STR_TABLE_LITS:
+        r.put(a, struct.pack('<I', 0x08000000 + tab))
+    # BufferStringBattle（0x809605A）の「番号 ≦ 0x2D0」を ≦ 0x2D4 に（movs r3,#0xB4 → #0xB5。lsls r3,#2 はそのまま）
+    assert sid <= 0x2D4
+    r.put(0x9605A, b'\xb5\x23', b'\xb4\x23')
+
+    # --- 「チャレンジ」の ページに「さかさしんか」を足す（「ぼうけんを はじめる」の前）
+    cats = struct.unpack_from('<I', r.d, RULES_CATS_LIT)[0] - 0x08000000
+    c4 = cats + 16 * 4
+    opts, cnt = struct.unpack_from('<IB', r.d, c4 + 4)
+    items = [bytes(r.d[opts - 0x08000000 + 20 * i:opts - 0x08000000 + 20 * i + 20]) for i in range(cnt)]
+    assert struct.unpack_from('<I', items[-1])[0] == 0x4B and all(struct.unpack_from('<I', it)[0] != REVEVO_ID for it in items)
+    inv = [it for it in items if struct.unpack_from('<I', it)[0] == 0x3E][0]      # さかさバトル（オフ／オン）
+    descs = alloc_raw(tw, struct.pack('<II', *[0x08000000 + tw.alloc(enc(T[e])) for e in (
+        'Pokémon faint normally at 0 HP.', 'Fainted Pokémon regress to a\\npre-evolution instead of fainting.')]))
+    new = struct.pack('<IIII', REVEVO_ID, 0x08000000 + tw.alloc(enc(T['Reverse evo'])),
+                      struct.unpack_from('<I', inv, 8)[0], 0x08000000 + descs) + bytes([2, 0, 0, 0])
+    lst = alloc_raw(tw, b''.join(items[:-1]) + new + items[-1])
+    r.put(c4 + 4, struct.pack('<I', 0x08000000 + lst))
+    r.d[c4 + 8] = cnt + 1
+
+    # --- 決めた値を JRN に書く：0x8193F8C（新しいゲームの はじめに せっていを書く所）の おわり 0x8193FC0
+    r.hook(0x193FC0, bytes.fromhex('80bc b846 f0bc 01bc'.replace(' ', '')), '''
+        ldr r0, =0x%X
+        ldrb r1, [r0]
+        lsrs r2, r1, #7
+        beq 1f
+        movs r2, #0
+        strb r2, [r0]
+        ldr r0, =0x%X
+        ldr r0, [r0]
+        ldr r2, =0x63A
+        ldrb r3, [r0, r2]
+        movs r2, #2
+        bics r3, r2
+        lsls r1, r1, #31
+        lsrs r1, r1, #30
+        orrs r3, r1
+        ldr r2, =0x63A
+        strb r3, [r0, r2]
+    1:
+        pop {r7}
+        mov r8, r7
+        pop {r4, r5, r6, r7}
+        pop {r0}
+        bx r0
+        .ltorg
+    ''' % (REVEVO_STASH, JRN))
+
+    # --- 進化前をさがす（r0 = 種族 → r0 = 進化前、なければ 0）
+    preevo = r.add_code('''
+        push {r4, r5, r6, lr}
+        movs r4, r0
+        movs r5, #1
+        ldr r6, =0x%X
+    1:
+        movs r0, #0x84
+        lsls r0, r0, #1
+        muls r0, r5
+        adds r0, r0, r6
+        adds r0, #0xA0
+        ldr r1, [r0]
+        cmp r1, #0
+        beq 3f
+    2:
+        ldrh r2, [r1]
+        ldr r3, =0xFFFF
+        cmp r2, r3
+        beq 3f
+        ldrh r2, [r1, #4]
+        cmp r2, r4
+        beq 4f
+        adds r1, #12
+        b 2b
+    3:
+        adds r5, #1
+        ldr r0, =0x%X
+        cmp r5, r0
+        blo 1b
+        movs r5, #0
+    4:
+        movs r0, r5
+        pop {r4, r5, r6}
+        pop {r1}
+        bx r1
+        .ltorg
+    ''' % (SPECIES_INFO, NUM_SPECIES))
+
+    # たたかいの スクリプト：すがたを かえる（v1.0.4 の BattleScript_BattlerFormChangeNoPopup と同じ流れ）→ 文
+    script = alloc_raw(tw, bytes([0xFA]) + struct.pack('<I', BS_HandleFormChange) + bytes([10, 0, 1]) +
+                       bytes([0x3B, 10, 24]) + struct.pack('<I', 0) + bytes([0x06]) +
+                       bytes([0xFA]) + struct.pack('<I', BS_HandleFormChange) + bytes([10, 1, 1]) +
+                       bytes([0x0C]) + struct.pack('<H', sid) + bytes([0x0E]) + struct.pack('<H', 0x40) +
+                       bytes([0x33]))
+
+    # --- ひんしの かわりに 進化前に もどす（r0 = たたかう ポケモン → r0 = もどしたら 1。もどしたら
+    #     てもちと gBattleMons の 種族・能力・HP（いっぱい）・タイプ・特性をかえ、gBattleScripting.battler を入れる）
+    devolve = r.add_code('''
+        push {r4, r5, r6, r7, lr}
+        sub sp, #8
+        movs r4, r0
+        @ せってい（JRN+0x63A の bit1）
+        ldr r0, =0x%X
+        ldr r0, [r0]
+        ldr r1, [r0, #4]
+        ldr r2, =0x314E524A
+        cmp r1, r2
+        bne 90f
+        ldr r2, =0x63A
+        ldrb r1, [r0, r2]
+        lsrs r1, r1, #2
+        bcc 90f
+        @ じぶんの がわ・通信でない
+        movs r0, #1
+        tst r0, r4
+        bne 90f
+        ldr r0, =0x%X
+        ldr r0, [r0]
+        movs r1, #2
+        tst r0, r1
+        bne 90f
+        @ r6 = gBattleMons[r4]
+        movs r6, #0x8C
+        muls r6, r4
+        ldr r0, =0x%X
+        adds r6, r6, r0
+        ldrh r0, [r6]
+        bl PRE
+        cmp r0, #0
+        beq 90f
+        str r0, [sp]
+        @ てもちの ポケモン（性格値と種族が同じ）
+        ldr r7, =0x%X
+        movs r5, #6
+    1:
+        movs r0, r7
+        movs r1, #0
+        ldr r3, =0x%X
+        bl 99f
+        ldr r1, [r6, #0x4C]
+        cmp r0, r1
+        bne 2f
+        movs r0, r7
+        movs r1, #18
+        ldr r3, =0x%X
+        bl 99f
+        ldrh r1, [r6]
+        cmp r0, r1
+        beq 3f
+    2:
+        adds r7, #100
+        subs r5, #1
+        bne 1b
+        b 90f
+    3:
+        movs r0, r7
+        movs r1, #18
+        mov r2, sp
+        ldr r3, =0x%X
+        bl 99f
+        movs r0, r7
+        ldr r3, =0x%X
+        bl 99f
+        movs r0, r7
+        movs r1, #65
+        ldr r3, =0x%X
+        bl 99f
+        str r0, [sp, #4]
+        movs r0, r7
+        movs r1, #10
+        add r2, sp, #4
+        ldr r3, =0x%X
+        bl 99f
+        ldr r0, [sp]
+        strh r0, [r6]
+        @ 能力 66〜70（こうげき・ぼうぎょ・すばやさ・とくこう・とくぼう）は gBattleMons の +2〜+0xA と同じ順
+        movs r5, #0
+    4:
+        movs r0, r7
+        movs r1, #66
+        adds r1, r1, r5
+        ldr r3, =0x%X
+        bl 99f
+        lsls r1, r5, #1
+        adds r1, r6, r1
+        strh r0, [r1, #2]
+        adds r5, #1
+        cmp r5, #5
+        bne 4b
+        ldr r0, [sp, #4]
+        strh r0, [r6, #0x2A]
+        strh r0, [r6, #0x2E]
+        ldr r0, [sp]
+        movs r1, #0x84
+        lsls r1, r1, #1
+        muls r0, r1
+        ldr r1, =0x%X
+        adds r0, r0, r1
+        movs r2, r6
+        adds r2, #0x22
+        ldrb r1, [r0, #6]
+        strb r1, [r2]
+        ldrb r1, [r0, #7]
+        strb r1, [r2, #1]
+        ldr r1, [r6, #0x14]
+        lsrs r1, r1, #30
+        lsls r1, r1, #1
+        adds r1, r0, r1
+        ldrh r1, [r1, #0x18]
+        cmp r1, #0
+        bne 5f
+        ldrh r1, [r0, #0x18]
+    5:
+        strh r1, [r6, #0x20]
+        ldr r0, =0x%X
+        strb r4, [r0]
+        movs r0, #1
+        b 91f
+    90:
+        movs r0, #0
+    91:
+        add sp, #8
+        pop {r4, r5, r6, r7}
+        pop {r1}
+        bx r1
+    PRE:
+        ldr r3, =0x%X
+    99:
+        bx r3
+        .ltorg
+    ''' % (JRN, gBattleTypeFlags, gBattleMons, gPlayerParty, GetMonData + 1, GetMonData + 1,
+           SetMonData + 1, CalculateMonStats + 1, GetMonData + 1, SetMonData + 1, GetMonData + 1,
+           SPECIES_INFO, gBattleScriptingBattler, 0x08000001 + preevo))
+
+    # Cmd_tryfaintmon（0x80AE9D8）の ひんしにする所（0x80AEA5C：r4 = たたかう ポケモン、r5 = スクリプトの今の所）
+    r.hook(0xAEA5C, bytes.fromhex('2000 3af0 6ff9 e81d'.replace(' ', '')), '''
+        movs r0, r4
+        ldr r3, =0x%X
+        bl 9f
+        cmp r0, #0
+        beq 1f
+        adds r0, r5, #7
+        ldr r3, =0x%X
+        bl 9f
+        ldr r3, =0x%X
+        ldr r0, =0x%X
+        str r0, [r3]
+        ldr r0, =0x080AE9FF
+        bx r0
+    1:
+        movs r0, r4
+        ldr r3, =0x080E8D41
+        bl 9f
+        adds r0, r5, #7
+        ldr r3, =RET
+    9:
+        bx r3
+        .ltorg
+    ''' % (0x08000001 + devolve, BattleScriptPush + 1, gBattlescriptCurrInstr, 0x08000000 + script))
+
+    # わざのあとの ひんし（MoveEnd の FAINT_BLOCK_FAINT_TARGET、0x809E104：r0 = cv の頭のバイト）
+    r.hook(0x9E104, bytes.fromhex('8006 400f 4af0 1afe'.replace(' ', '')), '''
+        lsls r0, r0, #0x1a
+        lsrs r0, r0, #0x1d
+        push {r0}
+        ldr r3, =0x%X
+        bl 9f
+        cmp r0, #0
+        pop {r0}
+        beq 1f
+        ldr r0, =0x%X
+        ldr r3, =0x080D0BB5
+        bl 9f
+        ldr r3, =0x0809E113
+        bx r3
+    1:
+        ldr r3, =0x080E8D41
+        bl 9f
+        ldr r3, =RET
+    9:
+        bx r3
+        .ltorg
+    ''' % (0x08000001 + devolve, 0x08000000 + script))
+    return sid
+
+
 def patch(r, enc, alloc_raw, tw):
     T = load_tr()
     n = 0
     n += startmenu(r, enc, alloc_raw, tw, T)
     n += summary(r, enc, alloc_raw, tw, T)
     n += halloffame(r, enc, alloc_raw, tw, T)
+    reverse_evo(r, enc, alloc_raw, tw, T)
+    n += 1
     return n
 
 

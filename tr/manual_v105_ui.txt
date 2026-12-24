@@ -26,3 +26,12 @@
 ふつう
 @@ Bad
 いまいち
+# さかさしんか（新しいゲームの チャレンジ）
+@@ Reverse evo
+さかさしんか
+@@ Pokémon faint normally at 0 HP.
+HPが 0に なると ふつうに ひんしに なる
+@@ Fainted Pokémon regress to a\npre-evolution instead of fainting.
+ひんしに なる かわりに\nしんかまえの すがたに もどる
+@@ {FD 13} devolved into\n{FD 00}!
+{FD 13}は\n{FD 00}に もどった！
