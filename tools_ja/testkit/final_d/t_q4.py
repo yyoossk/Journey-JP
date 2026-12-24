@@ -1,0 +1,11 @@
+from f import *
+m=M('home',('jp','e5'),'q4')
+m.run(300)
+m.warp(39,0,7,5,wait=200); m.keys('B B')
+for t,g in m.G.items(): g.press('up',3,10); g.run(20)
+for i in range(14): m.keys('A W70 .')
+m.keys('B W40 B W40')
+m.save('quest1')
+m.keys('S W60 E W90 .')
+for k in 'A W60 . D W40 . A W60 . B W40 . R W40 . L W40 . B W60 .'.split(' '): m.keys(k)
+m.flush('q4',cols=2)

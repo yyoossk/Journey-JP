@@ -1,0 +1,11 @@
+from f import *
+m=M('home',('jp','e5'),'camp')
+m.warp(37,19,15,4,wait=200); m.keys('B B')
+m.script(b''.join(b'\x44'+struct.pack('<HH',it,5) for it in (959,978,979,980,981,982,38,221)) ) 
+m.run(400); m.keys('B B B B W60')
+for t,g in m.G.items(): g.press('up',3,10); g.run(20)
+m.keys('.')
+m.save('camp0')
+m.keys('A W60 . A W60 . A W60 . A W60 . A W60 .')
+m.save('camp1')
+m.flush('camp1',cols=2)

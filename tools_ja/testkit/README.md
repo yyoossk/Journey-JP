@@ -6,6 +6,7 @@
 - 土台のハーネス：`tools_ja/harness/`（gbah.c をビルドして使う。`build.sh`）
 - フォルダは作業ごと（もとは /tmp/<名前>/ に置いていたもの）
   - `final_a` `final_b` `final_c_lib` … 通しの確認（final_c_lib/f.py に英語 v1.0.5 の RAM の番地）
+  - `final_d` … 最終チェック D（ニビ〜タマムシ・機能の画面。sweep.py で マップの 人・看板に 全部 話しかける、t_*.py は 機能ごと）と その直しの 確かめ（t_fd_*.py：せっていの 値・てもちの もちもの・カレー。ctx.py／dump.py は 英語の 文を 指す 表の ばしょと となりの 文・日本語版の 文を ならべる）
   - `play104_a_d` `play104_b` `play104_c_lib` … v1.0.4 の歩いての確認（nav2.py に v1.0.4 の RAM の番地）
   - `sv5` … ボックス21箱・バッグ・わざマシンの試験（h/ に until・trap を足した gbah）
   - `fixw` `fixfb_w` … 説明の窓の幅の点検（descscan）

@@ -1,0 +1,11 @@
+from f import *
+m=M('map_bill62_0',('jp','e5'),'bill')
+m.warp(62,0,10,7,wait=120)
+for t,g in m.G.items(): g.press('up',3,10); g.run(20)
+for i in range(14): m.keys('A W70 .')
+m.run(300)
+m.warp(62,0,4,6,wait=120)
+for t,g in m.G.items(): g.press('up',3,10); g.run(20)
+for i in range(24): m.keys('A W80 .')
+m.save('bill2')
+m.flush('bill',2)

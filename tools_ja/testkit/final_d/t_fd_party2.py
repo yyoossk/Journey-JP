@@ -1,0 +1,11 @@
+from f import *
+m=M('home',('jp','e5'),'fdpt2')
+m.run(60)
+m.keys('S W60 D W30 A W90 A W60 D W20 D W20 A W40 .')
+m.flush('fdpt2',2)
+m=M('bag0',('jp','e5'),'fdcur')
+m.run(300)
+m.keys('S W60 D W30 D W30 A W150')
+for i in range(8): m.keys('R W40')
+for i in range(12): m.keys('D W25 .')
+m.flush('fdcur',4)

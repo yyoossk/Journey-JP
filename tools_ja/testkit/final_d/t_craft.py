@@ -1,0 +1,11 @@
+from f import *
+m=M('camp0',('jp','e5'),'craft')
+m.G['jp'].run(1500)
+m.script(b''.join(b'\x44'+struct.pack('<HH',it,q) for it,q in ((520,20),(35,10),(28,999),(516,5))))
+m.run(600); m.G['jp'].run(1200); m.keys('B B B B W60')
+for t,g in m.G.items(): g.press('up',3,10); g.run(20)
+m.keys('A W60 A W60 A W60 A W90')
+m.keys('D W30 A W90 .')
+for k in 'A A A A A A'.split(): m.keys(k+' W60 .')
+m.keys('B W40 R W40 . A W60 . A W60 . U W30 . A W60 . A W60 . A W60 . A W60 .')
+m.flush('craft',cols=2)

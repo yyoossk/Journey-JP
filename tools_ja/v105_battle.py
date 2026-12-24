@@ -240,9 +240,13 @@ def patch_stat_editor(r, enc, alloc_raw, tw):
             .ltorg
         ''' % (reg, t(en), reg))
     # へんこう中の上の帯：「Save」（r4 = 0x8FA09C0 ＋ 0x58 ; movs r2,#0x61）
+    #   「けってい」（7 ドット × 4）を x 0x61 に 書くと 右の 見出し「じっすう」（画面の x 134〜）に くっつくので、
+    #   ⒶⒷ の 絵（x 0x4B・0x55）と いっしょに 9 ドット 左へ（ⒶⒷ 0x42・0x4C、文 0x58。英語と 同じく 見出しとの あいだが あく）
+    put(r, 0x23F41C, bytes.fromhex('4222'), bytes.fromhex('4b22'))
+    put(r, 0x23F42E, bytes.fromhex('4c22'), bytes.fromhex('5522'))
     bl(0x23F448, bytes.fromhex('5834' '6122'), '''
         ldr r4, =0x%X
-        movs r2, #0x61
+        movs r2, #0x58
         bx lr
         .ltorg
     ''' % t('Save'))
