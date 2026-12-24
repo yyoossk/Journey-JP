@@ -1519,6 +1519,10 @@ def main():
         # 版の表示を消す（タイトル画面の右下の「V1.0.4」の絵）
         import nover
         print('版の表示を消す %d' % nover.patch(r, alloc_raw, tw))
+    if step('title_logo'):
+        # タイトル画面の「Pokémon」の ロゴを 日本版 ファイアレッドの「ポケットモンスター」に（「JOURNEY」は そのまま）
+        import title_logo
+        print('タイトル画面の ロゴ（文字 %d）' % title_logo.patch(r, alloc_raw, tw))
     if step('final_a_fixes'):
         # 最終チェック A の直し（おやの ID・上の帯の ニックネームの位置、ショップの バッジの ルール（v1.0.5）、ずかんの わざの一覧（v1.0.5）・わざマシンの なまえ、「Leaf」）
         import final_a_fixes
