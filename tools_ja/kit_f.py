@@ -62,7 +62,6 @@ MAPGROUPS = 0x133C994
 TT_LOBBY_HDR = 0x133A22C         # トレーナータワーの ロビー（36-10）の 頭 → バトルタワーの ロビーに 形を かりる
 BRUNO_HDR = 0x1339BF0            # シバの へや（35-76）の 頭 → たたかいの へや
 VERMILION_HDR = 0x133A830        # クチバシティ（37-5）
-MAPSEC_BATTLE_FRONTIER = 0x3A    # 地名「バトルフロンティア」（日本語版の 表に ある）
 SEAG_TABLE = 0xF96DFC            # sSeagallopSpawnLocations（4 バイト × 11）
 SEAG_TABLE_LIT = 0x22B024
 SEAG_CMP = 0x22AFA4              # cmp r3,#10（いきさきの 数 − 1）
@@ -566,7 +565,8 @@ def battle_tower(r, enc, alloc_raw, tw):
     def header(src_hdr, ev, ms):
         h = bytearray(r.src[src_hdr:src_hdr + 0x1C])
         struct.pack_into('<III', h, 4, R + ev, R + ms, 0)
-        h[0x14] = MAPSEC_BATTLE_FRONTIER
+        h[0x14] = r.src[VERMILION_HDR + 0x14]   # 地名は クチバシティ（バトルフロンティア 0x3A だと ホウエンの 地図に なり、
+                                                #  そらをとぶの カーソル・地名が ない。トレーナータワーの 0xAF は ナナシマの 地図）
         h[0x1A] &= ~0x08                      # 地名を 出さない
         h[0x1A] &= ~0x01                      # じてんしゃ なし
         return bytes(h)
