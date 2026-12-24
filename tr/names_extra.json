@@ -16,5 +16,12 @@
   "Aura guard": "オーラガード", "Dragonize": "ドラゴンスキン", "Eelevate": "ふゆうブースト",
   "Fire mane": "ほのおのたてがみ", "Mega sol": "メガソーラー", "Piercing drill": "かんつうドリル",
   "Spicy spray": "スパイシースプレー"
+ },
+ "items": {
+  "Lure": "むしよせコロン", "Super Lure": "シルバーコロン", "Max Lure": "ゴールドコロン",
+  "GS Ball": "GSボール", "Pearl String": "おだんごしんじゅ", "Aux Evasion": "ヨクアタラーヌ"
+ },
+ "moves": {
+  "Menacing Moonraze Maelstrom": "ムーンライトブラスター"
  }
 }
