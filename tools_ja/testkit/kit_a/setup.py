@@ -52,3 +52,20 @@ def rat_tm(m):
     team(m, [(19, [33, 39, 98, 1], 8)])
     for i in range(8):
         m.additem(582 + i, 1)
+
+def forget(m):
+    """キャタピー Lv6（わざ 4 つ）、コラッタ Lv6（わざ 4 つ）、ポッポ Lv5（たいあたり だけ）、タマゴ（ピチュー）"""
+    team(m, [(10, [33, 81, 450, 1], 6), (19, [33, 39, 98, 1], 6), (16, [33, 0, 0, 0], 5), (172, [84, 0, 0, 0], 5)])
+    # 4 ひきめを タマゴに（MON_DATA_IS_EGG：ずかん番号・タマゴの ビットは もようの ところ（M）の いちばん上の ビット）
+    for t, g in m.G.items():
+        a = F.V[t]['party'] + 300
+        b = bytearray(g.read(a, 100))
+        d = _mon.dec(b); raw = d['raw']; i = d['order'].index('M')
+        v = struct.unpack_from('<I', raw, 12 * i + 4)[0] | 0x40000000
+        struct.pack_into('<I', raw, 12 * i + 4, v)
+        ck = sum(struct.unpack_from('<24H', raw)) & 0xFFFF
+        struct.pack_into('<H', b, 0x1C, ck)
+        key = d['pid'] ^ struct.unpack_from('<I', b, 4)[0]
+        for k in range(12): struct.pack_into('<I', b, 0x20 + 4 * k, struct.unpack_from('<I', raw, 4 * k)[0] ^ key)
+        b[0x13] |= 0x04      # flags：タマゴ（名前）
+        for k in range(0, 100, 4): g.w32(a + k, struct.unpack_from('<I', b, k)[0])

@@ -26,23 +26,28 @@ CASES = {
     'tm': ('ng5', 'rat_tm', 'S W40 D W20 D W20 A W90 L W30 L W30 D W20 D W20 D W20 D W20 D W20 A W40 A W60 A W60 A W60 A W60', MENU_CUR, 0),
     'rl': ('ng5', 'rat8', 'S W40 D W20 A W90 A W30 A W90 R W40 R W40 S W60 A W60 A W60 A W60 A W60', MENU_CUR, 0),
 }
-names = sys.argv[1:] or list(CASES)
-ok = True
-for nm in names:
-    st, su, ks, cur, slot = CASES[nm]
-    m = F.M(st, ('jp', 'base'), 't16' + nm)
-    m.run(20)
-    if su: getattr(setup, su)(m)
-    rows = m.keys(ks + ' .')
-    c = {t: m.G[t].r8(cur) for t in m.G}
-    before = {t: moves(g, slot) for t, g in m.G.items()}
-    for i in range(8):
-        rows += m.keys('A W60 .')
-    after = {t: moves(g, slot) for t, g in m.G.items()}
-    for t in m.G:
-        print('%-4s %-4s カーソル=%d（%s）  わざ %s → %s %s' % (nm, t, c[t], 'いいえ' if c[t] else 'はい', before[t], after[t],
-              'かわらない' if before[t] == after[t] else 'わすれた'))
-    ok &= c['jp'] == 1 and before['jp'] == after['jp']
-    pairs(rows, '/tmp/kita/t16_%s.png' % nm)
-    m.close()
-print('OK' if ok else 'NG')
+def main():
+    ok = True
+    names = sys.argv[1:] or list(CASES)
+    for nm in names:
+        st, su, ks, cur, slot = CASES[nm]
+        m = F.M(st, ('jp', 'base'), 't16' + nm)
+        m.run(20)
+        if su: getattr(setup, su)(m)
+        rows = m.keys(ks + ' .')
+        c = {t: m.G[t].r8(cur) for t in m.G}
+        before = {t: moves(g, slot) for t, g in m.G.items()}
+        for i in range(8):
+            rows += m.keys('A W60 .')
+        after = {t: moves(g, slot) for t, g in m.G.items()}
+        for t in m.G:
+            print('%-4s %-4s カーソル=%d（%s）  わざ %s → %s %s' % (nm, t, c[t], 'いいえ' if c[t] else 'はい', before[t], after[t],
+                  'かわらない' if before[t] == after[t] else 'わすれた'))
+        ok &= c['jp'] == 1 and before['jp'] == after['jp']
+        pairs(rows, '/tmp/kita/t16_%s.png' % nm)
+        m.close()
+    print('OK' if ok else 'NG')
+
+
+if __name__ == '__main__':
+    main()

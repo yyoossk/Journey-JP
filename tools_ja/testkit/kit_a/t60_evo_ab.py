@@ -1,6 +1,6 @@
 # #60 進化で わざを 覚える「わすれさせますか？」で A と B を 同じ フレームに 押す（キットの scn_evoab.txt と 同じ 確かめ）
 #   ステート evoyn（evo_yn.py で作る）から。jp＝直した ROM、base＝直す前
-#   直す前：まっくら（フェードが 黒のまま、「あきらめますか？」の 文が 黒の 上）。直したあと：わざを えらぶ 画面
+#   「はい」に カーソルを あわせて から A＋B。直す前：まっくら（フェードが 黒のまま、「あきらめますか？」の 文が 黒の 上）。直したあと：わざを えらぶ 画面
 import sys, os, struct
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from k import *
@@ -8,6 +8,7 @@ vers = tuple(os.environ.get('VERS', 'jp,base').split(','))
 st = sys.argv[1] if len(sys.argv) > 1 else 'evoyn'
 m = F.M(st, vers, 't60')
 m.run(5)
+for g in m.G.values(): g.press('up', 4, 16)      # #16 で「いいえ」からに なったので「はい」へ（直す前の ROM は もとから「はい」）
 rows = [m.shot()]
 for g in m.G.values(): g.press('a+b', 4, 0)
 for i in range(6):

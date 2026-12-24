@@ -203,8 +203,212 @@ def patch_16(r):
     return n
 
 
+# ---------------------------------------------------------------- #5 てもちの メニューから わざを わすれさせる
+#   キット（port-overlay/src/hooks/hk_party_menu.c・data/hooks/party_forget.s）と 同じ 流れ：
+#     てもちの メニューに「わすれさせる」（タマゴでなく、わざが 2 つ 以上 のとき）→ つよさを みる の わざを えらぶ 画面
+#     （セキチクの わざわすれと 同じ。B で やめる）→ フィールドに もどって「〜の 〜を わすれさせますか？」（はい／いいえ）
+#     → ファンファーレ「〜は 〜の つかいかたを きれいに わすれた！」
+#   Journey の てもちの メニュー（SetPartyMonFieldSelectionActions 0x825389C）は
+#     つよさをみる・（フィールドの わざ）・いれかえ・どうぐ・ずかん・（しんか）・（ステへんこう）・やめる。
+#   「わすれさせる」は やめる の まえに 足す（ほかの 並びは かえない）。actions は 9 こまで（+0x22〜、数は +0x2B）なので、
+#   やめる の まえで 8 こ 以上 なら 足さない。
+#   項目の 表 sCursorOptions（0x8FABE98、{文, 関数} × 31。31 から 上は フィールドの わざ）は 広げずに、Journey で
+#   使われない 16（MENU_STORE「あずける」：バトルピラミッドの どうぐを あずける ときだけ。Journey に ピラミッドは ない）を
+#   「わすれさせる」に つかう。
+#   うごき（expansion の 関数を 呼ぶ）：
+#     CursorCb：PlaySE(SE_SELECT)；gSpecialVar_0x8004 = gPartyMenu.slotId；exitCallback = CB2；黒へ フェード；
+#               task = Task_ClosePartyMenuAndSetCB2（CursorCb_Summary 0x8255AD4 と 同じ 形）
+#     CB2   ：MoveDeleterChooseMoveToForget（Journey の special 222、0x8260FF4）を 呼んで、gFieldCallback を 下の 関数に
+#     フィールドに もどったら：ScriptContext_SetupScript(スクリプト)；ScriptContext_Stop；FieldCB_ContinueScriptHandleMusic
+#     スクリプト：VAR_0x8005 が 4（やめた）なら おわり。special 224（BufferMoveDeleterNicknameAndMove）→ はい／いいえ →
+#               special 223（MoveDeleterForgetMove）→ playfanfare MUS_MOVE_DELETED → 文
+#     （Journey の special の 番号は expansion より 1 つ 大きい。セキチクの わざわすれ（0x8330743〜）と 同じ 番号）
+PM_ACTIONS_CANCEL = 0x253A7A       # SetPartyMonFieldSelectionActions の さいごの AppendToList(…, MENU_CANCEL1)
+CURSOR_OPTIONS = 0xFABE98
+MENU_FORGET = 16                   # MENU_STORE を つかう
+APPEND_TO_LIST = 0x23C588
+GET_MON_DATA = 0x1EC9AC
+PLAY_SE = 0x237D2C
+FADE = 0x1CC724                    # BeginNormalPaletteFade
+CLOSE_TASK = 0x08254071            # Task_ClosePartyMenuAndSetCB2
+PM_INTERNAL = 0x0203C27C           # sPartyMenuInternal（+0x11 が gPartyMenu.slotId）
+VAR_8004 = 0x02004842
+GTASKS = 0x03006F78
+MOVE_DELETER_CHOOSE = 0x260FF4
+FIELD_CALLBACK = 0x03006E98        # gFieldCallback
+FIELD_CB_CONTINUE = 0x08162B4D     # FieldCB_ContinueScriptHandleMusic
+SCRIPT_SETUP = 0x22711C            # ScriptContext_SetupScript
+SCRIPT_STATUS = 0x03002009         # sGlobalScriptContextStatus（1 = CONTEXT_WAITING：ScriptContext_Stop）
+MON_DATA_MOVE2 = 0x15
+MON_DATA_IS_EGG = 0x36
+
+
+def patch_5(r, enc, alloc_raw, tw):
+    # ---- 文とスクリプト
+    t_ask = tw.alloc(enc('{STR_VAR_1}の\\n{STR_VAR_2}を わすれさせますか？'))
+    t_done = tw.alloc(enc('{STR_VAR_1}は {STR_VAR_2}の\\nつかいかたを きれいに わすれた！'))
+    t_menu = tw.alloc(enc('わすれさせる'))
+    sc = bytearray()
+    sc += b'\x69'                                              # lockall
+    sc += b'\x21' + struct.pack('<HH', 0x8005, 4)              # compare_var_to_value VAR_0x8005, MAX_MON_MOVES
+    j1 = len(sc) + 2; sc += b'\x06\x01' + b'\0\0\0\0'          # goto_if_eq おわり
+    sc += b'\x25' + struct.pack('<H', 224)                     # special BufferMoveDeleterNicknameAndMove
+    sc += b'\x0f\x00' + struct.pack('<I', R + t_ask)           # msgbox …, MSGBOX_YESNO
+    sc += b'\x09\x05'
+    sc += b'\x21' + struct.pack('<HH', 0x800D, 0)              # compare VAR_RESULT, NO
+    j2 = len(sc) + 2; sc += b'\x06\x01' + b'\0\0\0\0'          # goto_if_eq おわり
+    sc += b'\x25' + struct.pack('<H', 223)                     # special MoveDeleterForgetMove
+    sc += b'\x31' + struct.pack('<H', 378)                     # playfanfare MUS_MOVE_DELETED
+    sc += b'\x32'                                              # waitfanfare
+    sc += b'\x0f\x00' + struct.pack('<I', R + t_done)          # msgbox …, MSGBOX_DEFAULT
+    sc += b'\x09\x04'
+    end = len(sc)
+    sc += b'\x6b\x02'                                          # releaseall ; end
+    script = alloc_raw(tw, bytes(sc))
+    for j in (j1, j2):
+        struct.pack_into('<I', sc, j, R + script + end)
+    r.put(script, bytes(sc))
+
+    # ---- 使う 関数が 英語版と 同じか
+    _same(r, MOVE_DELETER_CHOOSE, '00 b5 0a 4b 1b 78 0a 48 0a 4a 01 3b 81 b0 1b 06 12 78 09 49 00 90 1b 0e 04 20', '#5 MoveDeleterChooseMoveToForget')
+    _same(r, 0x261030, struct.pack('<II', FIELD_CALLBACK, FIELD_CB_CONTINUE), '#5 gFieldCallback・FieldCB_ContinueScriptHandleMusic')
+    _same(r, 0x261028, struct.pack('<I', VAR_8004), '#5 gSpecialVar_0x8004')
+    _same(r, 0x255B10, struct.pack('<IIII', PM_INTERNAL, 0x08254255, GTASKS, CLOSE_TASK), '#5 CursorCb_Summary の 表')
+    _same(r, 0x2515A4, struct.pack('<I', PM_INTERNAL), '#5 gPartyMenu.slotId（CB2_ShowPokemonSummaryScreen）')
+    _same(r, 0x227174, struct.pack('<I', SCRIPT_STATUS - 5), '#5 sGlobalScriptContext')
+    _same(r, 0x227068, '02 4b 58 79', '#5 ScriptContext_IsEnabled（+5 が 状態）')
+    _same(r, 0x2EA798 + 4 * 222, struct.pack('<III', R + MOVE_DELETER_CHOOSE + 1, 0x082610DD, 0x0826106D), '#5 special 222〜224')
+    _same(r, 0x330743, '25 de 00', '#5 セキチクの わざわすれ の special 222')
+    _same(r, 0x330753, '25 e0 00', '#5 セキチクの わざわすれ の special 224')
+    _same(r, 0x330789, '25 df 00', '#5 セキチクの わざわすれ の special 223')
+    _same(r, 0x253774, struct.pack('<I', PM_INTERNAL), '#5 CreateSelectionWindow の sPartyMenuInternal')
+    _same(r, 0x25AC10, struct.pack('<I', R + CURSOR_OPTIONS), '#5 sCursorOptions を 指す 所')
+
+    fieldcb = r.add_code('''
+        push {r4, lr}
+        ldr r0, =0x%08X
+        ldr r3, =0x%08X
+        bl 1f
+        ldr r3, =0x%08X
+        movs r2, #1
+        strb r2, [r3]
+        ldr r3, =0x%08X
+        bl 1f
+        pop {r4}
+        pop {r0}
+        bx r0
+1:      bx r3
+        .ltorg
+    ''' % (R + script, R + SCRIPT_SETUP + 1, SCRIPT_STATUS, FIELD_CB_CONTINUE))
+    cb2 = r.add_code('''
+        push {r4, lr}
+        ldr r3, =0x%08X
+        bl 1f
+        ldr r3, =0x%08X
+        ldr r2, =0x%08X
+        str r2, [r3]
+        pop {r4}
+        pop {r0}
+        bx r0
+1:      bx r3
+        .ltorg
+    ''' % (R + MOVE_DELETER_CHOOSE + 1, FIELD_CALLBACK, R + fieldcb + 1))
+    cursorcb = r.add_code('''
+        push {r4, r5, lr}
+        sub sp, #4
+        lsls r5, r0, #24
+        lsrs r5, r5, #24
+        movs r0, #5
+        ldr r3, =0x%08X
+        bl 1f
+        ldr r3, =0x%08X
+        movs r2, #0x11
+        ldrsb r2, [r3, r2]
+        ldr r1, =0x%08X
+        strh r2, [r1]
+        ldr r3, [r3]
+        ldr r2, =0x%08X
+        str r2, [r3, #4]
+        movs r3, #0
+        str r3, [sp]
+        movs r0, #1
+        rsbs r0, r0, #0
+        movs r1, #0
+        movs r2, #0
+        movs r3, #16
+        ldr r4, =0x%08X
+        bl 2f
+        lsls r3, r5, #2
+        adds r3, r3, r5
+        lsls r3, r3, #3
+        ldr r2, =0x%08X
+        ldr r1, =0x%08X
+        str r1, [r3, r2]
+        add sp, #4
+        pop {r4, r5}
+        pop {r0}
+        bx r0
+1:      bx r3
+2:      bx r4
+        .ltorg
+    ''' % (R + PLAY_SE + 1, PM_INTERNAL, VAR_8004, R + cb2 + 1, R + FADE + 1, GTASKS, CLOSE_TASK))
+    tail = r.add_code('''
+        push {r4, r5, lr}
+        movs r4, r0
+        ldr r5, =0x%08X
+        movs r1, #0x%X
+        ldr r3, =0x%08X
+        bl 1f
+        cmp r0, #0
+        bne 9f
+        movs r0, r4
+        movs r1, #0x%X
+        ldr r3, =0x%08X
+        bl 1f
+        cmp r0, #0
+        beq 9f
+        ldr r0, [r5]
+        movs r1, r0
+        adds r1, #0x2b
+        ldrb r2, [r1]
+        cmp r2, #7
+        bhi 9f
+        adds r0, #0x22
+        movs r2, #%d
+        ldr r3, =0x%08X
+        bl 1f
+9:      ldr r0, [r5]
+        movs r1, r0
+        adds r1, #0x2b
+        adds r0, #0x22
+        movs r2, #2
+        ldr r3, =0x%08X
+        bl 1f
+        pop {r4, r5}
+        pop {r0}
+        bx r0
+1:      bx r3
+        .ltorg
+    ''' % (PM_INTERNAL, MON_DATA_IS_EGG, R + GET_MON_DATA + 1, MON_DATA_MOVE2, R + GET_MON_DATA + 1, MENU_FORGET,
+           R + APPEND_TO_LIST + 1, R + APPEND_TO_LIST + 1))
+
+    # ---- 項目の 表の 16（あずける → わすれさせる）
+    ent = CURSOR_OPTIONS + 8 * MENU_FORGET
+    assert bytes(r.src[ent:ent + 8]) == struct.pack('<II', 0x084A8095, 0x0825A4A9), bytes(r.src[ent:ent + 8]).hex()
+    _same(r, ent + 4, struct.pack('<I', 0x0825A4A9), '#5 CursorCb_Store')
+    r.put(ent, struct.pack('<II', R + t_menu, R + cursorcb + 1))
+    # ---- てもちの メニューの さいご：ldr r0,[sp]（ポケモン）; bl tail; nop × 5
+    old = _same(r, PM_ACTIONS_CANCEL, '5b 46 18 68 01 00 02 22 2b 31 22 30 e8 f7 7f fd', '#5 AppendToList(MENU_CANCEL1)')
+    _same(r, PM_ACTIONS_CANCEL + 16, '18 b0 f0 bc', '#5 さいご（add sp,#0x60 ; pop）')
+    _same(r, 0x2538BA, '00 93', '#5 [sp] = &gPlayerParty[slot]')
+    r.put(PM_ACTIONS_CANCEL, b'\x00\x98' + old[2:6] + b'\xc0\x46' * 5, old)
+    r.long_bl(PM_ACTIONS_CANCEL + 2, tail, old[2:6])
+    return 4
+
+
 def patch(r, enc, alloc_raw, tw):
     n = 0
     n += patch_60(r)
     n += patch_16(r)
+    n += patch_5(r, enc, alloc_raw, tw)
     return n
