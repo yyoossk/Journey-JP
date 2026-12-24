@@ -1547,6 +1547,10 @@ def main():
         # ファイアレッド改良パッチ（キット）の機能：バトルタワー・マスタートレーナー
         import kit_f
         print('キットの機能（kit_f） %d' % kit_f.patch(r, enc, alloc_raw, tw))
+    if step('eng_left'):
+        # 英語のまま 残っていた 文（プログラムから だけ 呼ばれる スクリプト・基準＋ずれ で 指す 文・となりは 訳した 文）
+        import eng_left
+        print('英語の 残りの 直し %d' % eng_left.patch(r, enc, alloc_raw, tw))
     if step('ptr_audit_fix'):
         # 文でない所（データの頭として使うアドレス・音の波形・スクリプトの条件の表）への付けかえを英語版にもどす
         import ptr_audit_fix
