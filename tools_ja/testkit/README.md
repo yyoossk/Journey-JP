@@ -20,3 +20,4 @@
 - 道具の中のパス（/tmp/... や /home/claude/Journey-JP/...）は作業したときのままなので、使うときは書きかえてください。
   - `dexchk` … ずかんの おおきさくらべ・けんさく画面の確かめ
   - `final_f` … 最終チェック F と その直し（f.py は JP_ROM・FF_DIR の 環境変数で ROM と 作業の フォルダを かえられる。sweep.py＝マップの 人・看板に 全部 話す、t_mc.py＝multichoice を 番号の はんいで 出す、t_mcfix.py＝F1・F2 の えらぶ窓、t_bike.py＝ハナダの じてんしゃや、t_elev.py＝タマムシデパートの エレベーター。ステートは /tmp/final_f/ss の home など）
+  - `trw` … トロフィーの説明の幅・ステへんこうの矢じるしの確かめ
