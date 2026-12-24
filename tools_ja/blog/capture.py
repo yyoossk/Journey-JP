@@ -90,7 +90,8 @@ def places():
     m.g.w8(F.V['jp']['count'], 4); m.setflag(0x82C)
     m.warp(37, 1, 7, 31, wait=200); m.keys('HL3 W20 A W60'); m.snap('master'); m.close()
     m = M('/tmp/final_d/ss/home2_jp.ss', 'fos'); m.run(10); m.warp(46, 4, 12, 4); m.keys('B B'); m.additem(165)
-    m.g.press('up', 3, 10); m.run(10); m.keys('A W30 A W30 A W30 A W30'); m.snap('fossil'); m.close()
+    m.g.press('up', 3, 10); m.run(10); m.keys('A W30 A W30 A W30 A W30')
+    m.run(800); m.snap('fossil'); m.close()   # トロフィー「グレンの いぶつ」の 帯が きえるまで まつ（文は A を まって のこる）
     # つり：マサラタウンの いけの まえ（8,16）で 下を むいて StartFishing(すごいつりざお)
     m = M(HOME, 'fish'); m.warp(37, 0, 8, 16, wait=200); g = m.g
     b18 = g.r8(F.V['jp']['obj'] + 0x18); g.w8(F.V['jp']['obj'] + 0x18, (b18 & 0xF0) | 1)
@@ -98,7 +99,7 @@ def places():
     stub = struct.pack('<HHHHI', 0x2002, 0x4B01, 0x4718, 0x46C0, 0x0816F4B9)
     for i, b in enumerate(stub): g.w8(0x0203FF00 + i, b)
     m.script(b'\x23' + struct.pack('<I', 0x0203FF01), press=False)
-    g.press('a', 6, 20); g.run(25); m.snap('fish'); m.close()
+    g.run(180); g.press('a', 6, 20); g.run(60); m.snap('fish'); m.close()   # さおを たらして まってから A（「ポケモンが かかった！」の 文が 出きった ところ）
 
 
 KE = {'masterball': 'mb_buy_001', 'legend_gone': 'mt_003', 'legend_back': 'mt_004', 'ticket': 'mys_006',
