@@ -253,6 +253,54 @@ def patch_stat_editor(r, enc, alloc_raw, tw):
     # 「Stat」「HP Type」は 定数で指されている
     put(r, 0x23F3EC, struct.pack('<I', t('Stat (edit)')), struct.pack('<I', 0x08FA09D0))
     put(r, 0x23F3FC, struct.pack('<I', t('HP Type')), struct.pack('<I', 0x08FA0988))
+    # とくせい・せいかく の 行（窓 4・5、はば 112）：見出し「とくせい」「せいかく」（フォント 0xB）は 英語「Ability」「Nature」
+    #   より 6〜7 ドット 長く、えらんだ 行の 左の 矢じるし（スプライト x 0x21、画面の x 31〜34）に かさなる。
+    #   ・見出しを x 1 に（とくせい 3→1：画面の x 1〜31、せいかく 2→1：x 1〜29）
+    #   ・左の 矢じるしを 5 ドット 右へ（0x21→0x26：x 36〜39）、右の 矢じるしを 3 ドット 右へ（0x6A→0x6D：x 106〜109。
+    #     窓の 白い所は x 110 まで）。見出しと 矢じるしの あいだ 4〜6 ドット（英語 6）。矢じるしの あいだは x 40〜105
+    #   ・値の まんなかを 矢じるしの あいだの まんなか（x 73 ＝ (112＋0x22)÷2。もとは (112＋0x1C)÷2）に
+    #   ・とくせいの名前は 日本語だと 長く（フォント 0xC で 9 字 90 ドット まで）、窓の はば−0x30（64）より 長いと 小さい字
+    #     （フォント 0xB、1 字 8 ドット）に なる。64 ドットの 0xC の 名前は 矢じるしに くっつくので、小さい字に する はばを
+    #     56 に（0x30→0x38：0xC の 名前は 56 ドットまで → あき 5 ドット 以上）。小さい字で 8 字（64 ドット：フェアリースキン
+    #     など 30 こ）は x 41〜104（あき 1）。9 字（72 ドット：スパイシースプレー 1 こ）は 右の 矢じるしに かからない よう
+    #     x ≦ 105−はば に よせる（左の 矢じるしには かかる）
+    put(r, 0x23DDA0, bytes.fromhex('0122'), bytes.fromhex('0322'))
+    put(r, 0x23DE0E, bytes.fromhex('0122'), bytes.fromhex('0222'))
+    put(r, 0x23D1CA, bytes.fromhex('2626'), bytes.fromhex('2126'))
+    put(r, 0x23D1C8, bytes.fromhex('6d20'), bytes.fromhex('6a20'))
+    put(r, 0x23DDB4, bytes.fromhex('3838'), bytes.fromhex('3038'))
+    put(r, 0x23DDD0, bytes.fromhex('2232'), bytes.fromhex('1c32'))
+    put(r, 0x23DE2C, bytes.fromhex('2232'), bytes.fromhex('1c32'))
+    # とくせいの名前の x（0x823DDD2 の GetStringCenterAlignXOffset(フォント, 文, 112＋0x22) の かわり。r4−0x29 ＝ 105）
+    f = code(r, '''
+        push {r4, lr}
+        movs r4, r2
+        lsls r0, r0, #24
+        lsrs r0, r0, #24
+        movs r2, #0
+        ldr r3, =0x08275225
+        bl 9f
+        subs r1, r4, r0
+        asrs r1, r1, #1
+        subs r4, #0x29
+        subs r2, r4, r0
+        cmp r1, r2
+        ble 1f
+        movs r1, r2
+    1:
+        cmp r1, #0
+        bge 2f
+        movs r1, #0
+    2:
+        movs r0, r1
+        pop {r4}
+        pop {r1}
+        bx r1
+    9:
+        bx r3
+        .ltorg
+    ''')
+    r.long_bl(0x23DDD2, f, bytes.fromhex('48f705f8'))
     return 1
 
 
