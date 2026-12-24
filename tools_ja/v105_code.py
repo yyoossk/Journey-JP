@@ -675,6 +675,54 @@ def patch_luxury(r, enc, tw):
     return 1
 
 
+# ------------------------------------------------------------------ 10. 野生のレベル合わせを 決まった場所のポケモン・化石にも
+#   setwildbattle（0x229EE0）は 伝説（0x1958F8：フリーザー・サンダー・ファイヤー・ミュウツー・ミュウ）とラプラスだけ
+#   レベル合わせ（0x2A1E40。せっていが「ふつう」なら もとのレベルを返す）をする。v1.0.5（0x25855C）は せっていが
+#   入っていれば どのポケモンでも合わせる → 0x229EFA の bne を b にする（合わせる関数が せっていを見るので同じ）
+#   化石（0x18FA3C などの 0x1945D4）：v1.0.4 は てもちの いちばん高いレベル（上限つき）。v1.0.5（0x1BDAA0）は
+#   野生のレベル合わせ（ゲーム中の せってい id 0x21）が入っていれば、いちばん高いレベルを もとに合わせたレベル（上限つき）
+def patch_scaling(r):
+    r.put(0x229EFA, b'\x35\xe0', b'\x35\xd1')
+    f = code(r, """
+        push {r4, lr}
+        movs r0, #0x21
+        ldr r3, =0x%X
+        bl 8f
+        cmp r0, #0
+        beq 1f
+        ldr r3, =0x0817C06D
+        bl 8f
+        cmp r0, #0
+        ble 1f
+        movs r1, #0xFF
+        ands r1, r0
+        movs r0, #0
+        ldr r3, =0x082A1E41
+        bl 8f
+        movs r4, r0
+        ldr r3, =0x08194539
+        bl 8f
+        cmp r0, r4
+        bls 2f
+        movs r0, r4
+    2:
+        pop {r4}
+        pop {r1}
+        bx r1
+    1:
+        ldr r3, =0x0817C06D
+        bl 8f
+        movs r4, #5
+        ldr r3, =0x081945DD
+        bx r3
+    8:
+        bx r3
+        .ltorg
+    """ % (R + GET_OPTION + 1))
+    jump(r, 0x1945D4, bytes.fromhex('10b5e7f749fd0524'), f)
+    return 1
+
+
 def patch(r, enc, alloc_raw, tw):
     n = 0
     n += patch_options(r, enc, alloc_raw, tw)
@@ -686,5 +734,6 @@ def patch(r, enc, alloc_raw, tw):
     n += patch_assertf(r)
     n += patch_wood(r)
     n += patch_luxury(r, enc, tw)
+    n += patch_scaling(r)
     print('  v105_code: プログラム %d バイト、データ %d バイト' % (USED['code'], USED['data']))
     return n
