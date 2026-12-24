@@ -1519,6 +1519,18 @@ def main():
         import box_info_fix; print('ボックスの START の窓の ニックネーム（8 文字から 切れる） %d' % box_info_fix.patch(r))
     if step('orig_fixes'):
         import orig_fixes; print('もとの Journey の不具合の直し（5ばんどうろの そだてやの レベル・ねだん） %d' % orig_fixes.patch(r, enc, alloc_raw, tw))
+    if step('kit_a'):
+        # ファイアレッド改良パッチ（キット）の機能：わざを覚える・忘れる・進化のまわり
+        import kit_a
+        print('キットの機能（kit_a） %d' % kit_a.patch(r, enc, alloc_raw, tw))
+    if step('kit_b'):
+        # ファイアレッド改良パッチ（キット）の機能：かせき・そだてや・つり・サファリ
+        import kit_b
+        print('キットの機能（kit_b） %d' % kit_b.patch(r, enc, alloc_raw, tw))
+    if step('kit_c'):
+        # ファイアレッド改良パッチ（キット）の機能：ニックネーム・むげんスプレー・ランニングシューズ
+        import kit_c
+        print('キットの機能（kit_c） %d' % kit_c.patch(r, enc, alloc_raw, tw))
     if step('ptr_audit_fix'):
         # 文でない所（データの頭として使うアドレス・音の波形・スクリプトの条件の表）への付けかえを英語版にもどす
         import ptr_audit_fix
