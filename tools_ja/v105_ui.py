@@ -1078,6 +1078,9 @@ gBattlescriptCurrInstr = 0x02002948
 gBattleMons = 0x02002D4C            # 0x8C バイトおき：+0 種族、+2〜+0xA 能力、+0x14 個体値と特性の番号（bit30-31）、
                                     # +0x20 特性、+0x22〜0x24 タイプ、+0x2A HP、+0x2E 最大HP、+0x4C 性格値
 gBattleScriptingBattler = 0x02002973
+gBattleStructPerBattler = 0x02002950   # 1 つ 12 バイトの ポインタ（Cmd_tryfaintmon の +0xA と同じ。+8 は こうたいしたときの HP）
+STRID_EMPTY = 276                      # 中身のない文（v1.0.5 も 276 = 0x114）
+BS_SwitchInAbilities = 0x080B8095      # callnative：出たときの とくせい（v1.0.5 の 0x80D8ED5 と同じ）
 gBattleTypeFlags = 0x02002924
 gPlayerParty = 0x02036130
 SPECIES_INFO = 0x089C5278           # gSpeciesInfo（0x108 バイトおき。+6・+7 タイプ、+0x18 特性 3 つ、+0xA0 進化の表）
@@ -1188,14 +1191,22 @@ def reverse_evo(r, enc, alloc_raw, tw, T):
     ''' % (SPECIES_INFO, NUM_SPECIES))
 
     # たたかいの スクリプト：すがたを かえる（v1.0.4 の BattleScript_BattlerFormChangeNoPopup と同じ流れ）→ 文
-    script = alloc_raw(tw, bytes([0xFA]) + struct.pack('<I', BS_HandleFormChange) + bytes([10, 0, 1]) +
+    # v1.0.5（0x8349E25）と同じ：まず 文の窓を からに（276 番は 中身のない文）、おわりに 出たときの とくせい（いかく など、
+    # 0x80B8094 は v1.0.5 の 0x80D8ED4 と同じ callnative）
+    script = alloc_raw(tw, bytes([0x0C]) + struct.pack('<H', STRID_EMPTY) + bytes([0x0E]) + struct.pack('<H', 1) +
+                       bytes([0xFA]) + struct.pack('<I', BS_HandleFormChange) + bytes([10, 0, 1]) +
                        bytes([0x3B, 10, 24]) + struct.pack('<I', 0) + bytes([0x06]) +
                        bytes([0xFA]) + struct.pack('<I', BS_HandleFormChange) + bytes([10, 1, 1]) +
                        bytes([0x0C]) + struct.pack('<H', sid) + bytes([0x0E]) + struct.pack('<H', 0x40) +
+                       bytes([0xFA]) + struct.pack('<I', BS_SwitchInAbilities) + bytes([10]) +
                        bytes([0x33]))
 
     # --- ひんしの かわりに 進化前に もどす（r0 = たたかう ポケモン → r0 = もどしたら 1。もどしたら
     #     てもちと gBattleMons の 種族・能力・HP（いっぱい）・タイプ・特性をかえ、gBattleScripting.battler を入れる）
+    #     v1.0.5 の 0x80FCE28 と同じく：トレーナー戦だけ（野生では もどらない）、じぶん・あいて どちらの ポケモンも、
+    #     じょうたいいじょう・のうりょくの ランク・ほかの たたかいの じょうたい（+0x54〜0x83）を もとにもどし、
+    #     3 つめの タイプを なしに、こうたいしたときの HP（*0x2002950 + 12×番号 + 8）を いっぱいにする。
+    #     ニックネームは v1.0.5 も かえない（HP の窓・文の名前は もとの すがたの まま。英語版で ためして 同じ）
     devolve = r.add_code('''
         push {r4, r5, r6, r7, lr}
         sub sp, #8
@@ -1206,20 +1217,20 @@ def reverse_evo(r, enc, alloc_raw, tw, T):
         ldr r1, [r0, #4]
         ldr r2, =0x314E524A
         cmp r1, r2
-        bne 90f
+        bne 80f
         ldr r2, =0x63A
         ldrb r1, [r0, r2]
         lsrs r1, r1, #2
-        bcc 90f
-        @ じぶんの がわ・通信でない
-        movs r0, #1
-        tst r0, r4
-        bne 90f
+        bcc 80f
+        @ 通信でない・トレーナー戦（BATTLE_TYPE_TRAINER）
         ldr r0, =0x%X
         ldr r0, [r0]
         movs r1, #2
         tst r0, r1
-        bne 90f
+        bne 80f
+        movs r1, #8
+        tst r0, r1
+        beq 80f
         @ r6 = gBattleMons[r4]
         movs r6, #0x8C
         muls r6, r4
@@ -1228,10 +1239,17 @@ def reverse_evo(r, enc, alloc_raw, tw, T):
         ldrh r0, [r6]
         bl PRE
         cmp r0, #0
-        beq 90f
+        beq 80f
         str r0, [sp]
-        @ てもちの ポケモン（性格値と種族が同じ）
+        @ てもちの ポケモン（性格値と種族が同じ。あいての がわは gEnemyParty = gPlayerParty + 600）
         ldr r7, =0x%X
+        movs r0, #1
+        tst r0, r4
+        beq 6f
+        movs r0, #0x96
+        lsls r0, r0, #2
+        adds r7, r7, r0
+    6:
         movs r5, #6
     1:
         movs r0, r7
@@ -1252,6 +1270,7 @@ def reverse_evo(r, enc, alloc_raw, tw, T):
         adds r7, #100
         subs r5, #1
         bne 1b
+    80:
         b 90f
     3:
         movs r0, r7
@@ -1313,6 +1332,32 @@ def reverse_evo(r, enc, alloc_raw, tw, T):
         ldrh r1, [r0, #0x18]
     5:
         strh r1, [r6, #0x20]
+        movs r2, r6
+        adds r2, #0x24
+        movs r1, #0x0A
+        strb r1, [r2]
+        @ じょうたいいじょう（てもち +0x50・gBattleMons +0x50）、+0x54〜0x83 を 0 に、ランクを 6 に
+        movs r0, #0
+        str r0, [r7, #0x50]
+        str r0, [r6, #0x50]
+        movs r1, #0x54
+    7:
+        str r0, [r6, r1]
+        adds r1, #4
+        cmp r1, #0x84
+        blo 7b
+        ldr r0, =0x06060606
+        str r0, [r6, #0x18]
+        str r0, [r6, #0x1C]
+        @ こうたいしたときの HP
+        ldr r0, =0x%X
+        ldr r0, [r0]
+        lsls r1, r4, #1
+        adds r1, r1, r4
+        lsls r1, r1, #2
+        adds r0, r0, r1
+        ldr r1, [sp, #4]
+        strh r1, [r0, #8]
         @ カモモンズ（v1.0.5 と同じく タイプを書いたあと よぶ。0x8240BBC：r0 = gBattleMons の 1 つ）
         movs r0, r6
         ldr r3, =0x08240BBD
@@ -1335,7 +1380,7 @@ def reverse_evo(r, enc, alloc_raw, tw, T):
         .ltorg
     ''' % (JRN, gBattleTypeFlags, gBattleMons, gPlayerParty, GetMonData + 1, GetMonData + 1,
            SetMonData + 1, CalculateMonStats + 1, GetMonData + 1, SetMonData + 1, GetMonData + 1,
-           SPECIES_INFO, gBattleScriptingBattler, 0x08000001 + preevo))
+           SPECIES_INFO, gBattleStructPerBattler, gBattleScriptingBattler, 0x08000001 + preevo))
 
     # Cmd_tryfaintmon（0x80AE9D8）の ひんしにする所（0x80AEA5C：r4 = たたかう ポケモン、r5 = スクリプトの今の所）
     r.hook(0xAEA5C, bytes.fromhex('2000 3af0 6ff9 e81d'.replace(' ', '')), '''
