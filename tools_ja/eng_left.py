@@ -78,4 +78,33 @@ def patch(r, enc, alloc_raw=None, tw=None):
     fix(0x8D6D0C, '{FD 01} received ¥{FD 02}!', '{FD 01}は {FD 02}円を てにいれた！', ref=0x190980)
     fix(0xFA25F0, 'Mystery gift', 'ふしぎなおくりもの', ref=0x1BBBF0)
     fix(0xFA6550, 'Don’t have', 'もってない', ref=0xFAB014)
+    # D. どこで 出るか 画面では 確かめて いない もの（読む 所は 基準＋ずれ・表。出ても こまらない 日本語に して おく）
+    #   エメラルドの テレビ（ファンクラブの 番組の 点・ゲーマーの 番組）：表 0x923DF54〜・0x923E040〜
+    for t, en, jp in ((0x123DF68, 'Excellent', 'さいこう'), (0x123DF74, 'Very good', 'とても いい'), (0x123DF80, 'Good', 'いい'),
+                      (0x123DF88, 'So-so', 'まあまあ'), (0x123DF90, 'Bad', 'わるい'), (0x123DF94, 'The worst', 'さいてい'),
+                      (0x123E070, 'Slots', 'スロット'), (0x123E078, 'Roulette', 'ルーレット'), (0x123E2B4, 'jackpot', 'おおあたり')):
+        fix(t, en, jp)
+    #   ポロックを あげる 画面（0x829EB3A：じょうたいの 名前（かっこよさ など。もう 日本語）の うしろに つなぐ）
+    fix(0x1245A28, 'was enhanced!', 'が あがった！')
+    fix(0x1245A38, 'Nothing changed!', 'なにも かわらなかった！')
+    fix(0x1245A4C, 'Nature/', 'せいかく／')
+    fix(0x1245B10, ' gets a {55 56 57 58 59}?', 'に ポロックを あげますか？')
+    #   きろくの 回数・時間（0x8163A2C〜：表 0x86FF180 ＋ ずれ、0x8562CD8 の 表）
+    fix(0x6FF1A0, ' time(s)', ' かい')
+    fix(0xFA42C0, ' time(s)', ' かい', ref=0x562CD8)
+    fix(0x6FF1AC, '99 times +', '９９かい いじょう')
+    fix(0x6FF1B8, '1 minute +', '１ぷん いじょう')
+    fix(0x6FF1C4, ' seconds', ' びょう')
+    #   わざの タイプの 言いかえ（gTypesInfo の .generic、0x852F7E4 ＋ 40×タイプ ＋ 0xD。0x8095C02・0x8096312 が 読む）
+    #   「a fire move」→「ほのおタイプの わざ」（タイプの 名前は もう 日本語で ＋4 に ある）
+    for k in range(21):
+        o = 0x52F7E4 + 40 * k
+        en_b = bytes(r.src[o + 0xD:o + 0x1E]).split(b'\xff')[0]
+        name = bytes(r.d[o + 4:o + 0xD]).split(b'\xff')[0]
+        jp_b = enc('わざ') if k == 0 else name + enc('タイプの わざ')
+        cur = bytes(r.d[o + 0xD:o + 0xD + len(en_b) + 1])
+        assert cur[-1] == 0xFF and all(c == d for c, d in zip(cur, en_b) if 0xBB <= d <= 0xEE), ('eng_left: タイプ', k)
+        assert len(jp_b) <= len(en_b) and name and name[0] < 0xBB or k == 10, ('eng_left: タイプの 名前', k, name.hex())
+        r.put(o + 0xD, jp_b + b'\xff' * (len(en_b) + 1 - len(jp_b)), cur)
+        n += 1
     return n
