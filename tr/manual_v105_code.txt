@@ -50,3 +50,6 @@
 # ゴージャスボール（つかまえると こたいちが 3つ 31）
 @@ A luxury ball that\nguarantees 3 max\nIVs upon capture.
 こたいちが 3つ さいこうの\nポケモンが つかまる ボール
+# ゲーム中の せってい「やせい しゅつげん」の 3 つめ（オフ。tools_ja/v105_wild.py）
+@@ Disable visible wild Pokémon\nin grass, caves, and water.
+くさむら どうくつ みずに みえる\nやせいの ポケモンを ださない

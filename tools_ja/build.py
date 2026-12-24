@@ -782,9 +782,8 @@ INPLACE = [
     # 本だなの文（スクリプトからそろっていないポインタで指されている）
     (0x41EFEA, 'It’s filled with all sorts of books.', 'いろいろな ほんが ぎっしり つまっている'),
     # クラフト（材料から道具を作る）。v1.0.4 ではプログラムの定数から指されている（v1.0.1 は +0x54 で読まれていてポインタがなかった）。
-    # 「There is not enough room…」は v1.0.4 で頭の空白 2 つがなくなった
+    # 「There is not enough room in the Bag.…」（0x577788）は tr/ja/jo_148.txt の訳が その場に入るので ここには 書かない
     (0x579C58, 'You crafted {FD 02} {FD 03}!\\nPut away in the {FD 04} pocket.', '{FD 03}を {FD 02}こ つくった！\\n{FD 04}ポケットに しまった！'),
-    (0x577788, 'There is not enough room in the Bag.\\nYour materials were kept.', 'バッグが いっぱいなので\\nざいりょうは そのまま のこした'),
     # トレーナーカード（.rodata の中。「Time」は v1.0.4 では 0xFA4A20 の文で、0x27FE34 の定数 1 つだけから指されている）
     (0x11CB108, 'TIME', 'じかん'),
     (0xFA4A20, 'Time', 'じかん'),
@@ -1478,6 +1477,8 @@ def main():
         # v1.0.5 の機能と不具合の直しのうち、プログラムを足すもの
         import v105_code
         print('v1.0.5 の機能・直し（プログラム） %d' % v105_code.patch(r, enc, alloc_raw, tw))
+    if step('v105_wild'):
+        import v105_wild; print('v1.0.5 の せってい「やせい しゅつげん」の オフ（ふつうの野生が でる） %d' % v105_wild.patch(r, enc, alloc_raw, tw))
     if step('v105_fly'):
         import v105_fly; print('v1.0.5 の そらをとぶ（てもちからも Journey の地図） %d' % v105_fly.patch(r, enc, alloc_raw, tw))
     if step('v105_gacha'):
@@ -1498,6 +1499,8 @@ def main():
         # 最終チェック A の直し（おやの ID・上の帯の ニックネームの位置、ショップの バッジの ルール（v1.0.5）、ずかんの わざの一覧（v1.0.5）・わざマシンの なまえ、「Leaf」）
         import final_a_fixes
         print('最終チェック A の直し %d' % final_a_fixes.patch(r, enc, alloc_raw, tw))
+    if step('box_info_fix'):
+        import box_info_fix; print('ボックスの START の窓の ニックネーム（8 文字から 切れる） %d' % box_info_fix.patch(r))
     if step('ptr_audit_fix'):
         # 文でない所（データの頭として使うアドレス・音の波形・スクリプトの条件の表）への付けかえを英語版にもどす
         import ptr_audit_fix
