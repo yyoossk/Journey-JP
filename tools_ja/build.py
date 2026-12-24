@@ -1441,6 +1441,8 @@ def main():
         # v1.0.5 の機能と不具合の直しのうち、プログラムを足すもの
         import v105_code
         print('v1.0.5 の機能・直し（プログラム） %d' % v105_code.patch(r, enc, alloc_raw, tw))
+    if step('v105_gacha'):
+        import v105_gacha; print('v1.0.5 の ゲームコーナーの くじ・けいひん %d' % v105_gacha.patch(r, enc, alloc_raw, tw))
     if step('v105_battle'):
         # v1.0.5 の たたかいの直し・機能（きずなへんげ・カモモンズ・Stat Editor の見出し）
         import v105_battle

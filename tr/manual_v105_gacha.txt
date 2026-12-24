@@ -1,0 +1,22 @@
+# v1.0.5 の ゲームコーナーの くじ（ガチャ）と けいひんの こうかんじょ（tools_ja/v105_gacha.py）で足した文の訳（英語 → 日本語）
+# 1 行 25 文字まで。{FD 02}・{FD 03} は 8 文字と数える
+# くじの せつめいの人（ゲームコーナー (17,13)）
+@@ Each machine has its own prizes.\nAll four require {FC 01 04}{FC 03 05}seven gym badges{FC 1D}.\pRed (Hoppip) has Paradox Pokémon.\nBlue (Phanpy) has Ultra Beasts.\pYellow (Teddiursa) has Mythicals.\nPurple (Bellossom) has Legendaries.\pPrizes arrive at a level close to\nyour team’s highest.\pYour bet and POKéDEX affect the\nchance of getting a new Pokémon.
+きかい ごとに けいひんが ちがう\n4だい とも {FC 01 04}{FC 03 05}ジムバッジ 7こ{FC 1D}が ひつようだ\pあかの ハネッコは パラドックスポケモン\nあおの ゴマゾウは ウルトラビースト\pきいろの ヒメグマは まぼろしの ポケモン\nむらさきの キレイハナは でんせつの ポケモン\pけいひんは きみの チームの いちばん\nたかい レベルに ちかい レベルで くる\pかけた かずと ポケモンずかんで\nあたらしい ポケモンの でやすさが かわる
+# ミニゲームの あんないの人の「くじ」
+@@ Pick a wager with {F8 0C}, then\npress {F8 00} to draw a prize.\pEvery draw wins you a Pokémon,\nthough you may get duplicates.\pA higher bet improves your odds\nof pulling a brand-new species.\pRed (Hoppip) has 20 Paradox.\nBlue (Phanpy) has 10 Ultra Beasts.\pYellow (Teddiursa) has 22 Mythicals.\nPurple (Bellossom) has 69 Legendaries.\pPokémon arrive near your team’s\nhighest level.\pCosts: Red & Blue 2,500 Coins,\nYellow & Purple 4,500 Coins.\pAll four unlock after {FC 01 04}{FC 03 05}seven Gym\nBadges{FC 1D}.
+{F8 0C}で かけを えらび\n{F8 00}で くじを ひこう！\pかならず ポケモンが もらえるけど\nおなじ ポケモンが でることも ある\pたくさん かけるほど\nあたらしい ポケモンが でやすい！\pあかの ハネッコは パラドックス 20しゅるい\nあおの ゴマゾウは ウルトラビースト 10しゅるい\pきいろの ヒメグマは まぼろし 22しゅるい\nむらさきの キレイハナは でんせつ 69しゅるい\pポケモンは てもちの いちばん\nたかい レベルに ちかい レベルで くる\pあかと あおは 2500コイン\nきいろと むらさきは 4500コイン\p4だい とも {FC 01 04}{FC 03 05}ジムバッジ 7こ{FC 1D}で\nあそべるように なる！
+# けいひんの こうかんじょ（ゲームコーナー (13,15)）
+@@ TMs
+わざマシン
+@@ Form Items
+フォルムの どうぐ
+@@ Plates & Memories
+プレートと メモリ
+@@ So your choice is\n{FD 02}?
+{FD 02}で\nよろしいですか？
+@@ You already own\nthe {FD 02} {FD 03}!
+{FD 02} {FD 03}は\nもう もって いますよ！
+# くじの画面の右の まど（v1.0.4 からある文。「あたらしい ポケモン: {FD 02}パーセント」は まどから はみ出していた。13 文字まで）
+@@ NEW POKéMON : {FD 02}%
+しんしゅ {FD 02}パーセント
