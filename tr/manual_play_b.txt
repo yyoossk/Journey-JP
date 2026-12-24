@@ -1,0 +1,9 @@
+# テストプレイ（work/play104_b.md）で 英語のまま だった文。「@@ 英語」の次の行が日本語
+# ルーレット（0x8F9356C・0x8F93914 を プログラムが じかに 指す）
+@@ No coins left…
+コインが なくなった…
+@@ Place your wager with the + control\npad, then press the A button.
+じゅうじキーで かけを えらんで\nAボタンを おしてください
+# スロットの せつめい（0x8F9D94C。まどは 1 行 12 字ほど）
+@@ Reel time\nhere’s your chance to take\naim and nail marks!\nReel time continues for the\nawarded number of spins.\nIt all ends on a big bonus.
+リールタイムは\nマークを ねらって\nそろえる チャンス！\nもらった かいすう だけ\nリールタイムが つづく\nさいごは ビッグボーナス！

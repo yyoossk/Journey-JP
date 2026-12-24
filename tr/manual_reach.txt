@@ -771,7 +771,7 @@
 @@ Slot Machines
 スロットマシン
 @@ Pinball: Diglett
-ピンボール: ディグダ
+ピンボール ディグダ
 @@ Flutterfree
 フラッターフリー
 @@ Lottery Machines
@@ -863,7 +863,7 @@
 @@ This is Celadon Game Corner.
 ここは タマムシ ゲームコーナー
 @@ Pinball: Meowth
-ピンボール: ニャース
+ピンボール ニャース
 @@ Dropspin
 ドロップスピン
 @@ Blackjack
@@ -951,7 +951,7 @@
 @@ Test your reactions for 500 Coins?\nWatch the cues and earn an item!
 コイン 500まいで はんのう テスト？\nあいずを みて どうぐを ゲット！
 @@ Pinball: Seel
-ピンボール: パウワウ
+ピンボール パウワウ
 @@ Derby
 ダービー
 @@ Voltorb Flip
@@ -1039,7 +1039,7 @@
 @@ Roulette
 ルーレット
 @@ Pinball: Gengar
-ピンボール: ゲンガー
+ピンボール ゲンガー
 @@ Block Stacker
 ブロック つみ
 @@ Reaction Game

@@ -413,6 +413,9 @@ def load_tr():
     for i, l in enumerate(lines):
         if l.startswith('@@ ') and lines[i + 1] != '-':      # 「-」は英語のまま
             out.setdefault(l[3:], lines[i + 1])
+    # 数の 3 けたごとの「,」は 日本語の字では「・」「.」に見える（日本版ファイアレッドは「1000円」のように 区切らない）
+    for k in out:
+        out[k] = re.sub(r'(?<=[0-9０-９]),(?=[0-9０-９]{3})', '', out[k])
     return out
 
 
@@ -1433,6 +1436,9 @@ def main():
     if step('bag_info_fixes'):
         import bag_info_fixes
         print('バッグの SELECT の じょうほう（きのみ・わざマシン）と「?????」の ポインタの直し %d' % bag_info_fixes.patch(r, enc, alloc_raw, tw))
+    if step('play_b_fixes'):
+        import play_b_fixes
+        print('ゲーム内こうかんの名前・アンカーで読まれる文・コインの ねだんの区切り の直し %d' % play_b_fixes.patch(r, enc))
     if step('reclaim'):
         # ここまでで 日本語化（文・絵・直し）が終わった。使わなくなった英語の文の所を、このあとの v1.0.5 の機能に使う
         reclaim_space(r, tw)
