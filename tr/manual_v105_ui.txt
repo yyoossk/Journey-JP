@@ -12,8 +12,8 @@
 @@ Press {F8 00} to inspect rules.\nPress {F8 01} to return.
 {F8 00}で ルールを みる\n{F8 01}で もどる
 # 殿堂入り
-@@ Pokémon Journey - v1.0.5
-ポケモン ジャーニー v1.0.5
+@@ Pokémon Journey
+ポケモン ジャーニー
 @@ Performance: 
 せいせき: 
 @@ Perfect!

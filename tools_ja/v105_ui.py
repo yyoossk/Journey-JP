@@ -862,7 +862,7 @@ def summary(r, enc, alloc_raw, tw, T):
 # ---------------------------------------------------------------- 殿堂入り（黒い背景・成績のランク）
 # v1.0.5 の殿堂入り（0x81B14CD）は v1.0.4（0x81841A1）と同じ作りで、ちがうのは
 #   ・背景の色（パレット 0 の 2・4 番：0x7716→0x18A5、0x76D4→0x1063）と、前のポケモンを暗くする色（0x7716→0x18A5）
-#   ・最後の 2 行：「Pokémon Journey - v1.0.5」「Performance: <ランク>」（0x1B2B40）。ランクは
+#   ・最後の 2 行：「Pokémon Journey - v1.0.5」「Performance: <ランク>」（0x1B2B40）。日本語版は 版を出さず「ポケモン ジャーニー」だけ。ランクは
 #     ゲームの記録 62（トレーナー戦の勝ち）・63（負け・引き分け・降参）から：負け 0 で Perfect!、
 #     勝ち×100 ≧ 合計×90 で Excellent、75 で Good、50 で Average、それより下は Bad。ランクの字の色は
 #     パレット 15 の 3 番に入れる（Perfect 0x135F・Excellent 0x7F6A・Good 0x33AA・Average 0x1A9F・Bad 0x253F）
@@ -919,13 +919,14 @@ def halloffame(r, enc, alloc_raw, tw, T):
         .ltorg
     ''' % (IncrementGameStat + 1))
 
-    s1 = 0x08000000 + tw.alloc(enc(T['Pokémon Journey - v1.0.5']))
+    s1 = 0x08000000 + tw.alloc(enc(T['Pokémon Journey']))
     s2 = 0x08000000 + tw.alloc(enc(T['Performance: ']))
     ranks = [(T[en], col) for en, col in (('Perfect!', 0x135F), ('Excellent', 0x7F6A), ('Good', 0x33AA),
                                            ('Average', 0x1A9F), ('Bad', 0x253F))]
     rtab = alloc_raw(tw, b''.join(struct.pack('<II', 0x08000000 + tw.alloc(enc(j)), c) for j, c in ranks))
     cols = 0x08000000 + alloc_raw(tw, bytes([0, 1, 2, 0, 0, 3, 2, 0]))
-    # 最後の 2 行（0x8183A70：窓 0 に「ようこそ でんどういりへ！」「ポケモン ジャーニー v1.0.4」を書く所）
+    # 最後の 2 行（0x8183A70：窓 0 に「Welcome to Hall of Fame!」（0x8BF5CC）「Pokémon Journey - v1.0.4」（0x8BF5E8）を書く所。
+    # ここで 2 行とも 書きかえるので、この 2 つの文は 読まれなくなる）
     r.hook(0x183A70, bytes.fromhex('3900 0022 0831 0120'.replace(' ', '')), '''
         push {r4, r5, r6, r7}
         sub sp, #16

@@ -799,8 +799,6 @@ INPLACE = [
     (0x531104, 'What will\\n{FD 23} do?', '{FD 23}は\\nどうする？'),   # サファリの たたかい
     (0x527B3C, 'What will the\\nold man do?', 'おじいさんは\\nどうする？'),
     (0xFA782C, 'League champion!\\nCongratulations!', 'リーグ チャンピオン！\\nおめでとう！'),   # でんどういり の画面
-    (0x8BF5CC, 'Welcome to Hall of Fame!', ' ようこそ でんどういりへ！'),   # 頭の字が まどの左で切れるので空白を足す（0x88BF5C4 ＋ 8 から読まれる）
-    (0x8BF5E8, 'Pokémon Journey - v1.0.4', ' ポケモン ジャーニー v1.0.4'),
     (0x5847FC, '\\n\\n\\nAkira kinashi\\n\\n\\n', '\\n\\n\\nキナシ アキラ\\n\\n\\n'),   # スタッフロール
     (0x531003, 'Yes\\nNo', 'はい\\nいいえ'),   # しょうぶを やめるときの えらぶ所
     (0xFA0978, 'Ability', 'とくせい'),      # てもちの画面の見出し
@@ -1509,6 +1507,10 @@ def main():
         # v1.0.5 の画面の作りかえ（STARTメニュー・Journey Summary・殿堂入り・さかさ進化・そらをとぶの一覧）
         import v105_ui
         print('v1.0.5 の機能（画面） %d' % v105_ui.patch(r, enc, alloc_raw, tw))
+    if step('nover'):
+        # 版の表示を消す（タイトル画面の右下の「V1.0.4」の絵）
+        import nover
+        print('版の表示を消す %d' % nover.patch(r, alloc_raw, tw))
     if step('final_a_fixes'):
         # 最終チェック A の直し（おやの ID・上の帯の ニックネームの位置、ショップの バッジの ルール（v1.0.5）、ずかんの わざの一覧（v1.0.5）・わざマシンの なまえ、「Leaf」）
         import final_a_fixes
