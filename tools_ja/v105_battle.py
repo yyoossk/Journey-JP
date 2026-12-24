@@ -72,7 +72,7 @@ def patch_battle_bond(r):
 #   バトルドージョーの カモモンズバトル（0x0203C058 が 'VS'(0x5356) で +3 が 0 でなく +2 が 3）のときだけ。
 #   v1.0.5（0x827344C）は 新しいゲームの せってい「Camomons」（id 0x4D、フラグ 0x4EF = SB1+0x130D の bit7）が
 #   入っていても する（ドージョーの ほかの ルールの たたかいでは しない）。
-#   日本語版：同じく 0x8240BC8 から 判定を とりかえる。せっていの値は 0x0200A7A8+0x1E+0x4D に入るので、
+#   日本語版：0x8240BBC（入口）で 判定を足す。せっていの値は 0x0200A7A8+0x1E+0x4D に入るので、
 #   0x8193F6C（値を 0x0200A4FC へ写す）で とっておき（CAMO_STASH）、0x8193F8C（新しいゲームの はじめ）で フラグに書く。
 #   新しいゲームの「チャレンジ」ページの「さかさバトル」の あと（ぼうけんを はじめる の前）に足す
 #   （v105_ui が このあと「さかさしんか」を その うしろに足すので、v1.0.5 と同じ並びになる）
@@ -84,35 +84,43 @@ DOJO = 0x0203C058
 
 def patch_camomons(r, enc, alloc_raw, tw):
     assert struct.unpack_from('<I', r.src, 0x240C58)[0] == DOJO
+    # 入口（0x8240BBC：push {r4-r7,lr} ; ldr r3,=DOJO ; ldr r2,=0x5356 ; ldrh r1,[r3]）を とりかえる。
+    #   フラグが立っていて、ドージョーの ほかの ルール（'VS' で +3 が 0 でなく +2 が 3 でない）でなければ、
+    #   もとの 0x8240BE2（r4 = r0、r5 = lr、sp-4 の あと）へ。そうでなければ r1〜r3 を もとと同じにして 0x8240BC4 へ
+    #   （ドージョーの カモモンズバトルは もとの判定のまま）。
+    #   ※ 0x8240BC8〜0x8240BCF は 4 か所から 0x8240BCE（add sp,#4）へ とんでくるので さわらない
     f = code(r, '''
-        sub sp, #4
+        push {r4, r5, r6, r7, lr}
+        ldr r3, =0x%X
+        ldr r2, =0x5356
+        ldrh r1, [r3]
+        ldr r4, =0x%X
+        ldr r4, [r4]
+        ldr r5, =0x%X
+        ldrb r4, [r4, r5]
+        movs r5, #0x%X
+        tst r4, r5
+        beq 8f
         cmp r1, r2
-        bne 1f
-        ldr r3, =0x%X
-        ldrb r2, [r3, #3]
-        cmp r2, #0
-        beq 1f
-        ldrb r2, [r3, #2]
-        cmp r2, #3
-        beq 7f
-        b 9f
-    1:
-        ldr r3, =0x%X
-        ldr r3, [r3]
-        ldr r2, =0x%X
-        ldrb r3, [r3, r2]
-        movs r2, #0x%X
-        tst r3, r2
         bne 7f
-    9:
-        ldr r3, =0x08240BCF
-        bx r3
+        ldrb r4, [r3, #3]
+        cmp r4, #0
+        beq 7f
+        ldrb r4, [r3, #2]
+        cmp r4, #3
+        beq 7f
+    8:
+        ldr r4, =0x08240BC5
+        bx r4
     7:
+        mov r5, lr
+        movs r4, r0
+        sub sp, #4
         ldr r3, =0x08240BE3
         bx r3
         .ltorg
     ''' % (DOJO, SB1, CAMO_FLAG_OFF, CAMO_FLAG_BIT))
-    jump(r, 0x240BC8, bytes.fromhex('81b09142' '03d001b0'), f)
+    jump(r, 0x240BBC, bytes.fromhex('f0b5264b' '264a1988'), f)
 
     # 値を写す所（0x8193F6C、r0 = 0x0200A7A8+0x1E）で とっておく
     f = code(r, '''
