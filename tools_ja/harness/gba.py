@@ -16,6 +16,11 @@ def _mkdir(path):
 
 class GBA:
     def __init__(self, rom, sav=None, exe=os.path.join(HERE, 'gbah')):
+        if not os.path.exists(rom):
+            raise FileNotFoundError('ROM が ない: %s（くらべる 用の *_base.gba は sh tools_ja/testkit/mkbase.sh で、'
+                                    'ほかは tools_ja/testkit/README.md を 見る）' % rom)
+        if not os.path.exists(exe):
+            raise FileNotFoundError('%s が ない（sh tools_ja/setup.sh か sh tools_ja/harness/build.sh で 組む）' % exe)
         self.p = subprocess.Popen([exe], stdin=subprocess.PIPE, stdout=subprocess.PIPE, text=True, bufsize=1)
         if sav:
             _mkdir(sav)
