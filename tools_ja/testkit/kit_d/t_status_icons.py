@@ -1,7 +1,11 @@
 """じょうたい いじょうの しるし（status_icon_fix.py）：たたかいの わくの BRN・SLP・FRZ・PAR・PSN・TOX を
   シングル（こちら・あいて）と ダブル（2 ひきずつ）で 写し、英語版と くらべる。
   python3 t_status_icons.py jp <ROM>   /   python3 t_status_icons.py e4
-  → /tmp/kd/shots/si_<t>.png（左上から BRN・SLP・FRZ・PAR・PSN・TOX、ダブル BRN・SLP・FRZ・PSN（2 ひきめは PAR））"""
+  → work/scratch/kd/shots/si_<t>.png（左上から BRN・SLP・FRZ・PAR・PSN・TOX、ダブル BRN・SLP・FRZ・PSN（2 ひきめは PAR））"""
+import os as _jo  # 作業用の環境の場所（tools_ja/testkit/README.md。環境変数でかえられる）
+JJP_ROOT = _jo.environ.get('JJP_ROOT') or _jo.path.normpath(_jo.path.join(_jo.path.dirname(_jo.path.abspath(__file__)), '../../..'))
+JJP_TK, JJP_EXT, JJP_SCR = JJP_ROOT + '/tools_ja/testkit', _jo.environ.get('JJP_EXT') or JJP_ROOT + '/ext', _jo.environ.get('JJP_SCR') or JJP_ROOT + '/work/scratch'
+JJP_ROM = _jo.environ.get('JJP_ROM') or JJP_ROOT + '/work/journey_jp.gba'  # いまの 日本語版
 import sys, os, struct
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import lib
@@ -29,5 +33,5 @@ ims = [Image.open(x).convert('RGB').resize((480, 320), Image.NEAREST) for x in s
 S = Image.new('RGB', (960, 320 * ((len(ims) + 1) // 2)))
 for i, im in enumerate(ims):
     S.paste(im, ((i % 2) * 480, (i // 2) * 320))
-S.save('/tmp/kd/shots/si_%s.png' % t)
-print('/tmp/kd/shots/si_%s.png' % t)
+S.save(f'{JJP_SCR}/kd/shots/si_%s.png' % t)
+print(f'{JJP_SCR}/kd/shots/si_%s.png' % t)

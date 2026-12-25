@@ -1,14 +1,18 @@
 """英語版（元パッチの ROM）と日本語版を同じ入力で動かして並べる
 python3 cmp.py in.ss "入力" 出力名 [out.ss]
 入力：U16 D16 L16 R16（押す長さ）、A B S（ボタン）、W60（待つ）、Lb Rb（L・R ボタン）、. で その時の画面をとる（ないときは毎手）
-出力：/tmp/s/<出力名>.png（左が英語、右が日本語）、/tmp/s/<出力名>.txt（パレット・OAM のちがい）"""
+出力：work/scratch/s/<出力名>.png（左が英語、右が日本語）、work/scratch/s/<出力名>.txt（パレット・OAM のちがい）"""
+import os as _jo  # 作業用の環境の場所（tools_ja/testkit/README.md。環境変数でかえられる）
+JJP_ROOT = _jo.environ.get('JJP_ROOT') or _jo.path.normpath(_jo.path.join(_jo.path.dirname(_jo.path.abspath(__file__)), '../../..'))
+JJP_TK, JJP_EXT, JJP_SCR = JJP_ROOT + '/tools_ja/testkit', _jo.environ.get('JJP_EXT') or JJP_ROOT + '/ext', _jo.environ.get('JJP_SCR') or JJP_ROOT + '/work/scratch'
+JJP_ROM = _jo.environ.get('JJP_ROM') or JJP_ROOT + '/work/journey_jp.gba'  # いまの 日本語版
 import sys, struct
-sys.path.insert(0, '/home/claude/Journey-JP/tools_ja/harness')
+sys.path.insert(0, f'{JJP_ROOT}/tools_ja/harness')
 from gba import GBA
 from PIL import Image
 
-EN = '/home/claude/Journey-JP/roms/journey.gba'
-JP = '/home/claude/Journey-JP/work/journey_jp.gba'
+EN = f'{JJP_ROOT}/roms/journey.gba'
+JP = f'{JJP_ROOT}/work/journey_jp.gba'
 st, seq, name = sys.argv[1], sys.argv[2].split(), sys.argv[3]
 G = [GBA(EN), GBA(JP)]
 for g in G:
@@ -22,7 +26,7 @@ pairs, rep = [], []
 def snap(tag):
     ims = []
     for k, g in enumerate(G):
-        f = '/tmp/s/_%s_%d_%d.png' % (name, len(pairs), k)
+        f = f'{JJP_SCR}/s/_%s_%d_%d.png' % (name, len(pairs), k)
         g.shot(f)
         ims.append(f)
     p0, p1 = G[0].read(0x5000000, 0x400), G[1].read(0x5000000, 0x400)
@@ -57,6 +61,6 @@ im = Image.new('RGB', (480 * cols + 8, 164 * ((len(pairs) + cols - 1) // cols)),
 for i, (a, b) in enumerate(pairs):
     x, y = (i % cols) * 488, (i // cols) * 164
     im.paste(Image.open(a), (x, y)); im.paste(Image.open(b), (x + 240, y))
-im.save('/tmp/s/%s.png' % name)
-open('/tmp/s/%s.txt' % name, 'w').write('\n'.join(rep) + '\n')
+im.save(f'{JJP_SCR}/s/%s.png' % name)
+open(f'{JJP_SCR}/s/%s.txt' % name, 'w').write('\n'.join(rep) + '\n')
 print('\n'.join(rep))

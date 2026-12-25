@@ -1,3 +1,7 @@
+import os as _jo  # 作業用の環境の場所（tools_ja/testkit/README.md。環境変数でかえられる）
+JJP_ROOT = _jo.environ.get('JJP_ROOT') or _jo.path.normpath(_jo.path.join(_jo.path.dirname(_jo.path.abspath(__file__)), '../../..'))
+JJP_TK, JJP_EXT, JJP_SCR = JJP_ROOT + '/tools_ja/testkit', _jo.environ.get('JJP_EXT') or JJP_ROOT + '/ext', _jo.environ.get('JJP_SCR') or JJP_ROOT + '/work/scratch'
+JJP_ROM = _jo.environ.get('JJP_ROM') or JJP_ROOT + '/work/journey_jp.gba'  # いまの 日本語版
 import pickle, sys
 from h import *
 def waves(d):
@@ -23,5 +27,5 @@ def waves(d):
 if __name__ == '__main__':
     for nm, d in (('O', O), ('N', N)):
         W = waves(d)
-        pickle.dump(W, open('/tmp/bagport/waves%s.pkl' % nm, 'wb'))
+        pickle.dump(W, open(f'{JJP_SCR}/bagport/waves%s.pkl' % nm, 'wb'))
         print(nm, len(W), sum(v[0] for v in W.values()))

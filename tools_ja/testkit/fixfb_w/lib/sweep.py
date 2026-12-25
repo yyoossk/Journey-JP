@@ -1,11 +1,15 @@
 # python3 sweep.py in.ss name grp,num,x,y [skiplids] [--nosign] [--out out.ss]
-import sys,os; sys.path.insert(0,'/tmp/fixfb_w/lib'); from j import *
+import os as _jo  # 作業用の環境の場所（tools_ja/testkit/README.md。環境変数でかえられる）
+JJP_ROOT = _jo.environ.get('JJP_ROOT') or _jo.path.normpath(_jo.path.join(_jo.path.dirname(_jo.path.abspath(__file__)), '../../../..'))
+JJP_TK, JJP_EXT, JJP_SCR = JJP_ROOT + '/tools_ja/testkit', _jo.environ.get('JJP_EXT') or JJP_ROOT + '/ext', _jo.environ.get('JJP_SCR') or JJP_ROOT + '/work/scratch'
+JJP_ROM = _jo.environ.get('JJP_ROM') or JJP_ROOT + '/work/journey_jp.gba'  # いまの 日本語版
+import sys,os; sys.path.insert(0,f'{JJP_TK}/fixfb_w/lib'); from j import *
 st,name,spec=sys.argv[1:4]
 opts=sys.argv[4:]
 skip=set()
 for o in opts:
     if o.startswith('skip='): skip=set(int(x) for x in o[5:].split(',') if x)
-out='/tmp/fixfb_w/sw/%s'%name; os.makedirs(out,exist_ok=True)
+out=f'{JJP_SCR}/fixfb_w/sw/%s'%name; os.makedirs(out,exist_ok=True)
 j=J(st,out=out)
 if spec!='-':
     v=list(map(int,spec.split(',')))

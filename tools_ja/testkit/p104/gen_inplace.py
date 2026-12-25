@@ -1,5 +1,9 @@
+import os as _jo  # 作業用の環境の場所（tools_ja/testkit/README.md。環境変数でかえられる）
+JJP_ROOT = _jo.environ.get('JJP_ROOT') or _jo.path.normpath(_jo.path.join(_jo.path.dirname(_jo.path.abspath(__file__)), '../../..'))
+JJP_TK, JJP_EXT, JJP_SCR = JJP_ROOT + '/tools_ja/testkit', _jo.environ.get('JJP_EXT') or JJP_ROOT + '/ext', _jo.environ.get('JJP_SCR') or JJP_ROOT + '/work/scratch'
+JJP_ROM = _jo.environ.get('JJP_ROM') or JJP_ROOT + '/work/journey_jp.gba'  # いまの 日本語版
 from common import *
-src = open('/home/claude/Journey-JP/tools_ja/build.py').read()
+src = open(f'{JJP_ROOT}/tools_ja/build.py').read()
 m = re.search(r'^INPLACE = \[\n(.*?)^\]', src, re.S|re.M)
 body = m.group(1)
 OV = {0x11392D8: 0xFA4A20, 0xEF0354: 0xFA56D4, 0xEF0F58: 0x6FF6E8, 0xBE18AE: 0x527B3C,
@@ -34,4 +38,4 @@ for line in body.split('\n'):
     r_ = room or ''
     out.append("%s(0x%X, %r, %r%s),%s" % (ind, new, en_new, jp_s, r_, rest))
     if en_new != en_s or new != a and False: pass
-open('/tmp/p104/inplace_new.txt', 'w').write('\n'.join(out))
+open(f'{JJP_SCR}/p104/inplace_new.txt', 'w').write('\n'.join(out))

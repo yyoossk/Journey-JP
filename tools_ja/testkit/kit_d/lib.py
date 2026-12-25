@@ -1,11 +1,15 @@
-"""kit_d の確かめ用：/tmp/final_d/lib/f.py（testkit/final_d）を使う。ROM は KD_ROM（既定 /tmp/kitd.gba）、くらべる ROM は KD_BASE"""
+"""kit_d の確かめ用：tools_ja/testkit/final_d/f.py（testkit/final_d）を使う。ROM は KD_ROM（既定 work/journey_jp.gba）、くらべる ROM は KD_BASE"""
+import os as _jo  # 作業用の環境の場所（tools_ja/testkit/README.md。環境変数でかえられる）
+JJP_ROOT = _jo.environ.get('JJP_ROOT') or _jo.path.normpath(_jo.path.join(_jo.path.dirname(_jo.path.abspath(__file__)), '../../..'))
+JJP_TK, JJP_EXT, JJP_SCR = JJP_ROOT + '/tools_ja/testkit', _jo.environ.get('JJP_EXT') or JJP_ROOT + '/ext', _jo.environ.get('JJP_SCR') or JJP_ROOT + '/work/scratch'
+JJP_ROM = _jo.environ.get('JJP_ROM') or JJP_ROOT + '/work/journey_jp.gba'  # いまの 日本語版
 import os, sys, struct
-sys.path.insert(0, '/tmp/final_d/lib')
+sys.path.insert(0, f'{JJP_TK}/final_d')
 import f as F
-F.SH = '/tmp/kd/shots'
+F.SH = f'{JJP_SCR}/kd/shots'
 os.makedirs(F.SH, exist_ok=True)
-F.V['jp'] = dict(F.V['jp'], rom=os.environ.get('KD_ROM', '/tmp/kitd.gba'))
-F.V['base'] = dict(F.V['jp'], rom=os.environ.get('KD_BASE', '/tmp/kitd_base.gba'))
+F.V['jp'] = dict(F.V['jp'], rom=os.environ.get('KD_ROM', JJP_ROM))
+F.V['base'] = dict(F.V['jp'], rom=os.environ.get('KD_BASE', f'{JJP_SCR}/kitd_base.gba'))
 from PIL import Image
 
 

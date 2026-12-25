@@ -1,12 +1,16 @@
 # sweep_g.py の ログの 文（raw）を 行ごとに GetStringWidth（0x8275224、字体 2）で はかって、ログに w を 書きこむ
 #   （ゲームを 動かしながら よぶと こわれるので、ここで まとめて。ステートは どれでも よい）
 #   JP_ROM=... FE_SS=... python3 widths.py [ログの フォルダ]
+import os as _jo  # 作業用の環境の場所（tools_ja/testkit/README.md。環境変数でかえられる）
+JJP_ROOT = _jo.environ.get('JJP_ROOT') or _jo.path.normpath(_jo.path.join(_jo.path.dirname(_jo.path.abspath(__file__)), '../../..'))
+JJP_TK, JJP_EXT, JJP_SCR = JJP_ROOT + '/tools_ja/testkit', _jo.environ.get('JJP_EXT') or JJP_ROOT + '/ext', _jo.environ.get('JJP_SCR') or JJP_ROOT + '/work/scratch'
+JJP_ROM = _jo.environ.get('JJP_ROM') or JJP_ROOT + '/work/journey_jp.gba'  # いまの 日本語版
 import sys, os, json, glob
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-sys.path.insert(0, '/home/claude/Journey-JP/tools_ja')
+sys.path.insert(0, f'{JJP_ROOT}/tools_ja')
 from f import *
 from charmap import FC_ARGS
-D = sys.argv[1] if len(sys.argv) > 1 else '/tmp/final_g/log'
+D = sys.argv[1] if len(sys.argv) > 1 else f'{JJP_SCR}/final_g/log'
 GSW = 0x8275224; TMP = 0x02030000
 m = M('home2', ('jp',), 'wd'); g = m.G['jp']
 cache = {}

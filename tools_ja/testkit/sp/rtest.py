@@ -1,5 +1,9 @@
+import os as _jo  # 作業用の環境の場所（tools_ja/testkit/README.md。環境変数でかえられる）
+JJP_ROOT = _jo.environ.get('JJP_ROOT') or _jo.path.normpath(_jo.path.join(_jo.path.dirname(_jo.path.abspath(__file__)), '../../..'))
+JJP_TK, JJP_EXT, JJP_SCR = JJP_ROOT + '/tools_ja/testkit', _jo.environ.get('JJP_EXT') or JJP_ROOT + '/ext', _jo.environ.get('JJP_SCR') or JJP_ROOT + '/work/scratch'
+JJP_ROM = _jo.environ.get('JJP_ROM') or JJP_ROOT + '/work/journey_jp.gba'  # いまの 日本語版
 import sys, os
-sys.path.insert(0,'/home/claude/Journey-JP/tools_ja/harness')
+sys.path.insert(0,f'{JJP_ROOT}/tools_ja/harness')
 from gba import GBA
 rom, free, out = sys.argv[1], sys.argv[2], sys.argv[3]
 states = sys.argv[4:]
@@ -28,7 +32,7 @@ for st in states:
     for k in ('UP', 'LEFT', 'DOWN', 'RIGHT'):
         g.hold(k); g.run(70); g.hold('none'); P('A', 3, 30); P('B', 2, 20)
     g.run(60)
-    tmp = '/tmp/sp/rt/_%d.log' % os.getpid()
+    tmp = f'{JJP_SCR}/sp/rt/_%d.log' % os.getpid()
     n = g.rlog(tmp)
     tot += n
     lines = open(tmp).read().splitlines()
@@ -36,5 +40,5 @@ for st in states:
     for l in sorted(set(lines))[:50]:
         res.write('  ' + l + '\n')
     res.flush()
-    g.shot('/tmp/sp/rt/%s.png' % os.path.basename(st))
+    g.shot(f'{JJP_SCR}/sp/rt/%s.png' % os.path.basename(st))
 print('total', tot)

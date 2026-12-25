@@ -1,11 +1,15 @@
+import os as _jo  # 作業用の環境の場所（tools_ja/testkit/README.md。環境変数でかえられる）
+JJP_ROOT = _jo.environ.get('JJP_ROOT') or _jo.path.normpath(_jo.path.join(_jo.path.dirname(_jo.path.abspath(__file__)), '../../..'))
+JJP_TK, JJP_EXT, JJP_SCR = JJP_ROOT + '/tools_ja/testkit', _jo.environ.get('JJP_EXT') or JJP_ROOT + '/ext', _jo.environ.get('JJP_SCR') or JJP_ROOT + '/work/scratch'
+JJP_ROM = _jo.environ.get('JJP_ROM') or JJP_ROOT + '/work/journey_jp.gba'  # いまの 日本語版
 import sys, struct, os
-sys.path.insert(0, '/home/claude/Journey-JP/tools_ja/harness')
+sys.path.insert(0, f'{JJP_ROOT}/tools_ja/harness')
 from gba import GBA
 from PIL import Image, ImageChops
-EN = '/home/claude/Journey-JP/roms/journey_v104.gba'
-JP = '/tmp/jp104_a.gba'
+EN = f'{JJP_ROOT}/roms/journey_v104.gba'
+JP = f'{JJP_SCR}/jp104_a.gba'
 EVP = 0x200529c; SBP = 0x30054dc
-OUT = '/tmp/play104_c/shots'
+OUT = f'{JJP_SCR}/play104_c/shots'
 M = {'U': 'up', 'D': 'down', 'L': 'left', 'R': 'right'}
 B = {'A': 'a', 'B': 'b', 'S': 'start', 'Lb': 'l', 'Rb': 'r', 'Se': 'select'}
 
@@ -16,7 +20,7 @@ class Dual:
         for i, rom in enumerate((EN, JP)):
             s = None
             if sav:
-                s = '/tmp/play104_c/sav/_%s_%d_%d.sav' % (tag, os.getpid(), i)
+                s = f'{JJP_SCR}/play104_c/sav/_%s_%d_%d.sav' % (tag, os.getpid(), i)
                 open(s, 'wb').write(open(sav, 'rb').read())
             self.G.append(GBA(rom, sav=s))
         if state:
@@ -60,7 +64,7 @@ class Dual:
         r = []
         for g in self.G:
             sb = g.r32(SBP)
-            d = g.read(sb, 8, tmp='/tmp/play104_c/_d%d_%d.bin' % (os.getpid(), id(g)))
+            d = g.read(sb, 8, tmp=f'{JJP_SCR}/play104_c/_d%d_%d.bin' % (os.getpid(), id(g)))
             x, y = struct.unpack_from('<hh', d, 0)
             r.append((d[4], d[5], x, y))
         return r

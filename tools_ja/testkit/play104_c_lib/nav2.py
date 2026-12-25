@@ -1,9 +1,13 @@
+import os as _jo  # 作業用の環境の場所（tools_ja/testkit/README.md。環境変数でかえられる）
+JJP_ROOT = _jo.environ.get('JJP_ROOT') or _jo.path.normpath(_jo.path.join(_jo.path.dirname(_jo.path.abspath(__file__)), '../../..'))
+JJP_TK, JJP_EXT, JJP_SCR = JJP_ROOT + '/tools_ja/testkit', _jo.environ.get('JJP_EXT') or JJP_ROOT + '/ext', _jo.environ.get('JJP_SCR') or JJP_ROOT + '/work/scratch'
+JJP_ROM = _jo.environ.get('JJP_ROM') or JJP_ROOT + '/work/journey_jp.gba'  # いまの 日本語版
 import sys, struct, collections, os
-sys.path.insert(0,'/tmp/play104_c/lib')
+sys.path.insert(0,f'{JJP_TK}/play104_c_lib')
 from d import *
 OBJ=0x200495c; LAY=0x3002818
 ROMD={}
-def rd(g,a,n): return g.read(a,n,tmp='/tmp/play104_c/_n%d_%d.bin'%(os.getpid(),id(g)))
+def rd(g,a,n): return g.read(a,n,tmp=f'{JJP_SCR}/play104_c/_n%d_%d.bin'%(os.getpid(),id(g)))
 def pos(g): return struct.unpack('<hh',rd(g,OBJ+0x10,4))
 def layout(g):
     w,h,p=struct.unpack('<iiI',rd(g,LAY,12))
@@ -65,7 +69,7 @@ def battle(D,name=None,every=3,maxp=400):
             D.run(60)
             if in_ow(D): break
     D.run(60); ps.append(D.shot(name))
-    sheet(ps,'/tmp/play104_c/shots/%s.png'%name)
+    sheet(ps,f'{JJP_SCR}/play104_c/shots/%s.png'%name)
     print('battle',name,len(ps))
     return ps
 def unstick(D):
@@ -116,10 +120,10 @@ def battle(D,name=None,every=3):
     name=name or 'bt%03d'%BATTLES[0]
     r=[gbattle(g,i,name,every) if cb2(g)!=0x81c8ddd else [] for i,g in enumerate(D.G)]
     n=max(len(r[0]),len(r[1]))
-    blank='/tmp/play104_c/blank.png'
+    blank=f'{JJP_SCR}/play104_c/blank.png'
     if not os.path.exists(blank): Image.new('RGB',(240,160)).save(blank)
     ps=[(r[0][k] if k<len(r[0]) else blank, r[1][k] if k<len(r[1]) else blank) for k in range(n)]
-    if ps: sheet(ps,'/tmp/play104_c/shots/%s.png'%name)
+    if ps: sheet(ps,f'{JJP_SCR}/play104_c/shots/%s.png'%name)
     print('battle',name,len(r[0]),len(r[1]))
     return ps
 
@@ -128,13 +132,13 @@ def gbt(g,i):
     n=len(BT[i]); name='bt%s%02d'%('ab'[i],n)
     BT[i].append(gbattle(g,i,name))
 def battles_sheet(name):
-    blank='/tmp/play104_c/blank.png'
+    blank=f'{JJP_SCR}/play104_c/blank.png'
     if not os.path.exists(blank): Image.new('RGB',(240,160)).save(blank)
     out=[]
     for k in range(max(len(BT[0]),len(BT[1]))):
         a=BT[0][k] if k<len(BT[0]) else []; b=BT[1][k] if k<len(BT[1]) else []
         ps=[(a[j] if j<len(a) else blank, b[j] if j<len(b) else blank) for j in range(max(len(a),len(b)))]
-        f='/tmp/play104_c/shots/%s_b%02d.png'%(name,k); sheet(ps,f); out.append(f)
+        f=f'{JJP_SCR}/play104_c/shots/%s_b%02d.png'%(name,k); sheet(ps,f); out.append(f)
     BT[0].clear(); BT[1].clear()
     return out
 def gmove(g,i,k,target,tries=5):
@@ -195,7 +199,7 @@ def goto(D,goal,maxit=500):
     r=[gnav(g,i,goal,maxit) for i,g in enumerate(D.G)]
     if pos(D.G[0])!=pos(D.G[1]) or D.loc()[0][:2]!=D.loc()[1][:2]: print('DESYNC',D.loc())
     return all(r)
-def warp_home(D,grp,num,x,y,home='/tmp/play104_c/ss/home'):
+def warp_home(D,grp,num,x,y,home=f'{JJP_SCR}/play104_c/ss/home'):
     D.load(home)
     tele(D,grp,num,x,y)
     for k,n in (('down',16),('down',16),('down',16),('left',16),('left',16),('down',40)): step(D,k,n)
@@ -242,7 +246,7 @@ def talkfight(D,k,name,pre=6,wait=50):
         D.press('a'); D.run(50); post.append(D.shot(name+'post'))
     sh2(ps,name); sh2(post,name+'post')
     return battles_sheet(name)
-def sh2(ps,name): sheet(ps,'/tmp/play104_c/shots/%s.png'%name)
+def sh2(ps,name): sheet(ps,f'{JJP_SCR}/play104_c/shots/%s.png'%name)
 def warps(g,rom=EN):
     d=ROMD.setdefault(rom,open(rom,'rb').read())
     ev=g.r32(EVP)-0x8000000

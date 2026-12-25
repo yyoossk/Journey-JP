@@ -1,5 +1,9 @@
+import os as _jo  # 作業用の環境の場所（tools_ja/testkit/README.md。環境変数でかえられる）
+JJP_ROOT = _jo.environ.get('JJP_ROOT') or _jo.path.normpath(_jo.path.join(_jo.path.dirname(_jo.path.abspath(__file__)), '../../..'))
+JJP_TK, JJP_EXT, JJP_SCR = JJP_ROOT + '/tools_ja/testkit', _jo.environ.get('JJP_EXT') or JJP_ROOT + '/ext', _jo.environ.get('JJP_SCR') or JJP_ROOT + '/work/scratch'
+JJP_ROM = _jo.environ.get('JJP_ROM') or JJP_ROOT + '/work/journey_jp.gba'  # いまの 日本語版
 import sys
-R = '/home/claude/Journey-JP/tr/'
+R = f'{JJP_ROOT}/tr/'
 E = [
  ('manual_reach.txt', 1110, 'わたしの いわポケモンと', r'ニビに もどって きたか\pふははは！ おれの いわポケモンと\nもう いちど ちからを ためすか？'),
  ('manual_reach.txt', 856, 'ぼくの ポリシーは', r'あら みない かおね！\pポケモンに たいする ポリシーを\nもつ トレーナーだけが プロに なれるの\pあなたは ポケモンを つかまえて\nそだてるとき なにを かんがえてる？\pわたしの ポリシーはね…\nみずタイプで ぜんりょく こうげき よ！'),

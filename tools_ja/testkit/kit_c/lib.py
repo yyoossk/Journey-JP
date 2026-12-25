@@ -1,10 +1,14 @@
-"""kit_c の確かめ用：/tmp/final_d/lib/f.py（testkit/final_d）を使う。ROM は KC_ROM（既定 /tmp/kitc.gba）"""
+"""kit_c の確かめ用：tools_ja/testkit/final_d/f.py（testkit/final_d）を使う。ROM は KC_ROM（既定 work/journey_jp.gba）"""
+import os as _jo  # 作業用の環境の場所（tools_ja/testkit/README.md。環境変数でかえられる）
+JJP_ROOT = _jo.environ.get('JJP_ROOT') or _jo.path.normpath(_jo.path.join(_jo.path.dirname(_jo.path.abspath(__file__)), '../../..'))
+JJP_TK, JJP_EXT, JJP_SCR = JJP_ROOT + '/tools_ja/testkit', _jo.environ.get('JJP_EXT') or JJP_ROOT + '/ext', _jo.environ.get('JJP_SCR') or JJP_ROOT + '/work/scratch'
+JJP_ROM = _jo.environ.get('JJP_ROM') or JJP_ROOT + '/work/journey_jp.gba'  # いまの 日本語版
 import os, sys, struct
-sys.path.insert(0, '/tmp/final_d/lib')
+sys.path.insert(0, f'{JJP_TK}/final_d')
 import f as F
-F.SH = '/tmp/kc/shots'
-F.V['jp'] = dict(F.V['jp'], rom=os.environ.get('KC_ROM', '/tmp/kitc.gba'))
-F.V['base'] = dict(F.V['jp'], rom=os.environ.get('KC_BASE', '/tmp/kitc_base.gba'))
+F.SH = f'{JJP_SCR}/kc/shots'
+F.V['jp'] = dict(F.V['jp'], rom=os.environ.get('KC_ROM', JJP_ROM))
+F.V['base'] = dict(F.V['jp'], rom=os.environ.get('KC_BASE', f'{JJP_SCR}/kitc_base.gba'))
 F.SS_ALIAS = {}
 from PIL import Image
 
@@ -12,8 +16,8 @@ from PIL import Image
 class M(F.M):
     def load(self, st):
         ss = F.SS
-        if st.startswith('ff:'):                  # testkit/final_f の ステート（/tmp/final_f/ss）
-            ss, st = '/tmp/final_f/ss', st[3:]
+        if st.startswith('ff:'):                  # testkit/final_f の ステート（work/scratch/final_f/ss）
+            ss, st = f'{JJP_SCR}/final_f/ss', st[3:]
         for t, g in self.G.items():
             tt = 'jp' if t == 'base' else t
             p = '%s/%s_%s.ss' % (ss, st, t)

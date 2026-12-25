@@ -1,29 +1,33 @@
 # kit_e（マスターボール・伝説の再出現・チケット・わざマシン全部）の 確かめの 道具。kit_b/f.py（final_f/f.py が もと）を 写したもの。
-#   ke＝機能を 入れた 日本語版（JP_ROM、ふつう /tmp/kite.gba）、jb＝入れない 日本語版（KE_BASE、/tmp/kite_base.gba）、e5＝英語 v1.0.5
-#   ステートは FF_DIR（/tmp/kite）/ss/<名前>_<ke|jb|e5>.ss
+#   ke＝機能を 入れた 日本語版（JP_ROM、ふつう work/journey_jp.gba）、jb＝入れない 日本語版（KE_BASE、work/scratch/kite_base.gba）、e5＝英語 v1.0.5
+#   ステートは FF_DIR（work/scratch/kite）/ss/<名前>_<ke|jb|e5>.ss
+import os as _jo  # 作業用の環境の場所（tools_ja/testkit/README.md。環境変数でかえられる）
+JJP_ROOT = _jo.environ.get('JJP_ROOT') or _jo.path.normpath(_jo.path.join(_jo.path.dirname(_jo.path.abspath(__file__)), '../../..'))
+JJP_TK, JJP_EXT, JJP_SCR = JJP_ROOT + '/tools_ja/testkit', _jo.environ.get('JJP_EXT') or JJP_ROOT + '/ext', _jo.environ.get('JJP_SCR') or JJP_ROOT + '/work/scratch'
+JJP_ROM = _jo.environ.get('JJP_ROM') or JJP_ROOT + '/work/journey_jp.gba'  # いまの 日本語版
 import sys, struct, os, collections
-sys.path.insert(0, '/home/claude/Journey-JP/tools_ja/harness')
+sys.path.insert(0, f'{JJP_ROOT}/tools_ja/harness')
 from gba import GBA
 from PIL import Image
 
 V = {
-    'jp': dict(rom=os.environ.get('JP_ROM', '/tmp/jpfinal3.gba'), main=0x3006a18, ow=0x81c8ddd, sb1=0x30054dc, sb2=0x30054d8, hdr=0x2005298,
+    'jp': dict(rom=os.environ.get('JP_ROM', JJP_ROM), main=0x3006a18, ow=0x81c8ddd, sb1=0x30054dc, sb2=0x30054d8, hdr=0x2005298,
                obj=0x200495c, lay=0x3002818, party=0x2036130, count=0x203611c, bmons=0x2002d4c, si=0x9C5278),
     'jb': None,
-    'e4': dict(rom='/home/claude/Journey-JP/roms/journey_v104.gba', main=0x3006a18, ow=0x81c8ddd, sb1=0x30054dc,
+    'e4': dict(rom=f'{JJP_ROOT}/roms/journey_v104.gba', main=0x3006a18, ow=0x81c8ddd, sb1=0x30054dc,
                sb2=0x30054d8, hdr=0x2005298, obj=0x200495c, lay=0x3002818, party=0x2036130, count=0x203611c,
                bmons=0x2002d4c, si=0x9C5278),
-    'e5': dict(rom='/home/claude/Journey-JP/roms/journey_v105.gba', main=0x3002aa8, ow=0x81f0aa5, sb1=0x3002798,
+    'e5': dict(rom=f'{JJP_ROOT}/roms/journey_v105.gba', main=0x3002aa8, ow=0x81f0aa5, sb1=0x3002798,
                sb2=0x3002794, hdr=0x2000070, obj=0x200327c, lay=0x3003de8, party=0x2005568, count=0x2000058,
                bmons=0x200084c, si=0xace38c),
 }
-V['jb'] = dict(V['jp'], rom=os.environ.get('KE_BASE', '/tmp/kite_base.gba'))
-V['ke'] = dict(V['jp'], rom=os.environ.get('JP_ROM', '/tmp/kite.gba'))
+V['jb'] = dict(V['jp'], rom=os.environ.get('KE_BASE', f'{JJP_SCR}/kite_base.gba'))
+V['ke'] = dict(V['jp'], rom=os.environ.get('JP_ROM', JJP_ROM))
 ROMS = {}
 def romd(t):
     if t not in ROMS: ROMS[t] = open(V[t]['rom'], 'rb').read()
     return ROMS[t]
-W = os.environ.get('FF_DIR', '/tmp/kite')
+W = os.environ.get('FF_DIR', f'{JJP_SCR}/kite')
 SS = W + '/ss'
 SH = W + '/shots'
 FREE = 0x0203FC00

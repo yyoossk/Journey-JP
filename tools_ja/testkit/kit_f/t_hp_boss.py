@@ -1,4 +1,4 @@
-# あいての HP の 数字（kit_d #27）：伝説の ボス（オーラ）の たたかい。ハナダの どうくつ B1F の ミュウツー（/tmp/play104_c/ss/mewtwo.jp.ss）
+# あいての HP の 数字（kit_d #27）：伝説の ボス（オーラ）の たたかい。ハナダの どうくつ B1F の ミュウツー（work/scratch/play104_c/ss/mewtwo.jp.ss）
 import sys, os, struct
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from k import *

@@ -1,6 +1,10 @@
 """スタッフロールの 終わりまで 画面を ならべる：python3 credits.py ROM ステート 出す.png [フレーム数] [さきに A を おす回数]
-（ステートが チャンピオンを たおした あと（/tmp/play104_c/ss/champ1.jp.ss）なら A を 70 回 おして 殿堂入りを すすめる）
+（ステートが チャンピオンを たおした あと（work/scratch/play104_c/ss/champ1.jp.ss）なら A を 70 回 おして 殿堂入りを すすめる）
 （版を出す ページが ないかを見る。300 フレームごとに 1 まい）"""
+import os as _jo  # 作業用の環境の場所（tools_ja/testkit/README.md。環境変数でかえられる）
+JJP_ROOT = _jo.environ.get('JJP_ROOT') or _jo.path.normpath(_jo.path.join(_jo.path.dirname(_jo.path.abspath(__file__)), '../../..'))
+JJP_TK, JJP_EXT, JJP_SCR = JJP_ROOT + '/tools_ja/testkit', _jo.environ.get('JJP_EXT') or JJP_ROOT + '/ext', _jo.environ.get('JJP_SCR') or JJP_ROOT + '/work/scratch'
+JJP_ROM = _jo.environ.get('JJP_ROM') or JJP_ROOT + '/work/journey_jp.gba'  # いまの 日本語版
 import sys, os
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..', 'harness'))
 from gba import GBA
@@ -16,7 +20,7 @@ for k in range(pre):
 ims = []
 for k in range(n // 300):
     g.run(300)
-    p = '/tmp/_nover_cr_%03d.png' % k
+    p = f'{JJP_SCR}/_nover_cr_%03d.png' % k
     g.shot(p); ims.append(Image.open(p).copy())
 g.close()
 W, H = ims[0].size

@@ -1,8 +1,12 @@
 """python3 nav.py in.ss out.ss goal  goal: 'N' 'S' 'E' 'W' (map edge) or 'x,y'"""
+import os as _jo  # 作業用の環境の場所（tools_ja/testkit/README.md。環境変数でかえられる）
+JJP_ROOT = _jo.environ.get('JJP_ROOT') or _jo.path.normpath(_jo.path.join(_jo.path.dirname(_jo.path.abspath(__file__)), '../../..'))
+JJP_TK, JJP_EXT, JJP_SCR = JJP_ROOT + '/tools_ja/testkit', _jo.environ.get('JJP_EXT') or JJP_ROOT + '/ext', _jo.environ.get('JJP_SCR') or JJP_ROOT + '/work/scratch'
+JJP_ROM = _jo.environ.get('JJP_ROM') or JJP_ROOT + '/work/journey_jp.gba'  # いまの 日本語版
 import sys,struct,collections
-sys.path.insert(0,'/home/claude/Journey-JP/tools_ja/harness')
+sys.path.insert(0,f'{JJP_ROOT}/tools_ja/harness')
 from gba import GBA
-g=GBA('/home/claude/Journey-JP/work/journey_jp.gba'); g.load_state(sys.argv[1])
+g=GBA(f'{JJP_ROOT}/work/journey_jp.gba'); g.load_state(sys.argv[1])
 POS=0x20032f4
 def pos():
     d=g.read(0x2003200,0x24*20)
@@ -77,9 +81,9 @@ for it in range(400):
         # battle or blocked?
         g.run(30); 
         if pos()==(x,y):
-            g.shot('/tmp/s/nav_stuck%d.png'%(len(fails)%4)); fails[((x,y),n)]=fails.get(((x,y),n),0)+1
+            g.shot(f'{JJP_SCR}/s/nav_stuck%d.png'%(len(fails)%4)); fails[((x,y),n)]=fails.get(((x,y),n),0)+1
             if fails[((x,y),n)]>=4: blocked.add(((x,y),n))
-            g.save_state('/tmp/s/battle.ss') if not fails.get('saved') else None; fails['saved']=1
+            g.save_state(f'{JJP_SCR}/s/battle.ss') if not fails.get('saved') else None; fails['saved']=1
             flee()
     steps+=1
-g.shot('/tmp/s/nav_end.png'); g.save_state(sys.argv[2]); print('end',pos(),'steps',steps,'mapsec',hex(g.read(0x2000070,0x1c)[0x14]),'size',layout()[:2])
+g.shot(f'{JJP_SCR}/s/nav_end.png'); g.save_state(sys.argv[2]); print('end',pos(),'steps',steps,'mapsec',hex(g.read(0x2000070,0x1c)[0x14]),'size',layout()[:2])

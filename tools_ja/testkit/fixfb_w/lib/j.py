@@ -1,19 +1,23 @@
+import os as _jo  # 作業用の環境の場所（tools_ja/testkit/README.md。環境変数でかえられる）
+JJP_ROOT = _jo.environ.get('JJP_ROOT') or _jo.path.normpath(_jo.path.join(_jo.path.dirname(_jo.path.abspath(__file__)), '../../../..'))
+JJP_TK, JJP_EXT, JJP_SCR = JJP_ROOT + '/tools_ja/testkit', _jo.environ.get('JJP_EXT') or JJP_ROOT + '/ext', _jo.environ.get('JJP_SCR') or JJP_ROOT + '/work/scratch'
+JJP_ROM = _jo.environ.get('JJP_ROM') or JJP_ROOT + '/work/journey_jp.gba'  # いまの 日本語版
 import sys, os, struct, collections
-sys.path.insert(0, '/home/claude/Journey-JP/tools_ja/harness')
+sys.path.insert(0, f'{JJP_ROOT}/tools_ja/harness')
 from gba import GBA
 from PIL import Image
-JP='/tmp/fixfb.gba'
+JP=f'{JJP_SCR}/fixfb.gba'
 SBP=0x30054DC; SB2P=0x30054D8; MAPH=0x2005298; LAY=0x3002818; OBJ=0x200495c; CB2=0x3006a1c; CB2_OW=0x81c8ddd
 SCR=0x0203E800
 D2={(0,-1):'up',(0,1):'down',(-1,0):'left',(1,0):'right'}
 ROMD=open(JP,'rb').read()
 def u32(o): return struct.unpack_from('<I',ROMD,o)[0]
 class J:
-    def __init__(self, st=None, rom=JP, out='/tmp/fixfb_w/s', sav=None):
+    def __init__(self, st=None, rom=JP, out=f'{JJP_SCR}/fixfb_w/s', sav=None):
         self.g=GBA(rom,sav=sav); self.out=out; self.n=0
         if st: self.g.load_state(st)
         self.onstuck=None
-        self.g.hold('none'); self.tmp='/tmp/fixfb_w/_t%d_%d.bin'%(os.getpid(),id(self))
+        self.g.hold('none'); self.tmp=f'{JJP_SCR}/fixfb_w/_t%d_%d.bin'%(os.getpid(),id(self))
     def rd(self,a,n): return self.g.read(a,n,tmp=self.tmp)
     def sb1(self): return self.g.r32(SBP)
     def loc(self):
@@ -112,7 +116,7 @@ def sheet(fs,out,c=6):
     for i,f in enumerate(fs): im.paste(Image.open(f).convert('RGB'),((i%c)*240,(i//c)*160))
     im.save(out)
 def _groups():
-    sys.path.insert(0,'/home/claude/Journey-JP/tools_ja')
+    sys.path.insert(0,f'{JJP_ROOT}/tools_ja')
     from fr_align import find_map_groups
     T,k=find_map_groups(ROMD)
     return T

@@ -5,3 +5,4 @@ work/
 __pycache__/
 tools_ja/harness/gbah
 *.bps
+ext/

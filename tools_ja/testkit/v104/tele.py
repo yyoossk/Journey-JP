@@ -1,8 +1,12 @@
 """python3 tele.py out.ss group(runtime) num x y [in.ss]  -- v1.0.4 用 (map coords)"""
+import os as _jo  # 作業用の環境の場所（tools_ja/testkit/README.md。環境変数でかえられる）
+JJP_ROOT = _jo.environ.get('JJP_ROOT') or _jo.path.normpath(_jo.path.join(_jo.path.dirname(_jo.path.abspath(__file__)), '../../..'))
+JJP_TK, JJP_EXT, JJP_SCR = JJP_ROOT + '/tools_ja/testkit', _jo.environ.get('JJP_EXT') or JJP_ROOT + '/ext', _jo.environ.get('JJP_SCR') or JJP_ROOT + '/work/scratch'
+JJP_ROM = _jo.environ.get('JJP_ROM') or JJP_ROOT + '/work/journey_jp.gba'  # いまの 日本語版
 import sys, struct
-sys.path.insert(0, '/home/claude/Journey-JP/tools_ja/harness')
+sys.path.insert(0, f'{JJP_ROOT}/tools_ja/harness')
 from gba import GBA
-ROM = '/home/claude/Journey-JP/roms/journey_v104.gba'
+ROM = f'{JJP_ROOT}/roms/journey_v104.gba'
 EVP = 0x200529c; SBP = 0x30054dc
 def tele(g, grp, num, x, y):
     d = open(ROM, 'rb').read()
@@ -24,6 +28,6 @@ def tele(g, grp, num, x, y):
     g.run(200)
     print('loc', g.read(sb, 8).hex())
 if __name__ == '__main__':
-    g = GBA(ROM); g.load_state(sys.argv[6] if len(sys.argv) > 6 else '/tmp/v104/v104_home.ss')
+    g = GBA(ROM); g.load_state(sys.argv[6] if len(sys.argv) > 6 else f'{JJP_SCR}/v104/v104_home.ss')
     tele(g, *map(int, sys.argv[2:6]))
     g.save_state(sys.argv[1]); g.shot(sys.argv[1] + '.png')

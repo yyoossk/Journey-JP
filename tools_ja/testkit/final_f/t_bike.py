@@ -1,6 +1,6 @@
 """ハナダの じてんしゃや（41:6）の 店の人（9,3）と 話して、えらぶ窓（multichoice 0x73、x=0xB）を 写す。
 トロフィーの窓が 右上に 重なるので、消えるまで 待ってからも 写す。sweep.py bike 41 6 -1 -1 の あとに 動かす
-  JP_ROM=/tmp/mcfix.gba FF_DIR=/tmp/mcf python3 t_bike.py"""
+  JP_ROM=work/scratch/mcfix.gba FF_DIR=work/scratch/mcf python3 t_bike.py"""
 import sys, os
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from f import *

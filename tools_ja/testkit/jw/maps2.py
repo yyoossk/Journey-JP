@@ -1,3 +1,7 @@
+import os as _jo  # 作業用の環境の場所（tools_ja/testkit/README.md。環境変数でかえられる）
+JJP_ROOT = _jo.environ.get('JJP_ROOT') or _jo.path.normpath(_jo.path.join(_jo.path.dirname(_jo.path.abspath(__file__)), '../../..'))
+JJP_TK, JJP_EXT, JJP_SCR = JJP_ROOT + '/tools_ja/testkit', _jo.environ.get('JJP_EXT') or JJP_ROOT + '/ext', _jo.environ.get('JJP_SCR') or JJP_ROOT + '/work/scratch'
+JJP_ROM = _jo.environ.get('JJP_ROM') or JJP_ROOT + '/work/journey_jp.gba'  # いまの 日本語版
 import sys,struct,json
 sys.path.insert(0,'tools_ja')
 from charmap import enc,dec,decj
@@ -35,4 +39,4 @@ for k in range(109):
     q=rd(us,0x3f1cac+4*k)-0x08000000; e=us.index(b'\xff',q); u=dec(us[q:e])
     q=rd(jp,0x3b419c+4*k)-0x08000000; e=jp.index(b'\xff',q); j=decj(jp[q:e])
     out.setdefault(u.upper(),j); print(u,'=',j)
-json.dump(out,open('/tmp/jw/maps.json','w'),ensure_ascii=False)
+json.dump(out,open(f'{JJP_SCR}/jw/maps.json','w'),ensure_ascii=False)

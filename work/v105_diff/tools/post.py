@@ -1,3 +1,7 @@
+import os as _jo  # 作業用の環境の場所（tools_ja/testkit/README.md。環境変数でかえられる）
+JJP_ROOT = _jo.environ.get('JJP_ROOT') or _jo.path.normpath(_jo.path.join(_jo.path.dirname(_jo.path.abspath(__file__)), '../../..'))
+JJP_TK, JJP_EXT, JJP_SCR = JJP_ROOT + '/tools_ja/testkit', _jo.environ.get('JJP_EXT') or JJP_ROOT + '/ext', _jo.environ.get('JJP_SCR') or JJP_ROOT + '/work/scratch'
+JJP_ROM = _jo.environ.get('JJP_ROM') or JJP_ROOT + '/work/journey_jp.gba'  # いまの 日本語版
 import re,sys
 exec(open('clean2.py').read().split('res=[]')[0].split("r4=open")[0])
 OK=set("’‘“”…éÉ♂♀¥")
@@ -20,7 +24,7 @@ def load(f):
 N=load('pnew.txt'); G=load('pgone.txt')
 # also must not be suffix of any old string at all: compare to full v104 strings
 import sys
-sys.path.insert(0,'/home/claude/Journey-JP/tools_ja')
+sys.path.insert(0,f'{JJP_ROOT}/tools_ja')
 from charmap import dec
 def allstr(path,hi):
     d=open(path,'rb').read(); S=[]
@@ -29,8 +33,8 @@ def allstr(path,hi):
             try: S.append(dec(p))
             except: pass
     return '\x00'+'\x00'.join(S)+'\x00'
-B4=allstr('/home/claude/Journey-JP/roms/journey_v104.gba',0x1ff03dc)
-B5=allstr('/home/claude/Journey-JP/roms/journey_v105.gba',0x1f2e4a8)
+B4=allstr(f'{JJP_ROOT}/roms/journey_v104.gba',0x1ff03dc)
+B5=allstr(f'{JJP_ROOT}/roms/journey_v105.gba',0x1f2e4a8)
 newl=sorted((int(a,16),s) for s,a in N.items() if (s+'\x00') not in B4)
 gonel=sorted((int(a,16),s) for s,a in G.items() if (s+'\x00') not in B5)
 with open('text_new.txt','w') as f:

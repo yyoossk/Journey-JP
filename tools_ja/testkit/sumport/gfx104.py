@@ -1,7 +1,11 @@
 """v1.0.4 の gfx_cache 相当（テスト用）。roms/journey_v104.gba のゲーム自身の展開関数で展開する"""
+import os as _jo  # 作業用の環境の場所（tools_ja/testkit/README.md。環境変数でかえられる）
+JJP_ROOT = _jo.environ.get('JJP_ROOT') or _jo.path.normpath(_jo.path.join(_jo.path.dirname(_jo.path.abspath(__file__)), '../../..'))
+JJP_TK, JJP_EXT, JJP_SCR = JJP_ROOT + '/tools_ja/testkit', _jo.environ.get('JJP_EXT') or JJP_ROOT + '/ext', _jo.environ.get('JJP_SCR') or JJP_ROOT + '/work/scratch'
+JJP_ROM = _jo.environ.get('JJP_ROM') or JJP_ROOT + '/work/journey_jp.gba'  # いまの 日本語版
 import os, sys
-ROOT = '/home/claude/Journey-JP'
-CACHE = '/tmp/jw/gfx104'
+ROOT = f'{JJP_ROOT}'
+CACHE = f'{JJP_SCR}/jw/gfx104'
 DECOMP_WRAM = 0x081221D5
 BUF = 0x02030000
 _g = None

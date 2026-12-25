@@ -1,6 +1,6 @@
 """タマムシデパートの エレベーター（44:6）：えらぶ窓（multichoice 0x83）と 右上の「いまは ○かい」の窓。
 トロフィーの窓が 消えるまで 待ってから 写す。5かい・1かい を えらんで のりなおす。sweep.py dept 44 6 -1 -1 の あとに 動かす
-  JP_ROM=/tmp/mcfix.gba FF_DIR=/tmp/mcf python3 t_elev.py"""
+  JP_ROM=work/scratch/mcfix.gba FF_DIR=work/scratch/mcf python3 t_elev.py"""
 import sys, os
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from f import *

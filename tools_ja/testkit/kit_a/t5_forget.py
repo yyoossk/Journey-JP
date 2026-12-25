@@ -2,7 +2,11 @@
 #   1. 4 ひき（わざ 4・4・1・タマゴ）の てもちの メニューの 項目（sPartyMenuInternal の actions）
 #   2. キャタピーの「わすれさせる」→ はたく を えらぶ → はい → わざが 3 つに なるか（文を 画面で）
 #   3. コラッタで わざを えらぶ 画面を B で やめる → かわらない、はい／いいえ で いいえ → かわらない
-#   画面は /tmp/kita/t5_*.png
+#   画面は work/scratch/kita/t5_*.png
+import os as _jo  # 作業用の環境の場所（tools_ja/testkit/README.md。環境変数でかえられる）
+JJP_ROOT = _jo.environ.get('JJP_ROOT') or _jo.path.normpath(_jo.path.join(_jo.path.dirname(_jo.path.abspath(__file__)), '../../..'))
+JJP_TK, JJP_EXT, JJP_SCR = JJP_ROOT + '/tools_ja/testkit', _jo.environ.get('JJP_EXT') or JJP_ROOT + '/ext', _jo.environ.get('JJP_SCR') or JJP_ROOT + '/work/scratch'
+JJP_ROM = _jo.environ.get('JJP_ROM') or JJP_ROOT + '/work/journey_jp.gba'  # いまの 日本語版
 import sys, os, struct
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from k import *
@@ -27,7 +31,7 @@ for slot in range(4):
         want = ('わすれさせる' in a) == (t == 'jp' and slot < 2)
         ok &= want
     rows += m.keys('B W30 D W20')
-pairs(rows, '/tmp/kita/t5_menu.png')
+pairs(rows, f'{JJP_SCR}/kita/t5_menu.png')
 m.save('fg_party')      # てもちの 画面（4 ひき）
 m.close()
 
@@ -38,7 +42,7 @@ def run(tag, ks, slot):
     rows = m.keys(ks)
     a = moves(g, slot)
     m.close()
-    sheet([r[0] for r in rows], '/tmp/kita/t5_%s.png' % tag, 4)
+    sheet([r[0] for r in rows], f'{JJP_SCR}/kita/t5_%s.png' % tag, 4)
     return b, a
 
 # 2. キャタピー（1 ぴきめ）：わすれさせる（やめる の 1 つ 上）→ はたく → はい

@@ -1,6 +1,6 @@
 """ROM の中の圧縮した絵（tANS・LZ77）を、テスト道具（mGBA）でゲーム自身の展開の関数を呼んで展開し、
 work/gfx_v104/<場所>_<大きさ>.bin に置いておく（v1.0.4 の場所。v1.0.1 の work/gfx/ との対応は work/gfx_v104_map.json）。tANS の展開を Python で作らなくてすむように。"""
-import os, sys
+import os, sys, tempfile
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CACHE = os.path.join(ROOT, 'work', 'gfx_v104')
@@ -20,11 +20,11 @@ def get(addr, size):
         _g = GBA(os.path.join(ROOT, 'roms', 'journey_v104.gba'))
         _g.run(60)          # ヒープの準備ができるまで
     # 前の展開の残りが入らないように、先に 0 でうめる（展開した大きさより大きく読むときのため）
-    zero = '/tmp/_gfx_zero_%d.bin' % os.getpid()
+    zero = os.path.join(tempfile.gettempdir(), '_gfx_zero_%d.bin' % os.getpid())
     open(zero, 'wb').write(bytes(size))
     _g.cmd('poke', '%X' % BUF, zero)
     _g.call(DECOMP_WRAM, 0x08000000 + addr, BUF)
-    data = _g.read(BUF, size, tmp='/tmp/_gfx_dump_%d.bin' % os.getpid())
+    data = _g.read(BUF, size, tmp=os.path.join(tempfile.gettempdir(), '_gfx_dump_%d.bin' % os.getpid()))
     os.makedirs(CACHE, exist_ok=True)
     open(path, 'wb').write(data)
     return data

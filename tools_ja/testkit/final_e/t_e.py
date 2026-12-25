@@ -1,5 +1,5 @@
 # 最終チェック E の直しの確かめ：ふたご 3 組（会話の話し手）と ナナシマの うきわガール（クラスの名前）
-# JP_ROM=/tmp/fixfe.gba FE_SS=... FE_SH=... FE_SAV=... python3 t_e.py
+# JP_ROM=work/scratch/fixfe.gba FE_SS=... FE_SH=... FE_SAV=... python3 t_e.py
 import sys, os
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from f import *

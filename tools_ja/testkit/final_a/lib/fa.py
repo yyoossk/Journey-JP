@@ -1,18 +1,22 @@
+import os as _jo  # 作業用の環境の場所（tools_ja/testkit/README.md。環境変数でかえられる）
+JJP_ROOT = _jo.environ.get('JJP_ROOT') or _jo.path.normpath(_jo.path.join(_jo.path.dirname(_jo.path.abspath(__file__)), '../../../..'))
+JJP_TK, JJP_EXT, JJP_SCR = JJP_ROOT + '/tools_ja/testkit', _jo.environ.get('JJP_EXT') or JJP_ROOT + '/ext', _jo.environ.get('JJP_SCR') or JJP_ROOT + '/work/scratch'
+JJP_ROM = _jo.environ.get('JJP_ROM') or JJP_ROOT + '/work/journey_jp.gba'  # いまの 日本語版
 import sys,os,struct
-sys.path.insert(0,'/home/claude/Journey-JP/tools_ja/harness')
+sys.path.insert(0,f'{JJP_ROOT}/tools_ja/harness')
 from gba import GBA
 from PIL import Image
-ROMS={'jp':'/tmp/jpfinal1.gba','en':'/home/claude/Journey-JP/roms/journey_v105.gba','e4':'/home/claude/Journey-JP/roms/journey_v104.gba'}
-SS='/tmp/final_a/ss'; SH='/tmp/final_a/shots'
+ROMS={'jp':f'{JJP_SCR}/jpfinal1.gba','en':f'{JJP_ROOT}/roms/journey_v105.gba','e4':f'{JJP_ROOT}/roms/journey_v104.gba'}
+SS=f'{JJP_SCR}/final_a/ss'; SH=f'{JJP_SCR}/final_a/shots'
 class G(GBA):
     def __init__(s,ver,state=None,sav=None):
-        s.ver=ver; sp='/tmp/final_a/sav/%s_%d.sav'%(ver,os.getpid())
+        s.ver=ver; sp=f'{JJP_SCR}/final_a/sav/%s_%d.sav'%(ver,os.getpid())
         if sav: open(sp,'wb').write(open(sav,'rb').read())
         elif os.path.exists(sp): os.remove(sp)
         GBA.__init__(s,ROMS[ver],sav=sp); s.savp=sp
         if state: s.load_state('%s/%s.%s.ss'%(SS,state,ver))
         s.k=0
-    def rd(s,a,n): return s.read(a,n,tmp='/tmp/final_a/_d%d_%d.bin'%(os.getpid(),id(s)))
+    def rd(s,a,n): return s.read(a,n,tmp=f'{JJP_SCR}/final_a/_d%d_%d.bin'%(os.getpid(),id(s)))
     def st(s,name): s.save_state('%s/%s.%s.ss'%(SS,name,s.ver))
     def sh(s,name):
         f='%s/%s_%s.png'%(SH,name,s.ver); s.shot(f); return f

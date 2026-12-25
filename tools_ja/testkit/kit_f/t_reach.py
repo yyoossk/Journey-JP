@@ -1,12 +1,16 @@
 # マスタートレーナー 151 人（と あんないの 子）に 歩き・なみのりで 話しかけられるか、通り道を ふさいでいないか
-#   python3 -I t_reach.py [機能を 入れた ROM（/tmp/kv.gba）] [英語版 v1.0.4]
+#   python3 -I t_reach.py [機能を 入れた ROM（work/scratch/kv.gba）] [英語版 v1.0.4]
 #   ・ROM の マップの 人の 表から フラグ 0x368 の 人を さがし、マサラから たどれる となりの マスから 話せるか
 #   ・英語版で たどれる マスが、人を おいた せいで たどれなく なって いないか
+import os as _jo  # 作業用の環境の場所（tools_ja/testkit/README.md。環境変数でかえられる）
+JJP_ROOT = _jo.environ.get('JJP_ROOT') or _jo.path.normpath(_jo.path.join(_jo.path.dirname(_jo.path.abspath(__file__)), '../../..'))
+JJP_TK, JJP_EXT, JJP_SCR = JJP_ROOT + '/tools_ja/testkit', _jo.environ.get('JJP_EXT') or JJP_ROOT + '/ext', _jo.environ.get('JJP_SCR') or JJP_ROOT + '/work/scratch'
+JJP_ROM = _jo.environ.get('JJP_ROM') or JJP_ROOT + '/work/journey_jp.gba'  # いまの 日本語版
 import sys, os, json
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import reach_ms as RM
-JP = sys.argv[1] if len(sys.argv) > 1 else '/tmp/kv.gba'
-EN = sys.argv[2] if len(sys.argv) > 2 else '/home/claude/Journey-JP/roms/journey_v104.gba'
+JP = sys.argv[1] if len(sys.argv) > 1 else f'{JJP_SCR}/kv.gba'
+EN = sys.argv[2] if len(sys.argv) > 2 else f'{JJP_ROOT}/roms/journey_v104.gba'
 J = json.load(open(os.path.join(RM.TOOLS, 'kit_f_master.json')))
 W = RM.World(open(JP, 'rb').read())
 seen = W.from_pallet()

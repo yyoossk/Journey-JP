@@ -1,0 +1,12 @@
+# 作業用の環境で使う よその ソース（tools_ja/setup.sh が ext/ に 取ってくる。ext/ は git に 入れない）
+# 名前            URL                                                   コミット                                   なにに 使う
+exp117           https://github.com/rh-hideout/pokeemerald-expansion   79dd436920845ebc145577649de624f65298c209   名前・説明の 英語（expansion/1.17.2。names_dict.py・kit_a.py・kit_f/gen_master.py）
+HeartSoul-JP     https://github.com/yyoossk/heartsoul-jp               3ba4c5760c13bae9fe90205d3eae391f3f3e7439   名前・説明の 日本語（names_dict.py）
+mgba             https://github.com/mgba-emu/mgba                      1c61b54208ca6266129d0f2394c04bd8c44f98c5   ハーネス gbah の 土台（0.10.3。harness/build.sh）
+flips            https://github.com/Alcaro/Flips                       ff216a75df0987047a67d7923567dc4482ce07ac   パッチの 確かめ（make_patch.py）
+RomPatcher.js    https://github.com/marcrobledo/RomPatcher.js          4f17297cd1dc0835a0b0747497fa15f5f63f1623   パッチの 確かめ（make_patch.py。node が あるとき）
+# ここから下は --all の ときだけ（ふだんの 組み立て・テストには いらない）
+exp115           https://github.com/rh-hideout/pokeemerald-expansion   6798f72e037d4af6d1a797835f3f3f11591f8c1c   マップの 番号（expansion/1.15.2。kit_e/maps.py・scan2.py・kit_f/maps.py・gen_master.py）
+FRLG-Plus        https://github.com/Deokishisu/FRLG-Plus                f198fb944256778dd022946ba4be6675b287472f   マスタートレーナーの 表の もと（kit_f/gen_master.py → tools_ja/kit_f_master.json）
+FireRed-Gunk-JP  https://github.com/yyoossk/firered-gunk-jp            c51d786376dc533fb1b85b5e107ba33c9b7ac370   ファイアレッド改良パッチの ソース（キットの もと。kit_f/gen_master.py の master_trainers.s）
+pokemon-journey-docs https://github.com/pokemon-journey/pokemon-journey-docs 027ad030b438e056586c7cec7aee5245dcbab47b Journey の 公式の 説明（キットの 機能を しらべた ときの 参考）

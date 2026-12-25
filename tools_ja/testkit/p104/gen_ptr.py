@@ -1,5 +1,9 @@
+import os as _jo  # 作業用の環境の場所（tools_ja/testkit/README.md。環境変数でかえられる）
+JJP_ROOT = _jo.environ.get('JJP_ROOT') or _jo.path.normpath(_jo.path.join(_jo.path.dirname(_jo.path.abspath(__file__)), '../../..'))
+JJP_TK, JJP_EXT, JJP_SCR = JJP_ROOT + '/tools_ja/testkit', _jo.environ.get('JJP_EXT') or JJP_ROOT + '/ext', _jo.environ.get('JJP_SCR') or JJP_ROOT + '/work/scratch'
+JJP_ROM = _jo.environ.get('JJP_ROM') or JJP_ROOT + '/work/journey_jp.gba'  # いまの 日本語版
 from common import *
-src = open('/home/claude/Journey-JP/tools_ja/build.py', encoding='utf-8').read()
+src = open(f'{JJP_ROOT}/tools_ja/build.py', encoding='utf-8').read()
 i = src.index('PTR_TEXT = [\n') + len('PTR_TEXT = [\n'); j = src.index('\n]\n', i) + 1
 body = src[i:j]
 OV = {0xCA09B4: 0x56E22C, 0xCB8CE0: 0x5B161C, 0x104F21C: 0xF78C80, 0xCA09E4: 0x56E25C, 0xCB8CEC: 0x5B1628, 0x104F20C: 0xF78D10,
@@ -21,5 +25,5 @@ for line in body.split('\n'):
     en_new = dec(NEW[v:e])
     assert en_new.lower() == en_s.lower(), (hex(a), en_s, en_new)
     out.append("%s(0x%X, %r, %r),%s" % (ind, new, en_new, jp_s, rest))
-open('/tmp/p104/ptr_new.txt', 'w').write('\n'.join(out))
+open(f'{JJP_SCR}/p104/ptr_new.txt', 'w').write('\n'.join(out))
 print('\n'.join(out))

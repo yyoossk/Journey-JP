@@ -1,7 +1,11 @@
+import os as _jo  # 作業用の環境の場所（tools_ja/testkit/README.md。環境変数でかえられる）
+JJP_ROOT = _jo.environ.get('JJP_ROOT') or _jo.path.normpath(_jo.path.join(_jo.path.dirname(_jo.path.abspath(__file__)), '../../..'))
+JJP_TK, JJP_EXT, JJP_SCR = JJP_ROOT + '/tools_ja/testkit', _jo.environ.get('JJP_EXT') or JJP_ROOT + '/ext', _jo.environ.get('JJP_SCR') or JJP_ROOT + '/work/scratch'
+JJP_ROM = _jo.environ.get('JJP_ROM') or JJP_ROOT + '/work/journey_jp.gba'  # いまの 日本語版
 import numpy as np
-exec(open('/tmp/sp/diff2.py').read().split("d4=open")[0])
-d4=open('/home/claude/Journey-JP/roms/journey_v104.gba','rb').read()
-d5=open('/home/claude/Journey-JP/roms/journey_v105.gba','rb').read()
+exec(open(f'{JJP_TK}/sp/diff2.py').read().split("d4=open")[0])
+d4=open(f'{JJP_ROOT}/roms/journey_v104.gba','rb').read()
+d5=open(f'{JJP_ROOT}/roms/journey_v105.gba','rb').read()
 i5,h5=hashes(mask(d5),4); h5=h5[(i5>=0x30BF00)&(i5<0x1F2E4A8)]
 i4,h4=hashes(mask(d4),4); sel=(i4>=0x2DD508)&(i4<0x1FF03DC); i4,h4=i4[sel],h4[sel]
 a=np.frombuffer(d4,dtype=np.uint8)

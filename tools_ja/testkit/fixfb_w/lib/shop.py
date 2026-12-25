@@ -1,7 +1,11 @@
 # python3 shop.py in.ss name g,n,x,y tx,ty [pre_a] [ndown]
-import sys,hashlib; sys.path.insert(0,'/tmp/fixfb_w/lib'); from j import *
+import os as _jo  # 作業用の環境の場所（tools_ja/testkit/README.md。環境変数でかえられる）
+JJP_ROOT = _jo.environ.get('JJP_ROOT') or _jo.path.normpath(_jo.path.join(_jo.path.dirname(_jo.path.abspath(__file__)), '../../../..'))
+JJP_TK, JJP_EXT, JJP_SCR = JJP_ROOT + '/tools_ja/testkit', _jo.environ.get('JJP_EXT') or JJP_ROOT + '/ext', _jo.environ.get('JJP_SCR') or JJP_ROOT + '/work/scratch'
+JJP_ROM = _jo.environ.get('JJP_ROM') or JJP_ROOT + '/work/journey_jp.gba'  # いまの 日本語版
+import sys,hashlib; sys.path.insert(0,f'{JJP_TK}/fixfb_w/lib'); from j import *
 st,name,sp,tt=sys.argv[1:5]; pre=int(sys.argv[5]) if len(sys.argv)>5 else 1; nd=int(sys.argv[6]) if len(sys.argv)>6 else 45
-j=J(st,out='/tmp/fixfb_w/ft'); j.setvar(0x4020,30000)
+j=J(st,out=f'{JJP_SCR}/fixfb_w/ft'); j.setvar(0x4020,30000)
 j.warp(*map(int,sp.split(',')),wait=250)
 tx,ty=map(int,tt.split(','))
 r=j.walkto((tx,ty),adj=True)
@@ -20,4 +24,4 @@ for i in range(pre): j.press('a',50); sh()
 DIR=sys.argv[7] if len(sys.argv)>7 else 'down'
 for i in range(nd): j.press(DIR,25); sh()
 for i in range(6): j.press('b',40); sh()
-sheet(fs,'/tmp/fixfb_w/ft/_%s.png'%name); print(name,r,j.pos(),len(fs))
+sheet(fs,f'{JJP_SCR}/fixfb_w/ft/_%s.png'%name); print(name,r,j.pos(),len(fs))

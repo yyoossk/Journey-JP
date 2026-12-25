@@ -1,11 +1,15 @@
 """python3 descscan.py ROM : 説明の 窓に 入るか（ゲームの 関数で 折り返して 幅を はかる）"""
+import os as _jo  # 作業用の環境の場所（tools_ja/testkit/README.md。環境変数でかえられる）
+JJP_ROOT = _jo.environ.get('JJP_ROOT') or _jo.path.normpath(_jo.path.join(_jo.path.dirname(_jo.path.abspath(__file__)), '../../..'))
+JJP_TK, JJP_EXT, JJP_SCR = JJP_ROOT + '/tools_ja/testkit', _jo.environ.get('JJP_EXT') or JJP_ROOT + '/ext', _jo.environ.get('JJP_SCR') or JJP_ROOT + '/work/scratch'
+JJP_ROM = _jo.environ.get('JJP_ROM') or JJP_ROOT + '/work/journey_jp.gba'  # いまの 日本語版
 import sys, struct
-sys.path.insert(0, '/tmp/fixw')
+sys.path.insert(0, f'{JJP_TK}/fixw')
 from emu import E, BUF, OUT
 from charmap import decj, dec
 rom = sys.argv[1]
 e = E(rom); d = e.d
-EN = open('/home/claude/Journey-JP/roms/journey_v104.gba', 'rb').read()
+EN = open(f'{JJP_ROOT}/roms/journey_v104.gba', 'rb').read()
 R = 0x08000000
 LB = 0x0203F800
 def sget(b, p):

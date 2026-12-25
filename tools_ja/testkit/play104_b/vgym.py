@@ -1,3 +1,7 @@
+import os as _jo  # 作業用の環境の場所（tools_ja/testkit/README.md。環境変数でかえられる）
+JJP_ROOT = _jo.environ.get('JJP_ROOT') or _jo.path.normpath(_jo.path.join(_jo.path.dirname(_jo.path.abspath(__file__)), '../../..'))
+JJP_TK, JJP_EXT, JJP_SCR = JJP_ROOT + '/tools_ja/testkit', _jo.environ.get('JJP_EXT') or JJP_ROOT + '/ext', _jo.environ.get('JJP_SCR') or JJP_ROOT + '/work/scratch'
+JJP_ROM = _jo.environ.get('JJP_ROM') or JJP_ROOT + '/work/journey_jp.gba'  # いまの 日本語版
 from duo import *
 from PIL import Image, ImageChops
 d=Duo('vm1'); d.tagp='vg'
@@ -16,7 +20,7 @@ def check(i,c):
         if d._follow(i,tgt): break
     g.hold(f); g.run(3); g.hold('none'); g.run(10)
     g.press('a',6,10); g.run(70)
-    f='/tmp/play104_b/shots/vg_%d_%d_%d.png'%(i,x,y); g.shot(f)
+    f=f'{JJP_SCR}/play104_b/shots/vg_%d_%d_%d.png'%(i,x,y); g.shot(f)
     hit=diff(Image.open(f).convert('RGB').crop((8,118,232,156)),REF[i])<40
     for _ in range(8):
         if d.ow(i): break

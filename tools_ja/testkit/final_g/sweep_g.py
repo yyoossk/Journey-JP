@@ -1,11 +1,15 @@
 # 最終チェック G：マップの 人・看板に 全部 話しかけ、会話の 文（gStringVar4）を 読んで 点検する
-#   JP_ROM=/tmp/jpfinal3.gba FE_SS=/tmp/final_g/ss FE_SH=/tmp/final_g/shots FE_SAV=/tmp/final_g/sav \
+#   JP_ROM=work/journey_jp.gba FE_SS=work/scratch/final_g/ss FE_SH=work/scratch/final_g/shots FE_SAV=work/scratch/final_g/sav \
 #     python3 sweep_g.py 名前 グループ 番号 [x y] [版 jp|e5] [番号の しぼり 0,3,5]
 #   x y を はぶくと ワープ 0 番へ。ログは $FE_SH/../log/<名前>_<版>.jsonl（1 人 1 行）
 #   1 行： 人の 番号・場所・出た 文（日本語の よみ）・行の 幅（GetStringWidth）・英字の 列・ふめいの 字・もどれたか
+import os as _jo  # 作業用の環境の場所（tools_ja/testkit/README.md。環境変数でかえられる）
+JJP_ROOT = _jo.environ.get('JJP_ROOT') or _jo.path.normpath(_jo.path.join(_jo.path.dirname(_jo.path.abspath(__file__)), '../../..'))
+JJP_TK, JJP_EXT, JJP_SCR = JJP_ROOT + '/tools_ja/testkit', _jo.environ.get('JJP_EXT') or JJP_ROOT + '/ext', _jo.environ.get('JJP_SCR') or JJP_ROOT + '/work/scratch'
+JJP_ROM = _jo.environ.get('JJP_ROM') or JJP_ROOT + '/work/journey_jp.gba'  # いまの 日本語版
 import sys, os, json, re, hashlib
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-sys.path.insert(0, '/home/claude/Journey-JP/tools_ja')
+sys.path.insert(0, f'{JJP_ROOT}/tools_ja')
 from f import *
 from charmap import decj, dec
 

@@ -1,7 +1,11 @@
-"""自分のモジュールだけを v1.0.4 に当てたテスト用 ROM（/tmp/sumport/my_jp.gba）を作る"""
+"""自分のモジュールだけを v1.0.4 に当てたテスト用 ROM（work/scratch/sumport/my_jp.gba）を作る"""
+import os as _jo  # 作業用の環境の場所（tools_ja/testkit/README.md。環境変数でかえられる）
+JJP_ROOT = _jo.environ.get('JJP_ROOT') or _jo.path.normpath(_jo.path.join(_jo.path.dirname(_jo.path.abspath(__file__)), '../../..'))
+JJP_TK, JJP_EXT, JJP_SCR = JJP_ROOT + '/tools_ja/testkit', _jo.environ.get('JJP_EXT') or JJP_ROOT + '/ext', _jo.environ.get('JJP_SCR') or JJP_ROOT + '/work/scratch'
+JJP_ROM = _jo.environ.get('JJP_ROM') or JJP_ROOT + '/work/journey_jp.gba'  # いまの 日本語版
 import sys, os, zlib, struct
-sys.path.insert(0, '/home/claude/Journey-JP/tools_ja')
-os.chdir('/home/claude/Journey-JP')
+sys.path.insert(0, f'{JJP_ROOT}/tools_ja')
+os.chdir(f'{JJP_ROOT}')
 import build
 from charmap import enc
 r = build.Rom(open(build.SRC, 'rb').read())
@@ -38,4 +42,4 @@ print('form_fixes', form_fixes.patch(r, enc, A, tw))
 print('summary_fixes2', summary_fixes2.patch(r, enc, A, tw))
 print('summary_fixes3', summary_fixes3.patch(r, enc, A, tw))
 print('code %X data %X' % (r.code, tw.pos))
-open('/tmp/sumport/my_jp.gba', 'wb').write(r.d)
+open(f'{JJP_SCR}/sumport/my_jp.gba', 'wb').write(r.d)

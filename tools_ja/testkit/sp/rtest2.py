@@ -1,6 +1,10 @@
 # 1 つのステートで：ROM を読みこみ、あきの区間を読んだら記録しながら、メニュー・会話・歩きを動かす。画面を数枚とる
+import os as _jo  # 作業用の環境の場所（tools_ja/testkit/README.md。環境変数でかえられる）
+JJP_ROOT = _jo.environ.get('JJP_ROOT') or _jo.path.normpath(_jo.path.join(_jo.path.dirname(_jo.path.abspath(__file__)), '../../..'))
+JJP_TK, JJP_EXT, JJP_SCR = JJP_ROOT + '/tools_ja/testkit', _jo.environ.get('JJP_EXT') or JJP_ROOT + '/ext', _jo.environ.get('JJP_SCR') or JJP_ROOT + '/work/scratch'
+JJP_ROM = _jo.environ.get('JJP_ROM') or JJP_ROOT + '/work/journey_jp.gba'  # いまの 日本語版
 import sys, os, hashlib
-sys.path.insert(0,'/home/claude/Journey-JP/tools_ja/harness')
+sys.path.insert(0,f'{JJP_ROOT}/tools_ja/harness')
 from gba import GBA
 rom, free, st, tag = sys.argv[1:5]
 g = GBA(rom)
@@ -9,7 +13,7 @@ if free != '-': g.rwatch(free)
 name = os.path.basename(st).split('.')[0]
 hs = []
 def snap():
-    f = '/tmp/sp/rt/%s_%s_%d.png' % (name, tag, len(hs)); g.shot(f)
+    f = f'{JJP_SCR}/sp/rt/%s_%s_%d.png' % (name, tag, len(hs)); g.shot(f)
     hs.append(hashlib.md5(open(f,'rb').read()).hexdigest()[:8])
 def P(k, n=1, w=20):
     for _ in range(n):
@@ -30,7 +34,7 @@ for k in ('UP', 'LEFT', 'DOWN', 'RIGHT'):
 g.run(60); snap()
 n = 0; lines = []
 if free != '-':
-    tmp = '/tmp/sp/rt/_%d.log' % os.getpid()
+    tmp = f'{JJP_SCR}/sp/rt/_%d.log' % os.getpid()
     n = g.rlog(tmp); lines = sorted(set(open(tmp).read().splitlines()))[:30]
 g.close()
 print(name, tag, n, ' '.join(hs))

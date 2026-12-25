@@ -1,15 +1,19 @@
+import os as _jo  # 作業用の環境の場所（tools_ja/testkit/README.md。環境変数でかえられる）
+JJP_ROOT = _jo.environ.get('JJP_ROOT') or _jo.path.normpath(_jo.path.join(_jo.path.dirname(_jo.path.abspath(__file__)), '../../..'))
+JJP_TK, JJP_EXT, JJP_SCR = JJP_ROOT + '/tools_ja/testkit', _jo.environ.get('JJP_EXT') or JJP_ROOT + '/ext', _jo.environ.get('JJP_SCR') or JJP_ROOT + '/work/scratch'
+JJP_ROM = _jo.environ.get('JJP_ROM') or JJP_ROOT + '/work/journey_jp.gba'  # いまの 日本語版
 import sys, struct, os, collections
-sys.path.insert(0, '/home/claude/Journey-JP/tools_ja/harness')
+sys.path.insert(0, f'{JJP_ROOT}/tools_ja/harness')
 from gba import GBA
 from PIL import Image
 
 V = {
-    'jp': dict(rom='/tmp/final_d/jp.gba', main=0x3006a18, ow=0x81c8ddd, sb1=0x30054dc, sb2=0x30054d8, hdr=0x2005298,
+    'jp': dict(rom=JJP_ROM, main=0x3006a18, ow=0x81c8ddd, sb1=0x30054dc, sb2=0x30054d8, hdr=0x2005298,
                obj=0x200495c, lay=0x3002818, party=0x2036130, count=0x203611c, bmons=0x2002d4c, si=0x9C5278),
-    'e4': dict(rom='/home/claude/Journey-JP/roms/journey_v104.gba', main=0x3006a18, ow=0x81c8ddd, sb1=0x30054dc,
+    'e4': dict(rom=f'{JJP_ROOT}/roms/journey_v104.gba', main=0x3006a18, ow=0x81c8ddd, sb1=0x30054dc,
                sb2=0x30054d8, hdr=0x2005298, obj=0x200495c, lay=0x3002818, party=0x2036130, count=0x203611c,
                bmons=0x2002d4c, si=0x9C5278),
-    'e5': dict(rom='/home/claude/Journey-JP/roms/journey_v105.gba', main=0x3002aa8, ow=0x81f0aa5, sb1=0x3002798,
+    'e5': dict(rom=f'{JJP_ROOT}/roms/journey_v105.gba', main=0x3002aa8, ow=0x81f0aa5, sb1=0x3002798,
                sb2=0x3002794, hdr=0x2000070, obj=0x200327c, lay=0x3003de8, party=0x2005568, count=0x2000058,
                bmons=0x200084c, si=0xace38c),
 }
@@ -17,8 +21,8 @@ ROMS = {}
 def romd(t):
     if t not in ROMS: ROMS[t] = open(V[t]['rom'], 'rb').read()
     return ROMS[t]
-SS = '/tmp/final_d/ss'
-SH = '/tmp/final_d/shots'
+SS = f'{JJP_SCR}/final_d/ss'
+SH = f'{JJP_SCR}/final_d/shots'
 FREE = 0x0203FC00
 KM = {'A': 'a', 'B': 'b', 'U': 'up', 'D': 'down', 'L': 'left', 'R': 'right', 'S': 'start', 'E': 'select', 'Lb': 'l', 'Rb': 'r'}
 
@@ -27,7 +31,7 @@ class M:
     def __init__(self, state, vers=('jp', 'e5'), tag='x'):
         self.vers = vers; self.G = {}; self.tag = tag
         for t in vers:
-            sav = '/tmp/final_d/sav/_%s_%s_%d.sav' % (tag, t, os.getpid())
+            sav = f'{JJP_SCR}/final_d/sav/_%s_%s_%d.sav' % (tag, t, os.getpid())
             if os.path.exists(sav): os.remove(sav)
             self.G[t] = GBA(V[t]['rom'], sav=sav)
         if state: self.load(state)
@@ -70,7 +74,7 @@ class M:
     def flush(self, out, cols=2):
         sheet(self.rows, SH + '/' + out + '.png', cols); self.rows = []
     def a(self, t): return V[t]
-    def rd(self, t, a, n): return self.G[t].read(a, n, tmp='/tmp/final_d/_r_%s_%d.bin' % (t, os.getpid()))
+    def rd(self, t, a, n): return self.G[t].read(a, n, tmp=f'{JJP_SCR}/final_d/_r_%s_%d.bin' % (t, os.getpid()))
     def sb1(self, t): return self.G[t].r32(V[t]['sb1'])
     def sb2(self, t): return self.G[t].r32(V[t]['sb2'])
     def cb2(self, t): return self.G[t].r32(V[t]['main'] + 4)

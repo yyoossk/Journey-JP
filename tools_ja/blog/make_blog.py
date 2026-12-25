@@ -43,9 +43,20 @@ HISTORY = [
 # 書いては いけない ことば（ユーザーの 決まり）
 NG_WORDS = ['日本語', '日本版', '海外版', '欧州版', '移植']
 
-FONT_BLACK = '/usr/share/fonts/opentype/noto/NotoSansCJK-Black.ttc'
-FONT_BOLD = '/usr/share/fonts/opentype/noto/NotoSansCJK-Bold.ttc'
-FONT_REG = '/usr/share/fonts/opentype/noto/NotoSansCJK-Regular.ttc'
+# 字（Noto Sans CJK。Ubuntu・Debian なら apt の fonts-noto-cjk・fonts-noto-cjk-extra）。JJP_FONT_DIR で 置き場所を かえられる
+def _font(name):
+    dirs = [os.environ.get('JJP_FONT_DIR', ''), '/usr/share/fonts/opentype/noto', '/usr/share/fonts/noto-cjk',
+            '/usr/share/fonts/google-noto-cjk', '/Library/Fonts', os.path.expanduser('~/.fonts'),
+            os.path.expanduser('~/.local/share/fonts')]
+    for d in dirs:
+        if d and os.path.exists(os.path.join(d, name)):
+            return os.path.join(d, name)
+    raise SystemExit('字 %s が 見つからない（fonts-noto-cjk-extra を 入れるか、JJP_FONT_DIR に 置き場所を）' % name)
+
+
+FONT_BLACK = _font('NotoSansCJK-Black.ttc')
+FONT_BOLD = _font('NotoSansCJK-Bold.ttc')
+FONT_REG = _font('NotoSansCJK-Regular.ttc')
 
 # 色（Journey の タイトル画面から：ロゴの だいだい・空の 青）
 C_MAIN = '#b8461a'     # 見出しの 帯・リンク・表の 見出し・①② の 線（白い 字と 5.3：1）

@@ -1,13 +1,17 @@
+import os as _jo  # 作業用の環境の場所（tools_ja/testkit/README.md。環境変数でかえられる）
+JJP_ROOT = _jo.environ.get('JJP_ROOT') or _jo.path.normpath(_jo.path.join(_jo.path.dirname(_jo.path.abspath(__file__)), '../../..'))
+JJP_TK, JJP_EXT, JJP_SCR = JJP_ROOT + '/tools_ja/testkit', _jo.environ.get('JJP_EXT') or JJP_ROOT + '/ext', _jo.environ.get('JJP_SCR') or JJP_ROOT + '/work/scratch'
+JJP_ROM = _jo.environ.get('JJP_ROM') or JJP_ROOT + '/work/journey_jp.gba'  # いまの 日本語版
 import sys,struct,json
 import numpy as np
-d=open('/home/claude/Journey-JP/roms/journey_v104.gba','rb').read()
+d=open(f'{JJP_ROOT}/roms/journey_v104.gba','rb').read()
 u=lambda o:struct.unpack_from('<I',d,o)[0]
 def refs(a):
     p=struct.pack('<I',a|0x8000000); out=[];i=d.find(p)
     while i!=-1: out.append(i); i=d.find(p,i+1)
     return out
 T=0x133ca1c
-M=json.load(open('/tmp/final_d/maps.json'))
+M=json.load(open(f'{JJP_SCR}/final_d/maps.json'))
 evs=[]
 for gi,j,*_ in M:
     h=u(u(T+4*gi)-0x8000000+4*j)-0x8000000; ev=u(h+4)-0x8000000

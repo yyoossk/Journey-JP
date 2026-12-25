@@ -1,7 +1,11 @@
 # sweep_g.py の ログを まとめて 点検する：英字の 列・ふめいの 字・行の 幅・行の 数・もどれない
 #   python3 scan.py [ログの フォルダ] [幅の しきい値]
+import os as _jo  # 作業用の環境の場所（tools_ja/testkit/README.md。環境変数でかえられる）
+JJP_ROOT = _jo.environ.get('JJP_ROOT') or _jo.path.normpath(_jo.path.join(_jo.path.dirname(_jo.path.abspath(__file__)), '../../..'))
+JJP_TK, JJP_EXT, JJP_SCR = JJP_ROOT + '/tools_ja/testkit', _jo.environ.get('JJP_EXT') or JJP_ROOT + '/ext', _jo.environ.get('JJP_SCR') or JJP_ROOT + '/work/scratch'
+JJP_ROM = _jo.environ.get('JJP_ROM') or JJP_ROOT + '/work/journey_jp.gba'  # いまの 日本語版
 import sys, json, glob, os, re
-D = sys.argv[1] if len(sys.argv) > 1 else '/tmp/final_g/log'
+D = sys.argv[1] if len(sys.argv) > 1 else f'{JJP_SCR}/final_g/log'
 WMAX = int(sys.argv[2]) if len(sys.argv) > 2 else 200
 n = nt = 0; allw = []
 for f in sorted(glob.glob(D + '/*_jp.jsonl')):

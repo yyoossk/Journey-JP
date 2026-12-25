@@ -14,14 +14,19 @@
 | `roms/fr_jp_rev0.gba` | ポケットモンスター ファイアレッド 初期版 | 3B2056E9 |
 | `roms/fr_jp_rev1.gba` | ポケットモンスター ファイアレッド 後期版 | BB640DF7 |
 | `roms/fr_us.gba` | Pokemon FireRed (USA)（パッチの確かめ用） | DD88761C |
+| `roms/journey.gba` | Pokémon Journey v1.0.1（前の 版の 道具だけ。なくても よい） | E64F66A8 |
 
 build.py は journey_v104.gba の CRC32 を確かめ、ちがえば止まる。
 
+## 作業用の環境（くわしくは tools_ja/testkit/README.md「作業用の環境の使い方」）
+- このリポジトリを clone して `roms/` に ROM（上の 表）を 置けば、組み立て・パッチ・テスト・ブログの 作りなおしが できる
+- `sh tools_ja/setup.sh`：道具の 確かめ、よその ソース（pokeemerald-expansion 1.17.2・HeartSoul-JP・mGBA 0.10.3・Flips・RomPatcher.js。コミットは tools_ja/third_party.txt）を `ext/` に、ハーネス gbah・Flips・bps_encode を 組む、`work/names_dict.json` を 作る、テストの ステート（tools_ja/testkit/states/）を `work/scratch/` に ひろげる
+- `ext/`・`work/`・`roms/` は git に 入れない。場所は 環境変数 `JJP_EXT`・`JJP_SCR`・`JJP_ROM` で かえられる
+
 ## 組み立て
-1. 道具：`sh tools_ja/harness/build.sh`（mGBA 0.10.3 とハーネス gbah）。clang・ld.lld・llvm-objdump は最初から入っている
-2. 参考のソース：`git clone --depth 1 -b expansion/1.17.2 https://github.com/rh-hideout/pokeemerald-expansion ../exp117`、`git clone --depth 1 https://github.com/yyoossk/heartsoul-jp ../HeartSoul-JP`
-3. `python3 -I tools_ja/build.py` → `work/journey_jp.gba`
-4. `python3 -I tools_ja/make_patch.py` → BPS パッチ 2 つ（下）
+1. `sh tools_ja/setup.sh`（はじめの 1 回）
+2. `python3 -I tools_ja/build.py` → `work/journey_jp.gba`
+3. `python3 -I tools_ja/make_patch.py` → BPS パッチ 2 つ（下）
 
 ### build.py の環境変数
 | 変数 | 働き |
@@ -38,7 +43,7 @@ build.py は journey_v104.gba の CRC32 を確かめ、ちがえば止まる。
 | `work/journey_jp_rev1.bps` | ファイアレッド 後期版（16MB） | BB640DF7 |
 - どちらに当てても同じ 32MB の ROM（work/journey_jp.gba と同じ CRC32）
 - 日本版ファイアレッドにしか当てられない：BPS が元の ROM の大きさと CRC32 を持ち、日本版と同じデータ（約 2.8MB）は元の ROM から写す形（SourceRead／SourceCopy）で書く。チェックを外して別の ROM に当てても正しい ROM にならない
-- 作り手は tools_ja/bps_encode.c。make_patch.py は Flips（../flips）と RomPatcher.js（../RomPatcher.js、node があるとき）で、正しい版で一致・もう片方の版・英語版・0 のファイルではことわられることを確かめる
+- 作り手は tools_ja/bps_encode.c。make_patch.py は Flips（ext/flips）と RomPatcher.js（ext/RomPatcher.js、node があるとき）で、正しい版で一致・もう片方の版・英語版・0 のファイルではことわられることを確かめる
 
 ## あき領域（tools_ja/reclaim.py）
 - プログラム用 CODE：0x1FF0400〜0x2000000。データ用 DATA：0x11E47A8〜0x1235FB8（トレーナーのスライドの表。全部 0 で、読む 7 か所を movs r3,#0 にして空ける）。v1.0.4 が使う 0x1FF03BC〜0x1FF03DC にはさわらない
@@ -65,7 +70,7 @@ build.py は journey_v104.gba の CRC32 を確かめ、ちがえば止まる。
 
 ## テスト（tools_ja/testkit/README.md）
 - ハーネス `tools_ja/harness/`（gbah）で、英語版と日本語版に同じ入力をして画面・メモリを並べてくらべる
-- testkit には作業ごとの道具（通しの確認 final_a／final_b／final_c_lib、歩いての確認 play104_*、21 箱・バッグの試験 sv5、字の幅 colon、進化の表 evocmp、さかさしんか・カモモンズ・ガチャ devo／bb／gt など）。画面・ステート・ROM は入れていない。中のパスは作業したときのまま
+- testkit には作業ごとの道具（通しの確認 final_a／final_b／final_c_lib、歩いての確認 play104_*、21 箱・バッグの試験 sv5、字の幅 colon、進化の表 evocmp、さかさしんか・カモモンズ・ガチャ devo／bb／gt など）。ステートは tools_ja/testkit/states/ に xz で 入れてある（setup.sh が work/scratch/ に ひろげる）。ROM・画面は 入れていない。中の パスは 環境変数（JJP_ROOT・JJP_SCR など）で 書いてある
 - `python3 -I tools_ja/reach.py --missing`：マップのスクリプトからたどれる文で英語のまま残ったものの一覧
 - テストの記録：work/play104_*.md・final_*.md
 

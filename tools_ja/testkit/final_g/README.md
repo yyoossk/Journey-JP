@@ -6,4 +6,4 @@
 - widths.py：ログの 文を 行ごとに GetStringWidth（0x8275224・字体 2）で はかって ログに 書きこむ
 - scan.py：ログの 点検（英字・ふめいの 字・幅・1 ページ 3 行・もどれない・文が 出ない）
 - ui.py：会話の 窓 いがいの 窓（メニュー・ショップ・はい／いいえ）が 出た 画面だけの シート
-- run.sh・maps.txt：マップの 一覧を 2 本ずつ 回す。ステートは final_e の home2（/tmp/final_g/ss/home2_jp.ss）
+- run.sh・maps.txt：マップの 一覧を 2 本ずつ 回す。ステートは final_e の home2（work/scratch/final_g/ss/home2_jp.ss）

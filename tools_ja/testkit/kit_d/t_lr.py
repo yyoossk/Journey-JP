@@ -1,16 +1,20 @@
 """#10 L・R の 確かめ：python3 t_lr.py ROM [ステート]
   L だけ → てもち、R だけ → バッグ、B で とじると フィールド（STARTメニューは 出ない）、
   L＋SELECT → チートの 入れ物、L を 押したまま A → 開かない、ボタンの せってい L＝A → 開かない"""
+import os as _jo  # 作業用の環境の場所（tools_ja/testkit/README.md。環境変数でかえられる）
+JJP_ROOT = _jo.environ.get('JJP_ROOT') or _jo.path.normpath(_jo.path.join(_jo.path.dirname(_jo.path.abspath(__file__)), '../../..'))
+JJP_TK, JJP_EXT, JJP_SCR = JJP_ROOT + '/tools_ja/testkit', _jo.environ.get('JJP_EXT') or JJP_ROOT + '/ext', _jo.environ.get('JJP_SCR') or JJP_ROOT + '/work/scratch'
+JJP_ROM = _jo.environ.get('JJP_ROM') or JJP_ROOT + '/work/journey_jp.gba'  # いまの 日本語版
 import sys
-sys.path.insert(0, '/home/claude/Journey-JP/tools_ja/harness')
+sys.path.insert(0, f'{JJP_ROOT}/tools_ja/harness')
 from gba import GBA
 ROM = sys.argv[1]
-SS = sys.argv[2] if len(sys.argv) > 2 else '/tmp/final_d/ss/home_jp.ss'
-OUT = '/tmp/kd/shots'
+SS = sys.argv[2] if len(sys.argv) > 2 else f'{JJP_SCR}/final_d/ss/home_jp.ss'
+OUT = f'{JJP_SCR}/kd/shots'
 OW = 0x81C8DDD
 def cb2(g): return g.r32(0x3006A1C)
 def new():
-    g = GBA(ROM, sav='/tmp/kd/lr.sav'); g.load_state(SS); g.run(30); return g
+    g = GBA(ROM, sav=f'{JJP_SCR}/kd/lr.sav'); g.load_state(SS); g.run(30); return g
 res = []
 def case(name, fn):
     g = new(); r = fn(g); g.shot('%s/lr_%s.png' % (OUT, name)); res.append((name, r)); g.close()

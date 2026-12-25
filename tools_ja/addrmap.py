@@ -28,6 +28,10 @@ v1.0.4 は作り直し（decomp の再ビルド）で、ほぼ全部のバイト
                          "same_bytes": n, "check": "..."}, ... }
   "ram": { "0x2003DB8": {...} }, "unmatched": [...], "ambiguous": [...], "notes": [...]
 """
+import os as _jo  # 作業用の環境の場所（tools_ja/testkit/README.md。環境変数でかえられる）
+JJP_ROOT = _jo.environ.get('JJP_ROOT') or _jo.path.normpath(_jo.path.join(_jo.path.dirname(_jo.path.abspath(__file__)), '..'))
+JJP_TK, JJP_EXT, JJP_SCR = JJP_ROOT + '/tools_ja/testkit', _jo.environ.get('JJP_EXT') or JJP_ROOT + '/ext', _jo.environ.get('JJP_SCR') or JJP_ROOT + '/work/scratch'
+JJP_ROM = _jo.environ.get('JJP_ROM') or JJP_ROOT + '/work/journey_jp.gba'  # いまの 日本語版
 import os, re, sys, json, glob, struct, collections, ast
 import numpy as np
 
@@ -36,7 +40,7 @@ ROOT = os.path.join(HERE, '..')
 OLD = os.path.join(ROOT, 'roms', 'journey.gba')
 NEW = os.path.join(ROOT, 'roms', 'journey_v104.gba')
 OUT = os.path.join(ROOT, 'work', 'addrmap.json')
-CACHE = '/tmp/am'
+CACHE = f'{JJP_SCR}/am'
 
 OLD_CODE_END = 0x30B600        # v1.0.1 のプログラムの終わり（code_end_of で求めた値。romscan.py の CODE_END 0x340000 はゆるい上限）
 OLD_USED_END = 0x1F7AAAC       # v1.0.1 の使っている所の終わり（この先は日本語化のあき領域）

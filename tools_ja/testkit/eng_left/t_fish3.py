@@ -1,12 +1,16 @@
+import os as _jo  # 作業用の環境の場所（tools_ja/testkit/README.md。環境変数でかえられる）
+JJP_ROOT = _jo.environ.get('JJP_ROOT') or _jo.path.normpath(_jo.path.join(_jo.path.dirname(_jo.path.abspath(__file__)), '../../..'))
+JJP_TK, JJP_EXT, JJP_SCR = JJP_ROOT + '/tools_ja/testkit', _jo.environ.get('JJP_EXT') or JJP_ROOT + '/ext', _jo.environ.get('JJP_SCR') or JJP_ROOT + '/work/scratch'
+JJP_ROM = _jo.environ.get('JJP_ROM') or JJP_ROOT + '/work/journey_jp.gba'  # いまの 日本語版
 import sys
-sys.path.insert(0,'/home/claude/Journey-JP/tools_ja/testkit/kit_b')
+sys.path.insert(0,f'{JJP_ROOT}/tools_ja/testkit/kit_b')
 from f import *
 import random
 t='kb'; rod=2
 m = M('sf3', (t,), 'fish')
 m.run(30)
 m.setvar(0x40FC, (m.getvar(t, 0x40FC) & ~3))
-g = m.G[t]; st='/tmp/engl/fb/_f.ss'; g.save_state(st)
+g = m.G[t]; st=f'{JJP_SCR}/engl/fb/_f.ss'; g.save_state(st)
 TASKS, FN = 0x3006F78, 0x0816F2A5
 STUB = 0x0203FF00
 random.seed(5)
@@ -29,15 +33,15 @@ for k in range(30):
     if out:
         print('hooked at try',k)
         g.press('a',4,10); g.run(300); m.shot('fish')
-        g.save_state('/tmp/engl/fb/_h.ss')
+        g.save_state(f'{JJP_SCR}/engl/fb/_h.ss')
         g.run(60); g.press('b',4,10); g.run(30); m.shot('fish'); g.run(30); m.shot('fish')
         g.press('a',4,10); g.run(30); m.shot('fish')
-        g.load_state('/tmp/engl/fb/_h.ss') if False else None
+        g.load_state(f'{JJP_SCR}/engl/fb/_h.ss') if False else None
         break
 m.flush('fish',5)
 
 # 2: A を おしつづけて つりあげる
-g.load_state('/tmp/engl/fb/_h.ss'); g.hold('a')
+g.load_state(f'{JJP_SCR}/engl/fb/_h.ss'); g.hold('a')
 for n in range(12):
     g.run(60); m.shot('fish2')
 g.hold('none')

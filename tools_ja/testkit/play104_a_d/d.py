@@ -1,18 +1,22 @@
 """英語版 v1.0.4 と日本語版 jp104_a を同じ入力で並べる
 python3 d.py IN OUTNAME "seq" [OUT]
-IN: ステート名（/tmp/play104_a/st/IN.en.ss と IN.jp.ss）、boot なら新しいゲーム（空のセーブ）
+IN: ステート名（work/scratch/play104_a/st/IN.en.ss と IN.jp.ss）、boot なら新しいゲーム（空のセーブ）
 seq: U16 D16 L16 R16（押しっぱなしフレーム）, A B S Se Lb Rb（ボタン、A3 で3回）, W60（待つ）, . （画面をとる）
      a b ... （短押し 6/20 で待ち少なめ: a=A をすぐ）, Ax: A 押しのあと 30 待ち
-出力 /tmp/play104_a/s/OUTNAME.png（左 EN 右 JP、各ショット）と _OUTNAME_i_{en,jp}.png
+出力 work/scratch/play104_a/s/OUTNAME.png（左 EN 右 JP、各ショット）と _OUTNAME_i_{en,jp}.png
 """
+import os as _jo  # 作業用の環境の場所（tools_ja/testkit/README.md。環境変数でかえられる）
+JJP_ROOT = _jo.environ.get('JJP_ROOT') or _jo.path.normpath(_jo.path.join(_jo.path.dirname(_jo.path.abspath(__file__)), '../../..'))
+JJP_TK, JJP_EXT, JJP_SCR = JJP_ROOT + '/tools_ja/testkit', _jo.environ.get('JJP_EXT') or JJP_ROOT + '/ext', _jo.environ.get('JJP_SCR') or JJP_ROOT + '/work/scratch'
+JJP_ROM = _jo.environ.get('JJP_ROM') or JJP_ROOT + '/work/journey_jp.gba'  # いまの 日本語版
 import sys, os
-sys.path.insert(0, '/home/claude/Journey-JP/tools_ja/harness')
+sys.path.insert(0, f'{JJP_ROOT}/tools_ja/harness')
 from gba import GBA
 from PIL import Image
 
-D = '/tmp/play104_a/'
-EN = '/home/claude/Journey-JP/roms/journey_v104.gba'
-JP = '/tmp/jp104_b.gba'
+D = f'{JJP_SCR}/play104_a/'
+EN = f'{JJP_ROOT}/roms/journey_v104.gba'
+JP = f'{JJP_SCR}/jp104_b.gba'
 inp, name, seq = sys.argv[1], sys.argv[2], sys.argv[3].split()
 out = sys.argv[4] if len(sys.argv) > 4 else None
 if inp == 'boot':

@@ -1,16 +1,20 @@
-# kit_a の確かめの道具の土台：/tmp/final_d/lib/f.py（tools_ja/testkit/final_d/lib/f.py と同じ）を使う
-#   'jp' = 機能を入れた ROM（KITA_ROM、既定 /tmp/kita.gba）、'base' = 入れる前（KITA_BASE、既定 /tmp/kita_base.gba）
-#   ステートは /tmp/final_d/ss の <名前>_jp.ss を どちらにも 読む（RAM の作りは同じ）
+# kit_a の確かめの道具の土台：tools_ja/testkit/final_d/f.py（tools_ja/testkit/final_d/lib/f.py と同じ）を使う
+#   'jp' = 機能を入れた ROM（KITA_ROM、既定 work/journey_jp.gba）、'base' = 入れる前（KITA_BASE、既定 work/scratch/kita_base.gba）
+#   ステートは work/scratch/final_d/ss の <名前>_jp.ss を どちらにも 読む（RAM の作りは同じ）
+import os as _jo  # 作業用の環境の場所（tools_ja/testkit/README.md。環境変数でかえられる）
+JJP_ROOT = _jo.environ.get('JJP_ROOT') or _jo.path.normpath(_jo.path.join(_jo.path.dirname(_jo.path.abspath(__file__)), '../../..'))
+JJP_TK, JJP_EXT, JJP_SCR = JJP_ROOT + '/tools_ja/testkit', _jo.environ.get('JJP_EXT') or JJP_ROOT + '/ext', _jo.environ.get('JJP_SCR') or JJP_ROOT + '/work/scratch'
+JJP_ROM = _jo.environ.get('JJP_ROM') or JJP_ROOT + '/work/journey_jp.gba'  # いまの 日本語版
 import sys, os
-sys.path.insert(0, '/tmp/final_d/lib')
+sys.path.insert(0, f'{JJP_TK}/final_d')
 import f as F
 from PIL import Image
-F.V['base'] = dict(F.V['jp'], rom=os.environ.get('KITA_BASE', '/tmp/kita_base.gba'))
-F.V['jp'] = dict(F.V['jp'], rom=os.environ.get('KITA_ROM', '/tmp/kita.gba'))
-F.SH = '/tmp/kita/shots'
+F.V['base'] = dict(F.V['jp'], rom=os.environ.get('KITA_BASE', f'{JJP_SCR}/kita_base.gba'))
+F.V['jp'] = dict(F.V['jp'], rom=os.environ.get('KITA_ROM', JJP_ROM))
+F.SH = f'{JJP_SCR}/kita/shots'
 os.makedirs(F.SH, exist_ok=True)
 _load = F.M.load
-SS = '/tmp/kita/ss'          # kit_a で 作った ステート（なければ /tmp/final_d/ss）
+SS = f'{JJP_SCR}/kita/ss'          # kit_a で 作った ステート（なければ work/scratch/final_d/ss）
 os.makedirs(SS, exist_ok=True)
 def _load2(self, st):
     for t, g in self.G.items():

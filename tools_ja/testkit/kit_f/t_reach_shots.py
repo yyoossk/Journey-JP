@@ -1,5 +1,5 @@
 # マスタートレーナーの 近くへ ワープして 写真（t_reach.py で 話せる と 出た 立ち位置から）。
-#   KITF_ROM=/tmp/kv.gba python3 -I t_reach_shots.py [ポケモンの 番号 …|moved]  → /tmp/kitf/shots/reach_*.png
+#   KITF_ROM=work/scratch/kv.gba python3 -I t_reach_shots.py [ポケモンの 番号 …|moved]  → work/scratch/kitf/shots/reach_*.png
 import sys, os, json
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from k import *

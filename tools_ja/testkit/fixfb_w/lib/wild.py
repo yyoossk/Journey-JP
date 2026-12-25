@@ -1,4 +1,8 @@
-import sys,struct; sys.path.insert(0,'/tmp/fixfb_w/lib'); from j import *
+import os as _jo  # 作業用の環境の場所（tools_ja/testkit/README.md。環境変数でかえられる）
+JJP_ROOT = _jo.environ.get('JJP_ROOT') or _jo.path.normpath(_jo.path.join(_jo.path.dirname(_jo.path.abspath(__file__)), '../../../..'))
+JJP_TK, JJP_EXT, JJP_SCR = JJP_ROOT + '/tools_ja/testkit', _jo.environ.get('JJP_EXT') or JJP_ROOT + '/ext', _jo.environ.get('JJP_SCR') or JJP_ROOT + '/work/scratch'
+JJP_ROM = _jo.environ.get('JJP_ROM') or JJP_ROOT + '/work/journey_jp.gba'  # いまの 日本語版
+import sys,struct; sys.path.insert(0,f'{JJP_TK}/fixfb_w/lib'); from j import *
 st,out,sp,lv=sys.argv[1],sys.argv[2],int(sys.argv[3]),int(sys.argv[4])
 j=J(st); additem(j,14,10); j.run(200); j.g.w8(0x203611C,5)
 j.script(bytes([0xB6])+struct.pack('<HBHHBH',sp,lv,0,0,0,0)+bytes([0xB7,0x02])); j.run(400); j.save(out)

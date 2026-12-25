@@ -1,13 +1,17 @@
 # マップの頭・人・看板・マップのスクリプトを 出す（kit_e の 調べ）。群は FRLG の 番号（ROM の 中の 群は ＋34）
 #   python3 maps.py ROM 群 番号      … そのマップの イベントの 一覧
 #   python3 maps.py ROM find 名前     … exp115 の map_groups.json で 名前から 群・番号
+import os as _jo  # 作業用の環境の場所（tools_ja/testkit/README.md。環境変数でかえられる）
+JJP_ROOT = _jo.environ.get('JJP_ROOT') or _jo.path.normpath(_jo.path.join(_jo.path.dirname(_jo.path.abspath(__file__)), '../../..'))
+JJP_TK, JJP_EXT, JJP_SCR = JJP_ROOT + '/tools_ja/testkit', _jo.environ.get('JJP_EXT') or JJP_ROOT + '/ext', _jo.environ.get('JJP_SCR') or JJP_ROOT + '/work/scratch'
+JJP_ROM = _jo.environ.get('JJP_ROM') or JJP_ROOT + '/work/journey_jp.gba'  # いまの 日本語版
 import sys, struct, json
 d = open(sys.argv[1], 'rb').read()
 R = 0x08000000
 u32 = lambda o: struct.unpack_from('<I', d, o)[0]
 u16 = lambda o: struct.unpack_from('<H', d, o)[0]
 
-J = json.load(open('/home/claude/exp115/data/maps/map_groups.json'))
+J = json.load(open(f'{JJP_EXT}/exp115/data/maps/map_groups.json'))
 FR = [g for g in J['group_order'] if g.endswith('_Frlg')]
 
 

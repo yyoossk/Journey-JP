@@ -3,6 +3,10 @@
 #   battle … kvng5 から はじめての たたかい（かって フィールドへ）
 #   mom … kvng5 から 1かいの ママに 話す（むげんスプレーは 新しい ゲームの ずかんと いっしょに もう もっているので
 #         ママは わたさない。もっていない セーブで わたすのは testkit/kit_c/t_repel_ng.py mom_lack で 見る）
+import os as _jo  # 作業用の環境の場所（tools_ja/testkit/README.md。環境変数でかえられる）
+JJP_ROOT = _jo.environ.get('JJP_ROOT') or _jo.path.normpath(_jo.path.join(_jo.path.dirname(_jo.path.abspath(__file__)), '../../..'))
+JJP_TK, JJP_EXT, JJP_SCR = JJP_ROOT + '/tools_ja/testkit', _jo.environ.get('JJP_EXT') or JJP_ROOT + '/ext', _jo.environ.get('JJP_SCR') or JJP_ROOT + '/work/scratch'
+JJP_ROM = _jo.environ.get('JJP_ROM') or JJP_ROOT + '/work/journey_jp.gba'  # いまの 日本語版
 import sys, os, struct
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from k import *
@@ -16,7 +20,7 @@ if step in ('all', 'ng'):
     for i in range(12): m.keys('A*4 W20 .')
     g = m.G['jp']
     for i in range(10):
-        f = '/tmp/kitf/_red.png'; g.shot(f)
+        f = f'{JJP_SCR}/kitf/_red.png'; g.shot(f)
         im = Image.open(f).convert('RGB').crop((20, 20, 100, 100))
         if sum(1 for p in im.getdata() if p == (189, 57, 66)) > 20: break
         g.press('a', 6, 20); g.run(40)

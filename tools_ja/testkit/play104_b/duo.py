@@ -1,12 +1,16 @@
-"""英語版 v1.0.4 と日本語版（/tmp/jp104_a.gba）を同じ入力で並べて動かす（play104_b 用）"""
+"""英語版 v1.0.4 と日本語版（work/scratch/jp104_a.gba）を同じ入力で並べて動かす（play104_b 用）"""
+import os as _jo  # 作業用の環境の場所（tools_ja/testkit/README.md。環境変数でかえられる）
+JJP_ROOT = _jo.environ.get('JJP_ROOT') or _jo.path.normpath(_jo.path.join(_jo.path.dirname(_jo.path.abspath(__file__)), '../../..'))
+JJP_TK, JJP_EXT, JJP_SCR = JJP_ROOT + '/tools_ja/testkit', _jo.environ.get('JJP_EXT') or JJP_ROOT + '/ext', _jo.environ.get('JJP_SCR') or JJP_ROOT + '/work/scratch'
+JJP_ROM = _jo.environ.get('JJP_ROM') or JJP_ROOT + '/work/journey_jp.gba'  # いまの 日本語版
 import sys, os, struct, collections
-sys.path.insert(0, '/home/claude/Journey-JP/tools_ja/harness')
+sys.path.insert(0, f'{JJP_ROOT}/tools_ja/harness')
 from gba import GBA
 from PIL import Image, ImageChops
 
-EN = '/home/claude/Journey-JP/roms/journey_v104.gba'
-JP = os.environ.get('JPROM', '/tmp/jp104_c.gba')
-D = '/tmp/play104_b/'
+EN = f'{JJP_ROOT}/roms/journey_v104.gba'
+JP = os.environ.get('JPROM', f'{JJP_SCR}/jp104_c.gba')
+D = f'{JJP_TK}/play104_b'
 SBP = 0x30054dc          # gSaveBlock1Ptr
 MAPH = 0x2005298         # gMapHeader
 LAY = 0x3002818          # gBackupMapLayout

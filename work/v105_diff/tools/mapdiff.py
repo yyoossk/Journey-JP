@@ -1,5 +1,9 @@
+import os as _jo  # 作業用の環境の場所（tools_ja/testkit/README.md。環境変数でかえられる）
+JJP_ROOT = _jo.environ.get('JJP_ROOT') or _jo.path.normpath(_jo.path.join(_jo.path.dirname(_jo.path.abspath(__file__)), '../../..'))
+JJP_TK, JJP_EXT, JJP_SCR = JJP_ROOT + '/tools_ja/testkit', _jo.environ.get('JJP_EXT') or JJP_ROOT + '/ext', _jo.environ.get('JJP_SCR') or JJP_ROOT + '/work/scratch'
+JJP_ROM = _jo.environ.get('JJP_ROM') or JJP_ROOT + '/work/journey_jp.gba'  # いまの 日本語版
 import sys,struct,hashlib
-sys.path.insert(0,'/home/claude/Journey-JP/tools_ja')
+sys.path.insert(0,f'{JJP_ROOT}/tools_ja')
 from fr_align import find_map_groups,isp,is_header,u32,R
 from charmap import dec
 def maps(d):
@@ -66,8 +70,8 @@ def ev(d,h):
     blocks=hashlib.md5(d[bp:bp+2*w*hh]).hexdigest() if 0<bp<len(d) and 0<w*hh<20000 else None
     enc=u32(d,h+0x10)  # unused
     return dict(objs=objs,warps=warps,coords=coords,bgs=bgs,ms=mss,blocks=(w,hh,blocks))
-d4=open('/home/claude/Journey-JP/roms/journey_v104.gba','rb').read()
-d5=open('/home/claude/Journey-JP/roms/journey_v105.gba','rb').read()
+d4=open(f'{JJP_ROOT}/roms/journey_v104.gba','rb').read()
+d5=open(f'{JJP_ROOT}/roms/journey_v105.gba','rb').read()
 m4=maps(d4); m5=maps(d5)
 print('maps',len(m4),len(m5))
 for k in (sorted(set(m4)|set(m5)) if len(sys.argv)==1 else []):
@@ -112,6 +116,6 @@ def brief(k):
     return out
 if len(sys.argv)>1 and sys.argv[1]=='all':
     T,k=None,None
-    for line in open('/tmp/v105work/mapdiff.txt'):
+    for line in open(f'{JJP_SCR}/v105work/mapdiff.txt'):
         if line.startswith('('):
             g,i=eval(line.split(')')[0]+')'); print('==',(g,i)); print('\n'.join(brief((g,i))))

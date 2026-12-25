@@ -16,6 +16,10 @@
   5. ロゴの いちばん 外の 1 ドットは K、その すぐ内がわ（上下左右）で 白・灰色だった 所は B
 - Journey の「JOURNEY」は そのまま（「Pokémon」と「™」は 消す）
 - 色は 80 色まで（もとの ロゴの パレット 0〜79 と 同じ 大きさ）。0 番は すきとおる（もとの 0x0000）"""
+import os as _jo  # 作業用の環境の場所（tools_ja/testkit/README.md。環境変数でかえられる）
+JJP_ROOT = _jo.environ.get('JJP_ROOT') or _jo.path.normpath(_jo.path.join(_jo.path.dirname(_jo.path.abspath(__file__)), '../..'))
+JJP_TK, JJP_EXT, JJP_SCR = JJP_ROOT + '/tools_ja/testkit', _jo.environ.get('JJP_EXT') or JJP_ROOT + '/ext', _jo.environ.get('JJP_SCR') or JJP_ROOT + '/work/scratch'
+JJP_ROM = _jo.environ.get('JJP_ROM') or JJP_ROOT + '/work/journey_jp.gba'  # いまの 日本語版
 import os, sys, struct
 import numpy as np
 from PIL import Image
@@ -52,8 +56,8 @@ def grab(rom, frames, sav, clear=False):
     if clear:
         for a in range(0x0600F800, 0x06010000, 4): g.w32(a, 0)
         g.run(1)
-        g.shot('/tmp/title_logo_gen/sky.png')
-        sky = np.asarray(Image.open('/tmp/title_logo_gen/sky.png').convert('RGB'), float)
+        g.shot(f'{JJP_SCR}/title_logo_gen/sky.png')
+        sky = np.asarray(Image.open(f'{JJP_SCR}/title_logo_gen/sky.png').convert('RGB'), float)
     g.close()
     m = struct.unpack('<1024H', v[0xF800:0x10000])
     a = np.zeros((256, 256), np.uint8)
@@ -176,10 +180,10 @@ def colour(k, y):
 
 
 def main():
-    os.makedirs('/tmp/title_logo_gen', exist_ok=True)
-    jy, JP, sky = grab(os.path.join(ROOT, 'roms', 'journey_v104.gba'), 750, '/tmp/title_logo_gen/jy.sav', clear=True)
+    os.makedirs(f'{JJP_SCR}/title_logo_gen', exist_ok=True)
+    jy, JP, sky = grab(os.path.join(ROOT, 'roms', 'journey_v104.gba'), 750, f'{JJP_SCR}/title_logo_gen/jy.sav', clear=True)
     C = clean(classify(downscale(), sky))
-    np.save('/tmp/title_logo_gen/cls.npy', C)
+    np.save(f'{JJP_SCR}/title_logo_gen/cls.npy', C)
     img = {}
     for y, x in zip(*np.nonzero(C != '.')):
         img[(y, x)] = colour(C[y, x], y)

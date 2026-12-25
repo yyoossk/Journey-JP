@@ -8,8 +8,9 @@ BPS は元の ROM の CRC32 を持っているので、Flips や RomPatcher.js �
 パッチは tools_ja/bps_encode.c（C で書いた BPS の作り手。ハッシュの鎖でいちばん長い一致を探す）で作る。
 
 確かめ方（作り手とは別の当て手を使う）：
-  - Flips（https://github.com/Alcaro/Flips、../flips にソースを取ってビルド）
-  - RomPatcher.js（https://github.com/marcrobledo/RomPatcher.js、../RomPatcher.js。node があるときだけ）
+  - Flips（https://github.com/Alcaro/Flips、ext/flips にソースを取ってビルド。tools_ja/setup.sh が する）
+  - RomPatcher.js（https://github.com/marcrobledo/RomPatcher.js、ext/RomPatcher.js。node があるときだけ）
+  ext/ は 環境変数 JJP_EXT で かえられる（ext/ が なく ../flips・../RomPatcher.js が あれば そちらを 使う）
   正しい版に当てる → work/journey_jp.gba と同じ CRC32
   もう片方の版・英語版ファイアレッド・英語版 Journey・0 でうめたファイル（16MB と 32MB）→ ことわられる
 """
@@ -19,9 +20,19 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 WORK = os.path.join(ROOT, 'work')
 ENC_SRC = os.path.join(ROOT, 'tools_ja', 'bps_encode.c')
 ENC = os.path.join(WORK, 'bps_encode')
-FLIPS_DIR = os.path.join(ROOT, '..', 'flips')
+EXT = os.environ.get('JJP_EXT') or os.path.join(ROOT, 'ext')
+
+
+def ext_dir(name):
+    """ext/<名前>。なくて ../<名前> が あれば そちら（前の 置き方）"""
+    p = os.path.join(EXT, name)
+    old = os.path.join(ROOT, '..', name)
+    return old if not os.path.exists(p) and os.path.isdir(old) else p
+
+
+FLIPS_DIR = ext_dir('flips')
 FLIPS = os.path.join(FLIPS_DIR, 'flips')
-RP_DIR = os.path.join(ROOT, '..', 'RomPatcher.js')
+RP_DIR = ext_dir('RomPatcher.js')
 REVS = {'rev0': 0x3B2056E9, 'rev1': 0xBB640DF7}
 
 RP_JS = r"""
@@ -39,6 +50,7 @@ def crc(path):
 
 
 def build_tools():
+    os.makedirs(WORK, exist_ok=True)
     if not os.path.exists(ENC) or os.path.getmtime(ENC) < os.path.getmtime(ENC_SRC):
         subprocess.run(['gcc', '-O2', '-Wall', '-o', ENC, ENC_SRC], check=True)
     if not os.path.exists(FLIPS):

@@ -1,9 +1,13 @@
 # sweep_g.py の 画面から、会話の 窓 いがいの 窓（メニュー・はい／いいえ・ショップ など）が 出た 画面だけを あつめて シートに する
 #   python3 ui.py [ログの フォルダ] [出力の 名前]
+import os as _jo  # 作業用の環境の場所（tools_ja/testkit/README.md。環境変数でかえられる）
+JJP_ROOT = _jo.environ.get('JJP_ROOT') or _jo.path.normpath(_jo.path.join(_jo.path.dirname(_jo.path.abspath(__file__)), '../../..'))
+JJP_TK, JJP_EXT, JJP_SCR = JJP_ROOT + '/tools_ja/testkit', _jo.environ.get('JJP_EXT') or JJP_ROOT + '/ext', _jo.environ.get('JJP_SCR') or JJP_ROOT + '/work/scratch'
+JJP_ROM = _jo.environ.get('JJP_ROM') or JJP_ROOT + '/work/journey_jp.gba'  # いまの 日本語版
 import sys, json, glob, hashlib
 from PIL import Image, ImageChops
-D = sys.argv[1] if len(sys.argv) > 1 else '/tmp/final_g/log'
-OUT = sys.argv[2] if len(sys.argv) > 2 else '/tmp/final_g/ui'
+D = sys.argv[1] if len(sys.argv) > 1 else f'{JJP_SCR}/final_g/log'
+OUT = sys.argv[2] if len(sys.argv) > 2 else f'{JJP_SCR}/final_g/ui'
 picks = []; seen = set()
 for f in sorted(glob.glob(D + '/*_jp.jsonl')):
     for l in open(f):

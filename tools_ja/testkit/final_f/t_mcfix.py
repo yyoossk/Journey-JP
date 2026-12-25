@@ -1,5 +1,5 @@
 """F1・F2 の えらぶ窓（multichoice 0x73・0x84・0x83・0x8E・0x95）を 日本語版と 英語版 v1.0.5 で 写す
-  JP_ROM=/tmp/mcfix.gba FF_DIR=/tmp/mcf python3 t_mcfix.py"""
+  JP_ROM=work/scratch/mcfix.gba FF_DIR=work/scratch/mcf python3 t_mcfix.py"""
 import sys, os
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from f import *

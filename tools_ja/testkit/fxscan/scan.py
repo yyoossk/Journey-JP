@@ -1,9 +1,13 @@
+import os as _jo  # 作業用の環境の場所（tools_ja/testkit/README.md。環境変数でかえられる）
+JJP_ROOT = _jo.environ.get('JJP_ROOT') or _jo.path.normpath(_jo.path.join(_jo.path.dirname(_jo.path.abspath(__file__)), '../../..'))
+JJP_TK, JJP_EXT, JJP_SCR = JJP_ROOT + '/tools_ja/testkit', _jo.environ.get('JJP_EXT') or JJP_ROOT + '/ext', _jo.environ.get('JJP_SCR') or JJP_ROOT + '/work/scratch'
+JJP_ROM = _jo.environ.get('JJP_ROM') or JJP_ROOT + '/work/journey_jp.gba'  # いまの 日本語版
 import struct,sys,re,collections
-sys.path.insert(0,'/home/claude/Journey-JP/tools_ja')
+sys.path.insert(0,f'{JJP_ROOT}/tools_ja')
 from charmap import dec, decj
 R=0x08000000
-src=open('/home/claude/Journey-JP/roms/journey_v104.gba','rb').read()
-d=open(sys.argv[1] if len(sys.argv)>1 else '/tmp/fx2.gba','rb').read()
+src=open(f'{JJP_ROOT}/roms/journey_v104.gba','rb').read()
+d=open(sys.argv[1] if len(sys.argv)>1 else f'{JJP_SCR}/fx2.gba','rb').read()
 def u32(b,o): return struct.unpack_from('<I',b,o)[0]
 def txt(b,p):
     if not (R<=p<R+len(b)): return None
@@ -40,7 +44,7 @@ for i in range(1,1573):
     rows.append(('cat',i,inl(src,o+0x1F,13),inl(d,o+0x1F,13),None,None))
 for k in range(0x52F008,0x52F7D8,0x10):
     rows.append(('cls',k,inl(src,k,13),inl(d,k,13),None,None))
-import pickle; pickle.dump(rows,open('/tmp/fxscan/rows.pkl','wb'))
+import pickle; pickle.dump(rows,open(f'{JJP_SCR}/fxscan/rows.pkl','wb'))
 mode=sys.argv[2] if len(sys.argv)>2 else 'eng'
 if mode=='eng':
     for kind,i,en,jp,ed,jd in rows:

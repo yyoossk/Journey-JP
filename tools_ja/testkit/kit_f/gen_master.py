@@ -1,14 +1,18 @@
 # マスタートレーナー（#49）の データを 作る → tools_ja/kit_f_master.json
-#   python3 -I gen_master.py FRLG+のソース(/tmp/kitf/frlgplus) [Journey v1.0.4 の ROM]
+#   python3 -I gen_master.py [FRLG+のソース（初期値 ext/FRLG-Plus。setup.sh --all で 取ってくる。コミットは tools_ja/third_party.txt）] [Journey v1.0.4 の ROM]
 # もと：FRLG+（Deokishisu/FRLG-Plus）の src/data/master_trainers.h・master_trainer_parties.h・data/maps/*/map.json
 #       （キット tools/gen_master.py と 同じ 読み方。名前の 日本語も キットの NAMES）
 # Journey の マップは FRLG から かわっているので、おく 場所は Journey v1.0.4 の マップで たしかめ、
 # かべ・人・看板・ワープの 上なら いちばん 近い あいた ところへ ずらす（ずらした 数は 出す）。
+import os as _jo  # 作業用の環境の場所（tools_ja/testkit/README.md。環境変数でかえられる）
+JJP_ROOT = _jo.environ.get('JJP_ROOT') or _jo.path.normpath(_jo.path.join(_jo.path.dirname(_jo.path.abspath(__file__)), '../../..'))
+JJP_TK, JJP_EXT, JJP_SCR = JJP_ROOT + '/tools_ja/testkit', _jo.environ.get('JJP_EXT') or JJP_ROOT + '/ext', _jo.environ.get('JJP_SCR') or JJP_ROOT + '/work/scratch'
+JJP_ROM = _jo.environ.get('JJP_ROM') or JJP_ROOT + '/work/journey_jp.gba'  # いまの 日本語版
 import sys, os, re, json, glob, struct, collections
-F = sys.argv[1].rstrip('/') + '/'
-ROM = sys.argv[2] if len(sys.argv) > 2 else '/home/claude/Journey-JP/roms/journey_v104.gba'
+F = (sys.argv[1] if len(sys.argv) > 1 else JJP_EXT + '/FRLG-Plus').rstrip('/') + '/'
+ROM = sys.argv[2] if len(sys.argv) > 2 else f'{JJP_ROOT}/roms/journey_v104.gba'
 OUT = os.environ.get('MASTER_OUT') or os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..', 'kit_f_master.json')
-EXP = '/home/claude/exp117/include/constants/'
+EXP = f'{JJP_EXT}/exp117/include/constants/'
 d = open(ROM, 'rb').read()
 u16 = lambda o: struct.unpack_from('<H', d, o)[0]
 u32 = lambda o: struct.unpack_from('<I', d, o)[0]
@@ -101,7 +105,7 @@ assert len(trainers) == 145
 oak = parse_mons(re.search(r'sParty_MasterOak\[\] = \{(.*?)\n\};', open(F + 'src/data/trainer_parties.h').read(), re.S).group(1))
 
 # ---- Journey の マップ（FRLG の 名前 → 群・番号。群は gMapGroups の 34 から）
-J = json.load(open('/home/claude/exp115/data/maps/map_groups.json'))
+J = json.load(open(f'{JJP_EXT}/exp115/data/maps/map_groups.json'))
 FR = [g for g in J['group_order'] if g.endswith('_Frlg')]
 idx = {}
 for gi, gn in enumerate(FR):
@@ -114,6 +118,7 @@ for gi, gn in enumerate(FR):
 #   ・その マスに 立てる（たどれる）・となりの たどれる マスから 話せる（高さが あう）・ワープの となりで ない
 #   ・おいても まわりの マスが つながった まま（通り道・行きどまりを ふさがない）・まわり（±9・±8）の 人が 11 人 まで
 # だめなら いちばん 近い ところへ ずらす（ずらした 数は 出す）。行けない マップの 人は MAP_MOVE の マップへ。
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import reach_ms as RM
 W = RM.World(d)
 SEEN = W.from_pallet()
@@ -238,7 +243,7 @@ for nm, scr in [('PalletTown', 'PalletTown_EventScript_MasterYoungster'), ('Cela
     extra[nm] = dict(g=g, n=n, x=best[0], y=best[1], mt=MT.get(o['movement_type'], 8))
 
 # キットの 日本語の 文（port-overlay/data/hooks/master_trainers.s の JpMaster_Text_*）
-KIT_S = '/home/claude/gunk_kit/source/port-overlay/data/hooks/master_trainers.s'
+KIT_S = f'{JJP_EXT}/FireRed-Gunk-JP/port-overlay/data/hooks/master_trainers.s'
 texts = {}
 cur = None
 for line in open(KIT_S, encoding='utf-8'):

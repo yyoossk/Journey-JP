@@ -2,14 +2,18 @@
 #   英語：pokeemerald-expansion 1.17.2（Journey と同じ版）
 #   日本語：HeartSoul-JP（expansion 1.15.2 を日本語化したもの）
 # 同じ定数（SPECIES_〜・MOVE_〜 など）どうしを結ぶ。
-#   python3 -I tools_ja/names_dict.py <expansion 1.17.2> <HeartSoul-JP>
+#   python3 -I tools_ja/names_dict.py [<expansion 1.17.2> <HeartSoul-JP>]（初期値 ext/exp117・ext/HeartSoul-JP。setup.sh が よぶ）
 # → work/names_dict.json（{種類: {英語: 日本語}}）と、日本語が見つからないものの一覧 work/names_missing.json
 import os, sys, glob, json
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 from parse_data import parse
 
-EXP, HNS = sys.argv[1], sys.argv[2]
+_EXT = os.environ.get('JJP_EXT') or os.path.join(HERE, '..', 'ext')
+EXP, HNS = (sys.argv[1], sys.argv[2]) if len(sys.argv) > 2 else (os.path.join(_EXT, 'exp117'), os.path.join(_EXT, 'HeartSoul-JP'))
+for _d in (EXP, HNS):
+    if not os.path.isdir(_d):
+        raise SystemExit('%s が ない（tools_ja/setup.sh で 取ってくる）' % _d)
 SETS = {
     'species': ('src/data/pokemon/species_info/gen_*.h', ('speciesName', 'categoryName', 'description')),
     'moves': ('src/data/moves_info.h', ('name', 'description')),
