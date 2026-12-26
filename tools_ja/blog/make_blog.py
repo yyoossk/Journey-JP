@@ -20,13 +20,13 @@ IMG = os.path.join(HERE, 'img')
 OUT = os.path.join(HERE, 'journey_blog.html')
 
 NAME = 'ポケットモンスター ジャーニー'
-VERSION = '1.0.0'          # ダウンロードの ファイルの 版（いまの 公開する 版）
+VERSION = '1.0.1'          # ダウンロードの ファイルの 版（いまの 公開する 版）
 ZIP_NAME = '%s v%s' % (NAME, VERSION)
 PATCHES = [                # （パッチの ファイル名、あてる ROM、CRC32）。make_patch.py の journey_jp_rev0／rev1.bps
     ('%s（初期版用）.bps' % ZIP_NAME, 'ポケットモンスター ファイアレッド（初期版）', '3B2056E9'),
     ('%s（後期版用）.bps' % ZIP_NAME, 'ポケットモンスター ファイアレッド（後期版）', 'BB640DF7'),
 ]
-GITHUB = 'https://github.com/yyoossk/Journey-JP/releases/tag/v%s' % VERSION
+GITHUB = 'https://github.com/yyoossk/pkm-jp-full-color-patch/releases/tag/v3.0'
 GDRIVE = 'https://drive.google.com/drive/folders/13Zafg1rnYMfOmXtTmUk_IYRQLW5Jj7ZR'
 BACKUP = 'https://yyoossk.blogspot.com/2017/11/blog-post_13.html'
 ROMCHECK = 'https://yyoossk.blogspot.com/2026/10/crcrom-checker.html'
@@ -37,6 +37,9 @@ GIGAFILE = 'https://gigafile.nu/'
 
 # 更新履歴（新しい 版を 上に 足す）。（版、日付、中身の 文 または None ＝「公開」）。CRC は 書かない
 HISTORY = [
+    ('1.0.1', '2026年12月27日',
+     'L・Rボタンで手持ちやバッグを開いて閉じると、人や連れ歩きのポケモンの動きが止まったままになる不具合を直しました。<br />'
+     '「せってい」の「ボタンモード」で、LをAボタンとして使う設定の名前が「LゅA」になっていたのを「LでA」に直しました。'),
     ('1.0.0', '2026年12月25日', None),
 ]
 
