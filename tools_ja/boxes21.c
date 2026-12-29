@@ -500,12 +500,28 @@ static void read_special(u32 sector, u8 *dst, u32 n)
     else fill(dst, 0, n);
 }
 
+/* v1.0.1 までは kit_d の あいての HP の 数字の 入れ物（0x0203F600〜0x0203F83F）が BOX18 の 27〜30 ばんめ
+   （0x0203F600〜0x0203F6FF）に 重なっていて、たたかう たびに 絵の データが 書かれていた（ボックス19 に へんな ポケモン）。
+   そのまま セーブされた ものを 読みこんだ ときに 空に する。ことばの 番号（+0x12）が 1〜7 で ない ものは
+   ほんとうの ポケモンでは ない（空の 所は ぜんぶ 0） */
+static void repair_box18(void)
+{
+    u32 i, k;
+    for (i = 26; i < IN_BOX; i++) {
+        u8 *m = BOX18 + i * PACKED;
+        u32 nz = 0;
+        for (k = 0; k < PACKED; k++) nz |= m[k];
+        if (nz && (m[0x12] < 1 || m[0x12] > 7)) fill(m, 0, PACKED);
+    }
+}
+
 u32 Box21_LoadWrap(u32 type)
 {
     u32 r = LoadGameSaveOrig(type);
     if ((type & 0xFF) == 0) {
         read_special(30, BOX19, 2 * BOX_PACKED);
         read_special(31, BOX18, BOX_PACKED);
+        repair_box18();
     }
     Box21_Invalidate();
     return r;

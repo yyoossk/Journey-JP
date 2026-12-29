@@ -252,7 +252,7 @@ def patch_lr(r):
 #     （とちゅうは その値、おわったら old − received を gBattleMons の HP が そうなるまで。datahpupdate は すこし あと）。
 #     ふだんは gBattleMons（0x2002D4C、0x8C バイトずつ）の HP・さいだい HP。シングルでは あいての battleBars に
 #     そのあと けいけんちの 値が 入る（Journey の UpdateHealthboxAttribute）ので、battleBars は とちゅうしか 見ない
-FOE_BUF = 0x0203F600          # 数字を 組み立てる 入れ物（576 バイト）
+FOE_BUF = 0x0203F700          # 数字を 組み立てる 入れ物（576 バイト。0x0203F700〜0x0203F940。0x0203F700 より 前は boxes21.c の BOX18（ボックスの phys 18）なので つかわない）
 FOE_RAM = 0x0203FF90          # +b*8：+0 かいた HP +2 かいた さいだい +4 とちゅうの 値 +6（1＝バーが うごいている、2〜120＝おわって gBattleMons を まつ）
 HB_TEMPLATES = 0x52E890       # sHealthbarSpriteTemplates（0x18 バイトずつ、+0x14 が コールバック）
 HB_CB = 0x08088EDD            # SpriteCB_HealthBar
@@ -311,7 +311,7 @@ static u32 GetPix(u32 tl, u32 tr, u32 x, u32 y)
 
 /* rows 23-31 of both halves are built in an EWRAM buffer and copied to VRAM at the end in one go
    (drawing pixel by pixel in VRAM takes a large part of a frame and shows half-drawn numbers) */
-#define BUF ((volatile u8 *)0x0203F600)     /* 16 tile columns x 9 rows x 4 bytes */
+#define BUF ((volatile u8 *)0x0203F700)     /* 16 tile columns x 9 rows x 4 bytes */
 
 static volatile u8 *BufByte(u32 x, u32 y)
 {

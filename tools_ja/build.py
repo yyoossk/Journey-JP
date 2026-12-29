@@ -1563,6 +1563,11 @@ def main():
         # 文でない所（データの頭として使うアドレス・音の波形・スクリプトの条件の表）への付けかえを英語版にもどす
         import ptr_audit_fix
         print('ポインタの点検の直し %d' % ptr_audit_fix.patch(r, enc, alloc_raw, tw))
+    if step('v102_fixes'):
+        # v1.0.2 の 直し（たたかいの なかで てもちを ひらくと ヒープが たりずに 止まる）。足す プログラムは v101_fixes の AT の まえ
+        import v102_fixes
+        assert r.code <= v102_fixes.AT, hex(r.code)
+        print('v1.0.2 の 直し %d' % v102_fixes.apply(r.d))
     if step('v101_fixes'):
         # v1.0.1 の 直し（「LゅA」・L／R の あと 人が 止まったまま）。足す プログラムは あきの いちばん 後ろ（AT）
         import v101_fixes
