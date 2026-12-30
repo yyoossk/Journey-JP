@@ -13,12 +13,19 @@
      v1.0.4 は ショップだけ いつも バッジを みる。
      a. 0x822FA1C（品を 売るか）：バッジを数える ところ（0x822FA4C〜0x822FA63）を、ルールが オンなら 8 にする
      b. 0x822FAB0（しなものが ふえたか）：はじめに ルールが オンなら 0 を かえす
-  3. ずかんの「のうりょく」の わざの一覧：v1.0.4 は Journey の ルールのとき Journey の わざの表（0x8191984 など。
-     フシギダネは タマゴ 15・レベル 14・わざマシンなど 87 ＝ 116）を出す。v1.0.5 は Journey の ルールでも
-     ポケモンの もとの表（gSpeciesInfo の +0x94・+0x98・+0x9C。フシギダネ 15＋50＋16 ＝ 81）を読む
-     （英語 v1.0.5 で ずかんを ひらいたとき 読まれる所を しらべた）。
-     ずかんの 7 か所の 呼び出し（数える所 0x81E4B64・0x81E4B8A・0x81E4BB0、1 つずつ とりだす所 0x81E03C2・
-     0x81E03CC・0x81E03D6、レベルの 表示 0x81E351A）を、Journey の表を 見ない 同じ関数に かえる
+  3. わざの表（レベルで おぼえる わざ・わざマシンなど・タマゴわざ）：v1.0.4 は Journey の ルールのとき
+     Journey の わざの表（0x8191984・0x8191A30・0x8191A90 が ルールを 見て 0x891E078 などの 表を かえす。
+     フシギダネは タマゴ 15・レベル 14・わざマシンなど 87 ＝ 116）を使う。v1.0.5 は この 表を なくし、
+     ルールに かかわらず ポケモンの もとの表（gSpeciesInfo の +0x94・+0x98・+0x9C。フシギダネ 15＋50＋16 ＝ 81）
+     だけを 読む（英語 v1.0.5 の GiveBoxMonInitialMoveset 0x8211004 などは +0x94 を じかに 読む）。
+     v1.0.2 までは ずかんの 7 か所だけを もとの表に かえていたので、ずかんと ちがう わざを おぼえた
+     （ニドラン♀・♂ が どろかけ を もつ・どくばり を もたない、コリンクが でんきショック を おぼえない。v1.0.3 で 直す）
+     → Journey の表を 呼ぶ 9 か所（とりだす 関数 3 つ 0x81ECD30・0x81ECD6C・0x81ECDA8 と、関数の 中に
+       うめこまれた 6 か所：0x81EE01A MonTryLearningNewMoveEvolution・0x81EE0F2 GiveBoxMonDefaultMove・
+       0x81EE248 MonTryLearningNewMoveAtLevel・0x81EE3DE GiveBoxMonInitialMoveset・0x81ED9C4 CanLearnTeachableMove・
+       0x81ED968 SpeciesHasEggMove）の bl を、もとの表の ポインタ（r1）を
+       そのまま かえす「movs r0, r1 ; nop」に かえる（ずかん・野生・トレーナー・レベルアップ・進化・おもいだし・
+       わざマシン・タマゴ・そだてや など、わざの表を 使う 所が ぜんぶ v1.0.5 と おなじ 表に なる）
 英語版と同じ中身か（r.src と いまの r.d）を確かめてから書く。
 """
 import struct
@@ -26,7 +33,6 @@ import struct
 R = 0x08000000
 GET_RULE = 0x081932B0       # ルールの値（0x3F：ひとや レシピの バッジの じょうけんを なくす）
 FLAG_GET = 0x081391F0
-SANITIZE = 0x081EA818       # SanitizeSpeciesId
 
 
 def patch(r, enc, alloc_raw, tw):
@@ -163,35 +169,9 @@ def patch(r, enc, alloc_raw, tw):
     ''' % (GET_RULE + 1))
     n += 1
 
-    # ---------------------------------------------------------------- 3. ずかんの わざの一覧（もとの表）
+    # ---------------------------------------------------------------- 3. わざの表は いつも もとの表（v1.0.5 と おなじ）
     SPECIES = 0x9C5278          # gSpeciesInfo（0x108 バイトおき）
-    getters = {}
-    for name, field, fallback, orig in (('lv', 0x94, 0x9C522C, 0x1ECD10), ('teach', 0x98, 0x9C5234, 0x1ECD4C),
-                                        ('egg', 0x9C, 0x9C5238, 0x1ECD88)):
-        # もとの関数の 定数（表の頭・ない ときの表）が 同じか
-        assert struct.unpack_from('<II', src, orig + 0x34) == (R + SPECIES + field, R + fallback), name
-        getters[orig] = r.add_code('''
-            push {r4, lr}
-            lsls r0, r0, #16
-            lsrs r0, r0, #16
-            ldr r3, =0x%X
-            bl 9f
-            lsls r3, r0, #5
-            adds r3, r3, r0
-            lsls r3, r3, #3
-            ldr r2, =0x%X
-            ldr r0, [r3, r2]
-            cmp r0, #0
-            bne 1f
-            ldr r0, =0x%X
-        1:
-            pop {r4}
-            pop {r1}
-            bx r1
-        9:
-            bx r3
-            .ltorg
-        ''' % (SANITIZE + 1, R + SPECIES + field, R + fallback))
+    JOURNEY = {0x191984: 'lv', 0x191A30: 'teach', 0x191A90: 'egg'}
 
     def bl_target(a):
         h1, h2 = struct.unpack_from('<HH', src, a)
@@ -200,9 +180,16 @@ def patch(r, enc, alloc_raw, tw):
         if o & 0x400000:
             o -= 0x800000
         return a + 4 + o
-    for at in (0x1E4B64, 0x1E4B8A, 0x1E4BB0, 0x1E03C2, 0x1E03CC, 0x1E03D6, 0x1E351A):
-        t = bl_target(at)
-        r.long_bl(at, getters[t], bytes(src[at:at + 4]))
+    # もとの 関数（とりだす 関数）の 定数（表の頭・ない ときの表）が 同じか
+    for field, fallback, orig in ((0x94, 0x9C522C, 0x1ECD10), (0x98, 0x9C5234, 0x1ECD4C), (0x9C, 0x9C5238, 0x1ECD88)):
+        assert struct.unpack_from('<II', src, orig + 0x34) == (R + SPECIES + field, R + fallback), hex(orig)
+    #  呼ぶ 所：(番地, 呼ぶ 表, その 前の r1 を 読む 命令)。r1 は gSpeciesInfo[種族] の 表の ポインタ
+    for at, kind, prev in ((0x1ECD30, 'lv', '9958'), (0x1ECD6C, 'teach', '9958'), (0x1ECDA8, 'egg', '9958'),
+                           (0x1EE01A, 'lv', '99583f0e'), (0x1EE0F2, 'lv', '9958'), (0x1EE248, 'lv', '1968'),
+                           (0x1EE3DE, 'lv', '9958'), (0x1ED9C4, 'teach', '9958'), (0x1ED968, 'egg', '9958')):
+        assert JOURNEY[bl_target(at)] == kind, hex(at)
+        same(at - len(prev) // 2, bytes.fromhex(prev))
+        r.put(at, bytes.fromhex('0800c046'), bytes(src[at:at + 4]))       # movs r0, r1 ; nop
         n += 1
     # ---------------------------------------------------------------- 4. ずかんの わざの一覧の わざマシンの なまえ
     #   0x81E3448 CopyItemName(わざマシンの道具, buf) のあと 窓 5 の x 0x76（画面の 右はしまで 26 ドット）に字体 0 で書く。

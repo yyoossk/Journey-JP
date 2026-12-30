@@ -16,6 +16,12 @@
      付けかえられたもの → 表の形（前後の 8 バイトおきに 同じ形）を確かめて もどす
   4. 地図の 場所の名前（0xF8C3B4・0x8D784C）の「Power Plant」（0x8442B15）が、看板の文と同じ 英語の文なので
      看板の訳「ここは むじん はつでんしょ」になる → 場所の名前「むじんはつでんしょ」へ。
+  5. ポケモンの 絵と 色（gSpeciesInfo の +0x58〜+0x80：おもて・うしろの 絵、色・色ちがいの 色、アイコン、
+     メスの 絵・色・アイコン、あしあと）の中で、たまたま 文のアドレスと同じ形だった 4 バイト（v1.0.3 で 直す）
+     → それぞれの 頭から、英語版で つぎに ポインタで 指される 所（と 大きさの 上限）までの 中身が
+       英語版と ちがっていたら もどす（絵と 色は 日本語化で かえる所が ない）。
+       v1.0.2 までは ムゲンダイナ（1229）の 色の 2・3 ばんめ（0x8AE6CF4。「Bye-bye!」0x8422444 の 形）と、
+       ナマコブシ（771）の おもての 絵の 中（0x8B6BEB4。「Go! {FD 05}!」0x85306EC の 形）が こわれていた
 
 英語版と同じ中身か（r.src）を確かめてから書く。ちがうときは書かずに知らせる（skipped）。
 """
@@ -119,6 +125,44 @@ def restore_script_tables(r, skip=None):
     return n
 
 
+SPECIES_INFO = 0x9C5278                 # gSpeciesInfo（0x108 バイトおき）
+NUM_SPECIES = 0x625
+GFX_FIELDS = {0x58: 0x800, 0x5C: 0x800, 0x60: 32, 0x64: 32, 0x68: 0x400,      # +場所: 大きさの 上限
+              0x6C: 0x800, 0x70: 0x800, 0x74: 32, 0x78: 32, 0x7C: 0x400, 0x80: 32}
+
+
+def restore_species_gfx(r):
+    import numpy as np
+    import bisect
+    src, d = r.src, r.d
+    w = np.frombuffer(src[:len(src) & ~3], dtype='<u4')
+    targets = np.unique(w[(w >> 25) == 4] - R).tolist()      # 英語版で ポインタに 指される 所
+    blobs = {}
+    for sp in range(1, NUM_SPECIES + 1):
+        b = SPECIES_INFO + 0x108 * sp
+        for off, cap in GFX_FIELDS.items():
+            p = struct.unpack_from('<I', src, b + off)[0]
+            if R <= p < R + len(src):
+                blobs[p - R] = max(blobs.get(p - R, 0), cap)
+    n = 0
+    for a, cap in sorted(blobs.items()):
+        i = bisect.bisect_right(targets, a)
+        e = min(a + cap, targets[i] if i < len(targets) else a + cap)
+        k = a
+        while k < e:
+            if d[k] != src[k]:
+                j = k
+                while j < e and d[j] != src[j]:
+                    j += 1
+                print('  ptr_audit_fix: ポケモンの 絵・色 %07X の中 %07X〜%07X を もどした' % (a, k, j))
+                d[k:j] = src[k:j]
+                n += 1
+                k = j
+            else:
+                k += 1
+    return n
+
+
 def patch(r, enc, alloc_raw, tw):
     n = 0
     skipped = []
@@ -130,6 +174,7 @@ def patch(r, enc, alloc_raw, tw):
             r.d[slot:slot + 4] = r.src[slot:slot + 4]
             n += 1
     n += restore_waves(r)
+    n += restore_species_gfx(r)
     fl = getattr(tw, 'free', None)
     n += restore_script_tables(r, fl.inside if fl is not None and fl.total else None)
     if all(struct.unpack_from('<I', r.src, s)[0] == POWER_PLANT_EN for s in POWER_PLANT_SLOTS) \

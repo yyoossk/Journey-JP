@@ -92,6 +92,7 @@ python3 -I tools_ja/make_patch.py    # → work/journey_jp_rev0.bps・work/journ
 | kit_d（HP の 数字・L／R・じょうたいの しるし） | `python3 t_status_jp.py jp ../../../work/journey_jp.gba 名前`、`python3 t_hp.py jp`、`python3 t_lr.py <ROM>` | jp・base（`KD_ROM`・`KD_BASE`） | `final_d/ss`・`kd/ss` |
 | kit_e（マスターボール・伝説・チケット・わざマシン） | `python3 t45_mb.py`、`python3 t47_mewtwo.py`、`python3 t51_mystic.py`、`python3 t52_tm.py` | ke＝jp・jb＝base（`JP_ROM`・`KE_BASE`） | `kite/ss`（`FF_DIR`）。mewtwo は play104_c の クリア後 |
 | kit_f（バトルタワー・マスタートレーナー・道場） | `python3 t_bt1.py`〜`t_bt8.py`、`python3 t_ms1.py`〜、`python3 -I t_reach.py`（ROM だけ） | jp・base（`KITF_ROM`・`KITF_BASE`） | `kitf/ss` → `final_d/ss` → `play104_c/ss` |
+| learnset（わざの表・ポケモンの 絵） | `python3 all_initial.py`、`python3 all_levelup.py`、`python3 all_tables.py`、`python3 t_wild.py`、`python3 t_candy.py`、`python3 gfx_sum.py` | jp・e5・old（`OLD_ROM`、初期値 work/scratch/jp_v102.gba） | `final_d/ss` の home・ng5 |
 | v102（たたかいの なかの ヒープ・BOX18） | `python3 mkstates.py jp e4`、`python3 t_oom.py`、`python3 t_faint.py jp act`、`python3 t_null.py`、`python3 t_box18.py jp`、`python3 t_repair.py` | jp・e4（`V102_OLD` で 前の 版も） | `final_d/ss` の map_d81・home → `v102/ss` |
 | kit_f の 表を 作りなおす | `python3 -I gen_master.py`（`setup.sh --all` の あと。`MASTER_OUT` で 出す 先） | `roms/journey_v104.gba` | — |
 | eng_left（英語の 残りの 直し） | `python3 t_bj.py`、`python3 t_run.py <番地> <名前>` など（eng_left/README.md） | jp | `kite/ss`・`kitb/ss`・`fdx/ss`・`engl/fb` |
@@ -149,6 +150,7 @@ python3 -I tools_ja/make_patch.py    # → work/journey_jp_rev0.bps・work/journ
 - `sp` … ROM のあき領域の点検
 - `dexchk` … ずかんの おおきさくらべ・けんさく画面の確かめ
 - `trw` … トロフィーの説明の幅・ステへんこうの矢じるしの確かめ
+- `learnset` … v1.0.3 の 直しの 確かめ（わざの表が v1.0.5 と おなじか：つかまえた ときの わざ・レベルアップ・進化・わざマシン・タマゴわざを すべての ポケモンで、じっさいの 野生の たたかい・ふしぎなアメ、ポケモンの 絵・色。learnset/README.md）
 - `v102` … v1.0.2 の 直しの 確かめ（たたかいの なかで てもち・バッグを ひらいて もどる ときの「OUT OF MEMORY」・ヒープの のこり・BOX18 の 重なりと 読みこみでの 消しかた。v102/README.md）
 - `nover` … 版の表示を消した所の確かめ（title.py＝タイトル画面と メニューを 英語版と ならべる、hof.py＝殿堂入りの 黒い画面、credits.py＝スタッフロールの 終わりまで。ステートは work/scratch/play104_c/ss/champ1.jp.ss など）
 - `daycare` … そだてやの レベル・ねだんの確かめ（r5.py＝5ばんどうろの そだてやに あずけた ステートを作る、r5t.py＝歩数・けいけんちを 入れて 話す、rep.py＝2 ひきの そだてや、mon.py＝ポケモンの 読み書き）。直しは tools_ja/orig_fixes.py
