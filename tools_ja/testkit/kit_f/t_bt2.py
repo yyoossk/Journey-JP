@@ -3,8 +3,8 @@ from k import *
 import sys
 lv = sys.argv[1] if len(sys.argv) > 1 else 'open'
 m = M('bt_lobby', ('jp',), 'bt2' + lv)
-m.warp(31, 0, 11, 8, wait=120)
-m.keys('HU3 W20')
+m.warp(31, 0, 9, 7, wait=120)
+m.keys("HR3 W20")
 m.keys('A W60 A W60 A W60 A W60')
 m.keys(('D W20 ' if lv == 'open' else '') + 'A W60 .')
 m.keys('A W100 .')           # 「3びき えらんで」→ えらぶ画面

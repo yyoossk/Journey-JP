@@ -41,6 +41,7 @@ SAVE_PARTY = 0x1A4C30
 LOAD_PARTY = 0x1A4C60
 PARTY_REFRESH = 0x149E70         # 道場の 0x2AB・0x2AF が LoadPlayerParty の あとに よぶ（つれあるきの こうしん）
 MEMSET = 0x1F7C
+SAVEBLOCK1_PTR = 0x030054DC
 
 # ---- スペシャル（Journey v1.0.4 の gSpecials の 番号）
 SP_DOJO_COUNT, SP_DOJO_CHOOSE, SP_DOJO_BEGIN = 0x2A9, 0x2AA, 0x2AB
@@ -67,7 +68,12 @@ SEAG_TABLE_LIT = 0x22B024
 SEAG_CMP = 0x22AFA4              # cmp r3,#10（いきさきの 数 − 1）
 SEAG_BT = 11
 LOBBY_IN = (9, 13)               # 船で ついた ところ
+LOBBY_BACK = (9, 7)              # たたかいの へやから もどる ところ：受付（11, 7）の カウンター（10, 7）の 前。右を むく
+                                 #  （v1.0.3 までは (11, 9) ＝ カウンターの うちがわの あたりの ある マスで、右の (12, 9)・(13, 9) にしか
+                                 #   うごけず でられなかった）
 ROOM_IN = (6, 9)
+V_LOBBY_CHK = 0x4009             # VAR_TEMP_9：ロビーに 入って 1 ど だけ「カウンターの うちがわに いないか」を 見る
+                                 #  （マップに 入る たびに 0 に もどる。ロビーの 人・PC の スクリプトは VAR_TEMP を つかわない）
 
 # ---- 道場の フック
 LV_HOOK_AT = 0x2421A2            # ldr r3,[sp,#4] ; mov r12,r3 ; add r0,r12（レベル ＝ 乱数 ＋ いちばん高い＋はばの下）
@@ -206,9 +212,11 @@ def events(alloc_raw, tw, objs, warps=b'', nw=0, coords=b'', nc=0, bgs=b'', nb=0
     return data(alloc_raw, tw, bytes([len(objs), nw, nc, nb]) + b''.join(W(R + p) if p else W(0) for p in (po, pw, pc, pb)))
 
 
-def mapscripts(alloc_raw, tw, frame=(), transition=None):
-    """ON_FRAME（{変数, 値, スクリプト}）と ON_TRANSITION の 表"""
+def mapscripts(alloc_raw, tw, frame=(), transition=None, onload=None):
+    """ON_FRAME（{変数, 値, スクリプト}）・ON_TRANSITION・ON_LOAD の 表"""
     t = b''
+    if onload is not None:
+        t += b'\x01' + P(onload)
     if frame:
         ft = data(alloc_raw, tw, b''.join(H(v) + H(x) + P(s) for v, x, s in frame) + H(0))
         t += b'\x02' + P(ft)
@@ -344,6 +352,34 @@ def bt_natives(r):
 PRIZE_SHORT = list(range(65, 71))                        # HP Up・タウリン・ブロムヘキシン・リゾチウム・キトサン・インドメタシン
 PRIZE_LONG = [459, 460, 462, 472, 464, 465, 469, 471, 442]   # ひかりのこな・しろいハーブ・せんせいのツメ・たべのこし・メンタルハーブ・おうじゃのしるし・きあいのハチマキ・ピントレンズ・こだわりハチマキ
 MV_FACE_UP = bytes([0x01, 0xFE])
+MV_FACE_RIGHT = bytes([0x03, 0xFE])
+
+
+def lobby_layout(r, alloc_raw, tw):
+    """トレーナータワーの ロビーの かたち（レイアウトは gMapLayouts の 番号で よむ ので 写さない）で、船で つく ところから
+       歩いて いけない マス（カウンターの うちがわ の かいふく・ショップ・受付の 人の いる ところ など）を、ロビーの
+       ON_LOAD の setmetatile で あたり ありに する。かえす：(ON_LOAD の スクリプト, はば, たかさ, 歩ける マスの 表)"""
+    lay = u32(r.src, TT_LOBBY_HDR) - R
+    w, h = struct.unpack_from('<ii', r.src, lay)
+    mp = u32(r.src, lay + 12) - R
+    assert (w, h) == (19, 17)
+    blk = [u16(r.src, mp + 2 * i) for i in range(w * h)]
+    free = lambda x, y: 0 <= x < w and 0 <= y < h and not (blk[y * w + x] >> 10) & 3
+    seen, q = {LOBBY_IN}, [LOBBY_IN]
+    while q:
+        x, y = q.pop()
+        for dx, dy in ((1, 0), (-1, 0), (0, 1), (0, -1)):
+            n = (x + dx, y + dy)
+            if n not in seen and free(*n):
+                seen.add(n); q.append(n)
+    shut = sorted((x, y) for y in range(h) for x in range(w) if free(x, y) and (x, y) not in seen)
+    # v1.0.4 の トレーナータワーの ロビーの かたち（ちがえば 止める）
+    assert shut == [(4, 9), (5, 9), (7, 6), (7, 7), (11, 6), (11, 7), (12, 9), (13, 9), (14, 9), (16, 9), (17, 9), (18, 9)], shut
+    assert LOBBY_BACK in seen and (LOBBY_BACK[0] + 1, LOBBY_BACK[1]) not in seen
+    sc = b''.join(b'\xa2' + H(x) + H(y) + H(blk[y * w + x] & 0x3FF) + H(1) for x, y in shut) + b'\x02'
+    onload = data(alloc_raw, tw, sc)
+    ok = bytes(1 if (x, y) in seen else 0 for y in range(h) for x in range(w))
+    return onload, w, h, ok
 
 
 def battle_tower(r, enc, alloc_raw, tw):
@@ -352,6 +388,38 @@ def battle_tower(r, enc, alloc_raw, tw):
     sc = S(tw, enc)
     G = BT_GROUP
     face_up = data(alloc_raw, tw, MV_FACE_UP)
+    face_right = data(alloc_raw, tw, MV_FACE_RIGHT)
+    lobby_onload, LW, LH, lok = lobby_layout(r, alloc_raw, tw)
+    ok_tab = data(alloc_raw, tw, lok)
+    # ロビーで いまの マス（gSaveBlock1Ptr->pos）が 船で つく ところから 歩いて いけない マスなら VAR_RESULT ＝ 1
+    N['stuck'] = code(r, '''
+        ldr r3, =0x%X
+        ldr r3, [r3]
+        movs r0, #0
+        ldrsh r1, [r3, r0]
+        movs r0, #2
+        ldrsh r2, [r3, r0]
+        movs r0, #1
+        cmp r1, #0
+        blt 9f
+        cmp r1, #%d
+        bge 9f
+        cmp r2, #0
+        blt 9f
+        cmp r2, #%d
+        bge 9f
+        movs r3, #%d
+        muls r2, r3
+        adds r2, r2, r1
+        ldr r3, =0x%X
+        ldrb r3, [r3, r2]
+        movs r0, #1
+        eors r0, r3
+9:      ldr r3, =0x%X
+        strh r0, [r3]
+        bx lr
+        .pool
+    ''' % (SAVEBLOCK1_PTR, LW, LH, LW, R + ok_tab, VAR_RESULT_ADDR))
 
     # --- 受付
     def rcp(s, L, base, L2):
@@ -428,8 +496,13 @@ def battle_tower(r, enc, alloc_raw, tw):
         s.lab('clear'); s.setvar(V_STATE, 2)
         s.lab('out')
         s.closemsg()
-        s.warp(G, 0, 11, 9); s.waitstate(); s.releaseall(); s.end()
+        s.warp(G, 0, *LOBBY_BACK); s.waitstate(); s.releaseall(); s.end()
+        # へやに いるのに ちょうせん して いない（V_STATE ＝ 0）：ロビーの 受付の 前へ
+        s.lab('none')
+        s.lockall()
+        s.warp(G, 0, *LOBBY_BACK); s.waitstate(); s.releaseall(); s.end()
     ROOM = sc.build(alloc_raw, r, room)
+    ROOM_NONE = sc.L['none']
 
     # --- ロビーに もどった とき（ON_FRAME：V_STATE ＝ 2・3）
     def back(s, L, base, L2):
@@ -437,6 +510,7 @@ def battle_tower(r, enc, alloc_raw, tw):
         # 7 にん かちぬいた
         s.lab('clear')
         s.lockall()
+        s.move(0xFF, face_right)
         s.setvar(V_STATE, 0)
         s.native(N['end'])
         s.call('best')
@@ -462,6 +536,7 @@ def battle_tower(r, enc, alloc_raw, tw):
         # まけた・やめた
         s.lab('lost')
         s.lockall()
+        s.move(0xFF, face_right)
         s.setvar(V_STATE, 0)
         s.native(N['end'])
         s.call('best')
@@ -486,6 +561,19 @@ def battle_tower(r, enc, alloc_raw, tw):
         s.lab('c_op'); s.num(0, V_STKOP); s.ret()
     BACK = sc.build(alloc_raw, r, back)
     BACK_CLEAR, BACK_LOST = sc.L['clear'], sc.L['lost']
+
+    # --- ロビーに 入った とき 1 ど：カウンターの うちがわ など 歩いて でられない マスに いたら 受付の 前へ
+    #     （v1.0.3 までに カウンターの うちがわで レポート・オートセーブ した データを たすける）
+    def rescue(s, L, base, L2):
+        s.begin(base, L)
+        s.lockall()
+        s.setvar(V_LOBBY_CHK, 1)
+        s.native(N['stuck'])
+        s.cmp(VAR_RESULT, 1); s.goto_if(1, 'out')
+        s.releaseall(); s.end()
+        s.lab('out')
+        s.warp(G, 0, *LOBBY_BACK); s.waitstate(); s.releaseall(); s.end()
+    RESCUE = sc.build(alloc_raw, r, rescue)
 
     # --- エニシダ（オーロラチケットは kit_e の スクリプト）
     aurora = getattr(r, 'kit_e', {}).get('aurora_give')
@@ -557,10 +645,11 @@ def battle_tower(r, enc, alloc_raw, tw):
         objtmpl(6, 0x14C, 8, 13, 10, SAILOR_BACK),  # ふなのり
     ]
     lobby_ev = events(alloc_raw, tw, lobby_objs, bgs=bgev(8, 10, PC, kind=1), nb=1)
-    lobby_ms = mapscripts(alloc_raw, tw, frame=[(V_STATE, 2, BACK_CLEAR), (V_STATE, 3, BACK_LOST)])
+    lobby_ms = mapscripts(alloc_raw, tw, frame=[(V_LOBBY_CHK, 0, RESCUE), (V_STATE, 2, BACK_CLEAR), (V_STATE, 3, BACK_LOST)],
+                          onload=lobby_onload)
     # たたかいの へや（シバの へやの 形）。あいての 人は シバの いた ところ
     room_ev = events(alloc_raw, tw, [objtmpl(1, 0x10C, 6, 5, 8, 0)])
-    room_ms = mapscripts(alloc_raw, tw, frame=[(V_STATE, 1, ROOM)])
+    room_ms = mapscripts(alloc_raw, tw, frame=[(V_STATE, 1, ROOM), (V_STATE, 0, ROOM_NONE)])
 
     def header(src_hdr, ev, ms):
         h = bytearray(r.src[src_hdr:src_hdr + 0x1C])

@@ -2,7 +2,7 @@
 from k import *
 m = M('bt_lobby', ('jp',), 'bt4')
 m.setvar(0x40C7, 41)
-m.warp(31, 0, 11, 8, wait=120); m.keys('HU3 W20')
+m.warp(31, 0, 9, 7, wait=120); m.keys('HR3 W20')
 m.keys('A W60 A W60 A W60 A W60 A W60 A W100')
 m.keys('A W30 A W40 D W20 A W30 A W40 D W20 A W30 A W40 S W60 A W60 . A W60 .')   # ことわられて メニュー
 setteam_lv(m, 50)
